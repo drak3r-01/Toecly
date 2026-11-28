@@ -72,9 +72,17 @@ void main() {
 
   testWidgets('vibrations can be switched off and the choice is stored', (tester) async {
     final store = await _seededSettings(tester);
-    await tester.tap(find.byType(Switch));
+    await tester.tap(find.byType(Switch).first);
     await tester.pumpAndSettle();
     expect(store.read('haptics'), 'off');
+  });
+
+  testWidgets('sounds are off by default and can be switched on', (tester) async {
+    final store = await _seededSettings(tester);
+    expect(store.read('sounds'), isNull);
+    await tester.tap(find.byType(Switch).last);
+    await tester.pumpAndSettle();
+    expect(store.read('sounds'), 'on');
   });
 
   testWidgets('text size is stored and every tab still lays out in dark with huge text', (

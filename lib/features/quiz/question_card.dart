@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/haptics.dart';
+import '../../core/sounds.dart';
 import '../../core/widgets/confetti_burst.dart';
 import '../../core/widgets/fade_slide_in.dart';
 import '../../data/exercises/models.dart';
@@ -247,11 +248,15 @@ class _ReactionState extends State<_Reaction> with SingleTickerProviderStateMixi
     super.didUpdateWidget(old);
     if (old.state == widget.state) return;
     if (widget.state == _ChoiceState.correct) {
-      if (widget.celebrate) Haptics.success();
+      if (widget.celebrate) {
+        Haptics.success();
+        Sounds.correct();
+      }
       _confetti = widget.celebrate;
       _controller.forward(from: 0);
     } else if (widget.state == _ChoiceState.wrong) {
       Haptics.error();
+      Sounds.wrong();
       _controller.forward(from: 0);
     }
   }

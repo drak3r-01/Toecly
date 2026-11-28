@@ -620,4 +620,11 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get trendHint =>
       'Score Reading estimé, un point par jour d\'entraînement.';
+
+  @override
+  String get soundsLabel => 'Sons';
+
+  @override
+  String get soundsHint =>
+      'Un son système discret quand tu réponds à une question.';
 }

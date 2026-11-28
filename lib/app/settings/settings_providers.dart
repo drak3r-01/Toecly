@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart' show ThemeMode;
 
 import '../../core/haptics.dart';
+import '../../core/sounds.dart';
 import '../providers.dart';
 
 class ThemeModeNotifier extends Notifier<ThemeMode> {
@@ -100,3 +101,17 @@ class WordDirectionNotifier extends Notifier<WordDirection> {
 final wordDirectionProvider = NotifierProvider<WordDirectionNotifier, WordDirection>(
   WordDirectionNotifier.new,
 );
+
+class SoundsNotifier extends Notifier<bool> {
+  static const _key = 'sounds';
+
+  @override
+  bool build() => Sounds.enabled = ref.read(localStoreProvider).read(_key) == 'on';
+
+  Future<void> set(bool enabled) {
+    state = Sounds.enabled = enabled;
+    return ref.read(localStoreProvider).write(_key, enabled ? 'on' : 'off');
+  }
+}
+
+final soundsProvider = NotifierProvider<SoundsNotifier, bool>(SoundsNotifier.new);

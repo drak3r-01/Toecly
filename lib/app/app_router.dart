@@ -17,9 +17,9 @@ import 'navigation/responsive_shell.dart';
 
 GoRouter createAppRouter() {
   GoRoute route(AppDestination destination, Widget Function() screen) => GoRoute(
-        path: destination.path,
-        pageBuilder: (context, state) => fadeSlidePage(state: state, child: screen()),
-      );
+    path: destination.path,
+    pageBuilder: (context, state) => fadeSlidePage(state: state, child: screen()),
+  );
 
   return GoRouter(
     initialLocation: AppDestination.dashboard.path,
@@ -31,8 +31,7 @@ GoRouter createAppRouter() {
       ),
       GoRoute(
         path: WordCardsScreen.path,
-        pageBuilder: (context, state) =>
-            expandPage(state: state, child: const WordCardsScreen()),
+        pageBuilder: (context, state) => expandPage(state: state, child: const WordCardsScreen()),
       ),
       GoRoute(
         path: '/quiz',
@@ -66,21 +65,11 @@ GoRouter createAppRouter() {
             ResponsiveShell(navigationShell: navigationShell),
         // The branch order MUST match AppDestination.values.
         branches: [
-          StatefulShellBranch(
-            routes: [route(AppDestination.dashboard, DashboardScreen.new)],
-          ),
-          StatefulShellBranch(
-            routes: [route(AppDestination.practice, PracticeSetupScreen.new)],
-          ),
-          StatefulShellBranch(
-            routes: [route(AppDestination.mockExam, MockExamScreen.new)],
-          ),
-          StatefulShellBranch(
-            routes: [route(AppDestination.review, ReviewScreen.new)],
-          ),
-          StatefulShellBranch(
-            routes: [route(AppDestination.settings, SettingsScreen.new)],
-          ),
+          StatefulShellBranch(routes: [route(AppDestination.dashboard, DashboardScreen.new)]),
+          StatefulShellBranch(routes: [route(AppDestination.practice, PracticeSetupScreen.new)]),
+          StatefulShellBranch(routes: [route(AppDestination.mockExam, MockExamScreen.new)]),
+          StatefulShellBranch(routes: [route(AppDestination.review, ReviewScreen.new)]),
+          StatefulShellBranch(routes: [route(AppDestination.settings, SettingsScreen.new)]),
         ],
       ),
     ],
