@@ -81,6 +81,12 @@ class DataRevisionNotifier extends Notifier<int> {
 
 final dataRevisionProvider = NotifierProvider<DataRevisionNotifier, int>(DataRevisionNotifier.new);
 
+/// The saved sessions, decoded once per data change instead of at every build.
+final sessionHistoryListProvider = Provider<List<SessionRecord>>((ref) {
+  ref.watch(dataRevisionProvider);
+  return ref.watch(sessionHistoryProvider).loadAll();
+});
+
 final lastPracticeProvider = Provider(
   (ref) => LastPracticeRepository(ref.watch(localStoreProvider)),
 );
@@ -148,8 +154,7 @@ Set<Achievement> readUnlockedAchievements(WidgetRef ref) {
     answered: [for (final part in ToeicPart.readingParts) stats.forPart(part).answered]
         .fold(0, (a, b) => a + b),
     exams: ref
-        .read(sessionHistoryProvider)
-        .loadAll()
+        .watch(sessionHistoryListProvider)
         .where((r) => r.mode == SessionMode.mockExam)
         .length,
     knownWords: ref.read(wordProgressProvider).loadKnown().length,
