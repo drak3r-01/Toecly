@@ -10,6 +10,7 @@ import '../../core/toeic_part.dart';
 import '../../app/theme/brand_colors.dart';
 import '../../core/widgets/animated_progress_bar.dart';
 import '../../core/widgets/brand_hero_card.dart';
+import '../../core/widgets/count_up.dart';
 import '../../core/widgets/fade_slide_in.dart';
 import '../../core/widgets/score_gauge.dart';
 import '../../data/exercises/models.dart';
@@ -232,13 +233,18 @@ class _ScoreHero extends StatelessWidget {
       children: [
         AnimatedSwitcher(
           duration: const Duration(milliseconds: 400),
-          child: Text(
-            range == null
-                ? l10n.estimatedScoreEmpty
-                : l10n.estimatedScoreRange(range!.min, range!.max),
-            key: ValueKey(range),
-            style: theme.textTheme.displaySmall,
-          ),
+          child: range == null
+              ? Text(
+                  l10n.estimatedScoreEmpty,
+                  key: const ValueKey('empty'),
+                  style: theme.textTheme.displaySmall,
+                )
+              : CountUp(
+                  key: ValueKey(range),
+                  builder: (t) =>
+                      l10n.estimatedScoreRange((range!.min * t).round(), (range!.max * t).round()),
+                  style: theme.textTheme.displaySmall,
+                ),
         ),
         const SizedBox(height: 8),
         Text(l10n.estimatedTotalTitle, style: theme.textTheme.labelLarge),

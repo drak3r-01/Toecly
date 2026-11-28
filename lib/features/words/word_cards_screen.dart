@@ -8,6 +8,7 @@ import '../../core/haptics.dart';
 import '../../core/widgets/animated_progress_bar.dart';
 import '../../core/widgets/brand_hero_card.dart';
 import '../../data/words/word_card.dart';
+import '../../core/widgets/skeleton.dart';
 import '../../l10n/app_localizations.dart';
 
 /// Flashcards on the bundled words: tap to flip, then "Again" (back of the queue) or
@@ -25,7 +26,7 @@ class WordCardsScreen extends ConsumerWidget {
       appBar: AppBar(title: Text(l10n.wordsTitle)),
       body: SafeArea(
         child: cards.when(
-          loading: () => const Center(child: CircularProgressIndicator()),
+          loading: () => const Skeleton(),
           error: (_, _) => Center(child: Text(l10n.quizLoadError)),
           data: (cards) =>
               cards.isEmpty ? Center(child: Text(l10n.wordsEmpty)) : _Deck(cards: cards),

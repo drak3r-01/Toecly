@@ -5,6 +5,8 @@ import 'package:material_ui/material_ui.dart';
 import '../../app/navigation/app_destination.dart';
 import '../../app/providers.dart';
 import '../../core/widgets/fade_slide_in.dart';
+import '../../core/widgets/empty_illustration.dart';
+import '../../core/widgets/skeleton.dart';
 import '../../l10n/app_localizations.dart';
 import '../../data/quiz/quiz_request.dart';
 import '../../data/storage/session_record.dart';
@@ -33,7 +35,7 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
     // without the questions that no longer exist.
     final missedIds = ref.watch(missedIdsProvider);
     if (!missedIds.hasValue && !missedIds.hasError) {
-      return const Center(child: CircularProgressIndicator());
+      return const Skeleton();
     }
     final missed = missedIds.value?.length ?? 0;
 
@@ -48,15 +50,7 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  CircleAvatar(
-                    radius: 36,
-                    backgroundColor: theme.colorScheme.primaryContainer,
-                    child: Icon(
-                      missed == 0 ? Icons.task_alt : Icons.replay,
-                      size: 36,
-                      color: theme.colorScheme.primary,
-                    ),
-                  ),
+                  EmptyIllustration(icon: missed == 0 ? Icons.task_alt : Icons.replay),
                   const SizedBox(height: 16),
                   Text(l10n.navReview, style: theme.textTheme.headlineSmall),
                   const SizedBox(height: 8),
