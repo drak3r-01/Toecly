@@ -2,6 +2,8 @@
 #include <flutter/flutter_view_controller.h>
 #include <windows.h>
 
+#include <algorithm>
+
 #include "flutter_window.h"
 #include "utils.h"
 
@@ -21,6 +23,15 @@ int APIENTRY wWinMain(_In_ HINSTANCE instance, _In_opt_ HINSTANCE prev,
 
   std::vector<std::string> command_line_arguments =
       GetCommandLineArguments();
+
+  // Skia instead of the default Impeller: on integrated GPUs it draws each
+  // scrolled frame with about half the work (measured with software rendering).
+  // Start the app with `--impeller` to compare.
+  const bool impeller =
+      std::find(command_line_arguments.begin(), command_line_arguments.end(),
+                "--impeller") != command_line_arguments.end();
+  project.set_impeller_switch(impeller ? flutter::ImpellerSwitch::Enabled
+                                       : flutter::ImpellerSwitch::Disabled);
 
   project.set_dart_entrypoint_arguments(std::move(command_line_arguments));
 
