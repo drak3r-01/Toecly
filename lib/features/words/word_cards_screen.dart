@@ -69,6 +69,9 @@ class _DeckState extends ConsumerState<_Deck> {
   double _dx = 0;
   bool _dragging = false;
 
+  /// The card is flying off; further input is ignored until the next card is in place.
+  bool _leaving = false;
+
   static const _swipeDistance = 100.0;
   final _random = math.Random();
 
@@ -95,9 +98,24 @@ class _DeckState extends ConsumerState<_Deck> {
       if (knows) _known = {..._known, card.id};
       _flipped = false;
       _serial++;
+      _dx = 0;
+      _leaving = false;
       _reversed = _pickReversed(_queue.firstOrNull);
     });
     if (knows) ref.read(wordProgressProvider).markKnown(card.id);
+  }
+
+  /// Sends the card off the screen to the right (known) or left (again), then shows the next.
+  void _fly({required bool knows}) {
+    if (_leaving) return;
+    setState(() {
+      _leaving = true;
+      _dragging = false;
+      _dx = knows ? 700 : -700;
+    });
+    Future.delayed(const Duration(milliseconds: 220), () {
+      if (mounted) _next(knows: knows);
+    });
   }
 
   Future<void> _restart() async {
@@ -184,24 +202,22 @@ class _DeckState extends ConsumerState<_Deck> {
                           behavior: HitTestBehavior.opaque,
                           onTap: () => setState(() => _flipped = !_flipped),
                           // Swipe right = "I know it", left = "Again".
-                          onHorizontalDragStart: (_) => setState(() => _dragging = true),
+                          onHorizontalDragStart: (_) => setState(() => _dragging = !_leaving),
                           onHorizontalDragUpdate: (d) {
+                            if (_leaving) return;
                             final wasPast = _dx.abs() >= _swipeDistance;
                             setState(() => _dx += d.delta.dx);
                             // A tick the moment the card is "armed": letting go now commits.
                             if (!wasPast && _dx.abs() >= _swipeDistance) Haptics.tap();
                           },
                           onHorizontalDragEnd: (_) {
-                            final dx = _dx;
-                            final commit = dx.abs() > _swipeDistance;
-                            setState(() {
-                              _dragging = false;
-                              // The card flies off the screen when committed, else springs back.
-                              _dx = commit ? dx.sign * 700 : 0;
-                            });
-                            if (commit) {
-                              Future.delayed(const Duration(milliseconds: 220), () {
-                                if (mounted) _next(knows: dx > 0);
+                            if (_leaving) return;
+                            if (_dx.abs() > _swipeDistance) {
+                              _fly(knows: _dx > 0);
+                            } else {
+                              setState(() {
+                                _dragging = false;
+                                _dx = 0;
                               });
                             }
                           },
@@ -241,14 +257,14 @@ class _DeckState extends ConsumerState<_Deck> {
                   children: [
                     Expanded(
                       child: OutlinedButton(
-                        onPressed: _flipped ? () => _next(knows: false) : null,
+                        onPressed: _flipped ? () => _fly(knows: false) : null,
                         child: Text(l10n.wordsAgain),
                       ),
                     ),
                     const SizedBox(width: 12),
                     Expanded(
                       child: FilledButton(
-                        onPressed: _flipped ? () => _next(knows: true) : null,
+                        onPressed: _flipped ? () => _fly(knows: true) : null,
                         child: Text(l10n.wordsKnown),
                       ),
                     ),
