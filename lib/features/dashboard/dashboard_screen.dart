@@ -14,6 +14,8 @@ import '../../core/widgets/confetti_burst.dart';
 import '../../core/widgets/count_up.dart';
 import '../../core/widgets/fade_slide_in.dart';
 import '../../core/widgets/score_gauge.dart';
+import '../../core/widgets/trend_chart.dart';
+import '../../data/storage/session_record.dart';
 import '../../data/achievements/achievement.dart';
 import '../../data/exercises/models.dart';
 import '../achievements/achievements_screen.dart';
@@ -97,6 +99,7 @@ class DashboardScreen extends ConsumerWidget {
               delay: const Duration(milliseconds: 200),
               child: _WeakSpotsCard(stats: stats),
             ),
+            FadeSlideIn(delay: const Duration(milliseconds: 180), child: const _TrendCard()),
             const _AchievementsEntry(),
             for (final (i, part) in readingParts.indexed)
               Padding(
@@ -546,6 +549,63 @@ class _CelebrationDialog extends StatelessWidget {
       actions: [
         TextButton(onPressed: () => Navigator.pop(context), child: const Icon(Icons.check)),
       ],
+    );
+  }
+}
+
+/// Estimated Reading score per day of practice, over the most recent days.
+class _TrendCard extends ConsumerWidget {
+  const _TrendCard();
+
+  static const _maxDays = 30;
+
+  /// One value (0..1, share of the 495 points) per day that has sessions, oldest first.
+  static List<double> series(List<SessionRecord> sessions) {
+    final perDay = <DateTime, ({int correct, int total})>{};
+    for (final s in sessions) {
+      final day = DateTime(s.finishedAt.year, s.finishedAt.month, s.finishedAt.day);
+      final before = perDay[day] ?? (correct: 0, total: 0);
+      perDay[day] = (
+        correct: before.correct + s.correctAnswers,
+        total: before.total + s.totalQuestions,
+      );
+    }
+    final days = perDay.keys.toList()..sort();
+    final recent = days.length > _maxDays ? days.sublist(days.length - _maxDays) : days;
+    double share(({int correct, int total}) day) {
+      final range = ToeicScoreEstimator.estimateReadingRange(day.correct / day.total);
+      return (range.min + range.max) / 2 / 495;
+    }
+
+    return [
+      for (final day in recent)
+        if (perDay[day]!.total > 0) share(perDay[day]!),
+    ];
+  }
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    ref.watch(dataRevisionProvider);
+    final values = series(ref.watch(sessionHistoryProvider).loadAll());
+    if (values.length < 2) return const SizedBox.shrink();
+    final l10n = AppLocalizations.of(context);
+    final theme = Theme.of(context);
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 12),
+      child: Card(
+        child: Padding(
+          padding: const EdgeInsets.all(18),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(l10n.trendTitle, style: theme.textTheme.titleMedium),
+              Text(l10n.trendHint, style: theme.textTheme.bodySmall),
+              const SizedBox(height: 12),
+              TrendChart(values: values),
+            ],
+          ),
+        ),
+      ),
     );
   }
 }

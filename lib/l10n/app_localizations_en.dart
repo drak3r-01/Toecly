@@ -609,4 +609,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get achievement_words25_text => 'Know 25 word cards.';
+
+  @override
+  String get trendTitle => 'Progress';
+
+  @override
+  String get trendHint =>
+      'Estimated Reading score, one point per day of practice.';
 }
