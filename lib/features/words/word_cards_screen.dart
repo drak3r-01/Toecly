@@ -7,6 +7,7 @@ import '../../core/layout/desktop.dart';
 
 import '../../app/providers.dart';
 import '../../app/settings/settings_providers.dart';
+import '../../app/theme/brand_colors.dart';
 import '../../core/haptics.dart';
 import '../../core/widgets/animated_progress_bar.dart';
 import '../../core/widgets/brand_hero_card.dart';
@@ -184,27 +185,50 @@ class _DeckState extends ConsumerState<_Deck> {
                           onTap: () => setState(() => _flipped = !_flipped),
                           // Swipe right = "I know it", left = "Again".
                           onHorizontalDragStart: (_) => setState(() => _dragging = true),
-                          onHorizontalDragUpdate: (d) => setState(() => _dx += d.delta.dx),
+                          onHorizontalDragUpdate: (d) {
+                            final wasPast = _dx.abs() >= _swipeDistance;
+                            setState(() => _dx += d.delta.dx);
+                            // A tick the moment the card is "armed": letting go now commits.
+                            if (!wasPast && _dx.abs() >= _swipeDistance) Haptics.tap();
+                          },
                           onHorizontalDragEnd: (_) {
                             final dx = _dx;
+                            final commit = dx.abs() > _swipeDistance;
                             setState(() {
                               _dragging = false;
-                              _dx = 0;
+                              // The card flies off the screen when committed, else springs back.
+                              _dx = commit ? dx.sign * 700 : 0;
                             });
-                            if (dx.abs() > _swipeDistance) _next(knows: dx > 0);
+                            if (commit) {
+                              Future.delayed(const Duration(milliseconds: 220), () {
+                                if (mounted) _next(knows: dx > 0);
+                              });
+                            }
                           },
                           child: AnimatedContainer(
-                            duration: _dragging ? Duration.zero : const Duration(milliseconds: 200),
+                            key: ValueKey('drag-$_serial'), // new card: no slide back from the side
+                            duration: _dragging ? Duration.zero : const Duration(milliseconds: 220),
                             curve: Curves.easeOut,
                             transform: Matrix4.identity()
                               ..translateByDouble(_dx, 0, 0, 1)
-                              ..rotateZ(_dx / 1200),
+                              ..rotateZ(_dx / 900),
                             transformAlignment: Alignment.bottomCenter,
-                            child: _FlipCard(
-                              key: ValueKey(_serial),
-                              flipped: _flipped,
-                              front: _Front(card: _queue.first, reversed: _reversed),
-                              back: _Back(card: _queue.first),
+                            child: Stack(
+                              children: [
+                                _FlipCard(
+                                  key: ValueKey(_serial),
+                                  flipped: _flipped,
+                                  front: _Front(card: _queue.first, reversed: _reversed),
+                                  back: _Back(card: _queue.first),
+                                ),
+                                Positioned.fill(
+                                  child: _SwipeStamp(
+                                    progress: (_dx / _swipeDistance).clamp(-1.0, 1.0),
+                                    knownLabel: l10n.wordsKnown,
+                                    againLabel: l10n.wordsAgain,
+                                  ),
+                                ),
+                              ],
                             ),
                           ),
                         ),
@@ -337,6 +361,67 @@ class _Back extends StatelessWidget {
                 Text(card.fr!, style: theme.textTheme.bodyLarge),
               ],
             ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Tinted veil and tilted stamp that grow as the card is dragged: teal "I know it" to the
+/// right, coral "Again" to the left. Fully opaque with a thick border once releasing commits.
+class _SwipeStamp extends StatelessWidget {
+  const _SwipeStamp({
+    required this.progress,
+    required this.knownLabel,
+    required this.againLabel,
+  });
+
+  /// -1 (full left) to 1 (full right).
+  final double progress;
+  final String knownLabel;
+  final String againLabel;
+
+  @override
+  Widget build(BuildContext context) {
+    final strength = progress.abs();
+    if (strength < 0.05) return const SizedBox.shrink();
+    final known = progress > 0;
+    final color = known ? BrandColors.teal : BrandColors.coral;
+    final armed = strength >= 1;
+    return IgnorePointer(
+      child: DecoratedBox(
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(32),
+          color: color.withValues(alpha: 0.22 * strength),
+        ),
+        child: Align(
+          alignment: known ? Alignment.topLeft : Alignment.topRight,
+          child: Padding(
+            padding: const EdgeInsets.all(28),
+            child: Opacity(
+              opacity: strength,
+              child: Transform.rotate(
+                angle: known ? -0.25 : 0.25,
+                child: Container(
+                  padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
+                  decoration: BoxDecoration(
+                    color: armed ? color : null,
+                    borderRadius: BorderRadius.circular(12),
+                    border: Border.all(color: color, width: armed ? 5 : 3),
+                  ),
+                  child: Text(
+                    (known ? knownLabel : againLabel).toUpperCase(),
+                    style: TextStyle(
+                      fontSize: 24,
+                      fontWeight: FontWeight.w900,
+                      letterSpacing: 1.5,
+                      color: armed ? Colors.white : color,
+                    ),
+                  ),
+                ),
+              ),
+            ),
           ),
         ),
       ),
