@@ -34,7 +34,10 @@ class ExercisePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final questionPane = AnimatedSwitcher(
-      duration: const Duration(milliseconds: 300),
+      duration: const Duration(milliseconds: 360),
+      // Old question fades out in the first half, new one in the second: never both at once.
+      switchOutCurve: const Interval(0.5, 1),
+      switchInCurve: const Interval(0.5, 1, curve: Curves.easeOutCubic),
       transitionBuilder: (child, animation) => FadeTransition(
         opacity: animation,
         child: SlideTransition(

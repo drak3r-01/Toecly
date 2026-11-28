@@ -58,6 +58,9 @@ class _DeckState extends ConsumerState<_Deck> {
 
   bool _flipped = false;
 
+  /// Changes with each new card so its flip state starts fresh (no back-to-front spin).
+  int _serial = 0;
+
   /// The card shows its French translation first (and the English word is to be guessed).
   bool _reversed = false;
   double _dx = 0;
@@ -88,6 +91,7 @@ class _DeckState extends ConsumerState<_Deck> {
       _queue = [..._queue.skip(1), if (!knows) card];
       if (knows) _known = {..._known, card.id};
       _flipped = false;
+      _serial++;
       _reversed = _pickReversed(_queue.firstOrNull);
     });
     if (knows) ref.read(wordProgressProvider).markKnown(card.id);
@@ -99,6 +103,7 @@ class _DeckState extends ConsumerState<_Deck> {
       _known = {};
       _queue = _unknownShuffled();
       _flipped = false;
+      _serial++;
       _reversed = _pickReversed(_queue.firstOrNull);
     });
   }
@@ -131,6 +136,7 @@ class _DeckState extends ConsumerState<_Deck> {
                   await ref.read(wordDirectionProvider.notifier).set(selection.first);
                   setState(() {
                     _flipped = false;
+                    _serial++;
                     _reversed = _pickReversed(_queue.firstOrNull);
                   });
                 },
@@ -174,7 +180,7 @@ class _DeckState extends ConsumerState<_Deck> {
                         child: GestureDetector(
                           behavior: HitTestBehavior.opaque,
                           onTap: () => setState(() => _flipped = !_flipped),
-                          // Swipe right = "I know it", left = "Again" (once the card is flipped).
+                          // Swipe right = "I know it", left = "Again".
                           onHorizontalDragStart: (_) => setState(() => _dragging = true),
                           onHorizontalDragUpdate: (d) => setState(() => _dx += d.delta.dx),
                           onHorizontalDragEnd: (_) {
@@ -183,7 +189,7 @@ class _DeckState extends ConsumerState<_Deck> {
                               _dragging = false;
                               _dx = 0;
                             });
-                            if (_flipped && dx.abs() > _swipeDistance) _next(knows: dx > 0);
+                            if (dx.abs() > _swipeDistance) _next(knows: dx > 0);
                           },
                           child: AnimatedContainer(
                             duration: _dragging ? Duration.zero : const Duration(milliseconds: 200),
@@ -193,6 +199,7 @@ class _DeckState extends ConsumerState<_Deck> {
                               ..rotateZ(_dx / 1200),
                             transformAlignment: Alignment.bottomCenter,
                             child: _FlipCard(
+                              key: ValueKey(_serial),
                               flipped: _flipped,
                               front: _Front(card: _queue.first, reversed: _reversed),
                               back: _Back(card: _queue.first),
@@ -232,7 +239,7 @@ class _DeckState extends ConsumerState<_Deck> {
 
 /// Turns around its vertical axis between [front] and [back].
 class _FlipCard extends StatelessWidget {
-  const _FlipCard({required this.flipped, required this.front, required this.back});
+  const _FlipCard({super.key, required this.flipped, required this.front, required this.back});
 
   final bool flipped;
   final Widget front;
