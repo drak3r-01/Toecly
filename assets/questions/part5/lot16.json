@@ -1,0 +1,535 @@
+[
+  {
+    "id": "p5-2204",
+    "sentence": "Remarkably ___ of the applicants had any experience in the sector, so the post remained vacant.",
+    "choices": [
+      "a few",
+      "a little",
+      "few",
+      "little"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Few' has a negative sense that suits 'remarkably' and the vacant post. 'A few' is positive and does not combine with 'any', and 'little' and 'a little' are used with uncountable nouns."
+  },
+  {
+    "id": "p5-2238",
+    "sentence": "Import duties made shipping the equipment ___ expensive for most small manufacturers.",
+    "choices": [
+      "prohibition",
+      "prohibitive",
+      "prohibited",
+      "prohibitively"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "An adverb is needed to modify the adjective 'expensive': 'prohibitively'. 'Prohibitive' and 'prohibited' are adjectives, and 'prohibition' is a noun."
+  },
+  {
+    "id": "p5-2271",
+    "sentence": "The quoted rate is ___ all taxes and handling charges, so nothing further will be added.",
+    "choices": [
+      "conducive to",
+      "contrary to",
+      "exclusive of",
+      "inclusive of"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'Inclusive of' means including, which matches 'nothing further will be added'. 'Exclusive of' means not including, 'conducive to' means helping to bring about, and 'contrary to' means opposed to."
+  },
+  {
+    "id": "p5-2342",
+    "sentence": "The warehouse, the roof ___ was badly damaged in the storm, has been closed for repairs.",
+    "choices": [
+      "whose",
+      "of which",
+      "which",
+      "from which"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "The roof of which links the roof to the warehouse after a determiner. The roof whose would duplicate the article, the roof which lacks the needed preposition, and from which would suggest origin, not possession."
+  },
+  {
+    "id": "p5-2367",
+    "sentence": "Were it not for the weak pound, our UK subsidiary ___ profitable at present.",
+    "choices": [
+      "had been",
+      "would have been",
+      "would be",
+      "will have been"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "Were it not for + noun phrase is an inverted unreal present condition, so the result takes would + base form. Would have been, had been and will have been point to past or future completion and clash with at present."
+  },
+  {
+    "id": "p5-2304",
+    "sentence": "Management was ___ of the junior staff's workload and moved the reporting deadline back a week.",
+    "choices": [
+      "considering",
+      "considered",
+      "considerable",
+      "considerate"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'Considerate of' means thoughtful about other people's needs. 'Considerable' means large, and 'considering' and 'considered' cannot be followed by 'of' with this meaning."
+  },
+  {
+    "id": "p5-2338",
+    "sentence": "By the time the external auditors arrive in March, the finance team ___ the entire ledger.",
+    "choices": [
+      "reconciled",
+      "had reconciled",
+      "will have reconciled",
+      "has reconciled"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "The future perfect (will have + past participle) marks completion before a future point introduced by by the time. Had reconciled and reconciled look back from a past viewpoint, and has reconciled cannot express a completion that is still ahead."
+  },
+  {
+    "id": "p5-2396",
+    "sentence": "Exports to Asia fell by six per cent; ___, sales within the eurozone grew steadily.",
+    "choices": [
+      "likewise",
+      "conversely",
+      "accordingly",
+      "otherwise"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "Conversely introduces an opposite situation. Likewise suggests a similar one, accordingly signals a result, and otherwise means if not, so none marks a contrast between two trends."
+  },
+  {
+    "id": "p5-2400",
+    "sentence": "The delay was more a matter of poor coordination ___ of any technical failure.",
+    "choices": [
+      "but",
+      "than",
+      "rather",
+      "as"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "More ... than is the comparative correlative. As belongs to as ... as, but is a coordinator, and rather needs than."
+  },
+  {
+    "id": "p5-2344",
+    "sentence": "___ of the new hires have a background in logistics rather than finance.",
+    "choices": [
+      "The most",
+      "Mostly",
+      "Most",
+      "Almost"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Most of' is followed by a definite plural noun phrase. 'Almost' and 'mostly' are adverbs that cannot be followed by 'of the', and 'the most' does not combine with 'of the new hires' here."
+  },
+  {
+    "id": "p5-2341",
+    "sentence": "The compliance officer is directly answerable ___ the audit committee for any failure to report breaches.",
+    "choices": [
+      "for",
+      "over",
+      "to",
+      "with"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "One is 'answerable to' a person or body 'for' something. 'For' is already used later in the sentence, and 'with' and 'over' do not follow 'answerable' in this sense."
+  },
+  {
+    "id": "p5-2233",
+    "sentence": "The insurer rejected the policyholder's claim ___ insufficient supporting documentation and inconsistent dates.",
+    "choices": [
+      "on the eve of",
+      "on the grounds of",
+      "on the verge of",
+      "on the point of"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'On the grounds of' introduces the reason for a decision. 'On the verge of' and 'on the point of' mean about to, and 'on the eve of' means just before an event."
+  },
+  {
+    "id": "p5-2375",
+    "sentence": "Counsel strongly advised the directors ___ any public statement until the investigation was complete.",
+    "choices": [
+      "to make",
+      "against making",
+      "from making",
+      "not making"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "Advise someone against + gerund recommends not doing something. Not making and from making do not follow advise, and to make would recommend the opposite action."
+  },
+  {
+    "id": "p5-2267",
+    "sentence": "Please countersign the amendment by Friday; ___, the existing terms will remain in force.",
+    "choices": [
+      "otherwise",
+      "nevertheless",
+      "likewise",
+      "moreover"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "Otherwise means if you do not do that, so it states the consequence of non-compliance. Nevertheless, likewise and moreover link ideas without expressing a consequence."
+  },
+  {
+    "id": "p5-2348",
+    "sentence": "___ I am aware, the supplier has not yet been informed of the revised specifications.",
+    "choices": [
+      "As far as",
+      "As long as",
+      "As much as",
+      "As well as"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "As far as I am aware is the fixed phrase for the extent of one's knowledge. As long as sets a condition, as much as compares quantity, and as well as means in addition to, so none can precede I am aware."
+  },
+  {
+    "id": "p5-2352",
+    "sentence": "The vendor needs advance notice of any change to the specifications; the earlier, ___.",
+    "choices": [
+      "the better",
+      "the more",
+      "the best",
+      "the soonest"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "The earlier, the better is the paired comparative structure. The best is a superlative, the more lacks an adjective, and the soonest does not match the earlier."
+  },
+  {
+    "id": "p5-2365",
+    "sentence": "A number of shareholders ___ expressed concern over the proposed cut to the annual dividend.",
+    "choices": [
+      "has",
+      "is",
+      "have",
+      "being"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "A number of is followed by a plural verb because it means several. Has and is are singular, and being is not a finite verb."
+  },
+  {
+    "id": "p5-2310",
+    "sentence": "Reforms were introduced to strengthen the ___ of directors to the shareholders who elect them.",
+    "choices": [
+      "accountability",
+      "accounting",
+      "accountant",
+      "accountable"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "A noun is needed after 'the' and before 'of': 'accountability' means being answerable for one's actions. 'Accountable' is an adjective, 'accountant' is a person, and 'accounting' is a gerund or noun for bookkeeping."
+  },
+  {
+    "id": "p5-2292",
+    "sentence": "The CEO spoke as though the merger ___ been approved, although the regulator had not yet ruled.",
+    "choices": [
+      "would already",
+      "has already",
+      "was already",
+      "had already"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "As though + past perfect describes an unreal or untrue past situation, with had already + been. Has already been is a present perfect not suited to a past report, and would already been and was already been are ungrammatical."
+  },
+  {
+    "id": "p5-2241",
+    "sentence": "The new chief executive intends to devote the first year ___ the company's fragmented supply chain.",
+    "choices": [
+      "for overhauling",
+      "overhauling",
+      "to overhaul",
+      "to overhauling"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "Devote something to is followed by a gerund because to is a preposition. To overhaul and overhauling lack the structure, and for overhauling uses the wrong preposition."
+  },
+  {
+    "id": "p5-2245",
+    "sentence": "The two founders rarely agreed, yet they respected ___ judgement on financial matters.",
+    "choices": [
+      "each other's",
+      "each other",
+      "one another",
+      "themselves"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "A possessive is needed before 'judgement': 'each other's'. 'Each other' and 'one another' lack the possessive ending, and 'themselves' is a reflexive pronoun."
+  },
+  {
+    "id": "p5-2361",
+    "sentence": "It is imperative ___ every invoice be countersigned before any payment is released.",
+    "choices": [
+      "whether",
+      "which",
+      "that",
+      "how"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "After an adjective of necessity such as imperative, a that-clause takes the subjunctive be. Whether suggests doubt, which needs an antecedent, and how would imply manner."
+  },
+  {
+    "id": "p5-2287",
+    "sentence": "The merger collapsed at the last minute, ___ more than two thousand employees without a job.",
+    "choices": [
+      "being left",
+      "to leave",
+      "left",
+      "leaving"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "A present participle clause expresses the result of the main action. To leave and left do not form a result clause, and being left would need a person subject."
+  },
+  {
+    "id": "p5-2388",
+    "sentence": "The board meets ___ month, so only six meetings are held each year.",
+    "choices": [
+      "the other",
+      "every other",
+      "all other",
+      "each and every"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'Every other' means alternate. 'Each and every' would mean all twelve months, 'all other' needs a plural noun, and 'the other month' means a recent month."
+  },
+  {
+    "id": "p5-2393",
+    "sentence": "If Ms Reyes were less averse to risk, she ___ the Singapore opportunity when it arose last year.",
+    "choices": [
+      "had taken",
+      "will take",
+      "would have taken",
+      "would take"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "A mixed conditional with a present condition and a past result needs would have + past participle. Would take and will take cannot refer to last year, and had taken is not a hypothetical main-clause form."
+  },
+  {
+    "id": "p5-2311",
+    "sentence": "Staff were instructed to back up all files daily, ___ a system failure should erase months of work.",
+    "choices": [
+      "so that",
+      "unless",
+      "lest",
+      "whereas"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "Lest introduces a feared outcome that the action is meant to prevent. Unless states an exception, so that would make the failure the intended result, and whereas contrasts two facts."
+  },
+  {
+    "id": "p5-2243",
+    "sentence": "The firm's profit margin is considerably higher than ___ of its closest rival.",
+    "choices": [
+      "which",
+      "it",
+      "those",
+      "that"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'That of' replaces the singular noun 'margin' in a comparison. 'Those' is plural, 'it' cannot be followed by 'of' here, and 'which' is a relative pronoun."
+  },
+  {
+    "id": "p5-2278",
+    "sentence": "The bridge loan appears ___ the only realistic option last spring, though few executives admit it.",
+    "choices": [
+      "to be",
+      "having been",
+      "being",
+      "to have been"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "Appear + perfect infinitive refers to a state in the past, matching last spring. To be refers to the present, and being and having been cannot follow appear in this pattern."
+  },
+  {
+    "id": "p5-2307",
+    "sentence": "The board was alarmed by ___ the internal audit revealed about the handling of expense claims.",
+    "choices": [
+      "that",
+      "which",
+      "what",
+      "whichever"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "What introduces a noun clause meaning the things that. After a preposition, that cannot head a noun clause, which needs an antecedent, and whichever implies a choice among known items."
+  },
+  {
+    "id": "p5-2220",
+    "sentence": "The agreement under ___ the royalties are calculated was amended last year.",
+    "choices": [
+      "that",
+      "whom",
+      "whichever",
+      "which"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "A preposition must be followed by which when the noun is a thing. That cannot follow a preposition, whom refers to people, and whichever implies a choice that is not present."
+  },
+  {
+    "id": "p5-2260",
+    "sentence": "Never before had the firm faced ___ a severe liquidity crisis.",
+    "choices": [
+      "so",
+      "too",
+      "very",
+      "such"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'Such' comes before 'a' plus adjective plus noun. 'So', 'too' and 'very' cannot precede 'a severe liquidity crisis' in this way."
+  },
+  {
+    "id": "p5-2279",
+    "sentence": "___ the supplier met the original deadline, we would still hold the Hamburg account today.",
+    "choices": [
+      "Had",
+      "Should",
+      "Unless",
+      "Were"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "Inverted had replaces if in a past unreal condition, and the present result (today) makes it a mixed conditional. Were and should need a to-infinitive or base form after the subject, and unless would reverse the meaning."
+  },
+  {
+    "id": "p5-2293",
+    "sentence": "Three plants were closed within a year, ___ contributed to the sharp decline in local employment.",
+    "choices": [
+      "all of which",
+      "all that",
+      "all of them",
+      "altogether"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "All of which is a relative phrase that refers back to the plants and starts a new clause. All of them would create a comma splice, all that is not used after a comma, and altogether is an adverb with no subject function."
+  },
+  {
+    "id": "p5-2234",
+    "sentence": "The union insisted that no member ___ to work overtime without prior written consent.",
+    "choices": [
+      "be required",
+      "being required",
+      "requiring",
+      "to be required"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "Insist that takes the mandative subjunctive, here be + past participle. Being required, to be required and requiring cannot serve as the finite verb of a that-clause."
+  },
+  {
+    "id": "p5-2321",
+    "sentence": "The committee recommended that the draft report ___ outside the department until legal had cleared it.",
+    "choices": [
+      "not circulated",
+      "not circulating",
+      "not to be circulated",
+      "not be circulated"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "Recommend that takes the subjunctive, negated by placing not before be. Not circulated, not to be circulated and not circulating lack a finite verb in the that-clause."
+  },
+  {
+    "id": "p5-2340",
+    "sentence": "If it ___ been for the arbitration clause, the dispute would have ended up in open court.",
+    "choices": [
+      "would not",
+      "were not",
+      "was not",
+      "had not"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "If it had not been for is the standard past unreal condition meaning without. Was not, were not and would not cannot be followed by been in this conditional clause."
+  },
+  {
+    "id": "p5-2363",
+    "sentence": "By the end of this decade, automation ___ the way most warehouses operate.",
+    "choices": [
+      "will have transformed",
+      "had transformed",
+      "is transforming",
+      "transformed"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "By the end of this decade sets a future deadline, so the future perfect is needed. Transformed and had transformed are past forms, and is transforming describes a process under way rather than one complete by the deadline."
+  },
+  {
+    "id": "p5-2214",
+    "sentence": "The committee has yet to issue guidance ___ the treatment of deferred tax assets.",
+    "choices": [
+      "at the expense of",
+      "in charge of",
+      "by way of",
+      "with regard to"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'With regard to' means concerning. 'By way of' means via, 'in charge of' means responsible for, and 'at the expense of' means to the detriment of."
+  },
+  {
+    "id": "p5-2370",
+    "sentence": "Sales fell sharply last quarter, and ___ did operating profits across all divisions.",
+    "choices": [
+      "also",
+      "nor",
+      "neither",
+      "so"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'So' plus an auxiliary adds a parallel positive statement. 'Nor' and 'neither' add negative statements, and 'also' does not trigger inversion."
+  },
+  {
+    "id": "p5-2325",
+    "sentence": "I wish the warehouse team ___ us about the stock shortage before the client phoned.",
+    "choices": [
+      "warned",
+      "had warned",
+      "has warned",
+      "would warn"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "Wish + past perfect expresses regret about a past event. Would warn and warned refer to present or future time, and has warned cannot follow wish with a past reference."
+  },
+  {
+    "id": "p5-2226",
+    "sentence": "If the firm had invested in security years ago, it ___ scrambling to contain a breach right now.",
+    "choices": [
+      "will not be",
+      "would not be",
+      "had not been",
+      "would not have"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "A mixed conditional pairs a past unreal condition with a present result, so would + base form is needed. Had not been is a past-perfect form, will not be treats the condition as real, and would not have lacks the required participle."
+  }
+]

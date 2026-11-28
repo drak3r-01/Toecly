@@ -1,0 +1,535 @@
+[
+  {
+    "id": "p5-2219",
+    "sentence": "Applications ___ after the closing date will not be considered under any circumstances.",
+    "choices": [
+      "submitting",
+      "submitted",
+      "having submitted",
+      "to submit"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "A reduced relative clause with a past participle has passive meaning (that are submitted). Submitting and having submitted would make the applications the doers, and to submit would imply obligation."
+  },
+  {
+    "id": "p5-2295",
+    "sentence": "Not until the final invoice had been settled ___ the architectural drawings released.",
+    "choices": [
+      "were",
+      "would",
+      "did",
+      "was"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "After a fronted negative expression, the passive auxiliary inverts and agrees with the plural drawings. Was is singular, and did and would cannot be followed by the participle released."
+  },
+  {
+    "id": "p5-2360",
+    "sentence": "The firm is renegotiating its leases ___ reducing occupancy costs by roughly a fifth.",
+    "choices": [
+      "so as to",
+      "with a view to",
+      "in an effort to",
+      "in order to"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "With a view to takes a gerund and expresses a goal. In order to, so as to and in an effort to are all followed by a base-form verb, so each fails before reducing."
+  },
+  {
+    "id": "p5-2291",
+    "sentence": "The firm will need ___ three months to complete the audit of its overseas subsidiaries.",
+    "choices": [
+      "one another",
+      "another",
+      "other",
+      "others"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'Another' can precede a plural number with the meaning 'a further'. 'Other' needs 'the' here, 'others' is a pronoun, and 'one another' is a reciprocal pronoun."
+  },
+  {
+    "id": "p5-2259",
+    "sentence": "The question of ___ the supplier should bear liability for the delay remains unresolved.",
+    "choices": [
+      "that",
+      "which",
+      "whether",
+      "what"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "After the question of, whether introduces an open yes-or-no issue. That cannot follow the question of, what and which would require a missing object or noun to refer to."
+  },
+  {
+    "id": "p5-2230",
+    "sentence": "The two software tools are ___, each covering gaps in the other's functions.",
+    "choices": [
+      "complimented",
+      "complimentary",
+      "complementarity",
+      "complementary"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'Complementary' means completing each other. 'Complimentary' means free of charge or praising, 'complimented' means praised, and 'complementarity' is a noun."
+  },
+  {
+    "id": "p5-2313",
+    "sentence": "Rising interest rates have raised serious doubts about the ___ of highly leveraged buyers.",
+    "choices": [
+      "solvency",
+      "solving",
+      "solvent",
+      "solvable"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "A noun is needed after 'the' and before 'of': 'solvency' means ability to pay debts. 'Solvent' and 'solvable' are adjectives, and 'solving' is a gerund that does not fit after 'the'."
+  },
+  {
+    "id": "p5-2366",
+    "sentence": "The restructuring has caused ___ uncertainty among employees at the regional offices.",
+    "choices": [
+      "several",
+      "a large number of",
+      "a great many",
+      "a great deal of"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'A great deal of' is used with uncountable nouns such as 'uncertainty'. 'A large number of', 'a great many' and 'several' need plural countable nouns."
+  },
+  {
+    "id": "p5-2249",
+    "sentence": "The organisers will refund every ticket ___ the event be cancelled for any reason.",
+    "choices": [
+      "had",
+      "unless",
+      "should",
+      "were"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "Should + subject + base form is an inverted condition meaning if the event were to be cancelled. Were and had cannot be followed by the subjunctive be here, and unless would reverse the meaning."
+  },
+  {
+    "id": "p5-2372",
+    "sentence": "Although ___ by the board, the plan still requires a vote of the shareholders.",
+    "choices": [
+      "approved",
+      "to approve",
+      "approve",
+      "approving"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "Although plus a past participle is a reduced passive meaning although it has been approved. Approving is active, while approve and to approve do not form a reduced clause."
+  },
+  {
+    "id": "p5-2316",
+    "sentence": "The agreement was ___ signed on Friday by both chief executives in Geneva.",
+    "choices": [
+      "formality",
+      "formerly",
+      "formally",
+      "formal"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "An adverb is needed before 'signed': 'formally' means officially. 'Formerly' means previously and does not suit a Friday signing, 'formal' is an adjective, and 'formality' is a noun."
+  },
+  {
+    "id": "p5-2261",
+    "sentence": "It is no use ___ the client to accept terms that the regulator is certain to reject.",
+    "choices": [
+      "expect",
+      "expecting",
+      "to expect",
+      "to have expected"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "It is no use is followed by a gerund. To expect, expect and to have expected are not possible after that fixed phrase."
+  },
+  {
+    "id": "p5-2242",
+    "sentence": "The merger will not only cut overheads but also ___ the firm's reach in emerging markets.",
+    "choices": [
+      "extending",
+      "extend",
+      "to extend",
+      "extends"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "The correlative pair requires parallel forms, and cut follows will, so extend is needed. Extending and to extend break the parallelism, and extends is not an infinitive after will."
+  },
+  {
+    "id": "p5-2327",
+    "sentence": "The company reported ___ quarterly losses for the first time since its flotation in 2009.",
+    "choices": [
+      "successively",
+      "successful",
+      "successor",
+      "successive"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'Successive' means following one another in a row. 'Successful' means achieving a goal, 'successor' is a noun for someone who follows, and 'successively' is an adverb."
+  },
+  {
+    "id": "p5-2272",
+    "sentence": "The inspector stopped ___ the pressure gauge so that he could record an accurate reading.",
+    "choices": [
+      "check",
+      "to check",
+      "to checking",
+      "checking"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "Stop + to-infinitive means pause in order to do something, which matches the purpose clause. Checking would mean he ceased the activity, and to checking and check are ungrammatical after stop."
+  },
+  {
+    "id": "p5-2299",
+    "sentence": "___ as the board admired her proposal, it could not justify the additional expense.",
+    "choices": [
+      "Most",
+      "More",
+      "Much",
+      "Many"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "Much as is the concessive opener meaning however much, here followed by the admiring clause. Many as, more as and most as are not established concessive openers."
+  },
+  {
+    "id": "p5-2364",
+    "sentence": "There is very ___ prospect of an agreement before the deadline.",
+    "choices": [
+      "few",
+      "little",
+      "a few",
+      "a little"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'Very little' is used with an uncountable noun and is negative. 'Few' and 'a few' need plural nouns, and 'a little' cannot follow 'very'."
+  },
+  {
+    "id": "p5-2262",
+    "sentence": "The agency issued an ___ note urging firms to review their data-handling practices.",
+    "choices": [
+      "advisory",
+      "advisable",
+      "advised",
+      "advisedly"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'Advisory' is the adjective meaning giving guidance, as in 'advisory note'. 'Advised' is a participle, 'advisable' means sensible to do, and 'advisedly' is an adverb."
+  },
+  {
+    "id": "p5-2353",
+    "sentence": "___ by the sudden fall in orders, the factory suspended all overtime at once.",
+    "choices": [
+      "To be alarmed",
+      "Having alarmed",
+      "Alarmed",
+      "Alarming"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "A past participle clause has passive meaning here, since the factory was alarmed. Alarming and having alarmed make the factory the cause rather than the receiver, and to be alarmed expresses purpose."
+  },
+  {
+    "id": "p5-2385",
+    "sentence": "The two partners returned to their ___ offices once the joint presentation had ended.",
+    "choices": [
+      "respective",
+      "respectful",
+      "respectably",
+      "respecting"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'Respective' means belonging to each person separately. 'Respectful' means showing respect, 'respectably' is an adverb, and 'respecting' cannot modify 'offices'."
+  },
+  {
+    "id": "p5-2286",
+    "sentence": "Unless ___ otherwise in the contract, all prices quoted by the supplier exclude value-added tax.",
+    "choices": [
+      "state",
+      "to state",
+      "stating",
+      "stated"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "Unless stated is a reduced passive clause meaning unless it is stated. Stating, state and to state cannot form a reduced passive here."
+  },
+  {
+    "id": "p5-2273",
+    "sentence": "The contract ___ by the legal department before it was sent out, but nobody checked it.",
+    "choices": [
+      "should have been reviewed",
+      "should be reviewed",
+      "must have been reviewed",
+      "should have reviewed"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "Should have been + past participle expresses an unfulfilled past obligation in the passive. Should be reviewed is present, must have been reviewed asserts that the review happened, and should have reviewed is active, so it cannot take contract as its subject."
+  },
+  {
+    "id": "p5-2382",
+    "sentence": "Please remember ___ the confidentiality form before you leave the building today.",
+    "choices": [
+      "having returned",
+      "to return",
+      "to have returned",
+      "returning"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "Remember + to-infinitive refers to a task still to be done. Returning, to have returned and having returned all refer to a past action that is recalled."
+  },
+  {
+    "id": "p5-2306",
+    "sentence": "The old billing system was slow and error-prone; the new ___ is far more accurate.",
+    "choices": [
+      "ones",
+      "one",
+      "it",
+      "that"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'One' replaces a singular countable noun after an adjective. 'It' and 'that' cannot follow 'the new', and 'ones' is plural and disagrees with 'is'."
+  },
+  {
+    "id": "p5-2362",
+    "sentence": "Projected returns were modest; the board ___ approved the expansion plan after a lengthy debate.",
+    "choices": [
+      "consequently",
+      "namely",
+      "otherwise",
+      "nonetheless"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "Nonetheless signals that the action happened despite the preceding fact. Consequently implies the approval was a result of modest returns, otherwise means in other respects or if not, and namely introduces an example or specification."
+  },
+  {
+    "id": "p5-2276",
+    "sentence": "She rose to partner ___ sheer persistence rather than family connections or formal qualifications.",
+    "choices": [
+      "on top of",
+      "at the mercy of",
+      "by dint of",
+      "in search of"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'By dint of' means by means of effort or force. 'On top of' means in addition to, 'at the mercy of' means powerless against, and 'in search of' means looking for."
+  },
+  {
+    "id": "p5-2315",
+    "sentence": "Were the board ___ the bid, shareholders would almost certainly challenge the decision in court.",
+    "choices": [
+      "to reject",
+      "rejecting",
+      "reject",
+      "rejected"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "Were + subject + to-infinitive is the inverted form of a hypothetical if-clause. Reject, rejecting and rejected cannot follow Were in this construction."
+  },
+  {
+    "id": "p5-2397",
+    "sentence": "The tribunal ruled that the clause was ___ because it had never been agreed in writing.",
+    "choices": [
+      "enforced",
+      "enforceable",
+      "enforceability",
+      "unenforceable"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "The 'un-' prefix gives the sense of 'could not be applied', which fits the reason given. 'Enforceable' and 'enforced' contradict that reason, and 'enforceability' is a noun that cannot follow 'was'."
+  },
+  {
+    "id": "p5-2240",
+    "sentence": "Her responsibilities include budget oversight, staff training, and ___ with external auditors.",
+    "choices": [
+      "liaises",
+      "liaised",
+      "liaison",
+      "to liaise"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "The list consists of noun phrases, so the final item must also be a noun. To liaise, liaised and liaises are verb forms that break the parallel structure."
+  },
+  {
+    "id": "p5-2285",
+    "sentence": "The board awarded her a special bonus ___ her role in closing the Asian acquisition.",
+    "choices": [
+      "in the absence of",
+      "in default of",
+      "in recognition of",
+      "in contravention of"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'In recognition of' gives the reason for a reward. 'In contravention of' means breaking a rule, 'in default of' means failing to provide, and 'in the absence of' means without."
+  },
+  {
+    "id": "p5-2359",
+    "sentence": "Sales have remained remarkably stable ever since the board ___ the pricing structure two years ago.",
+    "choices": [
+      "revised",
+      "had revised",
+      "has been revising",
+      "has revised"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "A completed action with a definite past time (two years ago) takes the simple past, even inside a since-clause. Has revised and has been revising clash with a fixed past time, and had revised would need an earlier past reference point."
+  },
+  {
+    "id": "p5-2208",
+    "sentence": "So severe ___ the supply disruption that the plant suspended production for an entire week.",
+    "choices": [
+      "were",
+      "did",
+      "was",
+      "had"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "After so plus an adjective at the start, be is inverted and agrees with the singular disruption. Were is plural, did needs a base verb, and had would require a past participle."
+  },
+  {
+    "id": "p5-2218",
+    "sentence": "I would rather you ___ the figures last week; we are now dealing with the fallout.",
+    "choices": [
+      "do not release",
+      "did not release",
+      "had not released",
+      "would not release"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "Would rather + subject + past perfect expresses regret about someone else's past action. Did not release, do not release and would not release refer to present or future time and clash with last week."
+  },
+  {
+    "id": "p5-2264",
+    "sentence": "You may choose ___ of the two payment schedules suits your cash flow better.",
+    "choices": [
+      "wherever",
+      "whenever",
+      "whoever",
+      "whichever"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "Whichever of the two means any one that suits you, so it links the choice to the schedules. Whoever refers to a person, whenever to time, and wherever to place."
+  },
+  {
+    "id": "p5-2345",
+    "sentence": "The negotiators were on the point of ___ an agreement when the union delegation walked out.",
+    "choices": [
+      "reaching",
+      "to have reached",
+      "to reach",
+      "reach"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "On the point of is followed by a gerund because of is a preposition. To reach, reach and to have reached are not possible after that phrase."
+  },
+  {
+    "id": "p5-2224",
+    "sentence": "In 2004 she founded a small consultancy that ___ become the largest in the region.",
+    "choices": [
+      "will go on to",
+      "is going on to",
+      "had gone on to",
+      "would go on to"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "Would go on to expresses the future seen from a past point, narrating what eventually happened. Will go on to and is going on to place the story in the present, and had gone on to implies it happened before 2004."
+  },
+  {
+    "id": "p5-2277",
+    "sentence": "The consultant to ___ the report was originally addressed has since left the firm.",
+    "choices": [
+      "whom",
+      "which",
+      "who",
+      "whose"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "A preposition must be followed by whom when the noun is a person. Who is the subject or informal object form, whose shows possession, and which refers to things."
+  },
+  {
+    "id": "p5-2298",
+    "sentence": "What concerned the inspectors most ___ the complete absence of written safety procedures.",
+    "choices": [
+      "were",
+      "being",
+      "was",
+      "to be"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "In this pseudo-cleft sentence the verb be agrees with the singular complement absence and matches the past tense. Were is plural, while being and to be are non-finite and cannot be the main verb."
+  },
+  {
+    "id": "p5-2332",
+    "sentence": "Few, ___ any, of the complaints were resolved within the deadline stated in the service agreement.",
+    "choices": [
+      "unless",
+      "whether",
+      "if",
+      "when"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "Few, if any is a fixed elliptical phrase. When, unless and whether cannot form the same elliptical meaning."
+  },
+  {
+    "id": "p5-2322",
+    "sentence": "If only the former CFO ___ the warning signs last spring, the firm would not be insolvent today.",
+    "choices": [
+      "had noticed",
+      "noticed",
+      "would notice",
+      "has noticed"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "If only + past perfect expresses regret about a past event. Noticed and would notice refer to present or future time, and has noticed does not fit last spring."
+  },
+  {
+    "id": "p5-2270",
+    "sentence": "The board will not approve the budget unless the forecasts ___ upwards to reflect the new tariffs.",
+    "choices": [
+      "will be revised",
+      "would be revised",
+      "are not revised",
+      "are revised"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "Unless already carries the sense if not, so its verb is affirmative and in the present for future reference. Are not revised doubles the negative, and will be revised and would be revised do not follow unless here."
+  }
+]

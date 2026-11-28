@@ -41,8 +41,9 @@ Target: **C1**, the real TOEIC level. No B1 or B2 basics (e.g. `their`/`them`, c
 1. Four choices, exactly one correct, and no other choice defensible in the sentence. Re-read each item looking for a second choice that works.
 2. The three wrong choices are grammatically possible in some other sentence but fail here. No obviously ungrammatical distractor.
 3. All four choices share the same part of speech.
-4. **No length bias**: the four choices have the same length within ±1 word. The correct answer is never the only longest or the only shortest.
+4. **No length bias**: choice lengths look natural and vary. Never pad or trim choices to make them equal, and never engineer ties to hide the answer. Across the bank the correct answer should be strictly the longest in at most about a quarter of items and strictly the shortest in at most about a quarter, so at least half sit in between.
 5. **Balanced position**: across a lot, the correct answer falls about 25% on each of A, B, C, D.
+6. **Grammar / vocabulary mix**: keep the bank close to 50% grammar and 50% vocabulary, as on the real test.
 
 **Sentence**: 10 to 18 words, realistic business context, one blank `___`.
 
@@ -50,6 +51,6 @@ Target: **C1**, the real TOEIC level. No B1 or B2 basics (e.g. `their`/`them`, c
 
 **Category**: `grammar` or `vocabulary`, exact label.
 
-**Before submitting a lot**: `dart run tool/validate_questions.dart` must pass. Check the two bias points above by hand.
+**Before submitting a lot**: `dart run tool/validate_questions.dart` must pass. Check the bias points above.
 
 Reference recap: [docs/question-recaps/part5.md](../../../docs/question-recaps/part5.md).
