@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/layout/desktop.dart';
+
 /// Placeholder blocks with a soft light sweeping over them, shown while content loads.
 class Skeleton extends StatefulWidget {
   const Skeleton({super.key, this.lines = 3, this.height = 120});
@@ -38,7 +40,7 @@ class _SkeletonState extends State<Skeleton> with SingleTickerProviderStateMixin
 
     return Center(
       child: ConstrainedBox(
-        constraints: const BoxConstraints(maxWidth: 600),
+        constraints: BoxConstraints(maxWidth: contentWidth(context, 600)),
         child: Padding(
           padding: const EdgeInsets.all(24),
           child: AnimatedBuilder(

@@ -3,6 +3,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/layout/desktop.dart';
+
 import '../../app/navigation/app_destination.dart';
 import '../../app/providers.dart';
 import '../../core/scoring/toeic_score_estimator.dart';
@@ -49,7 +51,7 @@ class DashboardScreen extends ConsumerWidget {
 
     return Center(
       child: ConstrainedBox(
-        constraints: const BoxConstraints(maxWidth: 720),
+        constraints: BoxConstraints(maxWidth: contentWidth(context, 720)),
         child: ListView(
           padding: const EdgeInsets.all(24),
           children: [

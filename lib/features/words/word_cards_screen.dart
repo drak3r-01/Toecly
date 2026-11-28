@@ -3,6 +3,8 @@ import 'dart:math' as math;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/layout/desktop.dart';
+
 import '../../app/providers.dart';
 import '../../app/settings/settings_providers.dart';
 import '../../core/haptics.dart';
@@ -115,7 +117,7 @@ class _DeckState extends ConsumerState<_Deck> {
     final total = widget.cards.length;
     return Center(
       child: ConstrainedBox(
-        constraints: const BoxConstraints(maxWidth: 520),
+        constraints: BoxConstraints(maxWidth: contentWidth(context, 520)),
         child: Padding(
           padding: const EdgeInsets.all(16),
           child: Column(

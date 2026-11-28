@@ -1,6 +1,8 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:toecly/app/navigation/desktop_sidebar.dart';
 import 'package:toecly/app/navigation/floating_nav_bar.dart';
 import 'package:toecly/app/providers.dart';
 import 'package:toecly/app/toecly_app.dart';
@@ -42,6 +44,14 @@ void main() {
     await pumpApp(tester, size: const Size(1200, 800));
     expect(find.byType(NavigationRail), findsOneWidget);
     expect(find.byType(FloatingNavBar), findsNothing);
+  });
+
+  testWidgets('Windows: desktop sidebar', (tester) async {
+    debugDefaultTargetPlatformOverride = TargetPlatform.windows;
+    addTearDown(() => debugDefaultTargetPlatformOverride = null);
+    await pumpApp(tester, size: const Size(1200, 800));
+    expect(find.byType(DesktopSidebar), findsOneWidget);
+    expect(find.byType(NavigationRail), findsNothing);
   });
 
   testWidgets('follows the system language (French)', (tester) async {

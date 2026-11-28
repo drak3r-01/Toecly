@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/layout/desktop.dart';
+
 import '../../core/toeic_part.dart';
 import '../../data/exercises/models.dart';
 import '../../l10n/app_localizations.dart';
@@ -50,7 +52,7 @@ class ExercisePage extends StatelessWidget {
         padding: const EdgeInsets.all(16),
         child: Center(
           child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 720),
+            constraints: BoxConstraints(maxWidth: contentWidth(context, 720)),
             child: QuestionCard(
               question: _question,
               prompt: _prompt(context),
@@ -70,30 +72,38 @@ class ExercisePage extends StatelessWidget {
       child: DocumentsPane(
         key: ValueKey(exercise.id),
         documents: exercise.documents,
-        spanBuilder: exercise.part == ToeicPart.part6 ? (base) => _blankedText(context, base) : null,
+        spanBuilder: exercise.part == ToeicPart.part6
+            ? (base) => _blankedText(context, base)
+            : null,
       ),
     );
 
-    return LayoutBuilder(builder: (context, constraints) {
-      if (constraints.maxWidth >= wideMinWidth) {
-        return Row(children: [
-          Expanded(flex: 3, child: documents),
-          const VerticalDivider(width: 1),
-          Expanded(flex: 2, child: questionPane),
-        ]);
-      }
-      return Column(children: [
-        Expanded(flex: 5, child: documents),
-        const Divider(height: 1),
-        Expanded(flex: 6, child: questionPane),
-      ]);
-    });
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        if (constraints.maxWidth >= wideMinWidth) {
+          return Row(
+            children: [
+              Expanded(flex: 3, child: documents),
+              const VerticalDivider(width: 1),
+              Expanded(flex: 2, child: questionPane),
+            ],
+          );
+        }
+        return Column(
+          children: [
+            Expanded(flex: 5, child: documents),
+            const Divider(height: 1),
+            Expanded(flex: 6, child: questionPane),
+          ],
+        );
+      },
+    );
   }
 
   Widget _prompt(BuildContext context) => switch (exercise.part) {
-        ToeicPart.part6 => Text(AppLocalizations.of(context).quizBlankLabel(questionIndex + 1)),
-        _ => Text(_question.prompt),
-      };
+    ToeicPart.part6 => Text(AppLocalizations.of(context).quizBlankLabel(questionIndex + 1)),
+    _ => Text(_question.prompt),
+  };
 
   /// Part 6 text with `[n]` replaced by the blank to fill: the current one is
   /// highlighted, answered ones show the right choice.
@@ -114,14 +124,18 @@ class ExercisePage extends StatelessWidget {
       final question = exercise.questions[blank];
       final isCurrent = blank == questionIndex;
       final answered = answers.containsKey(question.id) && (!isCurrent || revealed);
-      spans.add(TextSpan(
-        text: answered ? ' ${question.choices[question.answerIndex]} ' : ' (${blank + 1}) ______ ',
-        style: TextStyle(
-          fontWeight: FontWeight.bold,
-          color: answered ? colors.correct : (isCurrent ? scheme.primary : null),
-          backgroundColor: isCurrent ? scheme.primaryContainer : null,
+      spans.add(
+        TextSpan(
+          text: answered
+              ? ' ${question.choices[question.answerIndex]} '
+              : ' (${blank + 1}) ______ ',
+          style: TextStyle(
+            fontWeight: FontWeight.bold,
+            color: answered ? colors.correct : (isCurrent ? scheme.primary : null),
+            backgroundColor: isCurrent ? scheme.primaryContainer : null,
+          ),
         ),
-      ));
+      );
     }
     spans.add(TextSpan(text: text.substring(cursor)));
     return TextSpan(style: base, children: spans);
