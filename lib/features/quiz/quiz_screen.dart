@@ -13,6 +13,9 @@ import '../../data/quiz/quiz_request.dart';
 import '../../data/storage/session_record.dart';
 import '../../data/quiz/quiz_session.dart';
 import '../../data/quiz/quiz_snapshot.dart';
+import '../../core/widgets/count_up.dart';
+import '../../core/widgets/empty_illustration.dart';
+import '../../core/widgets/skeleton.dart';
 import '../../l10n/app_localizations.dart';
 import 'exercise_page.dart';
 
@@ -99,10 +102,10 @@ class QuizSessionScreen extends ConsumerWidget {
       ),
       body: SafeArea(
         child: draw.when(
-          loading: () => const Center(child: CircularProgressIndicator()),
+          loading: () => const Skeleton(),
           error: (error, _) => Center(child: Text(l10n.quizLoadError)),
           data: (exercises) => exercises.isEmpty
-              ? Center(child: Text(l10n.quizEmpty))
+              ? _Empty(text: l10n.quizEmpty)
               : QuizView(
                   exercises: exercises,
                   initial: initial,
@@ -285,6 +288,24 @@ class _QuizViewState extends State<QuizView> {
   }
 }
 
+class _Empty extends StatelessWidget {
+  const _Empty({required this.text});
+
+  final String text;
+
+  @override
+  Widget build(BuildContext context) => Center(
+    child: Column(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        const EmptyIllustration(icon: Icons.inbox_rounded),
+        const SizedBox(height: 16),
+        Text(text),
+      ],
+    ),
+  );
+}
+
 enum _LeaveChoice { stay, save, discard }
 
 class _Summary extends StatelessWidget {
@@ -320,8 +341,8 @@ class _Summary extends StatelessWidget {
                         ScoreGauge(
                           value: session.correctCount / total,
                           size: 140,
-                          child: Text(
-                            '${(session.correctCount * 100 / total).round()}%',
+                          child: CountUp(
+                            builder: (t) => '${(session.correctCount * 100 / total * t).round()}%',
                             style: theme.textTheme.headlineMedium,
                           ),
                         ),

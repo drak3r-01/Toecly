@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../core/scoring/toeic_score_estimator.dart';
 import '../../core/toeic_part.dart';
 import '../../core/widgets/brand_hero_card.dart';
+import '../../core/widgets/count_up.dart';
 import '../../core/widgets/score_gauge.dart';
 import '../../core/widgets/animated_progress_bar.dart';
 import '../../data/exercises/models.dart';
@@ -58,45 +59,50 @@ class _ExamResultViewState extends State<ExamResultView> {
                 child: Text(l10n.examTimeUp, style: TextStyle(color: theme.colorScheme.error)),
               ),
             BrandHeroCard(
-              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Row(children: [
-                  ScoreGauge(
-                    value: session.successRate,
-                    size: 88,
-                    child: Text(
-                      '${(session.successRate * 100).round()}%',
-                      style: theme.textTheme.titleLarge,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Row(
+                    children: [
+                      ScoreGauge(
+                        value: session.successRate,
+                        size: 88,
+                        child: CountUp(
+                          builder: (t) => '${(session.successRate * 100 * t).round()}%',
+                          style: theme.textTheme.titleLarge,
+                        ),
+                      ),
+                      const SizedBox(width: 16),
+                      Expanded(
+                        child: Text(
+                          l10n.quizSummaryScore(session.correctCount, session.totalQuestions),
+                          style: theme.textTheme.displaySmall,
+                        ),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 16),
+                  DefaultTextStyle.merge(
+                    style: const TextStyle(),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          '${l10n.estimatedScoreTitle}: ${l10n.estimatedScoreRange(range.min, range.max)}',
+                          style: theme.textTheme.titleMedium,
+                        ),
+                        Text(
+                          '${l10n.estimatedTotalTitle}: ${l10n.estimatedTotalRange(range.doubled.min, range.doubled.max)}',
+                          style: theme.textTheme.titleMedium,
+                        ),
+                        Text(l10n.estimatedScoreDisclaimer, style: theme.textTheme.bodySmall),
+                        const SizedBox(height: 4),
+                        Text(l10n.examTimeUsed(widget.used.inMinutes)),
+                      ],
                     ),
                   ),
-                  const SizedBox(width: 16),
-                  Expanded(
-                    child: Text(
-                      l10n.quizSummaryScore(session.correctCount, session.totalQuestions),
-                      style: theme.textTheme.displaySmall,
-                    ),
-                  ),
-                ]),
-                const SizedBox(height: 16),
-                DefaultTextStyle.merge(
-                  style: const TextStyle(),
-                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                    Text(
-                      '${l10n.estimatedScoreTitle}: ${l10n.estimatedScoreRange(range.min, range.max)}',
-                      style: theme.textTheme.titleMedium,
-                    ),
-                    Text(
-                      '${l10n.estimatedTotalTitle}: ${l10n.estimatedTotalRange(range.doubled.min, range.doubled.max)}',
-                      style: theme.textTheme.titleMedium,
-                    ),
-                    Text(
-                      l10n.estimatedScoreDisclaimer,
-                      style: theme.textTheme.bodySmall,
-                    ),
-                    const SizedBox(height: 4),
-                    Text(l10n.examTimeUsed(widget.used.inMinutes)),
-                  ]),
-                ),
-              ]),
+                ],
+              ),
             ),
             const SizedBox(height: 16),
             Text(l10n.examByPart, style: theme.textTheme.titleMedium),
@@ -104,32 +110,42 @@ class _ExamResultViewState extends State<ExamResultView> {
               if (session.totalFor(part) > 0)
                 Padding(
                   padding: const EdgeInsets.only(top: 8),
-                  child: Row(children: [
-                    Expanded(flex: 3, child: Text(l10n.partTitle(part))),
-                    Expanded(
+                  child: Row(
+                    children: [
+                      Expanded(flex: 3, child: Text(l10n.partTitle(part))),
+                      Expanded(
                         flex: 2,
                         child: AnimatedProgressBar(
-                            value: session.correctFor(part) / session.totalFor(part), height: 8)),
-                    SizedBox(
-                      width: 72,
-                      child: Text('${session.correctFor(part)} / ${session.totalFor(part)}',
-                          textAlign: TextAlign.end),
-                    ),
-                  ]),
+                          value: session.correctFor(part) / session.totalFor(part),
+                          height: 8,
+                        ),
+                      ),
+                      SizedBox(
+                        width: 72,
+                        child: Text(
+                          '${session.correctFor(part)} / ${session.totalFor(part)}',
+                          textAlign: TextAlign.end,
+                        ),
+                      ),
+                    ],
+                  ),
                 ),
             const SizedBox(height: 16),
-            Wrap(spacing: 8, children: [
-              ChoiceChip(
-                label: Text(l10n.examFilterAll),
-                selected: !_mistakesOnly,
-                onSelected: (_) => setState(() => _mistakesOnly = false),
-              ),
-              ChoiceChip(
-                label: Text(l10n.examFilterMistakes),
-                selected: _mistakesOnly,
-                onSelected: (_) => setState(() => _mistakesOnly = true),
-              ),
-            ]),
+            Wrap(
+              spacing: 8,
+              children: [
+                ChoiceChip(
+                  label: Text(l10n.examFilterAll),
+                  selected: !_mistakesOnly,
+                  onSelected: (_) => setState(() => _mistakesOnly = false),
+                ),
+                ChoiceChip(
+                  label: Text(l10n.examFilterMistakes),
+                  selected: _mistakesOnly,
+                  onSelected: (_) => setState(() => _mistakesOnly = true),
+                ),
+              ],
+            ),
             const SizedBox(height: 8),
             for (final entry in entries) _ResultTile(session: session, entry: entry),
             const SizedBox(height: 16),
@@ -163,23 +179,29 @@ class _ResultTile extends StatelessWidget {
     return Card(
       child: ListTile(
         leading: Icon(
-          answer == null ? Icons.remove_circle_outline : (correct ? Icons.check_circle : Icons.cancel),
+          answer == null
+              ? Icons.remove_circle_outline
+              : (correct ? Icons.check_circle : Icons.cancel),
           color: answer == null ? null : (correct ? colors.correct : colors.incorrect),
         ),
         title: Text('$number. $prompt', maxLines: 2, overflow: TextOverflow.ellipsis),
-        subtitle: Text(answer == null
-            ? l10n.examNotAnswered
-            : correct
-                ? question.choices[answer]
-                : '${question.choices[answer]}  →  ${question.choices[question.answerIndex]}'),
+        subtitle: Text(
+          answer == null
+              ? l10n.examNotAnswered
+              : correct
+              ? question.choices[answer]
+              : '${question.choices[answer]}  →  ${question.choices[question.answerIndex]}',
+        ),
         trailing: const Icon(Icons.chevron_right),
-        onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
-          builder: (_) => ExerciseReviewScreen(
-            exercise: entry.exercise,
-            initialQuestion: entry.questionIndex,
-            answers: session.answers,
+        onTap: () => Navigator.of(context).push(
+          MaterialPageRoute<void>(
+            builder: (_) => ExerciseReviewScreen(
+              exercise: entry.exercise,
+              initialQuestion: entry.questionIndex,
+              answers: session.answers,
+            ),
           ),
-        )),
+        ),
       ),
     );
   }

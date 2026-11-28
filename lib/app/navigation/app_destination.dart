@@ -17,10 +17,10 @@ enum AppDestination {
   final IconData selectedIcon;
 
   String label(AppLocalizations l10n) => switch (this) {
-        dashboard => l10n.navHome,
-        practice => l10n.navPractice,
-        mockExam => l10n.navMockExam,
-        review => l10n.navReview,
-        settings => l10n.navSettings,
-      };
+    dashboard => l10n.navHome,
+    practice => l10n.navPractice,
+    mockExam => l10n.navMockExam,
+    review => l10n.navReview,
+    settings => l10n.navSettings,
+  };
 }

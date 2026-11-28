@@ -43,42 +43,51 @@ class FloatingNavBar extends StatelessWidget {
             child: LayoutBuilder(
               builder: (context, constraints) {
                 final slot = constraints.maxWidth / destinations.length;
-                return Stack(
-                  children: [
-                    AnimatedPositioned(
-                      duration: const Duration(milliseconds: 450),
-                      curve: Curves.easeOutBack,
-                      left: slot * selectedIndex,
-                      width: slot,
-                      top: 0,
-                      bottom: 0,
-                      child: DecoratedBox(
-                        decoration: BoxDecoration(
-                          borderRadius: BorderRadius.circular(_height),
-                          gradient: LinearGradient(
-                            colors: [
-                              scheme.primaryContainer,
-                              scheme.primary.withValues(alpha: 0.55),
-                            ],
+                // Sliding a finger along the bar moves the bubble tab by tab.
+                void drag(double dx) {
+                  final index = (dx / slot).floor().clamp(0, destinations.length - 1);
+                  if (index != selectedIndex) onSelected(index);
+                }
+
+                return GestureDetector(
+                  onHorizontalDragUpdate: (details) => drag(details.localPosition.dx),
+                  child: Stack(
+                    children: [
+                      AnimatedPositioned(
+                        duration: const Duration(milliseconds: 450),
+                        curve: Curves.easeOutBack,
+                        left: slot * selectedIndex,
+                        width: slot,
+                        top: 0,
+                        bottom: 0,
+                        child: DecoratedBox(
+                          decoration: BoxDecoration(
+                            borderRadius: BorderRadius.circular(_height),
+                            gradient: LinearGradient(
+                              colors: [
+                                scheme.primaryContainer,
+                                scheme.primary.withValues(alpha: 0.55),
+                              ],
+                            ),
                           ),
                         ),
                       ),
-                    ),
-                    Row(
-                      children: [
-                        for (final (i, d) in destinations.indexed)
-                          Expanded(
-                            child: _NavItem(
-                              icon: d.icon,
-                              selectedIcon: d.selectedIcon,
-                              label: d.label(l10n),
-                              selected: i == selectedIndex,
-                              onTap: () => onSelected(i),
+                      Row(
+                        children: [
+                          for (final (i, d) in destinations.indexed)
+                            Expanded(
+                              child: _NavItem(
+                                icon: d.icon,
+                                selectedIcon: d.selectedIcon,
+                                label: d.label(l10n),
+                                selected: i == selectedIndex,
+                                onTap: () => onSelected(i),
+                              ),
                             ),
-                          ),
-                      ],
-                    ),
-                  ],
+                        ],
+                      ),
+                    ],
+                  ),
                 );
               },
             ),

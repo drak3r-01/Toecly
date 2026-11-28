@@ -12,6 +12,7 @@ import '../../data/exercises/models.dart';
 import '../../data/quiz/exam_session.dart';
 import '../../data/quiz/exam_snapshot.dart';
 import '../../core/widgets/animated_progress_bar.dart';
+import '../../core/widgets/skeleton.dart';
 import '../../l10n/app_localizations.dart';
 import '../quiz/exercise_page.dart';
 import 'exam_result_view.dart';
@@ -69,7 +70,7 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
         if (snapshot.hasError) {
           body = Center(child: Text(l10n.quizLoadError));
         } else if (exercises == null) {
-          body = const Center(child: CircularProgressIndicator());
+          body = const Skeleton();
         } else if (exercises.isEmpty) {
           body = Center(child: Text(l10n.quizEmpty));
         } else {
