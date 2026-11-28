@@ -627,4 +627,36 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get soundsHint =>
       'Un son système discret quand tu réponds à une question.';
+
+  @override
+  String get reminderLabel => 'Rappel de série';
+
+  @override
+  String get reminderHint =>
+      'Une notification quotidienne pour garder ta série. Ignorée les jours où ton objectif est déjà atteint.';
+
+  @override
+  String get reminderTime => 'Heure du rappel';
+
+  @override
+  String get reminderTitle => 'Toecly';
+
+  @override
+  String get reminderBody => 'C\'est l\'heure de quelques questions de TOEIC !';
+
+  @override
+  String reminderBodyStreak(int days) {
+    String _temp0 = intl.Intl.pluralLogic(
+      days,
+      locale: localeName,
+      other:
+          'Garde ta série de $days jours : réponds à quelques questions aujourd\'hui.',
+      one: 'Garde ta série d\'1 jour : réponds à quelques questions aujourd\'hui.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reminderDenied =>
+      'Les notifications sont bloquées. Autorise-les pour Toecly dans les réglages du système.';
 }

@@ -6,6 +6,7 @@ import '../l10n/app_localizations.dart';
 import 'app_router.dart';
 import '../core/widgets/brand_background.dart';
 import 'providers.dart';
+import 'settings/reminder_providers.dart';
 import 'settings/settings_providers.dart';
 import 'splash/splash_overlay.dart';
 import 'theme/app_theme.dart';
@@ -32,6 +33,7 @@ class _ToeclyAppState extends ConsumerState<ToeclyApp> {
     ref.read(questionCountsProvider); // count the question bank at startup
     ref.read(hapticsProvider); // load the saved settings
     ref.read(soundsProvider);
+    ref.read(reminderControllerProvider).refresh();
   }
 
   @override
@@ -42,6 +44,8 @@ class _ToeclyAppState extends ConsumerState<ToeclyApp> {
 
   @override
   Widget build(BuildContext context) {
+    // Progress moved: the reminder may have to skip today.
+    ref.listen(dataRevisionProvider, (_, _) => ref.read(reminderControllerProvider).refresh());
     return MaterialApp.router(
       onGenerateTitle: (context) => AppLocalizations.of(context).appTitle,
       debugShowCheckedModeBanner: false,
