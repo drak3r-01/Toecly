@@ -15,7 +15,8 @@ val hasReleaseKey = keystoreProperties.containsKey("storeFile")
 
 android {
     namespace = "com.toecly.toecly"
-    compileSdk = flutter.compileSdkVersion
+    // flutter_local_notifications and androidx.core 1.19 need SDK 37; compiling higher is backward compatible.
+    compileSdk = maxOf(flutter.compileSdkVersion, 37)
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
