@@ -56,7 +56,8 @@ void main() {
     }
     GoRouter.of(tester.element(find.byType(Scaffold).first)).push('/words');
     await expectIdle('Word cards');
-    await tester.drag(find.text('word0'), const Offset(400, 0)); // swipe one card away
+    // Cards are shuffled: swipe whichever is on top.
+    await tester.drag(find.textContaining('word').first, const Offset(400, 0));
     await expectIdle('Word cards after a swipe');
   });
 }
