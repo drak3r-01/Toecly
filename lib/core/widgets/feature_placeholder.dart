@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/layout/desktop.dart';
+
 import '../../l10n/app_localizations.dart';
 
 /// Temporary screen for features that are not built yet.
@@ -20,7 +22,7 @@ class FeaturePlaceholder extends StatelessWidget {
     final theme = Theme.of(context);
     return Center(
       child: ConstrainedBox(
-        constraints: const BoxConstraints(maxWidth: 480),
+        constraints: BoxConstraints(maxWidth: contentWidth(context, 480)),
         child: Card(
           margin: const EdgeInsets.all(24),
           child: Padding(

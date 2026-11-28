@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/layout/desktop.dart';
+
 import '../../core/scoring/toeic_score_estimator.dart';
 import '../../core/toeic_part.dart';
 import '../../core/widgets/brand_hero_card.dart';
@@ -49,7 +51,7 @@ class _ExamResultViewState extends State<ExamResultView> {
 
     return Center(
       child: ConstrainedBox(
-        constraints: const BoxConstraints(maxWidth: 720),
+        constraints: BoxConstraints(maxWidth: contentWidth(context, 720)),
         child: ListView(
           padding: const EdgeInsets.all(16),
           children: [

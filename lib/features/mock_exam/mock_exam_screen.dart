@@ -2,6 +2,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/layout/desktop.dart';
+
 import '../../app/providers.dart';
 import '../../app/theme/brand_colors.dart';
 import '../../core/toeic_part.dart';
@@ -22,16 +24,15 @@ class MockExamScreen extends ConsumerWidget {
     final l10n = AppLocalizations.of(context);
     final theme = Theme.of(context);
     final counts = ref.watch(questionCountsProvider).value;
-    ref.watch(
-      dataRevisionProvider,
-    ); // the saved exam appears and disappears with the data
+    ref.watch(dataRevisionProvider); // the saved exam appears and disappears with the data
     final unfinished = ref.read(examProgressProvider).load() != null;
-    final largest =
-        counts == null || counts.isEmpty ? 0 : counts.values.reduce((a, b) => a > b ? a : b);
+    final largest = counts == null || counts.isEmpty
+        ? 0
+        : counts.values.reduce((a, b) => a > b ? a : b);
 
     return Center(
       child: ConstrainedBox(
-        constraints: const BoxConstraints(maxWidth: 520),
+        constraints: BoxConstraints(maxWidth: contentWidth(context, 520)),
         child: ListView(
           padding: const EdgeInsets.all(24),
           children: [
@@ -44,17 +45,10 @@ class MockExamScreen extends ConsumerWidget {
                       CircleAvatar(
                         radius: 36,
                         backgroundColor: theme.colorScheme.primaryContainer,
-                        child: Icon(
-                          Icons.timer,
-                          size: 36,
-                          color: theme.colorScheme.primary,
-                        ),
+                        child: Icon(Icons.timer, size: 36, color: theme.colorScheme.primary),
                       ),
                       const SizedBox(height: 16),
-                      Text(
-                        l10n.navMockExam,
-                        style: theme.textTheme.headlineSmall,
-                      ),
+                      Text(l10n.navMockExam, style: theme.textTheme.headlineSmall),
                       const SizedBox(height: 8),
                       Text(
                         l10n.mockExamDescription(
@@ -85,10 +79,7 @@ class MockExamScreen extends ConsumerWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text(
-                          l10n.examResumeTitle,
-                          style: theme.textTheme.titleMedium,
-                        ),
+                        Text(l10n.examResumeTitle, style: theme.textTheme.titleMedium),
                         const SizedBox(height: 8),
                         Text(l10n.examResumeBody),
                         const SizedBox(height: 16),
@@ -125,10 +116,7 @@ class MockExamScreen extends ConsumerWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text(
-                          l10n.questionBankTitle,
-                          style: theme.textTheme.titleMedium,
-                        ),
+                        Text(l10n.questionBankTitle, style: theme.textTheme.titleMedium),
                         const SizedBox(height: 12),
                         for (final (i, part) in ToeicPart.readingParts.indexed)
                           Padding(
@@ -140,9 +128,7 @@ class MockExamScreen extends ConsumerWidget {
                                   children: [
                                     Expanded(child: Text(l10n.partTitle(part))),
                                     Text(
-                                      l10n.questionsAvailable(
-                                        counts[part] ?? 0,
-                                      ),
+                                      l10n.questionsAvailable(counts[part] ?? 0),
                                       style: theme.textTheme.labelMedium?.copyWith(
                                         fontWeight: FontWeight.w700,
                                       ),
@@ -159,10 +145,7 @@ class MockExamScreen extends ConsumerWidget {
                               ],
                             ),
                           ),
-                        Text(
-                          l10n.questionBankHint,
-                          style: theme.textTheme.bodySmall,
-                        ),
+                        Text(l10n.questionBankHint, style: theme.textTheme.bodySmall),
                       ],
                     ),
                   ),

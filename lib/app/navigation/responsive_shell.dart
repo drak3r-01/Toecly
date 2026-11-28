@@ -1,10 +1,12 @@
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/layout/desktop.dart';
 import '../../core/widgets/replay_scope.dart';
 import '../../core/widgets/toecly_logo.dart';
 import '../../l10n/app_localizations.dart';
 import 'app_destination.dart';
+import 'desktop_sidebar.dart';
 import 'floating_nav_bar.dart';
 
 /// Common frame: floating pill bar at the bottom on phones,
@@ -48,6 +50,17 @@ class _ResponsiveShellState extends State<ResponsiveShell> {
     final l10n = AppLocalizations.of(context);
     final isWide = MediaQuery.sizeOf(context).width >= ResponsiveShell.wideLayoutMinWidth;
     final selectedIndex = navigationShell.currentIndex;
+
+    if (isDesktop(context) && isWide) {
+      return Scaffold(
+        body: Row(
+          children: [
+            DesktopSidebar(selectedIndex: selectedIndex, onSelected: _goToDestination),
+            Expanded(child: navigationShell),
+          ],
+        ),
+      );
+    }
 
     if (isWide) {
       return Scaffold(

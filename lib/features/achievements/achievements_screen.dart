@@ -1,6 +1,8 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/layout/desktop.dart';
+
 import '../../app/providers.dart';
 import '../../core/widgets/fade_slide_in.dart';
 import '../../data/achievements/achievement.dart';
@@ -22,7 +24,7 @@ class AchievementsScreen extends ConsumerWidget {
       body: SafeArea(
         child: Center(
           child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 600),
+            constraints: BoxConstraints(maxWidth: contentWidth(context, 600)),
             child: ListView(
               padding: const EdgeInsets.all(16),
               children: [

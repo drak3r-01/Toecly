@@ -2,6 +2,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/layout/desktop.dart';
+
 import '../../app/navigation/app_destination.dart';
 import '../../app/providers.dart';
 import '../../core/widgets/fade_slide_in.dart';
@@ -41,7 +43,7 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
 
     return Center(
       child: ConstrainedBox(
-        constraints: const BoxConstraints(maxWidth: 480),
+        constraints: BoxConstraints(maxWidth: contentWidth(context, 480)),
         child: FadeSlideIn(
           child: Card(
             margin: const EdgeInsets.all(24),
