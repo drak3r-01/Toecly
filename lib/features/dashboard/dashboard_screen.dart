@@ -9,6 +9,7 @@ import '../../app/navigation/app_destination.dart';
 import '../../app/providers.dart';
 import '../../core/scoring/toeic_score_estimator.dart';
 import '../../core/toeic_part.dart';
+import '../../app/theme/app_accent.dart';
 import '../../app/theme/brand_colors.dart';
 import '../../core/widgets/highlight.dart';
 import '../../core/widgets/ink_stamp.dart';
@@ -321,7 +322,7 @@ class _HeroChip extends StatelessWidget {
   Widget build(BuildContext context) {
     return DecoratedBox(
       decoration: BoxDecoration(
-        color: BrandColors.amber.withValues(alpha: 0.18),
+        color: AccentColors.of(context).strong.withValues(alpha: 0.18),
         borderRadius: BorderRadius.circular(100),
       ),
       child: Padding(

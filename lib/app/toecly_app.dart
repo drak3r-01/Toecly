@@ -42,12 +42,13 @@ class _ToeclyAppState extends ConsumerState<ToeclyApp> {
   @override
   Widget build(BuildContext context) {
     // Progress moved: the reminder may have to skip today.
+    final accent = ref.watch(accentProvider);
     ref.listen(dataRevisionProvider, (_, _) => ref.read(reminderControllerProvider).refresh());
     return MaterialApp.router(
       onGenerateTitle: (context) => AppLocalizations.of(context).appTitle,
       debugShowCheckedModeBanner: false,
-      theme: AppTheme.light(),
-      darkTheme: AppTheme.dark(),
+      theme: AppTheme.light(accent),
+      darkTheme: AppTheme.dark(accent),
       themeMode: ref.watch(themeModeProvider),
       locale: ref.watch(localeProvider),
       localizationsDelegates: [AppLocalizations.delegate, ...GlobalMaterialLocalizations.delegates],

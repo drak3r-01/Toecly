@@ -2,6 +2,7 @@ import 'dart:math' as math;
 
 import 'package:material_ui/material_ui.dart';
 
+import '../../app/theme/app_accent.dart';
 import '../../app/theme/brand_colors.dart';
 import 'replay_scope.dart';
 
@@ -13,15 +14,22 @@ class ScoreGauge extends StatelessWidget {
     required this.value,
     this.size = 140,
     this.stroke = 14,
-    this.colors = const [BrandColors.sun, BrandColors.orange, BrandColors.coral],
+    this.colors,
     this.child,
   });
 
   final double value;
   final double size;
   final double stroke;
-  final List<Color> colors;
+
+  /// Defaults to the accent tints followed by coral.
+  final List<Color>? colors;
   final Widget? child;
+
+  static List<Color> _accentRamp(BuildContext context) {
+    final accent = AccentColors.of(context);
+    return [accent.soft, Theme.of(context).colorScheme.primary, BrandColors.coral];
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -36,7 +44,7 @@ class ScoreGauge extends StatelessWidget {
           painter: _GaugePainter(
             animated,
             stroke: stroke,
-            colors: colors,
+            colors: colors ?? _accentRamp(context),
             track: Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.09),
           ),
           child: Center(child: child),
@@ -56,6 +64,8 @@ class _GaugePainter extends CustomPainter {
 
   final double value;
   final double stroke;
+
+  /// Defaults to the accent tints followed by coral.
   final List<Color> colors;
   final Color track;
 

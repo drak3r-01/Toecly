@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart' show ThemeMode;
 import '../../core/haptics.dart';
 import '../../core/sounds.dart';
 import '../providers.dart';
+import '../theme/app_accent.dart';
 
 class ThemeModeNotifier extends Notifier<ThemeMode> {
   static const _key = 'theme_mode';
@@ -115,3 +116,18 @@ class SoundsNotifier extends Notifier<bool> {
 }
 
 final soundsProvider = NotifierProvider<SoundsNotifier, bool>(SoundsNotifier.new);
+
+class AccentNotifier extends Notifier<AppAccent> {
+  static const _key = 'accent';
+
+  @override
+  AppAccent build() =>
+      AppAccent.values.asNameMap()[ref.read(localStoreProvider).read(_key)] ?? AppAccent.yellow;
+
+  Future<void> set(AppAccent accent) {
+    state = accent;
+    return ref.read(localStoreProvider).write(_key, accent.name);
+  }
+}
+
+final accentProvider = NotifierProvider<AccentNotifier, AppAccent>(AccentNotifier.new);

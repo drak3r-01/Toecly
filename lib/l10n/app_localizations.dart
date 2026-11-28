@@ -1160,6 +1160,48 @@ abstract class AppLocalizations {
   /// **'Estimated Reading score, one point per day of practice.'**
   String get trendHint;
 
+  /// No description provided for @accentLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Accent color'**
+  String get accentLabel;
+
+  /// No description provided for @accentYellow.
+  ///
+  /// In en, this message translates to:
+  /// **'Yellow'**
+  String get accentYellow;
+
+  /// No description provided for @accentBordeaux.
+  ///
+  /// In en, this message translates to:
+  /// **'Bordeaux'**
+  String get accentBordeaux;
+
+  /// No description provided for @accentPink.
+  ///
+  /// In en, this message translates to:
+  /// **'Pink'**
+  String get accentPink;
+
+  /// No description provided for @accentViolet.
+  ///
+  /// In en, this message translates to:
+  /// **'Violet'**
+  String get accentViolet;
+
+  /// No description provided for @accentBlue.
+  ///
+  /// In en, this message translates to:
+  /// **'Blue'**
+  String get accentBlue;
+
+  /// No description provided for @accentGreen.
+  ///
+  /// In en, this message translates to:
+  /// **'Green'**
+  String get accentGreen;
+
   /// No description provided for @soundsLabel.
   ///
   /// In en, this message translates to:
@@ -1169,7 +1211,7 @@ abstract class AppLocalizations {
   /// No description provided for @soundsHint.
   ///
   /// In en, this message translates to:
-  /// **'A discreet system sound when you answer a question.'**
+  /// **'A short tick for a right answer and a soft thud for a wrong one.'**
   String get soundsHint;
 
   /// No description provided for @reminderLabel.

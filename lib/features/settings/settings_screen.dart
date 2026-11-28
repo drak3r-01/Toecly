@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../app/providers.dart';
 import '../../app/settings/reminder_providers.dart';
 import '../../app/settings/settings_providers.dart';
+import '../../app/theme/app_accent.dart';
 import '../../core/widgets/fade_slide_in.dart';
 import '../../data/storage/daily_progress_repository.dart';
 import '../../l10n/app_localizations.dart';
@@ -20,6 +21,7 @@ class SettingsScreen extends ConsumerWidget {
     final haptics = ref.watch(hapticsProvider);
     final sounds = ref.watch(soundsProvider);
     final textSize = ref.watch(textSizeProvider);
+    final accent = ref.watch(accentProvider);
     ref.watch(dataRevisionProvider); // the goal is stored outside a notifier
     final daily = ref.watch(dailyProgressProvider);
 
@@ -66,6 +68,23 @@ class SettingsScreen extends ConsumerWidget {
             onSelectionChanged: (selection) => ref
                 .read(localeProvider.notifier)
                 .set(selection.first == 'system' ? null : Locale(selection.first)),
+          ),
+        ),
+        const SizedBox(height: 16),
+        _SettingCard(
+          label: l10n.accentLabel,
+          child: Wrap(
+            spacing: 12,
+            runSpacing: 12,
+            children: [
+              for (final option in AppAccent.values)
+                _AccentDot(
+                  accent: option,
+                  label: _accentName(l10n, option),
+                  selected: option == accent,
+                  onTap: () => ref.read(accentProvider.notifier).set(option),
+                ),
+            ],
           ),
         ),
         const SizedBox(height: 16),
@@ -255,6 +274,55 @@ class _ReminderCard extends ConsumerWidget {
               },
             ),
         ],
+      ),
+    );
+  }
+}
+
+String _accentName(AppLocalizations l10n, AppAccent accent) => switch (accent) {
+  AppAccent.yellow => l10n.accentYellow,
+  AppAccent.bordeaux => l10n.accentBordeaux,
+  AppAccent.pink => l10n.accentPink,
+  AppAccent.violet => l10n.accentViolet,
+  AppAccent.blue => l10n.accentBlue,
+  AppAccent.green => l10n.accentGreen,
+};
+
+class _AccentDot extends StatelessWidget {
+  const _AccentDot({
+    required this.accent,
+    required this.label,
+    required this.selected,
+    required this.onTap,
+  });
+
+  final AppAccent accent;
+  final String label;
+  final bool selected;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return Semantics(
+      button: true,
+      selected: selected,
+      label: label,
+      child: Tooltip(
+        message: label,
+        child: GestureDetector(
+          onTap: onTap,
+          child: Container(
+            width: 44,
+            height: 44,
+            decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              color: accent.swatch,
+              border: Border.all(color: selected ? scheme.onSurface : Colors.transparent, width: 3),
+            ),
+            child: selected ? Icon(Icons.check_rounded, color: scheme.onSurface) : null,
+          ),
+        ),
       ),
     );
   }
