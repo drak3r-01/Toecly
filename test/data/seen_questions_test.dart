@@ -27,9 +27,7 @@ void main() {
   });
 
   test('a draw takes unseen questions first, then seen ones when nothing new is left', () async {
-    final stock = [
-      for (var i = 0; i < 10; i++) fakeExercise(ToeicPart.part5, 'p5-$i'),
-    ];
+    final stock = [for (var i = 0; i < 10; i++) fakeExercise(ToeicPart.part5, 'p5-$i')];
     final repository = ExerciseRepository(() async => stock, random: Random(3));
     final seen = {for (var i = 0; i < 6; i++) 'p5-$i'};
 
@@ -45,15 +43,7 @@ void main() {
       questionCount: 8,
       seen: seen,
     );
-    expect(
-      eight.map((e) => e.id).toSet().containsAll([
-        'p5-6',
-        'p5-7',
-        'p5-8',
-        'p5-9',
-      ]),
-      isTrue,
-    );
+    expect(eight.map((e) => e.id).toSet().containsAll(['p5-6', 'p5-7', 'p5-8', 'p5-9']), isTrue);
     expect(eight, hasLength(8));
   });
 
@@ -61,13 +51,8 @@ void main() {
     final stock = fakeFullStock();
     final repository = ExerciseRepository(() async => stock, random: Random(5));
     final p5 = stock.where((e) => e.part == ToeicPart.part5).toList();
-    final seen = {
-      for (final e in p5.take(10)) e.id,
-    }; // 30 unseen Part 5 questions remain
-    final exam = await repository.drawMockExam(
-      MockExamBlueprint.official,
-      seen,
-    );
+    final seen = {for (final e in p5.take(10)) e.id}; // 30 unseen Part 5 questions remain
+    final exam = await repository.drawMockExam(MockExamBlueprint.official, seen);
     final drawn = exam.where((e) => e.part == ToeicPart.part5);
     expect(drawn.any((e) => seen.contains(e.id)), isFalse);
   });

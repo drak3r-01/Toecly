@@ -13,12 +13,14 @@ Future<void> pump(WidgetTester tester, List<ExerciseDocument> documents, Size si
   tester.view.physicalSize = size;
   tester.view.devicePixelRatio = 1;
   addTearDown(tester.view.reset);
-  await tester.pumpWidget(MaterialApp(
-    localizationsDelegates: AppLocalizations.localizationsDelegates,
-    supportedLocales: AppLocalizations.supportedLocales,
-    locale: const Locale('en'),
-    home: Scaffold(body: DocumentsPane(documents: documents)),
-  ));
+  await tester.pumpWidget(
+    MaterialApp(
+      localizationsDelegates: AppLocalizations.localizationsDelegates,
+      supportedLocales: AppLocalizations.supportedLocales,
+      locale: const Locale('en'),
+      home: Scaffold(body: DocumentsPane(documents: documents)),
+    ),
+  );
   await tester.pumpAndSettle();
 }
 
@@ -52,7 +54,9 @@ void main() {
 
   testWidgets('every document type renders', (tester) async {
     for (final type in DocumentType.values) {
-      await pump(tester, [ExerciseDocument(type: type, text: 'body of ${type.name}')], const Size(400, 800));
+      await pump(tester, [
+        ExerciseDocument(type: type, text: 'body of ${type.name}'),
+      ], const Size(400, 800));
       expect(find.text('body of ${type.name}'), findsOneWidget, reason: type.name);
     }
   });

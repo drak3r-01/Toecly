@@ -144,10 +144,10 @@ class Exercise {
 
   /// Copy whose questions have their choices shuffled.
   Exercise shuffled(Random random) => Exercise(
-        id: id,
-        part: part,
-        documents: documents,
-        questions: [for (final q in questions) q.shuffled(random)],
-        audioAsset: audioAsset,
-      );
+    id: id,
+    part: part,
+    documents: documents,
+    questions: [for (final q in questions) q.shuffled(random)],
+    audioAsset: audioAsset,
+  );
 }

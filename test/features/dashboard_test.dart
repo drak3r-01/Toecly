@@ -7,6 +7,9 @@ import 'package:toecly/core/toeic_part.dart';
 import 'package:toecly/data/exercises/exercise_repository.dart';
 import 'package:toecly/data/exercises/models.dart';
 import 'package:toecly/data/quiz/quiz_request.dart';
+import 'package:toecly/data/achievements/achievement.dart';
+import 'package:toecly/data/storage/achievements_repository.dart';
+import 'package:toecly/data/storage/daily_progress_repository.dart';
 import 'package:toecly/data/storage/last_practice_repository.dart';
 import 'package:toecly/data/storage/local_store.dart';
 
@@ -98,5 +101,20 @@ void main() {
     await tester.tap(find.text('Resume practice'));
     await tester.pumpAndSettle();
     expect(find.text('Question 1 / 10'), findsOneWidget);
+  });
+
+  testWidgets('a new achievement is celebrated once on the home screen', (tester) async {
+    final store = InMemoryStore();
+    final daily = DailyProgressRepository(store);
+    for (final day in [25, 26, 27]) {
+      await daily.add(daily.goal, DateTime(2026, 11, day)); // 3 days in a row: "Spark"
+    }
+    await _openApp(tester, store: store);
+    expect(find.text('New achievement!'), findsOneWidget);
+    expect(find.text('Spark'), findsOneWidget);
+    await tester.tap(find.byIcon(Icons.check));
+    await tester.pumpAndSettle();
+    expect(find.text('New achievement!'), findsNothing);
+    expect(AchievementsRepository(store).loadSeen(), {Achievement.streak3});
   });
 }

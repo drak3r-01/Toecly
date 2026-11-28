@@ -21,11 +21,13 @@ void main() {
     tester.platformDispatcher.localesTestValue = [locale];
     addTearDown(tester.view.reset);
     addTearDown(tester.platformDispatcher.clearLocalesTestValue);
-    await tester.pumpWidget(ProviderScope(
-      key: UniqueKey(), // a fresh app, as after a restart
-      overrides: [localStoreProvider.overrideWithValue(usedStore)],
-      child: const ToeclyApp(),
-    ));
+    await tester.pumpWidget(
+      ProviderScope(
+        key: UniqueKey(), // a fresh app, as after a restart
+        overrides: [localStoreProvider.overrideWithValue(usedStore)],
+        child: const ToeclyApp(),
+      ),
+    );
     await tester.pumpAndSettle();
     return usedStore;
   }
@@ -82,7 +84,9 @@ void main() {
     expect(find.text('— / 990'), findsOneWidget);
   });
 
-  testWidgets('dashboard: shows the score range and category rates once answers exist', (tester) async {
+  testWidgets('dashboard: shows the score range and category rates once answers exist', (
+    tester,
+  ) async {
     final store = InMemoryStore();
     final stats = PartStatsRepository(store);
     for (var i = 0; i < 10; i++) {

@@ -12,7 +12,12 @@ class MissedQuestionsRepository {
 
   List<String> loadIds() {
     final data = _store.readJson(_key);
-    return data is List ? [for (final id in data) if (id is String) id] : const [];
+    return data is List
+        ? [
+            for (final id in data)
+              if (id is String) id,
+          ]
+        : const [];
   }
 
   Future<void> markMissed(String questionId) => markMissedAll([questionId]);

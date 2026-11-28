@@ -551,4 +551,66 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get wordsGuessEnglish => 'Trouve le mot anglais, puis touche la carte';
+
+  @override
+  String get achievementsTitle => 'Succès';
+
+  @override
+  String get achievementUnlocked => 'Nouveau succès !';
+
+  @override
+  String achievementsCount(int unlocked, int total) {
+    return '$unlocked / $total débloqués';
+  }
+
+  @override
+  String get achievement_streak3_title => 'Étincelle';
+
+  @override
+  String get achievement_streak3_text =>
+      'Atteins ton objectif 3 jours de suite.';
+
+  @override
+  String get achievement_streak7_title => 'En feu';
+
+  @override
+  String get achievement_streak7_text =>
+      'Atteins ton objectif 7 jours de suite.';
+
+  @override
+  String get achievement_streak30_title => 'Inarrêtable';
+
+  @override
+  String get achievement_streak30_text =>
+      'Atteins ton objectif 30 jours de suite.';
+
+  @override
+  String get achievement_answered100_title => 'Les cent premières';
+
+  @override
+  String get achievement_answered100_text => 'Réponds à 100 questions.';
+
+  @override
+  String get achievement_answered500_title => 'Cinq cents';
+
+  @override
+  String get achievement_answered500_text => 'Réponds à 500 questions.';
+
+  @override
+  String get achievement_answered1000_title => 'Club des mille';
+
+  @override
+  String get achievement_answered1000_text => 'Réponds à 1 000 questions.';
+
+  @override
+  String get achievement_firstExam_title => 'Jour d\'examen';
+
+  @override
+  String get achievement_firstExam_text => 'Termine un examen blanc.';
+
+  @override
+  String get achievement_words25_title => 'Collectionneur de mots';
+
+  @override
+  String get achievement_words25_text => 'Connais 25 cartes de mots.';
 }

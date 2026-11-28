@@ -547,4 +547,66 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get wordsGuessEnglish => 'Find the English word, then tap the card';
+
+  @override
+  String get achievementsTitle => 'Achievements';
+
+  @override
+  String get achievementUnlocked => 'New achievement!';
+
+  @override
+  String achievementsCount(int unlocked, int total) {
+    return '$unlocked / $total unlocked';
+  }
+
+  @override
+  String get achievement_streak3_title => 'Spark';
+
+  @override
+  String get achievement_streak3_text =>
+      'Reach your daily goal 3 days in a row.';
+
+  @override
+  String get achievement_streak7_title => 'On fire';
+
+  @override
+  String get achievement_streak7_text =>
+      'Reach your daily goal 7 days in a row.';
+
+  @override
+  String get achievement_streak30_title => 'Unstoppable';
+
+  @override
+  String get achievement_streak30_text =>
+      'Reach your daily goal 30 days in a row.';
+
+  @override
+  String get achievement_answered100_title => 'First hundred';
+
+  @override
+  String get achievement_answered100_text => 'Answer 100 questions.';
+
+  @override
+  String get achievement_answered500_title => 'Five hundred';
+
+  @override
+  String get achievement_answered500_text => 'Answer 500 questions.';
+
+  @override
+  String get achievement_answered1000_title => 'Thousand club';
+
+  @override
+  String get achievement_answered1000_text => 'Answer 1,000 questions.';
+
+  @override
+  String get achievement_firstExam_title => 'Exam day';
+
+  @override
+  String get achievement_firstExam_text => 'Finish a mock exam.';
+
+  @override
+  String get achievement_words25_title => 'Word collector';
+
+  @override
+  String get achievement_words25_text => 'Know 25 word cards.';
 }

@@ -9,13 +9,13 @@ import 'package:toecly/data/storage/session_history_repository.dart';
 import 'package:toecly/data/storage/session_record.dart';
 
 SessionRecord record(int n) => SessionRecord(
-      mode: SessionMode.practice,
-      finishedAt: DateTime.utc(2026, 1, 1, 0, n),
-      parts: {ToeicPart.part5, ToeicPart.part7},
-      totalQuestions: 20,
-      correctAnswers: n % 20,
-      durationSeconds: 60,
-    );
+  mode: SessionMode.practice,
+  finishedAt: DateTime.utc(2026, 1, 1, 0, n),
+  parts: {ToeicPart.part5, ToeicPart.part7},
+  totalQuestions: 20,
+  correctAnswers: n % 20,
+  durationSeconds: 60,
+);
 
 void main() {
   group('LocalStore', () {
@@ -46,16 +46,9 @@ void main() {
     test('old data is migrated step by step', () async {
       final store = InMemoryStore();
       await store.writeJson('k', [1, 2]); // version 1
-      Object? addOne(Object? data) => [
-            for (final n in data! as List) (n as int) + 1,
-          ];
-      Object? double_(Object? data) => [
-            for (final n in data! as List) (n as int) * 2,
-          ];
-      expect(
-        store.readJson('k', version: 3, migrations: {1: addOne, 2: double_}),
-        [4, 6],
-      );
+      Object? addOne(Object? data) => [for (final n in data! as List) (n as int) + 1];
+      Object? double_(Object? data) => [for (final n in data! as List) (n as int) * 2];
+      expect(store.readJson('k', version: 3, migrations: {1: addOne, 2: double_}), [4, 6]);
     });
 
     test('old data without a migration path reads as absent', () async {
@@ -160,32 +153,15 @@ void main() {
     test('recordAnswers equals recording one by one', () async {
       final one = PartStatsRepository(InMemoryStore());
       final all = PartStatsRepository(InMemoryStore());
-      await one.recordAnswer(
-        ToeicPart.part5,
-        isCorrect: true,
-        category: QuestionCategory.grammar,
-      );
+      await one.recordAnswer(ToeicPart.part5, isCorrect: true, category: QuestionCategory.grammar);
       await one.recordAnswer(ToeicPart.part5, isCorrect: false);
       await all.recordAnswers([
-        (
-          part: ToeicPart.part5,
-          isCorrect: true,
-          category: QuestionCategory.grammar,
-        ),
+        (part: ToeicPart.part5, isCorrect: true, category: QuestionCategory.grammar),
         (part: ToeicPart.part5, isCorrect: false, category: null),
       ]);
-      expect(
-        all.forPart(ToeicPart.part5).answered,
-        one.forPart(ToeicPart.part5).answered,
-      );
-      expect(
-        all.forPart(ToeicPart.part5).correct,
-        one.forPart(ToeicPart.part5).correct,
-      );
-      expect(
-        all.forCategory(ToeicPart.part5, QuestionCategory.grammar).answered,
-        1,
-      );
+      expect(all.forPart(ToeicPart.part5).answered, one.forPart(ToeicPart.part5).answered);
+      expect(all.forPart(ToeicPart.part5).correct, one.forPart(ToeicPart.part5).correct);
+      expect(all.forCategory(ToeicPart.part5, QuestionCategory.grammar).answered, 1);
     });
   });
 
@@ -211,14 +187,8 @@ void main() {
 
       expect(repository.forPart(ToeicPart.part5).answered, 3);
       expect(repository.forPart(ToeicPart.part5).correct, 2);
-      expect(
-        repository.forCategory(ToeicPart.part5, QuestionCategory.grammar).rate,
-        0.5,
-      );
-      expect(
-        repository.forCategory(ToeicPart.part5, QuestionCategory.vocabulary).rate,
-        1,
-      );
+      expect(repository.forCategory(ToeicPart.part5, QuestionCategory.grammar).rate, 0.5);
+      expect(repository.forCategory(ToeicPart.part5, QuestionCategory.vocabulary).rate, 1);
       expect(repository.forPart(ToeicPart.part6).answered, 1);
     });
 
@@ -229,17 +199,11 @@ void main() {
         isCorrect: true,
         category: QuestionCategory.vocabulary,
       );
-      expect(
-        repository.forCategory(ToeicPart.part6, QuestionCategory.vocabulary).answered,
-        0,
-      );
+      expect(repository.forCategory(ToeicPart.part6, QuestionCategory.vocabulary).answered, 0);
     });
 
     test('nothing answered gives a rate of 0', () {
-      expect(
-        PartStatsRepository(InMemoryStore()).forPart(ToeicPart.part7).rate,
-        0,
-      );
+      expect(PartStatsRepository(InMemoryStore()).forPart(ToeicPart.part7).rate, 0);
     });
   });
 
@@ -259,10 +223,7 @@ void main() {
       for (var i = 0; i < SessionHistoryRepository.maxSessions + 3; i++) {
         await repository.add(record(i));
       }
-      expect(
-        repository.loadAll(),
-        hasLength(SessionHistoryRepository.maxSessions),
-      );
+      expect(repository.loadAll(), hasLength(SessionHistoryRepository.maxSessions));
     });
   });
 

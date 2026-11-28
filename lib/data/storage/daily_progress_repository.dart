@@ -52,6 +52,26 @@ class DailyProgressRepository {
     return streak;
   }
 
+  /// Longest run of consecutive days with the goal reached, ever (within the kept days).
+  int bestStreak() {
+    final goal = this.goal;
+    final reached = [
+      for (final entry in _days().entries)
+        if (entry.value >= goal) DateTime.parse(entry.key),
+    ]..sort();
+    var best = 0;
+    var run = 0;
+    DateTime? previous;
+    for (final day in reached) {
+      run = previous != null && DateTime(day.year, day.month, day.day - 1) == previous
+          ? run + 1
+          : 1;
+      if (run > best) best = run;
+      previous = day;
+    }
+    return best;
+  }
+
   Future<void> clear() => _store.writeJson(_daysKey, <String, int>{});
 
   Map<String, int> _days() {

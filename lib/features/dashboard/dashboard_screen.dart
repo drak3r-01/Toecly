@@ -10,10 +10,13 @@ import '../../core/toeic_part.dart';
 import '../../app/theme/brand_colors.dart';
 import '../../core/widgets/animated_progress_bar.dart';
 import '../../core/widgets/brand_hero_card.dart';
+import '../../core/widgets/confetti_burst.dart';
 import '../../core/widgets/count_up.dart';
 import '../../core/widgets/fade_slide_in.dart';
 import '../../core/widgets/score_gauge.dart';
+import '../../data/achievements/achievement.dart';
 import '../../data/exercises/models.dart';
+import '../achievements/achievements_screen.dart';
 import '../../data/quiz/quiz_request.dart';
 import '../../data/storage/part_stats_repository.dart';
 import '../../l10n/app_localizations.dart';
@@ -48,6 +51,7 @@ class DashboardScreen extends ConsumerWidget {
         child: ListView(
           padding: const EdgeInsets.all(24),
           children: [
+            const _AchievementCelebrator(),
             FadeSlideIn(
               child: Text(switch (clock.now().hour) {
                 < 5 || >= 18 => l10n.greetingEvening,
@@ -93,6 +97,7 @@ class DashboardScreen extends ConsumerWidget {
               delay: const Duration(milliseconds: 200),
               child: _WeakSpotsCard(stats: stats),
             ),
+            const _AchievementsEntry(),
             for (final (i, part) in readingParts.indexed)
               Padding(
                 padding: const EdgeInsets.only(bottom: 12),
@@ -458,6 +463,89 @@ class _WeakSpotsCard extends StatelessWidget {
           ),
         ),
       ),
+    );
+  }
+}
+
+/// Opens the achievements list.
+class _AchievementsEntry extends ConsumerWidget {
+  const _AchievementsEntry();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final l10n = AppLocalizations.of(context);
+    final unlocked = readUnlockedAchievements(ref);
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 12),
+      child: Card(
+        child: ListTile(
+          leading: Icon(Icons.emoji_events_rounded, color: Theme.of(context).colorScheme.primary),
+          title: Text(l10n.achievementsTitle),
+          subtitle: Text(l10n.achievementsCount(unlocked.length, Achievement.values.length)),
+          trailing: const Icon(Icons.chevron_right),
+          onTap: () => context.push(AchievementsScreen.path),
+        ),
+      ),
+    );
+  }
+}
+
+/// Shows a celebration once for achievements unlocked since the last time.
+class _AchievementCelebrator extends ConsumerStatefulWidget {
+  const _AchievementCelebrator();
+
+  @override
+  ConsumerState<_AchievementCelebrator> createState() => _AchievementCelebratorState();
+}
+
+class _AchievementCelebratorState extends ConsumerState<_AchievementCelebrator> {
+  bool _showing = false;
+
+  @override
+  Widget build(BuildContext context) {
+    final fresh = readUnlockedAchievements(ref)
+        .difference(ref.read(achievementsProvider).loadSeen());
+    if (fresh.isNotEmpty && !_showing) {
+      _showing = true;
+      ref.read(achievementsProvider).markSeen(fresh); // told once, even if the dialog is dismissed
+      WidgetsBinding.instance.addPostFrameCallback((_) async {
+        if (!mounted) return;
+        await showDialog<void>(
+          context: context,
+          builder: (context) => _CelebrationDialog(achievements: fresh.toList()),
+        );
+        _showing = false;
+      });
+    }
+    return const SizedBox.shrink();
+  }
+}
+
+class _CelebrationDialog extends StatelessWidget {
+  const _CelebrationDialog({required this.achievements});
+
+  final List<Achievement> achievements;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    return AlertDialog(
+      title: Text(l10n.achievementUnlocked),
+      content: Stack(
+        alignment: Alignment.center,
+        children: [
+          const Positioned.fill(child: ConfettiBurst(spread: 140)),
+          Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              for (final a in achievements) AchievementTile(achievement: a, unlocked: true),
+            ],
+          ),
+        ],
+      ),
+      actions: [
+        TextButton(onPressed: () => Navigator.pop(context), child: const Icon(Icons.check)),
+      ],
     );
   }
 }

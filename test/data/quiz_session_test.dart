@@ -29,7 +29,10 @@ void main() {
     });
 
     test('cannot advance before answering', () {
-      final session = QuizSession([fakeExercise(ToeicPart.part5, 'a'), fakeExercise(ToeicPart.part5, 'b')]);
+      final session = QuizSession([
+        fakeExercise(ToeicPart.part5, 'a'),
+        fakeExercise(ToeicPart.part5, 'b'),
+      ]);
       session.advance();
       expect(session.question.id, 'a');
     });
@@ -79,7 +82,10 @@ void main() {
     test('differs from one seed to another', () async {
       Future<List<String>> draw(int seed) async {
         final repository = ExerciseRepository(() async => fakeFullStock(), random: Random(seed));
-        final drawn = await repository.drawByQuestionCount(parts: {ToeicPart.part5}, questionCount: 10);
+        final drawn = await repository.drawByQuestionCount(
+          parts: {ToeicPart.part5},
+          questionCount: 10,
+        );
         return drawn.map((e) => e.id).toList();
       }
 
@@ -93,15 +99,12 @@ void main() {
         questionCount: 40,
       );
       for (final exercise in drawn) {
-        expect(
-          exercise.questions.length,
-          switch (exercise.id.split('-').first) {
-            'p5' => 1,
-            'p6' => 4,
-            'p7s' => 3,
-            _ => 5,
-          },
-        );
+        expect(exercise.questions.length, switch (exercise.id.split('-').first) {
+          'p5' => 1,
+          'p6' => 4,
+          'p7s' => 3,
+          _ => 5,
+        });
       }
     });
   });
