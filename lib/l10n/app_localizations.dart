@@ -1147,6 +1147,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Know 25 word cards.'**
   String get achievement_words25_text;
+
+  /// No description provided for @trendTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Progress'**
+  String get trendTitle;
+
+  /// No description provided for @trendHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Estimated Reading score, one point per day of practice.'**
+  String get trendHint;
 }
 
 class _AppLocalizationsDelegate

@@ -12,6 +12,8 @@ import 'package:toecly/data/storage/achievements_repository.dart';
 import 'package:toecly/data/storage/daily_progress_repository.dart';
 import 'package:toecly/data/storage/last_practice_repository.dart';
 import 'package:toecly/data/storage/local_store.dart';
+import 'package:toecly/data/storage/session_history_repository.dart';
+import 'package:toecly/data/storage/session_record.dart';
 
 Exercise _p5(int i) => Exercise(
   id: 'd$i',
@@ -116,5 +118,26 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('New achievement!'), findsNothing);
     expect(AchievementsRepository(store).loadSeen(), {Achievement.streak3});
+  });
+
+  testWidgets('the progress curve needs at least two days of sessions', (tester) async {
+    final store = InMemoryStore();
+    final history = SessionHistoryRepository(store);
+    SessionRecord record(DateTime day) => SessionRecord(
+      mode: SessionMode.practice,
+      finishedAt: day,
+      parts: {ToeicPart.part5},
+      totalQuestions: 10,
+      correctAnswers: 7,
+      durationSeconds: 60,
+    );
+    await history.add(record(DateTime(2026, 11, 20)));
+    await _openApp(tester, store: store);
+    expect(find.text('Progress'), findsNothing);
+
+    await history.add(record(DateTime(2026, 11, 21)));
+    await tester.pumpWidget(const SizedBox());
+    await _openApp(tester, store: store);
+    expect(find.text('Progress'), findsOneWidget);
   });
 }
