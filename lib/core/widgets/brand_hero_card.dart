@@ -26,9 +26,8 @@ class BrandHeroCard extends StatelessWidget {
         border: Border.all(color: BrandColors.amber.withValues(alpha: isDark ? 0.25 : 0.35)),
         boxShadow: [
           BoxShadow(
-            color: BrandColors.amber.withValues(alpha: isDark ? 0.12 : 0.28),
-            blurRadius: 32,
-            offset: const Offset(0, 14),
+            color: BrandColors.amber.withValues(alpha: isDark ? 0.4 : 0.55),
+            offset: const Offset(0, 5),
           ),
         ],
       ),
