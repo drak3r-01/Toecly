@@ -623,4 +623,35 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get soundsHint =>
       'A discreet system sound when you answer a question.';
+
+  @override
+  String get reminderLabel => 'Streak reminder';
+
+  @override
+  String get reminderHint =>
+      'A daily notification to keep your streak alive. Skipped on days when your goal is already reached.';
+
+  @override
+  String get reminderTime => 'Reminder time';
+
+  @override
+  String get reminderTitle => 'Toecly';
+
+  @override
+  String get reminderBody => 'Time for a few TOEIC questions!';
+
+  @override
+  String reminderBodyStreak(int days) {
+    String _temp0 = intl.Intl.pluralLogic(
+      days,
+      locale: localeName,
+      other: 'Keep your $days-day streak alive: answer a few questions today.',
+      one: 'Keep your 1-day streak alive: answer a few questions today.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reminderDenied =>
+      'Notifications are blocked. Allow them for Toecly in the system settings.';
 }

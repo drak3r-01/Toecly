@@ -372,5 +372,19 @@
   "trendTitle": "Progression",
   "trendHint": "Score Reading estimé, un point par jour d'entraînement.",
   "soundsLabel": "Sons",
-  "soundsHint": "Un son système discret quand tu réponds à une question."
+  "soundsHint": "Un son système discret quand tu réponds à une question.",
+  "reminderLabel": "Rappel de série",
+  "reminderHint": "Une notification quotidienne pour garder ta série. Ignorée les jours où ton objectif est déjà atteint.",
+  "reminderTime": "Heure du rappel",
+  "reminderTitle": "Toecly",
+  "reminderBody": "C'est l'heure de quelques questions de TOEIC !",
+  "reminderBodyStreak": "{days, plural, =1{Garde ta série d'1 jour : réponds à quelques questions aujourd'hui.} other{Garde ta série de {days} jours : réponds à quelques questions aujourd'hui.}}",
+  "@reminderBodyStreak": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderDenied": "Les notifications sont bloquées. Autorise-les pour Toecly dans les réglages du système."
 }

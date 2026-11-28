@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../app/providers.dart';
+import '../../app/settings/reminder_providers.dart';
 import '../../app/settings/settings_providers.dart';
 import '../../core/widgets/fade_slide_in.dart';
 import '../../data/storage/daily_progress_repository.dart';
@@ -119,6 +120,10 @@ class SettingsScreen extends ConsumerWidget {
             onChanged: ref.read(soundsProvider.notifier).set,
           ),
         ),
+        if (ref.watch(reminderSchedulerProvider).isSupported) ...[
+          const SizedBox(height: 16),
+          const _ReminderCard(),
+        ],
         const SizedBox(height: 16),
         _SettingCard(
           label: l10n.resetProgressLabel,
@@ -197,4 +202,49 @@ class _SettingCard extends StatelessWidget {
       ),
     ),
   );
+}
+
+class _ReminderCard extends ConsumerWidget {
+  const _ReminderCard();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final l10n = AppLocalizations.of(context);
+    final settings = ref.watch(reminderSettingsProvider);
+    final time = TimeOfDay(hour: settings.minutesOfDay ~/ 60, minute: settings.minutesOfDay % 60);
+    return _SettingCard(
+      label: l10n.reminderLabel,
+      child: Column(
+        children: [
+          SwitchListTile(
+            contentPadding: EdgeInsets.zero,
+            title: Text(l10n.reminderHint),
+            value: settings.enabled,
+            onChanged: (enabled) async {
+              final done = await ref.read(reminderSettingsProvider.notifier).setEnabled(enabled);
+              if (!done && context.mounted) {
+                ScaffoldMessenger.of(context)
+                    .showSnackBar(SnackBar(content: Text(l10n.reminderDenied)));
+              }
+            },
+          ),
+          if (settings.enabled)
+            ListTile(
+              contentPadding: EdgeInsets.zero,
+              leading: const Icon(Icons.schedule_rounded),
+              title: Text(l10n.reminderTime),
+              trailing: Text(time.format(context), style: Theme.of(context).textTheme.titleMedium),
+              onTap: () async {
+                final picked = await showTimePicker(context: context, initialTime: time);
+                if (picked != null) {
+                  await ref
+                      .read(reminderSettingsProvider.notifier)
+                      .setMinutes(picked.hour * 60 + picked.minute);
+                }
+              },
+            ),
+        ],
+      ),
+    );
+  }
 }

@@ -372,5 +372,19 @@
   "trendTitle": "Progress",
   "trendHint": "Estimated Reading score, one point per day of practice.",
   "soundsLabel": "Sounds",
-  "soundsHint": "A discreet system sound when you answer a question."
+  "soundsHint": "A discreet system sound when you answer a question.",
+  "reminderLabel": "Streak reminder",
+  "reminderHint": "A daily notification to keep your streak alive. Skipped on days when your goal is already reached.",
+  "reminderTime": "Reminder time",
+  "reminderTitle": "Toecly",
+  "reminderBody": "Time for a few TOEIC questions!",
+  "reminderBodyStreak": "{days, plural, =1{Keep your 1-day streak alive: answer a few questions today.} other{Keep your {days}-day streak alive: answer a few questions today.}}",
+  "@reminderBodyStreak": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderDenied": "Notifications are blocked. Allow them for Toecly in the system settings."
 }

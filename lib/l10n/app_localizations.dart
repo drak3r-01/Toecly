@@ -1171,6 +1171,48 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'A discreet system sound when you answer a question.'**
   String get soundsHint;
+
+  /// No description provided for @reminderLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Streak reminder'**
+  String get reminderLabel;
+
+  /// No description provided for @reminderHint.
+  ///
+  /// In en, this message translates to:
+  /// **'A daily notification to keep your streak alive. Skipped on days when your goal is already reached.'**
+  String get reminderHint;
+
+  /// No description provided for @reminderTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Reminder time'**
+  String get reminderTime;
+
+  /// No description provided for @reminderTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Toecly'**
+  String get reminderTitle;
+
+  /// No description provided for @reminderBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Time for a few TOEIC questions!'**
+  String get reminderBody;
+
+  /// No description provided for @reminderBodyStreak.
+  ///
+  /// In en, this message translates to:
+  /// **'{days, plural, =1{Keep your 1-day streak alive: answer a few questions today.} other{Keep your {days}-day streak alive: answer a few questions today.}}'**
+  String reminderBodyStreak(int days);
+
+  /// No description provided for @reminderDenied.
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications are blocked. Allow them for Toecly in the system settings.'**
+  String get reminderDenied;
 }
 
 class _AppLocalizationsDelegate
