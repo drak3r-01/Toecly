@@ -49,6 +49,10 @@ class _DeckState extends ConsumerState<_Deck> {
   late Set<String> _known = ref.read(wordProgressProvider).loadKnown();
   late List<WordCard> _queue = _unknownShuffled();
   bool _flipped = false;
+  double _dx = 0;
+  bool _dragging = false;
+
+  static const _swipeDistance = 100.0;
 
   List<WordCard> _unknownShuffled() => [
     for (final c in widget.cards)
@@ -109,14 +113,50 @@ class _DeckState extends ConsumerState<_Deck> {
                 )
               else ...[
                 Expanded(
-                  child: GestureDetector(
-                    behavior: HitTestBehavior.opaque,
-                    onTap: () => setState(() => _flipped = !_flipped),
-                    child: _FlipCard(
-                      flipped: _flipped,
-                      front: _Front(card: _queue.first, hint: l10n.wordsTapToFlip),
-                      back: _Back(card: _queue.first),
-                    ),
+                  child: Stack(
+                    children: [
+                      // The next card waits behind, a little smaller.
+                      if (_queue.length > 1)
+                        Positioned.fill(
+                          child: Transform.scale(
+                            scale: 0.94,
+                            child: Opacity(
+                              opacity: 0.7,
+                              child: _Front(card: _queue[1], hint: l10n.wordsTapToFlip),
+                            ),
+                          ),
+                        ),
+                      Positioned.fill(
+                        child: GestureDetector(
+                          behavior: HitTestBehavior.opaque,
+                          onTap: () => setState(() => _flipped = !_flipped),
+                          // Swipe right = "I know it", left = "Again" (once the card is flipped).
+                          onHorizontalDragStart: (_) => setState(() => _dragging = true),
+                          onHorizontalDragUpdate: (d) => setState(() => _dx += d.delta.dx),
+                          onHorizontalDragEnd: (_) {
+                            final dx = _dx;
+                            setState(() {
+                              _dragging = false;
+                              _dx = 0;
+                            });
+                            if (_flipped && dx.abs() > _swipeDistance) _next(knows: dx > 0);
+                          },
+                          child: AnimatedContainer(
+                            duration: _dragging ? Duration.zero : const Duration(milliseconds: 200),
+                            curve: Curves.easeOut,
+                            transform: Matrix4.identity()
+                              ..translateByDouble(_dx, 0, 0, 1)
+                              ..rotateZ(_dx / 1200),
+                            transformAlignment: Alignment.bottomCenter,
+                            child: _FlipCard(
+                              flipped: _flipped,
+                              front: _Front(card: _queue.first, hint: l10n.wordsTapToFlip),
+                              back: _Back(card: _queue.first),
+                            ),
+                          ),
+                        ),
+                      ),
+                    ],
                   ),
                 ),
                 const SizedBox(height: 16),
