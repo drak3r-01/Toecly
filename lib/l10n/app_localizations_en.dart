@@ -541,4 +541,10 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get wordsEmpty => 'No word cards available.';
+
+  @override
+  String get wordsDirectionRandom => 'Mixed';
+
+  @override
+  String get wordsGuessEnglish => 'Find the English word, then tap the card';
 }

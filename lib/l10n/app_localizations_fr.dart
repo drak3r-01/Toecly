@@ -545,4 +545,10 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get wordsEmpty => 'Aucune carte de mots disponible.';
+
+  @override
+  String get wordsDirectionRandom => 'Aléatoire';
+
+  @override
+  String get wordsGuessEnglish => 'Trouve le mot anglais, puis touche la carte';
 }

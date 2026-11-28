@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../app/providers.dart';
+import '../../app/settings/settings_providers.dart';
 import '../../core/haptics.dart';
 import '../../core/widgets/animated_progress_bar.dart';
 import '../../core/widgets/brand_hero_card.dart';
@@ -48,11 +49,32 @@ class _Deck extends ConsumerStatefulWidget {
 class _DeckState extends ConsumerState<_Deck> {
   late Set<String> _known = ref.read(wordProgressProvider).loadKnown();
   late List<WordCard> _queue = _unknownShuffled();
+
+  @override
+  void initState() {
+    super.initState();
+    _reversed = _pickReversed(_queue.firstOrNull);
+  }
+
   bool _flipped = false;
+
+  /// The card shows its French translation first (and the English word is to be guessed).
+  bool _reversed = false;
   double _dx = 0;
   bool _dragging = false;
 
   static const _swipeDistance = 100.0;
+  final _random = math.Random();
+
+  /// A card without a French translation is always shown in English first.
+  bool _pickReversed(WordCard? card) {
+    if (card?.fr == null) return false;
+    return switch (ref.read(wordDirectionProvider)) {
+      WordDirection.enToFr => false,
+      WordDirection.frToEn => true,
+      WordDirection.random => _random.nextBool(),
+    };
+  }
 
   List<WordCard> _unknownShuffled() => [
     for (final c in widget.cards)
@@ -66,6 +88,7 @@ class _DeckState extends ConsumerState<_Deck> {
       _queue = [..._queue.skip(1), if (!knows) card];
       if (knows) _known = {..._known, card.id};
       _flipped = false;
+      _reversed = _pickReversed(_queue.firstOrNull);
     });
     if (knows) ref.read(wordProgressProvider).markKnown(card.id);
   }
@@ -76,6 +99,7 @@ class _DeckState extends ConsumerState<_Deck> {
       _known = {};
       _queue = _unknownShuffled();
       _flipped = false;
+      _reversed = _pickReversed(_queue.firstOrNull);
     });
   }
 
@@ -92,6 +116,26 @@ class _DeckState extends ConsumerState<_Deck> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
+              SegmentedButton<WordDirection>(
+                showSelectedIcon: false,
+                segments: [
+                  const ButtonSegment(value: WordDirection.enToFr, label: Text('EN → FR')),
+                  const ButtonSegment(value: WordDirection.frToEn, label: Text('FR → EN')),
+                  ButtonSegment(
+                    value: WordDirection.random,
+                    label: Text(l10n.wordsDirectionRandom),
+                  ),
+                ],
+                selected: {ref.watch(wordDirectionProvider)},
+                onSelectionChanged: (selection) async {
+                  await ref.read(wordDirectionProvider.notifier).set(selection.first);
+                  setState(() {
+                    _flipped = false;
+                    _reversed = _pickReversed(_queue.firstOrNull);
+                  });
+                },
+              ),
+              const SizedBox(height: 12),
               Text(l10n.wordsProgress(_known.length, total)),
               const SizedBox(height: 6),
               AnimatedProgressBar(value: _known.length / total, height: 8),
@@ -122,7 +166,7 @@ class _DeckState extends ConsumerState<_Deck> {
                             scale: 0.94,
                             child: Opacity(
                               opacity: 0.7,
-                              child: _Front(card: _queue[1], hint: l10n.wordsTapToFlip),
+                              child: _Front(card: _queue[1], reversed: false),
                             ),
                           ),
                         ),
@@ -150,7 +194,7 @@ class _DeckState extends ConsumerState<_Deck> {
                             transformAlignment: Alignment.bottomCenter,
                             child: _FlipCard(
                               flipped: _flipped,
-                              front: _Front(card: _queue.first, hint: l10n.wordsTapToFlip),
+                              front: _Front(card: _queue.first, reversed: _reversed),
                               back: _Back(card: _queue.first),
                             ),
                           ),
@@ -221,13 +265,16 @@ class _FlipCard extends StatelessWidget {
 }
 
 class _Front extends StatelessWidget {
-  const _Front({required this.card, required this.hint});
+  const _Front({required this.card, required this.reversed});
 
   final WordCard card;
-  final String hint;
+
+  /// Shows the French translation instead of the English word.
+  final bool reversed;
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
     final theme = Theme.of(context);
     return BrandHeroCard(
       child: SizedBox.expand(
@@ -236,9 +283,17 @@ class _Front extends StatelessWidget {
           children: [
             Chip(label: Text(card.partOfSpeech.name)),
             const SizedBox(height: 16),
-            Text(card.word, textAlign: TextAlign.center, style: theme.textTheme.displaySmall),
+            Text(
+              reversed ? card.fr! : card.word,
+              textAlign: TextAlign.center,
+              style: theme.textTheme.displaySmall,
+            ),
             const SizedBox(height: 24),
-            Text(hint, style: theme.textTheme.bodySmall),
+            Text(
+              reversed ? l10n.wordsGuessEnglish : l10n.wordsTapToFlip,
+              textAlign: TextAlign.center,
+              style: theme.textTheme.bodySmall,
+            ),
           ],
         ),
       ),

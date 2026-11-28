@@ -1021,6 +1021,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'No word cards available.'**
   String get wordsEmpty;
+
+  /// No description provided for @wordsDirectionRandom.
+  ///
+  /// In en, this message translates to:
+  /// **'Mixed'**
+  String get wordsDirectionRandom;
+
+  /// No description provided for @wordsGuessEnglish.
+  ///
+  /// In en, this message translates to:
+  /// **'Find the English word, then tap the card'**
+  String get wordsGuessEnglish;
 }
 
 class _AppLocalizationsDelegate

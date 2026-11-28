@@ -79,3 +79,24 @@ class TextSizeNotifier extends Notifier<TextSize> {
 }
 
 final textSizeProvider = NotifierProvider<TextSizeNotifier, TextSize>(TextSizeNotifier.new);
+
+/// Which side of a word card is shown first.
+enum WordDirection { enToFr, frToEn, random }
+
+class WordDirectionNotifier extends Notifier<WordDirection> {
+  static const _key = 'word_direction';
+
+  @override
+  WordDirection build() =>
+      WordDirection.values.asNameMap()[ref.read(localStoreProvider).read(_key)] ??
+      WordDirection.enToFr;
+
+  Future<void> set(WordDirection direction) {
+    state = direction;
+    return ref.read(localStoreProvider).write(_key, direction.name);
+  }
+}
+
+final wordDirectionProvider = NotifierProvider<WordDirectionNotifier, WordDirection>(
+  WordDirectionNotifier.new,
+);
