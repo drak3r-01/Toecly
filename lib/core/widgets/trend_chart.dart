@@ -71,7 +71,10 @@ class _TrendPainter extends CustomPainter {
 
     // Reveal left to right.
     canvas.save();
-    canvas.clipRect(Rect.fromLTWH(0, 0, size.width * progress, size.height));
+    // Once revealed, no clip: it would cost on every scrolled frame.
+    if (progress < 1) {
+      canvas.clipRect(Rect.fromLTWH(0, 0, size.width * progress, size.height));
+    }
     final fill = Path.from(line)
       ..lineTo(points.last.dx, size.height)
       ..lineTo(points.first.dx, size.height)

@@ -55,15 +55,7 @@ class _ToeclyAppState extends ConsumerState<ToeclyApp> {
       routerConfig: _router,
       builder: (context, child) {
         final media = MediaQuery.of(context);
-        final backdrop = ColoredBox(
-          color: Theme.of(context).colorScheme.surface,
-          child: Stack(
-            children: [
-              Positioned.fill(child: const BrandBackground()),
-              Positioned.fill(child: child!),
-            ],
-          ),
-        );
+        final backdrop = BrandBackground(child: child!);
         final app = MediaQuery(
           data: media.copyWith(
             textScaler: TextScaler.linear(
