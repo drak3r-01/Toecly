@@ -17,6 +17,7 @@ class SettingsScreen extends ConsumerWidget {
     final themeMode = ref.watch(themeModeProvider);
     final locale = ref.watch(localeProvider);
     final haptics = ref.watch(hapticsProvider);
+    final sounds = ref.watch(soundsProvider);
     final textSize = ref.watch(textSizeProvider);
     ref.watch(dataRevisionProvider); // the goal is stored outside a notifier
     final daily = ref.watch(dailyProgressProvider);
@@ -106,6 +107,16 @@ class SettingsScreen extends ConsumerWidget {
             title: Text(l10n.hapticsHint),
             value: haptics,
             onChanged: ref.read(hapticsProvider.notifier).set,
+          ),
+        ),
+        const SizedBox(height: 16),
+        _SettingCard(
+          label: l10n.soundsLabel,
+          child: SwitchListTile(
+            contentPadding: EdgeInsets.zero,
+            title: Text(l10n.soundsHint),
+            value: sounds,
+            onChanged: ref.read(soundsProvider.notifier).set,
           ),
         ),
         const SizedBox(height: 16),

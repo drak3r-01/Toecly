@@ -1159,6 +1159,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Estimated Reading score, one point per day of practice.'**
   String get trendHint;
+
+  /// No description provided for @soundsLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Sounds'**
+  String get soundsLabel;
+
+  /// No description provided for @soundsHint.
+  ///
+  /// In en, this message translates to:
+  /// **'A discreet system sound when you answer a question.'**
+  String get soundsHint;
 }
 
 class _AppLocalizationsDelegate

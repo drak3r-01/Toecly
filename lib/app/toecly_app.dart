@@ -30,7 +30,8 @@ class _ToeclyAppState extends ConsumerState<ToeclyApp> {
   void initState() {
     super.initState();
     ref.read(questionCountsProvider); // count the question bank at startup
-    ref.read(hapticsProvider); // load the saved setting
+    ref.read(hapticsProvider); // load the saved settings
+    ref.read(soundsProvider);
   }
 
   @override

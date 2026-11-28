@@ -26,7 +26,7 @@ enum ToeicPart {
       values.where((part) => part.section == ExamSection.reading).toList();
 
   static ToeicPart fromNumber(int number) => values.firstWhere(
-        (part) => part.number == number,
-        orElse: () => throw FormatException('Unknown TOEIC part: $number'),
-      );
+    (part) => part.number == number,
+    orElse: () => throw FormatException('Unknown TOEIC part: $number'),
+  );
 }
