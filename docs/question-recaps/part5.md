@@ -30,3 +30,10 @@
 - Explanations name the words instead of referring to option positions, since choices are shuffled at draw time.
 - Length bias check: in all 566 questions, the correct answer is never the only longest or only shortest choice.
 - Known gap: grammar is about a third of the bank, less than on the real test. Add grammar items first next time (inversion, mandative subjunctive, reduced clauses, word forms with long derived nouns).
+
+## Grammar rebalance (2026-11-28)
+- The previous pass left 190 grammar and 376 vocabulary questions. 161 new C1 grammar questions were added (ids p5-2201 and above, lots 16 to 19), giving 351 grammar and 376 vocabulary, close to the real test mix.
+- Topics: word forms, prepositions and fixed phrases, determiners and pronouns, tense and modal forms, conditionals and subjunctive, non-finite clauses, connectors, relative and noun clauses, inversion, correlatives and agreement.
+- Each item was solved blind by an independent reviewer. Items with a second defensible answer, near-duplicates and trivially easy items were dropped (about 20% of the 200 drafted).
+- Choice lengths are no longer equalised: the new items keep natural lengths and no tie was engineered. The README rule now asks for the correct answer to be strictly longest or strictly shortest in at most about a quarter of items each.
+- Next free id: p5-2400.
