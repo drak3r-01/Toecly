@@ -50,6 +50,8 @@ void main() {
     await tester.drag(find.byType(BrandHeroCard).first, const Offset(300, 0));
     await tester.pumpAndSettle();
     expect(find.text('1 / 2 words known'), findsOneWidget);
+    // The next card is in place, not stuck off-screen where the last one flew.
+    expect(tester.getTopLeft(find.byType(BrandHeroCard).first).dx, lessThan(400));
   });
 
   testWidgets('FR to EN shows the translation first; a card without one stays English', (
