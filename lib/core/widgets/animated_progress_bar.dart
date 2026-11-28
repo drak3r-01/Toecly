@@ -56,11 +56,22 @@ class _LiquidBarPainter extends CustomPainter {
     canvas.drawRRect(bar, Paint()..color = track);
     if (value <= 0) return;
 
-    canvas.save();
-    canvas.clipRRect(bar);
     final edge = size.width * value;
+    final fillPaint = Paint()
+      ..shader = LinearGradient(colors: [fill.withValues(alpha: 0.65), fill])
+          .createShader(Offset.zero & size);
     // The ripple fades out as the fill reaches its target.
     final remaining = target == 0 ? 0.0 : (1 - value / target).clamp(0.0, 1.0);
+    if (remaining == 0) {
+      // Settled: a plain rounded bar, no clip (a clip costs on every scrolled frame).
+      canvas.drawRRect(
+        RRect.fromRectAndRadius(Rect.fromLTWH(0, 0, edge, size.height), radius),
+        fillPaint,
+      );
+      return;
+    }
+    canvas.save();
+    canvas.clipRRect(bar);
     final amplitude = size.height * 0.45 * math.sqrt(remaining);
     final path = Path()..moveTo(0, 0);
     path.lineTo(edge - amplitude, 0);
@@ -72,12 +83,7 @@ class _LiquidBarPainter extends CustomPainter {
     }
     path.lineTo(0, size.height);
     path.close();
-    canvas.drawPath(
-      path,
-      Paint()
-        ..shader = LinearGradient(colors: [fill.withValues(alpha: 0.65), fill])
-            .createShader(Offset.zero & size),
-    );
+    canvas.drawPath(path, fillPaint);
     canvas.restore();
   }
 
