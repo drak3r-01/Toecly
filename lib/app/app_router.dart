@@ -61,8 +61,10 @@ GoRouter createAppRouter() {
         ),
       ),
       StatefulShellRoute.indexedStack(
-        builder: (context, state, navigationShell) =>
-            ResponsiveShell(navigationShell: navigationShell),
+        pageBuilder: (context, state, navigationShell) => fadeSlidePage(
+          state: state,
+          child: ResponsiveShell(navigationShell: navigationShell),
+        ),
         // The branch order MUST match AppDestination.values.
         branches: [
           StatefulShellBranch(routes: [route(AppDestination.dashboard, DashboardScreen.new)]),

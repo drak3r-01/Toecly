@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:toecly/app/providers.dart';
+import 'package:toecly/core/widgets/brand_hero_card.dart';
 import 'package:toecly/data/storage/local_store.dart';
 import 'package:toecly/data/words/word_card.dart';
 import 'package:toecly/features/words/word_cards_screen.dart';
@@ -43,6 +44,14 @@ Future<void> _pump(WidgetTester tester, InMemoryStore store, List<WordCard> card
 }
 
 void main() {
+  testWidgets('swiping right marks the card known, even before it is flipped', (tester) async {
+    final store = InMemoryStore();
+    await _pump(tester, store, [_card, _noFr]);
+    await tester.drag(find.byType(BrandHeroCard).first, const Offset(300, 0));
+    await tester.pumpAndSettle();
+    expect(find.text('1 / 2 words known'), findsOneWidget);
+  });
+
   testWidgets('FR to EN shows the translation first; a card without one stays English', (
     tester,
   ) async {
