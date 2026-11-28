@@ -35,7 +35,7 @@ class DashboardScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     ref.watch(dataRevisionProvider); // re-read the statistics after each session
     final stats = ref.watch(partStatsProvider);
-    final sessions = ref.watch(sessionHistoryProvider).loadAll().length;
+    final sessions = ref.watch(sessionHistoryListProvider).length;
     final last = ref.watch(lastPracticeProvider).load();
     final unfinished = ref.watch(quizProgressProvider).load();
     final l10n = AppLocalizations.of(context);
@@ -588,7 +588,7 @@ class _TrendCard extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     ref.watch(dataRevisionProvider);
-    final values = series(ref.watch(sessionHistoryProvider).loadAll());
+    final values = series(ref.watch(sessionHistoryListProvider));
     if (values.length < 2) return const SizedBox.shrink();
     final l10n = AppLocalizations.of(context);
     final theme = Theme.of(context);

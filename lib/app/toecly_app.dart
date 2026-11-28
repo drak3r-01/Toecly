@@ -12,13 +12,10 @@ import 'splash/splash_overlay.dart';
 import 'theme/app_theme.dart';
 
 class ToeclyApp extends ConsumerStatefulWidget {
-  const ToeclyApp({super.key, this.showSplash = false, this.animateBackground = false});
+  const ToeclyApp({super.key, this.showSplash = false});
 
   /// Plays the animated splash over the app (off in tests).
   final bool showSplash;
-
-  /// Lets the background glows drift forever (off in tests: it would never settle).
-  final bool animateBackground;
 
   @override
   ConsumerState<ToeclyApp> createState() => _ToeclyAppState();
@@ -62,7 +59,7 @@ class _ToeclyAppState extends ConsumerState<ToeclyApp> {
           color: Theme.of(context).colorScheme.surface,
           child: Stack(
             children: [
-              Positioned.fill(child: BrandBackground(animated: widget.animateBackground)),
+              Positioned.fill(child: const BrandBackground()),
               Positioned.fill(child: child!),
             ],
           ),

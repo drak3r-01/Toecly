@@ -43,10 +43,7 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
     }
     final seen = ref.read(seenQuestionsProvider).loadIds();
     return (
-      exercises: await repository.drawMockExam(
-        MockExamBlueprint.official,
-        seen,
-      ),
+      exercises: await repository.drawMockExam(MockExamBlueprint.official, seen),
       saved: null,
     );
   }
@@ -79,18 +76,15 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
             exercises: exercises,
             onLeave: _leave,
             onSubmitted: _record,
-            onProgress: (session, endsAt, total) => ref.read(examProgressProvider).save(
-                  ExamSnapshot.capture(session, endsAt: endsAt, total: total),
-                ),
+            onProgress: (session, endsAt, total) => ref
+                .read(examProgressProvider)
+                .save(ExamSnapshot.capture(session, endsAt: endsAt, total: total)),
             resumeFrom: saved,
           );
         }
         return Scaffold(
           appBar: AppBar(
-            leading: IconButton(
-              icon: const Icon(Icons.close),
-              onPressed: _leave,
-            ),
+            leading: IconButton(icon: const Icon(Icons.close), onPressed: _leave),
           ),
           body: body,
         );
@@ -101,14 +95,14 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
   /// Saves the whole exam at once: nothing is revealed before, so nothing is lost by waiting.
   Future<void> _record(ExamSession session, Duration used) async {
     await ref.read(examProgressProvider).clear();
-    await ref.read(answerRecorderProvider).recordExam(
-      entries: [
-        for (final e in session.entries) (exercise: e.exercise, question: e.question),
-      ],
-      answers: session.answers,
-      correctAnswers: session.correctCount,
-      duration: used,
-    );
+    await ref
+        .read(answerRecorderProvider)
+        .recordExam(
+          entries: [for (final e in session.entries) (exercise: e.exercise, question: e.question)],
+          answers: session.answers,
+          correctAnswers: session.correctCount,
+          duration: used,
+        );
   }
 }
 
@@ -153,7 +147,9 @@ class _ExamViewState extends State<ExamView> {
   // The countdown follows the wall clock, not the number of ticks: ticks are late when the
   // app is in the background or the UI is busy.
   late final DateTime _endsAt = widget.resumeFrom?.endsAt ?? clock.now().add(_total);
-  late Duration _remaining = _endsAt.difference(clock.now());
+  // Only the countdown listens to it: the whole exam page is not rebuilt every second.
+  late final ValueNotifier<Duration> _clock = ValueNotifier(_endsAt.difference(clock.now()));
+  Duration get _remaining => _clock.value;
   Timer? _timer;
   bool _timeUp = false;
 
@@ -166,7 +162,7 @@ class _ExamViewState extends State<ExamView> {
     }
     _saveProgress();
     _timer = Timer.periodic(const Duration(seconds: 1), (_) {
-      setState(() => _remaining = _endsAt.difference(clock.now()));
+      _clock.value = _endsAt.difference(clock.now());
       if (_remaining <= Duration.zero) {
         _timeUp = true;
         _submit();
@@ -175,9 +171,7 @@ class _ExamViewState extends State<ExamView> {
     // The app was closed past the deadline: the exam is over as soon as it reopens.
     if (_remaining <= Duration.zero) {
       _timeUp = true;
-      WidgetsBinding.instance.addPostFrameCallback(
-        (_) => mounted ? _submit() : null,
-      );
+      WidgetsBinding.instance.addPostFrameCallback((_) => mounted ? _submit() : null);
     }
   }
 
@@ -188,6 +182,7 @@ class _ExamViewState extends State<ExamView> {
   @override
   void dispose() {
     _timer?.cancel();
+    _clock.dispose();
     super.dispose();
   }
 
@@ -199,11 +194,7 @@ class _ExamViewState extends State<ExamView> {
     widget.onSubmitted?.call(_session, used);
   }
 
-  Future<bool> _confirm({
-    required String title,
-    String? message,
-    required String action,
-  }) async {
+  Future<bool> _confirm({required String title, String? message, required String action}) async {
     final l10n = AppLocalizations.of(context);
     return await showDialog<bool>(
           context: context,
@@ -215,10 +206,7 @@ class _ExamViewState extends State<ExamView> {
                 onPressed: () => Navigator.pop(context, false),
                 child: Text(l10n.examKeepWorking),
               ),
-              FilledButton(
-                onPressed: () => Navigator.pop(context, true),
-                child: Text(action),
-              ),
+              FilledButton(onPressed: () => Navigator.pop(context, true), child: Text(action)),
             ],
           ),
         ) ??
@@ -285,12 +273,12 @@ class _ExamViewState extends State<ExamView> {
   // The system back button / gesture must ask before throwing the exam away.
   @override
   Widget build(BuildContext context) => PopScope(
-        canPop: _session.isSubmitted,
-        onPopInvokedWithResult: (didPop, _) {
-          if (!didPop) _askQuit();
-        },
-        child: _buildExam(context),
-      );
+    canPop: _session.isSubmitted,
+    onPopInvokedWithResult: (didPop, _) {
+      if (!didPop) _askQuit();
+    },
+    child: _buildExam(context),
+  );
 
   Widget _buildExam(BuildContext context) {
     final l10n = AppLocalizations.of(context);
@@ -316,7 +304,6 @@ class _ExamViewState extends State<ExamView> {
     }
 
     final entry = _session.current;
-    final urgent = _remaining <= const Duration(minutes: 5);
     final scheme = Theme.of(context).colorScheme;
     return Scaffold(
       appBar: AppBar(
@@ -325,27 +312,30 @@ class _ExamViewState extends State<ExamView> {
           tooltip: l10n.quizClose,
           onPressed: _askQuit,
         ),
-        title: Row(
-          children: [
-            Icon(Icons.timer_outlined, color: urgent ? scheme.error : null),
-            const SizedBox(width: 6),
-            Text(
-              _format(_remaining),
-              style: TextStyle(
-                fontFeatures: const [FontFeature.tabularFigures()],
-                color: urgent ? scheme.error : null,
-              ),
-            ),
-          ],
+        title: ValueListenableBuilder(
+          valueListenable: _clock,
+          builder: (context, remaining, _) {
+            final urgent = remaining <= const Duration(minutes: 5);
+            return Row(
+              children: [
+                Icon(Icons.timer_outlined, color: urgent ? scheme.error : null),
+                const SizedBox(width: 6),
+                Text(
+                  _format(remaining),
+                  style: TextStyle(
+                    fontFeatures: const [FontFeature.tabularFigures()],
+                    color: urgent ? scheme.error : null,
+                  ),
+                ),
+              ],
+            );
+          },
         ),
         actions: [
           TextButton.icon(
             icon: const Icon(Icons.grid_view),
             label: Text(
-              l10n.quizQuestionCounter(
-                _session.currentIndex + 1,
-                _session.totalQuestions,
-              ),
+              l10n.quizQuestionCounter(_session.currentIndex + 1, _session.totalQuestions),
             ),
             onPressed: _openGrid,
           ),
