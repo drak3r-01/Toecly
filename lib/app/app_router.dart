@@ -1,6 +1,7 @@
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../features/achievements/achievements_screen.dart';
 import '../features/dashboard/dashboard_screen.dart';
 import '../features/mock_exam/exam_screen.dart';
 import '../features/mock_exam/mock_exam_screen.dart';
@@ -23,6 +24,11 @@ GoRouter createAppRouter() {
   return GoRouter(
     initialLocation: AppDestination.dashboard.path,
     routes: [
+      GoRoute(
+        path: AchievementsScreen.path,
+        pageBuilder: (context, state) =>
+            expandPage(state: state, child: const AchievementsScreen()),
+      ),
       GoRoute(
         path: WordCardsScreen.path,
         pageBuilder: (context, state) =>

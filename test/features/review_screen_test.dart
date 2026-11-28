@@ -12,18 +12,18 @@ import 'package:toecly/data/storage/session_history_repository.dart';
 import 'package:toecly/data/storage/session_record.dart';
 
 Exercise _p5(String id) => Exercise(
+  id: id,
+  part: ToeicPart.part5,
+  questions: [
+    Question(
       id: id,
-      part: ToeicPart.part5,
-      questions: [
-        Question(
-          id: id,
-          prompt: 'Sentence $id ___.',
-          choices: const ['right', 'wrong1', 'wrong2', 'wrong3'],
-          answerIndex: 0,
-          explanation: 'Because.',
-        ),
-      ],
-    );
+      prompt: 'Sentence $id ___.',
+      choices: const ['right', 'wrong1', 'wrong2', 'wrong3'],
+      answerIndex: 0,
+      explanation: 'Because.',
+    ),
+  ],
+);
 
 Future<InMemoryStore> _openReview(WidgetTester tester, List<String> missedIds) async {
   tester.view.physicalSize = const Size(400, 900);
@@ -35,14 +35,17 @@ Future<InMemoryStore> _openReview(WidgetTester tester, List<String> missedIds) a
   for (final id in missedIds.reversed) {
     await MissedQuestionsRepository(store).markMissed(id);
   }
-  await tester.pumpWidget(ProviderScope(
-    overrides: [
-      localStoreProvider.overrideWithValue(store),
-      exerciseRepositoryProvider
-          .overrideWithValue(ExerciseRepository(() async => [_p5('a'), _p5('b'), _p5('c')])),
-    ],
-    child: const ToeclyApp(),
-  ));
+  await tester.pumpWidget(
+    ProviderScope(
+      overrides: [
+        localStoreProvider.overrideWithValue(store),
+        exerciseRepositoryProvider.overrideWithValue(
+          ExerciseRepository(() async => [_p5('a'), _p5('b'), _p5('c')]),
+        ),
+      ],
+      child: const ToeclyApp(),
+    ),
+  );
   await tester.pumpAndSettle();
   await tester.tap(find.text('Review').last);
   await tester.pumpAndSettle();
@@ -56,7 +59,9 @@ void main() {
     expect(find.text('Start'), findsNothing);
   });
 
-  testWidgets('replays the missed questions; a right answer removes them from the list', (tester) async {
+  testWidgets('replays the missed questions; a right answer removes them from the list', (
+    tester,
+  ) async {
     final store = await _openReview(tester, ['a', 'b']);
     expect(find.text('Questions to review: 2'), findsOneWidget);
 

@@ -6,9 +6,9 @@ import '../support/fixtures.dart';
 
 void main() {
   ExamSession build() => ExamSession([
-        fakeExercise(ToeicPart.part5, 'a'),
-        fakeExercise(ToeicPart.part6, 'b', documents: 1, questions: 2),
-      ]);
+    fakeExercise(ToeicPart.part5, 'a'),
+    fakeExercise(ToeicPart.part6, 'b', documents: 1, questions: 2),
+  ]);
 
   test('questions are flattened in exam order', () {
     final session = build();

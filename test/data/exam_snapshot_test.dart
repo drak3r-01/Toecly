@@ -18,23 +18,23 @@ void main() {
 
   // The displayed order differs from the bank: the right answer ('a') is shown last.
   List<Exercise> shuffledDraw() => [
-        for (final e in bank)
-          Exercise(
-            id: e.id,
-            part: e.part,
-            documents: e.documents,
-            questions: [
-              for (final q in e.questions)
-                Question(
-                  id: q.id,
-                  prompt: q.prompt,
-                  choices: const ['d', 'c', 'b', 'a'],
-                  answerIndex: 3,
-                  explanation: q.explanation,
-                ),
-            ],
-          ),
-      ];
+    for (final e in bank)
+      Exercise(
+        id: e.id,
+        part: e.part,
+        documents: e.documents,
+        questions: [
+          for (final q in e.questions)
+            Question(
+              id: q.id,
+              prompt: q.prompt,
+              choices: const ['d', 'c', 'b', 'a'],
+              answerIndex: 3,
+              explanation: q.explanation,
+            ),
+        ],
+      ),
+  ];
 
   ExamSnapshot capture() {
     final session = ExamSession(shuffledDraw())
@@ -66,10 +66,7 @@ void main() {
   test('restoring answers and position into a new session', () {
     final snapshot = capture();
     final session = ExamSession(snapshot.restore(bank)!)
-      ..restore(
-        answers: {...snapshot.answers, 'ghost': 1, 'p5-a#x': 9},
-        currentIndex: 1,
-      );
+      ..restore(answers: {...snapshot.answers, 'ghost': 1, 'p5-a#x': 9}, currentIndex: 1);
     expect(session.answeredCount, 2);
     expect(session.currentIndex, 1);
     expect(session.isCorrect(session.entries.first), isTrue);

@@ -71,11 +71,7 @@ extension VersionedJson on LocalStore {
 
   /// Writes [data] at [version]. Data stored by a newer app is never overwritten, so
   /// going back to an older release cannot destroy the progress.
-  Future<void> writeJson(
-    String key,
-    Object data, {
-    int version = defaultVersion,
-  }) async {
+  Future<void> writeJson(String key, Object data, {int version = defaultVersion}) async {
     final stored = _decode(read(key))?['version'];
     if (stored is int && stored > version) return;
     await write(key, jsonEncode({'version': version, 'data': data}));

@@ -8,8 +8,14 @@ void main() {
   });
 
   test('rates outside 0..1 are clamped', () {
-    expect(ToeicScoreEstimator.estimateReadingRange(-3), ToeicScoreEstimator.estimateReadingRange(0));
-    expect(ToeicScoreEstimator.estimateReadingRange(7), ToeicScoreEstimator.estimateReadingRange(1));
+    expect(
+      ToeicScoreEstimator.estimateReadingRange(-3),
+      ToeicScoreEstimator.estimateReadingRange(0),
+    );
+    expect(
+      ToeicScoreEstimator.estimateReadingRange(7),
+      ToeicScoreEstimator.estimateReadingRange(1),
+    );
   });
 
   test('a tier boundary belongs to the lower tier', () {

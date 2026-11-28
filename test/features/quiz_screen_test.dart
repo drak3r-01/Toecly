@@ -73,23 +73,33 @@ const _p7 = Exercise(
   ],
 );
 
-Future<void> pumpQuiz(WidgetTester tester, List<Exercise> exercises, {Size size = const Size(400, 900)}) async {
+Future<void> pumpQuiz(
+  WidgetTester tester,
+  List<Exercise> exercises, {
+  Size size = const Size(400, 900),
+}) async {
   tester.view.physicalSize = size;
   tester.view.devicePixelRatio = 1;
   addTearDown(tester.view.reset);
-  await tester.pumpWidget(MaterialApp(
-    localizationsDelegates: AppLocalizations.localizationsDelegates,
-    supportedLocales: AppLocalizations.supportedLocales,
-    locale: const Locale('en'),
-    home: Scaffold(body: QuizView(exercises: exercises, onLeave: () {})),
-  ));
+  await tester.pumpWidget(
+    MaterialApp(
+      localizationsDelegates: AppLocalizations.localizationsDelegates,
+      supportedLocales: AppLocalizations.supportedLocales,
+      locale: const Locale('en'),
+      home: Scaffold(
+        body: QuizView(exercises: exercises, onLeave: () {}),
+      ),
+    ),
+  );
   await tester.pumpAndSettle();
 }
 
 void main() {
   customCountTests();
   progressBarTests();
-  testWidgets('wrong answer: red feedback, right answer in green, explanation unfolds', (tester) async {
+  testWidgets('wrong answer: red feedback, right answer in green, explanation unfolds', (
+    tester,
+  ) async {
     await pumpQuiz(tester, [_p5]);
     expect(find.text('Explanation'), findsNothing);
     expect(find.widgetWithText(FilledButton, 'Finish'), findsOneWidget);
@@ -166,13 +176,15 @@ void main() {
     tester.platformDispatcher.localesTestValue = [const Locale('en')];
     addTearDown(tester.platformDispatcher.clearLocalesTestValue);
     final store = InMemoryStore();
-    await tester.pumpWidget(ProviderScope(
-      overrides: [
-        localStoreProvider.overrideWithValue(store),
-        exerciseRepositoryProvider.overrideWithValue(ExerciseRepository(() async => [_p5, _p6])),
-      ],
-      child: const ToeclyApp(),
-    ));
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [
+          localStoreProvider.overrideWithValue(store),
+          exerciseRepositoryProvider.overrideWithValue(ExerciseRepository(() async => [_p5, _p6])),
+        ],
+        child: const ToeclyApp(),
+      ),
+    );
     await tester.pumpAndSettle();
     await tester.tap(find.text('Practice').last);
     await tester.pumpAndSettle();
@@ -213,15 +225,17 @@ void main() {
     tester.view.physicalSize = const Size(400, 900);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
-    await tester.pumpWidget(ProviderScope(
-      overrides: [localStoreProvider.overrideWithValue(InMemoryStore())],
-      child: const MaterialApp(
-        localizationsDelegates: AppLocalizations.localizationsDelegates,
-        supportedLocales: AppLocalizations.supportedLocales,
-        locale: Locale('en'),
-        home: Scaffold(body: PracticeSetupScreen()),
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [localStoreProvider.overrideWithValue(InMemoryStore())],
+        child: const MaterialApp(
+          localizationsDelegates: AppLocalizations.localizationsDelegates,
+          supportedLocales: AppLocalizations.supportedLocales,
+          locale: Locale('en'),
+          home: Scaffold(body: PracticeSetupScreen()),
+        ),
       ),
-    ));
+    );
     for (final label in ['Part 5', 'Part 6', 'Part 7']) {
       await tester.tap(find.textContaining(label));
       await tester.pump();
@@ -238,13 +252,15 @@ void customCountTests() {
     tester.platformDispatcher.localesTestValue = [const Locale('en')];
     addTearDown(tester.platformDispatcher.clearLocalesTestValue);
     final many = [for (var i = 0; i < 40; i++) _p5Numbered(i)];
-    await tester.pumpWidget(ProviderScope(
-      overrides: [
-        localStoreProvider.overrideWithValue(InMemoryStore()),
-        exerciseRepositoryProvider.overrideWithValue(ExerciseRepository(() async => many)),
-      ],
-      child: const ToeclyApp(),
-    ));
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [
+          localStoreProvider.overrideWithValue(InMemoryStore()),
+          exerciseRepositoryProvider.overrideWithValue(ExerciseRepository(() async => many)),
+        ],
+        child: const ToeclyApp(),
+      ),
+    );
     await tester.pumpAndSettle();
     await tester.tap(find.text('Practice').last);
     await tester.pumpAndSettle();
@@ -266,21 +282,23 @@ void customCountTests() {
 }
 
 Exercise _p5Numbered(int i) => Exercise(
+  id: 'n$i',
+  part: ToeicPart.part5,
+  questions: [
+    Question(
       id: 'n$i',
-      part: ToeicPart.part5,
-      questions: [
-        Question(
-          id: 'n$i',
-          prompt: 'Sentence $i ___.',
-          choices: const ['a', 'b', 'c', 'd'],
-          answerIndex: 0,
-          explanation: 'x',
-        ),
-      ],
-    );
+      prompt: 'Sentence $i ___.',
+      choices: const ['a', 'b', 'c', 'd'],
+      answerIndex: 0,
+      explanation: 'x',
+    ),
+  ],
+);
 
 void progressBarTests() {
-  testWidgets('the progress bar has a visible height and fills as questions are answered', (tester) async {
+  testWidgets('the progress bar has a visible height and fills as questions are answered', (
+    tester,
+  ) async {
     await pumpQuiz(tester, [_p5, _p5b]);
     final bar = find.byType(AnimatedProgressBar);
     expect(tester.getSize(bar).height, greaterThan(0));

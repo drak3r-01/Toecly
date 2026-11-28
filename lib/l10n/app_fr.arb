@@ -339,5 +339,34 @@
   "wordsRestart": "Recommencer",
   "wordsEmpty": "Aucune carte de mots disponible.",
   "wordsDirectionRandom": "Aléatoire",
-  "wordsGuessEnglish": "Trouve le mot anglais, puis touche la carte"
+  "wordsGuessEnglish": "Trouve le mot anglais, puis touche la carte",
+  "achievementsTitle": "Succès",
+  "achievementUnlocked": "Nouveau succès !",
+  "achievementsCount": "{unlocked} / {total} débloqués",
+  "@achievementsCount": {
+    "placeholders": {
+      "unlocked": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievement_streak3_title": "Étincelle",
+  "achievement_streak3_text": "Atteins ton objectif 3 jours de suite.",
+  "achievement_streak7_title": "En feu",
+  "achievement_streak7_text": "Atteins ton objectif 7 jours de suite.",
+  "achievement_streak30_title": "Inarrêtable",
+  "achievement_streak30_text": "Atteins ton objectif 30 jours de suite.",
+  "achievement_answered100_title": "Les cent premières",
+  "achievement_answered100_text": "Réponds à 100 questions.",
+  "achievement_answered500_title": "Cinq cents",
+  "achievement_answered500_text": "Réponds à 500 questions.",
+  "achievement_answered1000_title": "Club des mille",
+  "achievement_answered1000_text": "Réponds à 1 000 questions.",
+  "achievement_firstExam_title": "Jour d'examen",
+  "achievement_firstExam_text": "Termine un examen blanc.",
+  "achievement_words25_title": "Collectionneur de mots",
+  "achievement_words25_text": "Connais 25 cartes de mots."
 }

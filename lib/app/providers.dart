@@ -7,7 +7,10 @@ import '../data/exercises/models.dart';
 import '../data/quiz/answer_recorder.dart';
 import '../data/quiz/quiz_request.dart';
 import '../data/quiz/quiz_session.dart';
+import '../data/achievements/achievement.dart';
+import '../data/storage/achievements_repository.dart';
 import '../data/storage/daily_progress_repository.dart';
+import '../data/storage/session_record.dart';
 import '../data/storage/exam_progress_repository.dart';
 import '../data/storage/last_practice_repository.dart';
 import '../data/storage/local_store.dart';
@@ -49,9 +52,7 @@ final dailyProgressProvider = Provider(
   (ref) => DailyProgressRepository(ref.watch(localStoreProvider)),
 );
 
-final partStatsProvider = Provider(
-  (ref) => PartStatsRepository(ref.watch(localStoreProvider)),
-);
+final partStatsProvider = Provider((ref) => PartStatsRepository(ref.watch(localStoreProvider)));
 
 final sessionHistoryProvider = Provider(
   (ref) => SessionHistoryRepository(ref.watch(localStoreProvider)),
@@ -59,7 +60,9 @@ final sessionHistoryProvider = Provider(
 
 /// Draws the exercises of a quiz session; kept while the quiz screen is open.
 final quizDrawProvider = FutureProvider.autoDispose.family<List<Exercise>, QuizRequest>(
-  (ref, request) => ref.watch(exerciseRepositoryProvider).drawByQuestionCount(
+  (ref, request) => ref
+      .watch(exerciseRepositoryProvider)
+      .drawByQuestionCount(
         parts: request.parts.toSet(),
         questionCount: request.questionCount,
         seen: ref.read(seenQuestionsProvider).loadIds(),
@@ -76,9 +79,7 @@ class DataRevisionNotifier extends Notifier<int> {
   void bump() => state++;
 }
 
-final dataRevisionProvider = NotifierProvider<DataRevisionNotifier, int>(
-  DataRevisionNotifier.new,
-);
+final dataRevisionProvider = NotifierProvider<DataRevisionNotifier, int>(DataRevisionNotifier.new);
 
 final lastPracticeProvider = Provider(
   (ref) => LastPracticeRepository(ref.watch(localStoreProvider)),
@@ -107,28 +108,25 @@ final missedIdsProvider = FutureProvider.autoDispose<List<String>>((ref) async {
 
 /// Exercises to review: those holding missed questions, up to the given number of questions.
 final reviewDrawProvider = FutureProvider.autoDispose.family<List<Exercise>, int>(
-  (ref, questionCount) async => ref.watch(exerciseRepositoryProvider).drawForReview(
-        await ref.read(missedIdsProvider.future),
-        questionCount,
-      ),
+  (ref, questionCount) async => ref
+      .watch(exerciseRepositoryProvider)
+      .drawForReview(await ref.read(missedIdsProvider.future), questionCount),
 );
 
 /// Questions available per Reading part, counted once when the app starts
 /// (the app warms it up, which also loads the bundled lots).
 final questionCountsProvider = FutureProvider<Map<ToeicPart, int>>((ref) async {
   final repository = ref.watch(exerciseRepositoryProvider);
-  return {
-    for (final part in ToeicPart.readingParts) part: await repository.countQuestions(part),
-  };
+  return {for (final part in ToeicPart.readingParts) part: await repository.countQuestions(part)};
 });
 
 /// The saved practice/review session, rebuilt on the current bank (null when there is
 /// none or it can no longer be reproduced).
 final resumedQuizProvider =
     FutureProvider.autoDispose<({List<Exercise> exercises, QuizSession session})?>((ref) async {
-  final saved = ref.read(quizProgressProvider).load();
-  return saved == null ? null : ref.read(exerciseRepositoryProvider).restoreQuiz(saved);
-});
+      final saved = ref.read(quizProgressProvider).load();
+      return saved == null ? null : ref.read(exerciseRepositoryProvider).restoreQuiz(saved);
+    });
 
 /// The bundled word cards (loaded once, replaced in tests).
 final wordCardsProvider = FutureProvider<List<WordCard>>((ref) => loadBundledWords());
@@ -136,3 +134,24 @@ final wordCardsProvider = FutureProvider<List<WordCard>>((ref) => loadBundledWor
 final wordProgressProvider = Provider(
   (ref) => WordProgressRepository(ref.watch(localStoreProvider)),
 );
+
+final achievementsProvider = Provider(
+  (ref) => AchievementsRepository(ref.watch(localStoreProvider)),
+);
+
+/// Achievements unlocked so far, recomputed from the stored data after each change.
+Set<Achievement> readUnlockedAchievements(WidgetRef ref) {
+  ref.watch(dataRevisionProvider);
+  final stats = ref.read(partStatsProvider);
+  return unlockedAchievements((
+    bestStreak: ref.read(dailyProgressProvider).bestStreak(),
+    answered: [for (final part in ToeicPart.readingParts) stats.forPart(part).answered]
+        .fold(0, (a, b) => a + b),
+    exams: ref
+        .read(sessionHistoryProvider)
+        .loadAll()
+        .where((r) => r.mode == SessionMode.mockExam)
+        .length,
+    knownWords: ref.read(wordProgressProvider).loadKnown().length,
+  ));
+}

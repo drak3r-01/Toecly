@@ -27,9 +27,7 @@ BatchParseResult parseBatch(ToeicPart part, String jsonText) {
     return BatchParseResult(const [], ['invalid JSON: ${error.message}']);
   }
   if (root is! List) {
-    return const BatchParseResult([], [
-      'a lot must be a JSON list of exercises',
-    ]);
+    return const BatchParseResult([], ['a lot must be a JSON list of exercises']);
   }
 
   final exercises = <Exercise>[];
@@ -74,12 +72,7 @@ Exercise _parsePart5(String id, String? audio, Map<String, dynamic> json) {
     part: ToeicPart.part5,
     audioAsset: audio,
     questions: [
-      _parseQuestion(
-        questionId: id,
-        prompt: sentence,
-        json: json,
-        part: ToeicPart.part5,
-      ),
+      _parseQuestion(questionId: id, prompt: sentence, json: json, part: ToeicPart.part5),
     ],
   );
 }
@@ -89,15 +82,11 @@ Exercise _parsePart6(String id, String? audio, Map<String, dynamic> json) {
   final type = _documentType(_string(json, 'documentType'));
   final questions = _list(json, 'questions');
   if (questions.length != 4) {
-    throw FormatException(
-      'needs exactly 4 questions, found ${questions.length}',
-    );
+    throw FormatException('needs exactly 4 questions, found ${questions.length}');
   }
   for (var blank = 1; blank <= 4; blank++) {
     if ('[$blank]'.allMatches(text).length != 1) {
-      throw FormatException(
-        '"text" must contain the marker [$blank] exactly once',
-      );
+      throw FormatException('"text" must contain the marker [$blank] exactly once');
     }
   }
   return Exercise(
@@ -223,9 +212,7 @@ String _string(Map<String, dynamic> json, String key) {
 String _text(Map<String, dynamic> json, String key) {
   final value = _string(json, key);
   if (value.length > maxTextLength) {
-    throw FormatException(
-      '"$key" is ${value.length} characters long (max $maxTextLength)',
-    );
+    throw FormatException('"$key" is ${value.length} characters long (max $maxTextLength)');
   }
   return value;
 }

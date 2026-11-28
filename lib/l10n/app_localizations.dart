@@ -1033,6 +1033,120 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Find the English word, then tap the card'**
   String get wordsGuessEnglish;
+
+  /// No description provided for @achievementsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Achievements'**
+  String get achievementsTitle;
+
+  /// No description provided for @achievementUnlocked.
+  ///
+  /// In en, this message translates to:
+  /// **'New achievement!'**
+  String get achievementUnlocked;
+
+  /// No description provided for @achievementsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{unlocked} / {total} unlocked'**
+  String achievementsCount(int unlocked, int total);
+
+  /// No description provided for @achievement_streak3_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Spark'**
+  String get achievement_streak3_title;
+
+  /// No description provided for @achievement_streak3_text.
+  ///
+  /// In en, this message translates to:
+  /// **'Reach your daily goal 3 days in a row.'**
+  String get achievement_streak3_text;
+
+  /// No description provided for @achievement_streak7_title.
+  ///
+  /// In en, this message translates to:
+  /// **'On fire'**
+  String get achievement_streak7_title;
+
+  /// No description provided for @achievement_streak7_text.
+  ///
+  /// In en, this message translates to:
+  /// **'Reach your daily goal 7 days in a row.'**
+  String get achievement_streak7_text;
+
+  /// No description provided for @achievement_streak30_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Unstoppable'**
+  String get achievement_streak30_title;
+
+  /// No description provided for @achievement_streak30_text.
+  ///
+  /// In en, this message translates to:
+  /// **'Reach your daily goal 30 days in a row.'**
+  String get achievement_streak30_text;
+
+  /// No description provided for @achievement_answered100_title.
+  ///
+  /// In en, this message translates to:
+  /// **'First hundred'**
+  String get achievement_answered100_title;
+
+  /// No description provided for @achievement_answered100_text.
+  ///
+  /// In en, this message translates to:
+  /// **'Answer 100 questions.'**
+  String get achievement_answered100_text;
+
+  /// No description provided for @achievement_answered500_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Five hundred'**
+  String get achievement_answered500_title;
+
+  /// No description provided for @achievement_answered500_text.
+  ///
+  /// In en, this message translates to:
+  /// **'Answer 500 questions.'**
+  String get achievement_answered500_text;
+
+  /// No description provided for @achievement_answered1000_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Thousand club'**
+  String get achievement_answered1000_title;
+
+  /// No description provided for @achievement_answered1000_text.
+  ///
+  /// In en, this message translates to:
+  /// **'Answer 1,000 questions.'**
+  String get achievement_answered1000_text;
+
+  /// No description provided for @achievement_firstExam_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Exam day'**
+  String get achievement_firstExam_title;
+
+  /// No description provided for @achievement_firstExam_text.
+  ///
+  /// In en, this message translates to:
+  /// **'Finish a mock exam.'**
+  String get achievement_firstExam_text;
+
+  /// No description provided for @achievement_words25_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Word collector'**
+  String get achievement_words25_title;
+
+  /// No description provided for @achievement_words25_text.
+  ///
+  /// In en, this message translates to:
+  /// **'Know 25 word cards.'**
+  String get achievement_words25_text;
 }
 
 class _AppLocalizationsDelegate

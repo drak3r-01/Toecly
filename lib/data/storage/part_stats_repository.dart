@@ -48,8 +48,7 @@ class PartStatsRepository {
     ToeicPart part, {
     required bool isCorrect,
     QuestionCategory? category,
-  }) =>
-      recordAnswers([(part: part, isCorrect: isCorrect, category: category)]);
+  }) => recordAnswers([(part: part, isCorrect: isCorrect, category: category)]);
 
   /// Same as calling [recordAnswer] for each answer, with a single write.
   Future<void> recordAnswers(
@@ -57,7 +56,10 @@ class PartStatsRepository {
   ) {
     final all = _load();
     for (final a in answers) {
-      for (final key in [_partKey(a.part), if (a.category != null) _categoryKey(a.part, a.category!)]) {
+      for (final key in [
+        _partKey(a.part),
+        if (a.category != null) _categoryKey(a.part, a.category!),
+      ]) {
         final previous = _count(all, key);
         all[key] = [previous.answered + 1, previous.correct + (a.isCorrect ? 1 : 0)];
       }

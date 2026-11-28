@@ -47,14 +47,14 @@ void main() {
 
   test('an invalid exercise or a duplicate id is skipped, not fatal', () async {
     String p5(String id) => jsonEncode([
-          {
-            'id': id,
-            'sentence': 'We ___ it.',
-            'choices': ['a', 'b', 'c', 'd'],
-            'answerIndex': 0,
-            'explanation': 'x',
-          },
-        ]);
+      {
+        'id': id,
+        'sentence': 'We ___ it.',
+        'choices': ['a', 'b', 'c', 'd'],
+        'answerIndex': 0,
+        'explanation': 'x',
+      },
+    ]);
     final files = {
       'assets/questions/part5/lot01.json': p5('p5-001'),
       'assets/questions/part5/lot02.json': '{not json',
@@ -76,7 +76,10 @@ class _FakeBundle extends CachingAssetBundle {
   Future<ByteData> load(String key) async {
     if (key == 'AssetManifest.bin') {
       final manifest = {
-        for (final path in files.keys) path: [<String, Object>{'asset': path}],
+        for (final path in files.keys)
+          path: [
+            <String, Object>{'asset': path},
+          ],
       };
       return const StandardMessageCodec().encodeMessage(manifest)!;
     }

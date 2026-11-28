@@ -23,7 +23,10 @@ void main() {
 
   test('shuffles the choices of drawn questions and keeps the right answer', () async {
     final stock = fakeFullStock();
-    final originals = {for (final e in stock) for (final q in e.questions) q.id: q};
+    final originals = {
+      for (final e in stock)
+        for (final q in e.questions) q.id: q,
+    };
     final drawn = await repositoryOf(stock).drawMockExam();
     var moved = 0;
     for (final question in drawn.expand((e) => e.questions)) {
