@@ -8,13 +8,13 @@
         "blank": 1,
         "category": "vocabulary",
         "choices": [
-          "broaden",
+          "boost",
           "clarify",
           "soften",
           "sharpen"
         ],
         "answerIndex": 2,
-        "explanation": "Auditors who wanted to preserve client relationships would 'soften' their findings, that is, make them less severe. 'Sharpen' would damage those relationships, while 'broaden' and 'clarify' say nothing about protecting a client."
+        "explanation": "Auditors who wanted to preserve client relationships would 'soften' their findings, that is, make them less severe. 'Sharpen' would damage those relationships, while 'boost' and 'clarify' say nothing about protecting a client."
       },
       {
         "blank": 2,
@@ -101,11 +101,11 @@
         "choices": [
           "prescribe",
           "present",
-          "presume",
+          "prefer",
           "preclude"
         ],
         "answerIndex": 1,
-        "explanation": "A surveyor 'will present the findings at an open meeting', that is, report them to an audience. 'Prescribe' means order or recommend, 'preclude' means make impossible and 'presume' means assume without proof, so none of them takes 'the findings' with 'at an open meeting'."
+        "explanation": "A surveyor 'will present the findings at an open meeting', that is, report them to an audience. 'Prescribe' means order or recommend, 'preclude' means make impossible and 'prefer' means like better, so none of them takes 'the findings' with 'at an open meeting'."
       }
     ]
   },
@@ -229,12 +229,12 @@
         "category": "vocabulary",
         "choices": [
           "overrule",
-          "overstate",
+          "overdo",
           "oversee",
           "overlook"
         ],
         "answerIndex": 2,
-        "explanation": "'Oversee all submissions to national regulators' means to supervise them, which suits a head of department. 'Overlook' means to fail to notice, 'overrule' means to reverse a decision and 'overstate' means to exaggerate, none of which a manager does to submissions."
+        "explanation": "'Oversee all submissions to national regulators' means to supervise them, which suits a head of department. 'Overlook' means to fail to notice, 'overrule' means to reverse a decision and 'overdo' means to exaggerate, none of which a manager does to submissions."
       },
       {
         "blank": 2,
@@ -321,11 +321,11 @@
         "choices": [
           "revision",
           "waiver",
-          "expiry",
+          "audit",
           "breach"
         ],
         "answerIndex": 3,
-        "explanation": "The sole remedy applies when Orbis fails to meet the commitment, which is a 'breach' of it. 'Expiry', 'revision' and 'waiver' of the commitment are not failures to deliver, so no credit would be owed for them."
+        "explanation": "The sole remedy applies when Orbis fails to meet the commitment, which is a 'breach' of it. A 'revision', 'waiver' or 'audit' of the commitment is not a failure to deliver, so no credit would be owed for them."
       }
     ]
   },
@@ -375,12 +375,12 @@
         "category": "vocabulary",
         "choices": [
           "keep",
-          "hold",
+          "let",
           "retain",
           "maintain"
         ],
         "answerIndex": 0,
-        "explanation": "'Keep you informed' is the fixed collocation; 'hold', 'retain' and 'maintain' cannot be followed by 'you informed' in this meaning."
+        "explanation": "'Keep you informed' is the fixed collocation meaning to supply updates. 'Let', 'retain' and 'maintain' cannot be followed by 'you informed' in this meaning."
       }
     ]
   },
@@ -393,13 +393,13 @@
         "blank": 1,
         "category": "vocabulary",
         "choices": [
-          "prolong",
+          "prune",
           "provoke",
           "prosecute",
           "promote"
         ],
         "answerIndex": 3,
-        "explanation": "Associations that urge schools to 'promote' vocational pathways want them encouraged and publicised; 'provoke', 'prosecute' and 'prolong' cannot sensibly take 'pathways' as an object."
+        "explanation": "Associations that urge schools to 'promote' vocational pathways want them encouraged and publicised. 'Prune' means cut back, which contradicts the shortage of young entrants; 'provoke' and 'prosecute' cannot sensibly take 'pathways' as an object."
       },
       {
         "blank": 2,
@@ -517,11 +517,11 @@
         "choices": [
           "verified",
           "certified",
-          "justified",
+          "issued",
           "rectified"
         ],
         "answerIndex": 0,
-        "explanation": "A request is 'verified' when its authenticity is checked, here by calling a number held on file. 'Certified' implies an official document, 'justified' means given a reason, and 'rectified' means corrected."
+        "explanation": "A request is 'verified' when its authenticity is checked, here by calling a number held on file. 'Certified' implies an official document, 'issued' describes who sends a request rather than how it is checked, and 'rectified' means corrected."
       },
       {
         "blank": 3,

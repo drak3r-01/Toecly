@@ -1,0 +1,552 @@
+[
+  {
+    "id": "p6-675",
+    "documentType": "article",
+    "text": "Karlsvik Terminal Cuts Truck Waiting Times With Automation\n\nThe container terminal at Karlsvik, Scandinavia's third-busiest port, has reduced average truck waiting times from seventy-five minutes to under thirty after installing an automated gate system and remotely operated stack cranes. Drivers who once waited more than an hour now pass through lanes that read container numbers automatically. The terminal, which handles 1.8 million standard containers a year, spent two years installing the new equipment while [1] operations around the clock. [2] Hauliers had long complained that congestion at the gates forced drivers to queue for hours. [3], Nordhavn Ports, the terminal's operator, had hesitated to invest while freight volumes were uncertain. Union representatives initially [4] the plan, fearing job losses, but the company has since agreed to retrain affected crane drivers as remote operators. Nordhavn Ports expects the €85 million investment to pay for itself within eight years. A further phase, covering the northern berths, is due for completion in 2028.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "terminating",
+          "restricting",
+          "maintaining",
+          "suspending"
+        ],
+        "answerIndex": 2,
+        "explanation": "The terminal installed equipment 'while maintaining operations around the clock', meaning it kept running. 'Suspending', 'terminating' and 'restricting' contradict 'around the clock'."
+      },
+      {
+        "blank": 2,
+        "category": "sentence_insertion",
+        "choices": [
+          "The improvement has been rejected by the road haulage industry.",
+          "The improvement was predicted by the road haulage industry.",
+          "The improvement has been welcomed by the road haulage industry.",
+          "The improvement has yet to be felt by the road haulage industry."
+        ],
+        "answerIndex": 2,
+        "explanation": "The next sentence says hauliers 'had long complained' about congestion, so they would welcome shorter waits. 'Rejected' and 'predicted' do not follow from their complaints, and 'has yet to be felt' contradicts the reported reduction in waiting times."
+      },
+      {
+        "blank": 3,
+        "category": "connector",
+        "choices": [
+          "Consequently",
+          "Specifically",
+          "Nevertheless",
+          "Likewise"
+        ],
+        "answerIndex": 2,
+        "explanation": "The operator hesitated despite the complaints, so a contrast is required: 'Nevertheless'. 'Consequently' would mean the complaints caused the hesitation, and 'Likewise' and 'Specifically' do not fit."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "welcomed",
+          "contested",
+          "financed",
+          "orchestrated"
+        ],
+        "answerIndex": 1,
+        "explanation": "The union feared job losses and so 'contested' the plan, which the 'but' clause that follows then softens. 'Welcomed', 'financed' and 'orchestrated' contradict their fear."
+      }
+    ]
+  },
+  {
+    "id": "p6-676",
+    "documentType": "notice",
+    "text": "NOTICE TO FINANCE DEPARTMENT STAFF\nMigration to the Ardent Books accounting platform\n\nOn the weekend of 14 and 15 March, the Finance Department will migrate from the Calder ledger system to Ardent Books, a cloud-based accounting platform that should shorten the month-end close from eight working days to five. The existing system will be [1] to read-only access from 6 p.m. on Friday 13 March. [2] No journal entries, supplier payments or expense claims can be processed between those dates.\n\n[3] urgent payments are required, they must be approved in writing by the Financial Controller before noon on Thursday 12 March. All staff must complete the two-hour online training module by 6 March, and new passwords will be issued on Monday morning. Any discrepancies in migrated balances should be reported to the project help desk immediately so that they can be [4] before the month-end close.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "subjected",
+          "committed",
+          "exempted",
+          "restricted"
+        ],
+        "answerIndex": 3,
+        "explanation": "'Restricted to read-only access' is the natural collocation for a system limited before migration. 'Exempted' and 'committed' do not take this meaning, and 'subjected' would not suit access that is deliberately limited."
+      },
+      {
+        "blank": 2,
+        "category": "sentence_insertion",
+        "choices": [
+          "The new platform will become available at 8 a.m. on Friday 13 March.",
+          "The old platform will become available again at 8 a.m. on Monday 16 March.",
+          "The new platform became available at 8 a.m. on Monday 16 March.",
+          "The new platform will become available at 8 a.m. on Monday 16 March."
+        ],
+        "answerIndex": 3,
+        "explanation": "'Between those dates' needs two dates: the Friday read-only start and the Monday availability of the new platform. A Friday launch contradicts the read-only period, the old platform is being replaced, and the past tense 'became' clashes with the future migration."
+      },
+      {
+        "blank": 3,
+        "category": "connector",
+        "choices": [
+          "Where",
+          "Unless",
+          "Although",
+          "Whereas"
+        ],
+        "answerIndex": 0,
+        "explanation": "'Where urgent payments are required' means 'in cases where', which leads to the approval rule. 'Unless', 'Whereas' and 'Although' would make the sentence illogical."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "rectified",
+          "retained",
+          "rejected",
+          "rewarded"
+        ],
+        "answerIndex": 0,
+        "explanation": "Discrepancies are reported so that they can be 'rectified', that is, corrected, before the close. 'Rejected', 'rewarded' and 'retained' make no sense for errors in balances."
+      }
+    ]
+  },
+  {
+    "id": "p6-677",
+    "documentType": "email",
+    "text": "To: All Staff\nFrom: Leona Fairweather, General Manager\nSubject: Phased renovation of the Marlowe Grand\n\nAs you are aware, the Marlowe Grand Hotel will undergo a €6 million renovation beginning on 6 January. The works will be carried out in three phases so that the hotel can [1] trading throughout. During the first phase, the east wing's sixty guest rooms will be closed, while the lobby, restaurant and conference suites remain open as normal. [2] Phase two, which covers the lobby and ground-floor restaurant, will start in April and last approximately ten weeks.\n\n[3] some departments will be affected more than others, no one's contracted hours will be reduced. Housekeeping staff will be temporarily [4] to the west wing, and anyone with concerns about their shift pattern should speak to their supervisor by 20 December.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "proceed",
+          "resume",
+          "persist",
+          "continue"
+        ],
+        "answerIndex": 3,
+        "explanation": "'Continue trading throughout' means the hotel stays open during the works. 'Resume' implies it had stopped, and 'proceed' and 'persist' do not take a gerund in this way."
+      },
+      {
+        "blank": 2,
+        "category": "sentence_insertion",
+        "choices": [
+          "This phase is expected to finish by the end of March, when the east wing will reopen.",
+          "This phase is expected to finish by the end of June, when the east wing will reopen fully.",
+          "This phase was completed by the end of March, when the whole east wing reopened.",
+          "This phase is expected to finish by the end of March, when the lobby will reopen."
+        ],
+        "answerIndex": 0,
+        "explanation": "Phase two 'will start in April', so phase one must end by the end of March. 'June' clashes with that, the past tense does not suit works that begin in January, and the lobby is said to remain open throughout the first phase."
+      },
+      {
+        "blank": 3,
+        "category": "connector",
+        "choices": [
+          "Although",
+          "Unless",
+          "Since",
+          "Given that"
+        ],
+        "answerIndex": 0,
+        "explanation": "The clause 'some departments will be affected more than others' contrasts with the guarantee that hours will not be reduced, so 'Although' fits. 'Unless', 'Since' and 'Given that' express condition or cause instead."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "retired",
+          "promoted",
+          "dismissed",
+          "redeployed"
+        ],
+        "answerIndex": 3,
+        "explanation": "Staff moved temporarily 'to the west wing' are 'redeployed'. 'Dismissed', 'promoted' and 'retired' would not be followed by a move to another wing."
+      }
+    ]
+  },
+  {
+    "id": "p6-678",
+    "documentType": "web_page",
+    "text": "Brannock University – Technology Transfer Office\nLicensing our patented technologies\n\nBrannock University holds more than ninety active patents arising from its research programmes, in fields ranging from battery chemistry to medical imaging, and we welcome enquiries from companies wishing to [1] them. Licences may be exclusive, non-exclusive, or limited to a defined field of use or territory. Prospective licensees must first sign a confidentiality agreement, after which they will be given access to technical data and test results.\n\n[2] Royalty rates are negotiated individually and typically [3] between 2 and 6 per cent of net sales, depending on the stage of development. Licensees are also [4] to pay an annual maintenance fee, which is deducted from royalties once sales begin.\n\nLicences normally run for the life of the patent, subject to review every five years. Enquiries should be sent to the licensing manager at the address below.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "publicize",
+          "internationalize",
+          "commercialize",
+          "monopolize"
+        ],
+        "answerIndex": 2,
+        "explanation": "Companies that take a patent to market 'commercialize' it. 'Publicize', 'monopolize' and 'internationalize' describe different aims and do not match the licensing purpose."
+      },
+      {
+        "blank": 2,
+        "category": "sentence_insertion",
+        "choices": [
+          "The financial terms of every licence are identical for all, regardless of the technology concerned.",
+          "The financial terms of each licence reflect the commercial value of the technology concerned.",
+          "The financial terms of each licence were settled long before the technology was patented.",
+          "The financial terms of each licence are fixed by statute and cannot be negotiated."
+        ],
+        "answerIndex": 1,
+        "explanation": "The next sentence says rates are 'negotiated individually' and depend on the stage of development, which supports terms that reflect each technology's value. 'Identical' and 'fixed by the government' contradict negotiation, and terms settled before patenting are illogical."
+      },
+      {
+        "blank": 3,
+        "category": "grammar",
+        "choices": [
+          "ranging",
+          "ranges",
+          "range",
+          "to range"
+        ],
+        "answerIndex": 2,
+        "explanation": "The plural subject 'Royalty rates' takes the plain verb 'range' after 'typically'. 'Ranges' fails agreement, and 'ranging' and 'to range' leave the clause without a finite verb."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "required",
+          "eligible",
+          "entitled",
+          "exempt"
+        ],
+        "answerIndex": 0,
+        "explanation": "A maintenance fee is an obligation, so licensees are 'required to pay' it. 'Entitled' and 'eligible' describe privileges, and 'exempt' would need 'from'."
+      }
+    ]
+  },
+  {
+    "id": "p6-681",
+    "documentType": "email",
+    "text": "To: Tender Evaluation Panel\nFrom: Henrik Dahl, Head of Estates\nSubject: Calder Park integrated facilities contract\n\nFour of the nine bidders have been shortlisted, and their presentations will take place on 16 and 17 December. Bids exceeding the annual price ceiling of £2.4 million were [1] at the outset, so no panel member need reconsider them. [2] Panel members should therefore read all four submissions in full before the first session.\n\nPlease note that Verano Services has since replaced its original submission of 4 November with a revised proposal, and only the later document will be scored. Pricing will account for forty percent of the total score, [3] quality of service will carry the remaining sixty percent. The contract will be [4] to the bidder with the highest aggregate score, subject to board approval on 8 January. Scoring sheets must reach me by noon on 18 December.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "disqualified",
+          "deferred",
+          "withheld",
+          "suspended"
+        ],
+        "answerIndex": 0,
+        "explanation": "Bids over the price ceiling were 'disqualified' at the outset, which is why nobody 'need reconsider them'. 'Deferred', 'suspended' and 'withheld' all imply the bids might return to consideration later."
+      },
+      {
+        "blank": 2,
+        "category": "sentence_insertion",
+        "choices": [
+          "Each bidder will be asked to repeat in full, during its session, what its written bid already contains.",
+          "Each of the five rejected bidders was told that its written bid had not been read in full.",
+          "Each written bid has been returned to its owner, so the sessions will have to cover it all again.",
+          "Each presentation lasts forty minutes and will not repeat what the written bids already contain."
+        ],
+        "answerIndex": 3,
+        "explanation": "'Therefore' needs a reason for reading everything beforehand: the sessions are short and will not repeat the bids. 'Each bidder will be asked to repeat in full' removes that need, 'has been returned to its owner' makes reading impossible, and the rejected bidders are irrelevant to the four submissions."
+      },
+      {
+        "blank": 3,
+        "category": "connector",
+        "choices": [
+          "so that",
+          "whereas",
+          "provided that",
+          "in case"
+        ],
+        "answerIndex": 1,
+        "explanation": "'Whereas' contrasts the forty percent weighting of price with the sixty percent weighting of quality. 'Provided that', 'so that' and 'in case' would introduce a condition, purpose or precaution, none of which suits two parallel percentages."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "awarded",
+          "ceded",
+          "bestowed",
+          "conferred"
+        ],
+        "answerIndex": 0,
+        "explanation": "Contracts are 'awarded' to the winning bidder. 'Ceded' means given up, while 'conferred' and 'bestowed' describe honors or titles, not commercial contracts."
+      }
+    ]
+  },
+  {
+    "id": "p6-682",
+    "documentType": "article",
+    "text": "Playhouse and Philharmonic to Share Back-Office Services\n\nThe Marlowe Playhouse and the Eastern Philharmonic announced on Monday that they will [1] their administrative functions from April, a move expected to save £640,000 a year. Box office, payroll and marketing will be run from a single office in the Hartfield district, while artistic planning will remain fully independent. [2] Both institutions have endured cuts in public subsidy of nearly a fifth over the past five years.\n\nCritics fear that the merger could weaken the distinct identity of each organization. Chief executive Imelda Voss rejects the claim, stressing that responsibility [3] programming will stay with each board. \"We are pooling the machinery, not the repertoire,\" she said. Both boards have [4] the plan, and a joint working group, chaired by the Playhouse's finance director, will report on progress in September.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "suspend",
+          "consolidate",
+          "disperse",
+          "dissolve"
+        ],
+        "answerIndex": 1,
+        "explanation": "To 'consolidate' functions means to combine them, matching the single office described next. 'Dissolve', 'suspend' and 'disperse' would end or scatter the functions rather than merge them."
+      },
+      {
+        "blank": 2,
+        "category": "sentence_insertion",
+        "choices": [
+          "The artistic directors will, however, merge their planning teams to avoid duplication of repertoire.",
+          "The savings were intended to protect performance budgets, but the plan was abandoned in March.",
+          "These savings have already been spent on the redevelopment of the Philharmonic's rehearsal hall.",
+          "The savings are intended to protect performance budgets, which have come under growing pressure."
+        ],
+        "answerIndex": 3,
+        "explanation": "A purpose for the savings that leads into the subsidy cuts fits the next sentence. 'The plan was abandoned' contradicts the announcement, 'already been spent' contradicts the savings being only 'expected', and merging planning teams contradicts 'artistic planning will remain fully independent'."
+      },
+      {
+        "blank": 3,
+        "category": "grammar",
+        "choices": [
+          "to",
+          "at",
+          "of",
+          "for"
+        ],
+        "answerIndex": 3,
+        "explanation": "'Responsibility for' is the fixed pattern: 'responsibility for programming'. 'Of', 'to' and 'at' do not combine with 'responsibility' in this sense."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "adjourned",
+          "stalled",
+          "relayed",
+          "endorsed"
+        ],
+        "answerIndex": 3,
+        "explanation": "Boards 'endorse' a plan, and the working group's progress report confirms it is going ahead. 'Adjourned' applies to meetings, 'relayed' to messages, and 'stalled' would contradict the progress report."
+      }
+    ]
+  },
+  {
+    "id": "p6-683",
+    "documentType": "letter",
+    "text": "Ashgrove Safety Consultants\n14 October\n\nMr. Tobias Renner\nGeneral Manager, Kestrel Ridge Colliery\n\nDear Mr. Renner,\n\nThank you for facilitating our audit of Kestrel Ridge between 29 September and 3 October. Our team inspected all underground levels and observed a full-scale evacuation drill. Overall, the standard of ventilation monitoring was commendable. [1] These are set out in the enclosed report, together with a timetable for corrective action.\n\nOf particular concern is the condition of the refuge chambers on Level 4, [2] oxygen supplies had not been [3] since March. We recommend that this be done within fourteen days; failing that, the chambers should be taken out of service.\n\nPlease [4] receipt of this letter and confirm in writing by 28 October that you accept the findings. We shall return in January to verify progress.\n\nYours sincerely,\nIngrid Halvorsen\nLead Auditor",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "sentence_insertion",
+        "choices": [
+          "However, we identified six deficiencies that require attention before the next audit.",
+          "Our auditors also noted the high standard of signage and lighting on every level.",
+          "The drill showed that every miner reached the surface within the statutory time limit.",
+          "In the same period the colliery recorded no lost-time injuries among its workforce."
+        ],
+        "answerIndex": 0,
+        "explanation": "'These' needs a plural antecedent that calls for 'corrective action', and 'However' contrasts with 'commendable'. Praise for signage, injury records and the drill offers no problems to correct."
+      },
+      {
+        "blank": 2,
+        "category": "grammar",
+        "choices": [
+          "when",
+          "where",
+          "that",
+          "which"
+        ],
+        "answerIndex": 1,
+        "explanation": "'Where' refers back to the chambers as a place: 'chambers on Level 4, where oxygen supplies had not been...'. 'Which' and 'that' would need a different structure, and 'when' refers to time."
+      },
+      {
+        "blank": 3,
+        "category": "vocabulary",
+        "choices": [
+          "replenished",
+          "retracted",
+          "revoked",
+          "repealed"
+        ],
+        "answerIndex": 0,
+        "explanation": "Oxygen supplies are 'replenished', and 'this' in the next sentence refers to that action. 'Repealed', 'retracted' and 'revoked' apply to laws, statements or licences."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "acclaim",
+          "acknowledge",
+          "adjourn",
+          "acquire"
+        ],
+        "answerIndex": 1,
+        "explanation": "One 'acknowledges receipt' of a letter. 'Acclaim', 'acquire' and 'adjourn' do not combine with 'receipt'."
+      }
+    ]
+  },
+  {
+    "id": "p6-684",
+    "documentType": "memo",
+    "text": "To: Clinical Staff, Westbrook Medical Group\nFrom: Dr. Naomi Castellan, Director of Digital Care\nSubject: Expansion of telehealth consultations\n\nFrom 2 February, patients of all six Westbrook clinics will be able to book video consultations for follow-up appointments. [1] Participation is voluntary, but each clinician is asked to offer at least eight telehealth slots per week. Calls will run through the new Meridian platform, which meets the group's data-protection standards, and will be recorded only with the patient's [2] consent.\n\nClinicians should note, however, that certain appointments are unsuitable for remote delivery. Any patient [3] symptoms of acute chest pain, for example, must be directed to the nearest emergency department.\n\nTraining sessions will be held on 20 and 22 January, and attendance is [4] for anyone intending to offer slots, and no slots will be activated for staff who have not attended. Please register through the staff portal by 15 January.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "sentence_insertion",
+        "choices": [
+          "These consultations will replace every in-person follow-up appointment from that same date.",
+          "The pilot at the Harrow clinic will begin in March and is expected to run for six months.",
+          "Patients who miss a video consultation will be charged the same fee as for a missed visit.",
+          "This follows a six-month pilot at the Harrow clinic, which cut missed visits by a quarter."
+        ],
+        "answerIndex": 3,
+        "explanation": "'Participation' in the next sentence refers to the telehealth service, and a completed pilot is a natural background. A pilot beginning in March contradicts the 2 February launch, replacing all in-person visits contradicts 'voluntary', and a fee for patients does not lead to a request to clinicians."
+      },
+      {
+        "blank": 2,
+        "category": "vocabulary",
+        "choices": [
+          "explicit",
+          "presumed",
+          "implicit",
+          "tacit"
+        ],
+        "answerIndex": 0,
+        "explanation": "Recording 'only with' consent requires 'explicit' consent, meaning clearly given. 'Implicit', 'tacit' and 'presumed' all mean consent that is merely assumed, which would make 'only' meaningless."
+      },
+      {
+        "blank": 3,
+        "category": "grammar",
+        "choices": [
+          "presented",
+          "to present",
+          "presents",
+          "presenting"
+        ],
+        "answerIndex": 3,
+        "explanation": "A reduced relative clause needs the participle: 'Any patient presenting symptoms'. 'Presents' would need 'who', 'presented' is passive, and 'to present' does not fit here."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "discretionary",
+          "irrelevant",
+          "mandatory",
+          "optional"
+        ],
+        "answerIndex": 2,
+        "explanation": "Staff 'intending to offer slots' must attend, and slots will not be activated for those who do not, so attendance is 'mandatory'. 'Optional' and 'discretionary' contradict the consequence stated in the same sentence, and 'irrelevant' makes no sense with a registration deadline."
+      }
+    ]
+  },
+  {
+    "id": "p6-685",
+    "documentType": "notice",
+    "text": "NOTICE TO EXHIBITORS\nNordic Packaging Expo, Malmö, 9–12 March\nStand Build-Up and Freight Arrangements\n\nBuild-up will take place on 6 and 7 March between 7 a.m. and 8 p.m. All freight must be delivered to the official forwarder, Skanlog AB, no later than 28 February; [1] shipments arriving at the hall directly will be refused entry. [2] Exhibitors requiring forklift assistance must book it through the exhibitor portal by 20 February, as the number of operators is limited. Late bookings will incur a [3] of €85 per hour.\n\nVehicles may enter Hall C only with a valid loading permit, which can be downloaded from the portal. Empty crates will be removed on the first evening and stored free of charge until dismantling begins on 12 March at 6 p.m. Exhibitors who fail to clear their stands by 10 p.m. will be [4] for overtime.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "connector",
+        "choices": [
+          "meanwhile",
+          "therefore",
+          "otherwise",
+          "likewise"
+        ],
+        "answerIndex": 2,
+        "explanation": "'Otherwise' means 'if this is not done': freight that misses the forwarder will be refused at the hall. 'Therefore', 'meanwhile' and 'likewise' do not express a consequence of failing to comply."
+      },
+      {
+        "blank": 2,
+        "category": "sentence_insertion",
+        "choices": [
+          "Exhibitors who have arranged their own transport must cancel it by 28 February at the latest.",
+          "Bulky items, such as machinery and display systems, are also exempt and may be brought in personally.",
+          "Items delivered after that date will be stored at the exhibitor's expense until build-up ends.",
+          "Small items that can be carried by hand are exempt and may be brought to the stand personally."
+        ],
+        "answerIndex": 3,
+        "explanation": "The next sentence turns to forklift help for heavy items, so an exemption for hand-carried goods fits naturally. Exempting 'bulky items' contradicts the forwarder rule, storing late items contradicts 'refused entry', and cancelling transport has no logical link."
+      },
+      {
+        "blank": 3,
+        "category": "vocabulary",
+        "choices": [
+          "surcharge",
+          "surplus",
+          "subsidy",
+          "rebate"
+        ],
+        "answerIndex": 0,
+        "explanation": "Late bookings 'incur a surcharge', an extra fee per hour. 'Surplus', 'subsidy' and 'rebate' are not things one incurs as a penalty."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "rewarded",
+          "compensated",
+          "excused",
+          "invoiced"
+        ],
+        "answerIndex": 3,
+        "explanation": "Exhibitors who 'fail to clear their stands' are 'invoiced' for overtime. 'Excused', 'rewarded' and 'compensated' describe benefits, which contradicts the penalty implied by 'fail'."
+      }
+    ]
+  },
+  {
+    "id": "p6-686",
+    "documentType": "form",
+    "text": "HARTWELL FOUNDATION – SMALL GRANTS PROGRAMME\nSection C: Budget and Reporting – Notes for Applicants\n\nApplicants must complete every field in Section C, and incomplete forms will be returned without being assessed. [1] This ceiling applies to each organization rather than to each project, so a second application in the same year will be counted against the first.\n\nBudget tables must be supported by [2] quotations for any single purchase above £500. Where a project is also funded by other bodies, list each source and state whether the money has been confirmed. The Foundation will not normally [3] more than half of a project's total cost. Organizations that have received a grant within the past three years must attach the final report on that award, [4] their application will not be considered.\n\nSignature of authorized officer: ______________   Date: ____________",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "sentence_insertion",
+        "choices": [
+          "The date for submitting supporting quotations has been extended until the end of the month.",
+          "The Foundation awarded £25,000 to eleven organizations in last year's round of small grants.",
+          "The total requested must not exceed £25,000 for any single organization in a calendar year.",
+          "The total requested may exceed £25,000 only where a second funder has already confirmed its support."
+        ],
+        "answerIndex": 2,
+        "explanation": "'This ceiling' needs an antecedent that sets a limit, and the same sentence matches the 'organization' scope described next. A ceiling that may be exceeded contradicts 'ceiling', an extended date sets no limit, and last year's awards state no ceiling."
+      },
+      {
+        "blank": 2,
+        "category": "vocabulary",
+        "choices": [
+          "nominal",
+          "cursory",
+          "itemized",
+          "symbolic"
+        ],
+        "answerIndex": 2,
+        "explanation": "Budget tables are backed by 'itemized' quotations that list each cost. 'Nominal', 'cursory' and 'symbolic' suggest token or superficial support, which would not justify a purchase above £500."
+      },
+      {
+        "blank": 3,
+        "category": "vocabulary",
+        "choices": [
+          "undermine",
+          "underwrite",
+          "underline",
+          "undertake"
+        ],
+        "answerIndex": 1,
+        "explanation": "A funder 'underwrites' part of a project's cost, meaning it guarantees that share. 'Undermine' and 'underline' do not take 'cost' as an object in this sense, and 'undertake' means to take on a task."
+      },
+      {
+        "blank": 4,
+        "category": "connector",
+        "choices": [
+          "whereas",
+          "failing which",
+          "thereby",
+          "provided that"
+        ],
+        "answerIndex": 1,
+        "explanation": "'Failing which' means 'if the report is not attached' and leads to the refusal. 'Whereas' contrasts, 'provided that' sets a condition for the consequence, and 'thereby' expresses a result that does not fit."
+      }
+    ]
+  }
+]

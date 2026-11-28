@@ -99,13 +99,13 @@
         "blank": 4,
         "category": "vocabulary",
         "choices": [
-          "displace",
+          "dispel",
           "disperse",
           "dispense",
           "display"
         ],
         "answerIndex": 3,
-        "explanation": "A progress report can be 'displayed' on a notice board. 'Displace' means to move something out of place, 'dispense' means to hand out, and 'disperse' means to scatter."
+        "explanation": "A progress report can be 'displayed' on a notice board. 'Dispel' means to drive away doubts, 'dispense' means to hand out, and 'disperse' means to scatter."
       }
     ]
   },
@@ -241,12 +241,12 @@
         "category": "vocabulary",
         "choices": [
           "renew",
-          "revert",
+          "redo",
           "reinstate",
-          "resume"
+          "revert"
         ],
         "answerIndex": 0,
-        "explanation": "An agreement 'renews' automatically for a further term. 'Resume' and 'revert' do not fit with 'for a further twelve months', and 'reinstate' would need an object."
+        "explanation": "An agreement 'will renew automatically for a further twelve months', the usual wording for a rolling contract. 'Revert' and 'redo' do not fit 'for a further twelve months', and 'reinstate' would need an object."
       },
       {
         "blank": 3,
@@ -460,13 +460,13 @@
         "blank": 2,
         "category": "vocabulary",
         "choices": [
-          "abolish",
+          "copy",
           "append",
           "amend",
           "amplify"
         ],
         "answerIndex": 2,
-        "explanation": "The organizer cannot 'amend' the printed program, meaning change it, because it 'went to press yesterday'; a notice is inserted instead. 'Append' means to add to the end, 'amplify' means to make louder or fuller, and 'abolish' means to do away with entirely."
+        "explanation": "The organizer cannot 'amend' the printed program, meaning change it, because it 'went to press yesterday'; a notice is inserted instead. 'Append' means to add to the end, 'amplify' means to make louder or fuller, and 'copy' says nothing about correcting the content."
       },
       {
         "blank": 3,

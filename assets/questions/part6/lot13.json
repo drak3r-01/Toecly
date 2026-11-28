@@ -76,12 +76,12 @@
         "category": "vocabulary",
         "choices": [
           "indifferent",
-          "vulnerable",
+          "immune",
           "receptive",
           "susceptible"
         ],
         "answerIndex": 2,
-        "explanation": "Staff who 'replaced several dishes promptly' were 'receptive to complaints', meaning open to them. 'Indifferent' contradicts that, while 'susceptible' and 'vulnerable' describe exposure to harm, not willingness to listen."
+        "explanation": "Staff who 'replaced several dishes promptly' were 'receptive to complaints', meaning open to them. 'Indifferent' and 'immune' contradict that prompt reaction, while 'susceptible' describes exposure to harm, not willingness to listen."
       },
       {
         "blank": 3,
@@ -374,13 +374,13 @@
         "blank": 4,
         "category": "vocabulary",
         "choices": [
-          "In favour of",
+          "Ahead of",
           "In view of",
           "In spite of",
           "In charge of"
         ],
         "answerIndex": 1,
-        "explanation": "'In view of the circumstances' means 'given the situation' and justifies the waiver of charges. 'In spite of', 'In charge of' and 'In favour of' cannot introduce a reason for the goodwill gesture."
+        "explanation": "'In view of the circumstances' means 'given the situation' and justifies the waiver of charges. 'In spite of', 'In charge of' and 'Ahead of' cannot introduce a reason for the goodwill gesture."
       }
     ]
   },

@@ -173,13 +173,13 @@
         "blank": 1,
         "category": "vocabulary",
         "choices": [
-          "due to",
+          "past",
           "up to",
           "owing to",
           "prior to"
         ],
         "answerIndex": 1,
-        "explanation": "'Up to a fair usage limit of 25 GB' sets the ceiling of the free allowance. 'Owing to' and 'due to' express cause, and 'prior to' expresses time, so none of them can introduce a quantity limit."
+        "explanation": "'Up to a fair usage limit of 25 GB' sets the ceiling of the free allowance. 'Owing to' expresses cause, 'prior to' expresses time and 'past' does not state a ceiling, so none of them can introduce a quantity limit."
       },
       {
         "blank": 2,

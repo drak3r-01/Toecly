@@ -47,10 +47,10 @@
           "make",
           "let",
           "keep",
-          "give"
+          "do"
         ],
         "answerIndex": 1,
-        "explanation": "'Let us know' is the fixed expression meaning inform us; 'make us know', 'keep us know' and 'give us know' are not grammatical."
+        "explanation": "'Let us know' is the fixed expression meaning inform us; 'make us know', 'keep us know' and 'do us know' are not grammatical."
       }
     ]
   },
@@ -130,13 +130,13 @@
         "blank": 2,
         "category": "vocabulary",
         "choices": [
-          "outweigh",
+          "outlast",
           "originate",
           "outsource",
           "optimize"
         ],
         "answerIndex": 3,
-        "explanation": "To 'optimize' the use of floor space is to make the best of it, which matches the stated problem of rooms occupied at half capacity; 'originate', 'outsource' and 'outweigh' make no sense with 'use of floor space'."
+        "explanation": "To 'optimize' the use of floor space is to make the best of it, which matches the stated problem of rooms occupied at half capacity; 'originate', 'outsource' and 'outlast' make no sense with 'use of floor space'."
       },
       {
         "blank": 3,
@@ -229,12 +229,12 @@
         "category": "vocabulary",
         "choices": [
           "dedicate",
-          "vindicate",
+          "depict",
           "dictate",
           "indicate"
         ],
         "answerIndex": 2,
-        "explanation": "Early decisions can 'dictate' a company's liabilities, meaning they largely determine them for years to come. 'Indicate' means to point to, 'vindicate' means to prove right, and 'dedicate' means to devote, so none of them expresses that causal control."
+        "explanation": "Early decisions can 'dictate' a company's liabilities, meaning they largely determine them for years to come. 'Indicate' means to point to, 'depict' means to portray, and 'dedicate' means to devote, so none of them expresses that causal control."
       },
       {
         "blank": 2,
