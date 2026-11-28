@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../app/theme/brand_colors.dart';
+import '../../app/theme/app_accent.dart';
 
 /// A hand-drawn highlighter stroke under the lower half of [child], like in a
 /// revision notebook. Painted once, no animation.
@@ -14,7 +14,9 @@ class Highlight extends StatelessWidget {
   Widget build(BuildContext context) {
     final isDark = Theme.of(context).brightness == Brightness.dark;
     return CustomPaint(
-      painter: _MarkerPainter(color ?? BrandColors.sun.withValues(alpha: isDark ? 0.35 : 0.7)),
+      painter: _MarkerPainter(
+        color ?? AccentColors.of(context).soft.withValues(alpha: isDark ? 0.35 : 0.7),
+      ),
       child: child,
     );
   }

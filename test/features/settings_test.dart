@@ -1,5 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:toecly/app/theme/app_accent.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:toecly/app/providers.dart';
 import 'package:toecly/app/toecly_app.dart';
@@ -45,6 +46,8 @@ Future<InMemoryStore> _seededSettings(WidgetTester tester) async {
 void main() {
   testWidgets('reset progress asks first, and cancelling keeps everything', (tester) async {
     final store = await _seededSettings(tester);
+    await tester.ensureVisible(find.text('Reset progress', skipOffstage: false));
+    await tester.pumpAndSettle();
     await tester.tap(find.text('Reset progress'));
     await tester.pumpAndSettle();
     await tester.tap(find.text('Cancel'));
@@ -55,6 +58,8 @@ void main() {
 
   testWidgets('reset progress erases statistics but keeps the theme', (tester) async {
     final store = await _seededSettings(tester);
+    await tester.ensureVisible(find.text('Reset progress', skipOffstage: false));
+    await tester.pumpAndSettle();
     await tester.tap(find.text('Reset progress'));
     await tester.pumpAndSettle();
     await tester.tap(find.text('Reset'));
@@ -75,6 +80,16 @@ void main() {
     await tester.tap(find.byType(Switch).first);
     await tester.pumpAndSettle();
     expect(store.read('haptics'), 'off');
+  });
+
+  testWidgets('the accent color is stored and recolors the theme', (tester) async {
+    final store = await _seededSettings(tester);
+    expect(store.read('accent'), isNull);
+    await tester.tap(find.byTooltip('Green'));
+    await tester.pumpAndSettle();
+    expect(store.read('accent'), 'green');
+    final scheme = Theme.of(tester.element(find.text('Accent color'))).colorScheme;
+    expect(scheme.primary, AppAccent.green.primary(scheme.brightness == Brightness.dark));
   });
 
   testWidgets('sounds are off by default and can be switched on', (tester) async {

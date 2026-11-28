@@ -22,6 +22,7 @@ dependencies:
     sdk: flutter
   flutter_local_notifications: ^23.0.4
   flutter_timezone: ^5.1.1
+  audioplayers: ^6.5.0
   timezone: ^0.11.2
 
 dev_dependencies:
@@ -42,6 +43,7 @@ flutter:
     - assets/questions/part7/
     - assets/words/
     - assets/brand/
+    - assets/sounds/
 
   # Variable fonts (SIL OFL 1.1, licenses next to the files). Weight, width and
   # optical size are driven by FontVariation, e.g. in the animated splash.

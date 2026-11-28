@@ -618,11 +618,32 @@ class AppLocalizationsEn extends AppLocalizations {
       'Estimated Reading score, one point per day of practice.';
 
   @override
+  String get accentLabel => 'Accent color';
+
+  @override
+  String get accentYellow => 'Yellow';
+
+  @override
+  String get accentBordeaux => 'Bordeaux';
+
+  @override
+  String get accentPink => 'Pink';
+
+  @override
+  String get accentViolet => 'Violet';
+
+  @override
+  String get accentBlue => 'Blue';
+
+  @override
+  String get accentGreen => 'Green';
+
+  @override
   String get soundsLabel => 'Sounds';
 
   @override
   String get soundsHint =>
-      'A discreet system sound when you answer a question.';
+      'A short tick for a right answer and a soft thud for a wrong one.';
 
   @override
   String get reminderLabel => 'Streak reminder';

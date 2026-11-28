@@ -622,11 +622,32 @@ class AppLocalizationsFr extends AppLocalizations {
       'Score Reading estimé, un point par jour d\'entraînement.';
 
   @override
+  String get accentLabel => 'Couleur d\'accent';
+
+  @override
+  String get accentYellow => 'Jaune';
+
+  @override
+  String get accentBordeaux => 'Bordeaux';
+
+  @override
+  String get accentPink => 'Rose';
+
+  @override
+  String get accentViolet => 'Violet';
+
+  @override
+  String get accentBlue => 'Bleu';
+
+  @override
+  String get accentGreen => 'Vert';
+
+  @override
   String get soundsLabel => 'Sons';
 
   @override
   String get soundsHint =>
-      'Un son système discret quand tu réponds à une question.';
+      'Un petit tick pour une bonne réponse, un son doux pour une erreur.';
 
   @override
   String get reminderLabel => 'Rappel de série';

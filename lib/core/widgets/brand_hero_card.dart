@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../app/theme/app_accent.dart';
 import '../../app/theme/brand_colors.dart';
 
 /// Rounded card for the key figure of a screen (score, result): a soft white to
@@ -15,6 +16,7 @@ class BrandHeroCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final isDark = Theme.of(context).brightness == Brightness.dark;
+    final accent = AccentColors.of(context);
     return Container(
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(32),
@@ -25,22 +27,19 @@ class BrandHeroCard extends StatelessWidget {
               ? [
                   BrandColors.cocoa,
                   BrandColors.cocoaRaised,
-                  Color.alphaBlend(
-                    BrandColors.sun.withValues(alpha: 0.14),
-                    BrandColors.cocoaRaised,
-                  ),
+                  Color.alphaBlend(accent.soft.withValues(alpha: 0.14), BrandColors.cocoaRaised),
                 ]
               : [
                   Colors.white,
-                  const Color(0xFFFFF3E1),
-                  Color.alphaBlend(BrandColors.sun.withValues(alpha: 0.4), const Color(0xFFFFF3E1)),
+                  accent.cream,
+                  Color.alphaBlend(accent.soft.withValues(alpha: 0.4), accent.cream),
                 ],
           stops: const [0, 0.6, 1],
         ),
-        border: Border.all(color: BrandColors.amber.withValues(alpha: isDark ? 0.25 : 0.35)),
+        border: Border.all(color: accent.strong.withValues(alpha: isDark ? 0.25 : 0.35)),
         boxShadow: [
           BoxShadow(
-            color: BrandColors.amber.withValues(alpha: isDark ? 0.4 : 0.55),
+            color: accent.strong.withValues(alpha: isDark ? 0.4 : 0.55),
             offset: const Offset(0, 5),
           ),
         ],

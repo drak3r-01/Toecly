@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'app_accent.dart';
 import 'brand_colors.dart';
 
 /// Toecly light and dark themes: brand palette, bundled variable fonts
@@ -10,25 +11,24 @@ class AppTheme {
   static const String headingFont = 'BricolageGrotesque';
   static const String bodyFont = 'Figtree';
 
-  static ThemeData light() => _build(Brightness.light);
-  static ThemeData dark() => _build(Brightness.dark);
+  static ThemeData light([AppAccent accent = AppAccent.yellow]) => _build(Brightness.light, accent);
+  static ThemeData dark([AppAccent accent = AppAccent.yellow]) => _build(Brightness.dark, accent);
 
-  static ThemeData _build(Brightness brightness) {
+  static ThemeData _build(Brightness brightness, AppAccent accent) {
     final isDark = brightness == Brightness.dark;
-    final scheme = ColorScheme.fromSeed(seedColor: BrandColors.amber, brightness: brightness)
-        .copyWith(
-          primary: isDark ? const Color(0xFFFFB454) : const Color(0xFFF28A0F),
-          onPrimary: BrandColors.cocoa,
-          secondary: isDark ? const Color(0xFFFF8A75) : const Color(0xFFE5483A),
-          tertiary: isDark ? const Color(0xFF4FD6C0) : const Color(0xFF16907F),
-          surface: isDark ? BrandColors.cocoa : BrandColors.cream,
-          onSurface: isDark ? const Color(0xFFFFF1E0) : BrandColors.cocoa,
-          surfaceContainerLow: isDark ? BrandColors.cocoaRaised : Colors.white,
-          surfaceContainer: isDark ? BrandColors.cocoaRaised : Colors.white,
-          surfaceContainerHighest: isDark ? const Color(0xFF4A3426) : const Color(0xFFFCEBD3),
-          primaryContainer: isDark ? const Color(0xFF5A3A1E) : BrandColors.peach,
-          onPrimaryContainer: isDark ? const Color(0xFFFFE3C4) : const Color(0xFF4A2A06),
-        );
+    final scheme = ColorScheme.fromSeed(seedColor: accent.swatch, brightness: brightness).copyWith(
+      primary: accent.primary(isDark),
+      onPrimary: BrandColors.cocoa,
+      secondary: isDark ? const Color(0xFFFF8A75) : const Color(0xFFE5483A),
+      tertiary: isDark ? const Color(0xFF4FD6C0) : const Color(0xFF16907F),
+      surface: isDark ? BrandColors.cocoa : BrandColors.cream,
+      onSurface: isDark ? const Color(0xFFFFF1E0) : BrandColors.cocoa,
+      surfaceContainerLow: isDark ? BrandColors.cocoaRaised : Colors.white,
+      surfaceContainer: isDark ? BrandColors.cocoaRaised : Colors.white,
+      surfaceContainerHighest: isDark ? const Color(0xFF4A3426) : const Color(0xFFFCEBD3),
+      primaryContainer: accent.container(isDark),
+      onPrimaryContainer: accent.onContainer(isDark),
+    );
     final base = ThemeData(useMaterial3: true, colorScheme: scheme, fontFamily: bodyFont);
 
     TextStyle? heading(TextStyle? style, {double spacing = -0.5}) => style?.copyWith(
@@ -40,6 +40,7 @@ class AppTheme {
     final shape = RoundedRectangleBorder(borderRadius: BorderRadius.circular(24));
 
     return base.copyWith(
+      extensions: [accent.colors()],
       // Transparent: the brand glow is painted once behind the whole navigator.
       scaffoldBackgroundColor: Colors.transparent,
       // No Material ripple: the pressed tint is enough and looks less stock.
