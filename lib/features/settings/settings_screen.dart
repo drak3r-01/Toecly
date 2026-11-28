@@ -140,6 +140,17 @@ class SettingsScreen extends ConsumerWidget {
             ],
           ),
         ),
+        // Set by `flutter build --build-name`, so anyone can tell which release runs.
+        if (const String.fromEnvironment('FLUTTER_BUILD_NAME') case final version
+            when version.isNotEmpty)
+          Padding(
+            padding: const EdgeInsets.only(top: 24),
+            child: Text(
+              'Toecly $version',
+              textAlign: TextAlign.center,
+              style: Theme.of(context).textTheme.bodySmall,
+            ),
+          ),
       ],
     );
   }
