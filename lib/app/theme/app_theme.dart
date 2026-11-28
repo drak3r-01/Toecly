@@ -42,6 +42,8 @@ class AppTheme {
     return base.copyWith(
       // Transparent: the brand glow is painted once behind the whole navigator.
       scaffoldBackgroundColor: Colors.transparent,
+      // No Material ripple: the pressed tint is enough and looks less stock.
+      splashFactory: NoSplash.splashFactory,
       appBarTheme: const AppBarTheme(
         backgroundColor: Colors.transparent,
         surfaceTintColor: Colors.transparent,

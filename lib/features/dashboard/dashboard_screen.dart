@@ -10,6 +10,8 @@ import '../../app/providers.dart';
 import '../../core/scoring/toeic_score_estimator.dart';
 import '../../core/toeic_part.dart';
 import '../../app/theme/brand_colors.dart';
+import '../../core/widgets/highlight.dart';
+import '../../core/widgets/ink_stamp.dart';
 import '../../core/widgets/animated_progress_bar.dart';
 import '../../core/widgets/brand_hero_card.dart';
 import '../../core/widgets/confetti_burst.dart';
@@ -65,7 +67,12 @@ class DashboardScreen extends ConsumerWidget {
             ),
             FadeSlideIn(
               delay: const Duration(milliseconds: 40),
-              child: Text(l10n.estimatedScoreTitle, style: theme.textTheme.headlineMedium),
+              child: Align(
+                alignment: AlignmentDirectional.centerStart,
+                child: Highlight(
+                  child: Text(l10n.estimatedScoreTitle, style: theme.textTheme.headlineMedium),
+                ),
+              ),
             ),
             const SizedBox(height: 16),
             FadeSlideIn(
@@ -535,7 +542,7 @@ class _CelebrationDialog extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     return AlertDialog(
-      title: Text(l10n.achievementUnlocked),
+      title: Center(child: InkStamp(label: l10n.achievementUnlocked)),
       content: Stack(
         alignment: Alignment.center,
         children: [

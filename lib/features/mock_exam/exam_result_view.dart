@@ -6,6 +6,7 @@ import '../../core/scoring/toeic_score_estimator.dart';
 import '../../core/toeic_part.dart';
 import '../../core/widgets/brand_hero_card.dart';
 import '../../core/widgets/count_up.dart';
+import '../../core/widgets/ink_stamp.dart';
 import '../../core/widgets/score_gauge.dart';
 import '../../core/widgets/animated_progress_bar.dart';
 import '../../data/exercises/models.dart';
@@ -80,6 +81,10 @@ class _ExamResultViewState extends State<ExamResultView> {
                           l10n.quizSummaryScore(session.correctCount, session.totalQuestions),
                           style: theme.textTheme.displaySmall,
                         ),
+                      ),
+                      InkStamp(
+                        label: '${(range.doubled.min + range.doubled.max) ~/ 2}',
+                        caption: '/ 990',
                       ),
                     ],
                   ),
