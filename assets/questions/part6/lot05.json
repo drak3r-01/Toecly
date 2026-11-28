@@ -9,12 +9,12 @@
         "category": "vocabulary",
         "choices": [
           "steady",
-          "sedate",
+          "flat",
           "stationary",
           "static"
         ],
         "answerIndex": 0,
-        "explanation": "A 'steady growth' is continuous and regular, which fits a rise of nearly 40 percent over several years; 'stationary' and 'static' mean not changing, and 'sedate' means calm and slow."
+        "explanation": "A 'steady growth' is continuous and regular, which fits a rise of nearly 40 percent over several years. 'Stationary', 'static' and 'flat' all mean not changing, which contradicts 'growth'."
       },
       {
         "blank": 2,
@@ -341,10 +341,10 @@
           "conform",
           "confront",
           "confirm",
-          "confine"
+          "confer"
         ],
         "answerIndex": 0,
-        "explanation": "Work 'conforms with' a specification, meaning it matches it; 'confirm' means verify, 'confine' means restrict and 'confront' means face."
+        "explanation": "Work 'conforms with' a specification, meaning it matches it. 'Confirm' means verify, 'confront' means face and 'confer' means consult, so none of them says the ducting departs from the contract."
       },
       {
         "blank": 2,
@@ -362,13 +362,13 @@
         "blank": 3,
         "category": "vocabulary",
         "choices": [
-          "suppress",
+          "seize",
           "surrender",
           "suspend",
           "supplant"
         ],
         "answerIndex": 2,
-        "explanation": "The client is asked to 'suspend' payment, that is, stop it temporarily; 'supplant' means replace, 'suppress' means hold back by force and 'surrender' means give up for good."
+        "explanation": "The client is asked to 'suspend' payment, that is, stop it temporarily until the work is corrected. 'Supplant' means replace, 'seize' means take by force and 'surrender' means give up for good, so none fits a request to withhold the installment for a time."
       },
       {
         "blank": 4,
@@ -472,13 +472,13 @@
         "blank": 3,
         "category": "vocabulary",
         "choices": [
-          "conclude",
+          "confer",
           "construct",
           "conduct",
-          "condense"
+          "convey"
         ],
         "answerIndex": 2,
-        "explanation": "A legal team 'conducts a search of existing patents', meaning it carries one out. 'Construct' means build, 'conclude' means finish and 'condense' means shorten, so none collocates with 'search'."
+        "explanation": "A legal team 'conducts a search of existing patents', meaning it carries one out. 'Construct' means build, 'convey' means transmit and 'confer' means consult or grant, so none collocates with 'a search'."
       },
       {
         "blank": 4,

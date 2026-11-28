@@ -45,12 +45,12 @@
         "category": "vocabulary",
         "choices": [
           "mitigate",
-          "aggravate",
+          "worsen",
           "exacerbate",
           "perpetuate"
         ],
         "answerIndex": 0,
-        "explanation": "A second carrier would help to 'mitigate' the impact of a future disruption, meaning reduce it. 'Aggravate', 'exacerbate' and 'perpetuate' all suggest making or keeping a problem worse, which contradicts the purpose of the negotiation."
+        "explanation": "A second carrier would help to 'mitigate' the impact of a future disruption, meaning reduce it. 'Worsen', 'exacerbate' and 'perpetuate' all suggest making or keeping a problem worse, which contradicts the purpose of the negotiation."
       }
     ]
   },
@@ -99,13 +99,13 @@
         "blank": 4,
         "category": "vocabulary",
         "choices": [
-          "reproduce",
+          "raise",
           "restore",
           "reduce",
-          "respond"
+          "reproduce"
         ],
         "answerIndex": 2,
-        "explanation": "Improvements in heating efficiency are expected to 'reduce' energy costs by about fifteen percent. 'Reproduce' means to copy, 'restore' means to bring back, and 'respond' is intransitive, so none of them takes 'energy costs' as an object in this sense."
+        "explanation": "Improvements in heating efficiency are expected to 'reduce' energy costs by about fifteen percent, which is why management is 'confident'. 'Raise' would turn the benefit into a penalty, 'restore' means bring back, and 'reproduce' means copy."
       }
     ]
   },
@@ -212,10 +212,10 @@
           "gauge",
           "guarantee",
           "guide",
-          "guard"
+          "tell"
         ],
         "answerIndex": 2,
-        "explanation": "Advisers 'guide' customers through the changes, meaning they explain them step by step. 'Guard', 'guarantee' and 'gauge' do not take 'you through them'."
+        "explanation": "Advisers 'guide' customers through the changes, meaning they explain them step by step. 'Tell', 'guarantee' and 'gauge' do not take 'you through them'."
       }
     ]
   },
@@ -298,10 +298,10 @@
           "exempts",
           "refunds",
           "covers",
-          "deducts"
+          "voids"
         ],
         "answerIndex": 2,
-        "explanation": "The fee 'covers' the entrance fee and transport, meaning it pays for them; 'exempts', 'deducts' and 'refunds' do not describe what a fixed price pays for."
+        "explanation": "The fee 'covers' the entrance fee and transport, meaning it pays for them; 'exempts', 'refunds' and 'voids' do not describe what a fixed price pays for."
       },
       {
         "blank": 3,
@@ -429,13 +429,13 @@
         "blank": 4,
         "category": "vocabulary",
         "choices": [
-          "enter",
+          "fit",
           "join",
           "belong",
           "merge"
         ],
         "answerIndex": 1,
-        "explanation": "One 'joins a team', meaning becomes a member of it. 'Enter' does not collocate with 'team', 'merge' needs 'with' and 'belong' needs 'to'."
+        "explanation": "One 'joins a team', meaning becomes a member of it. 'Fit' and 'belong' would need 'in' or 'to', and 'merge' needs 'with', so none takes 'a team' directly."
       }
     ]
   },

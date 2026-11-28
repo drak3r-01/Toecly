@@ -1,0 +1,112 @@
+[
+  {
+    "id": "p6-687",
+    "documentType": "web_page",
+    "text": "Corvane Rewards – How Your Points Work\n\nMembers earn one point for every €2 actually spent in any Corvane store or online. [1] Points are credited within forty-eight hours of purchase and remain valid for twenty-four months, after which they are [2] automatically.\n\nOnce you have accumulated 500 points, you may redeem them against future purchases at a rate of €5 per hundred points. Gift cards, tobacco and prescription items cannot be paid for with points. Platinum status is awarded to members [3] annual spend exceeds €3,000, and such members are [4] to free delivery and early access to seasonal sales.\n\nPoints cannot be transferred between members or exchanged for cash. We may amend these terms from time to time; any material change will be notified to members by e-mail at least thirty days in advance.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "sentence_insertion",
+        "choices": [
+          "Discounted items therefore earn points on the reduced price, not on the original ticket price.",
+          "Discounted items earn double points during the first week of every seasonal sale period.",
+          "Discounted items therefore earn points on the original ticket price, whatever the member actually pays.",
+          "Discounted items bought online are credited to the member who first placed the order."
+        ],
+        "answerIndex": 0,
+        "explanation": "'Actually spent' means the amount paid, so points follow the reduced price. Using the original ticket price contradicts that wording, and double points or credit to another member are unrelated to 'therefore'."
+      },
+      {
+        "blank": 2,
+        "category": "vocabulary",
+        "choices": [
+          "deferred",
+          "recalled",
+          "refunded",
+          "forfeited"
+        ],
+        "answerIndex": 3,
+        "explanation": "Points that remain unused after twenty-four months are 'forfeited', meaning lost. 'Refunded', 'recalled' and 'deferred' would not describe an expiry that happens 'automatically'."
+      },
+      {
+        "blank": 3,
+        "category": "grammar",
+        "choices": [
+          "whom",
+          "who",
+          "which",
+          "whose"
+        ],
+        "answerIndex": 3,
+        "explanation": "'Members whose annual spend exceeds' needs the possessive relative. 'Who' and 'whom' stand for the person, and 'which' does not refer to people."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "entitled",
+          "inclined",
+          "subjected",
+          "obliged"
+        ],
+        "answerIndex": 0,
+        "explanation": "Platinum members are 'entitled to' benefits such as free delivery. 'Subjected to', 'inclined to' and 'obliged to' do not suit a perk and do not combine with 'free delivery'."
+      }
+    ]
+  },
+  {
+    "id": "p6-688",
+    "documentType": "review",
+    "text": "Software Review: ClearMatter Billing Suite\n\nClearMatter is aimed at mid-sized law firms that struggle to [1] time records with client invoices. We tested version 5.2 for six weeks at a twelve-partner practice in Leeds. The most striking improvement was the way the software prompts fee-earners to record time as work is done, using a timer that runs in the background. [2] Invoices that once took three days to compile were generated in under an hour.\n\nThe reporting tools are less convincing. Although the dashboard displays [3] balances clearly, it provides little insight into write-offs, which remain the principal source of lost revenue in most firms. Support is responsive; [4], the annual licence of £14,000 will deter smaller practices. Overall, a capable product that, with further refinement, could become indispensable to firms with heavy billing volumes and numerous small matters.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "reconcile",
+          "reserve",
+          "reimburse",
+          "relegate"
+        ],
+        "answerIndex": 0,
+        "explanation": "To 'reconcile' time records with invoices means to make them agree. 'Reimburse', 'reserve' and 'relegate' do not combine with 'with' in this sense."
+      },
+      {
+        "blank": 2,
+        "category": "sentence_insertion",
+        "choices": [
+          "This habit alone removed most of the retrospective reconstruction that preceded each billing cycle.",
+          "The practice had already adopted a similar timer, so billing times were largely unchanged by it.",
+          "This habit alone cost the practice most of the fees it had previously billed in each cycle.",
+          "These timers, however, are used by few fee-earners because they interrupt their work on client files."
+        ],
+        "answerIndex": 0,
+        "explanation": "'This habit' refers to recording time as work is done, and the result is faster invoicing. Low usage and unchanged billing times contradict 'Invoices ... in under an hour', and lost fees contradict a positive improvement."
+      },
+      {
+        "blank": 3,
+        "category": "vocabulary",
+        "choices": [
+          "overriding",
+          "outstanding",
+          "overbearing",
+          "outrageous"
+        ],
+        "answerIndex": 1,
+        "explanation": "'Outstanding balances' means amounts still owed, which a billing dashboard would show. 'Overriding', 'outrageous' and 'overbearing' do not describe balances."
+      },
+      {
+        "blank": 4,
+        "category": "connector",
+        "choices": [
+          "similarly",
+          "consequently",
+          "that said",
+          "in addition"
+        ],
+        "answerIndex": 2,
+        "explanation": "'That said' introduces a reservation after praise for support: the licence price may deter smaller practices. 'As a result', 'in addition' and 'similarly' would present the licence as a consequence, an extra benefit, or a parallel point."
+      }
+    ]
+  }
+]

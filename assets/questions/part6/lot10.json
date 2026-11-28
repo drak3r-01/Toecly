@@ -35,10 +35,10 @@
           "claim",
           "exclaim",
           "disclaim",
-          "acclaim"
+          "aim"
         ],
         "answerIndex": 0,
-        "explanation": "Groups may rebook or 'claim' a full refund, meaning formally request what is owed to them. 'Acclaim' means to praise, 'exclaim' means to cry out, and 'disclaim' means to renounce, which is the opposite of requesting a refund."
+        "explanation": "Groups may rebook or 'claim' a full refund, meaning formally request what is owed to them. 'Exclaim' means to cry out, 'disclaim' means to renounce, which is the opposite of requesting a refund, and 'aim' cannot take 'a full refund' as its object."
       },
       {
         "blank": 4,
@@ -474,11 +474,11 @@
         "choices": [
           "rectify",
           "rationalize",
-          "reimburse",
+          "refund",
           "reciprocate"
         ],
         "answerIndex": 0,
-        "explanation": "To 'rectify these defects' means to put them right at the contractor's cost. 'Reciprocate' and 'rationalize' do not take defects as an object, and 'reimburse' is used for money, not faults."
+        "explanation": "To 'rectify these defects' means to put them right at the contractor's cost. 'Reciprocate' and 'rationalize' do not take defects as an object, and 'refund' is used for money, not faults."
       },
       {
         "blank": 4,

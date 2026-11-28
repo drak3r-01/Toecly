@@ -46,11 +46,11 @@
         "choices": [
           "debrief",
           "abrogate",
-          "abridge",
+          "sway",
           "brief"
         ],
         "answerIndex": 3,
-        "explanation": "To 'brief' a team about terms is to inform them in advance, which matches 'before any transfer is discussed'. 'Debrief' means to question people after an event, 'abrogate' means to cancel a law, and 'abridge' means to shorten a text."
+        "explanation": "To 'brief' a team about terms is to inform them in advance, which matches 'before any transfer is discussed'. 'Debrief' means to question people after an event, 'abrogate' means to cancel a law, and 'sway' means to influence a decision."
       }
     ]
   },
@@ -119,12 +119,12 @@
         "category": "vocabulary",
         "choices": [
           "persisted",
-          "persuaded",
+          "resisted",
           "persevered",
           "perpetuated"
         ],
         "answerIndex": 0,
-        "explanation": "An interruption that 'persisted until 2:15 p.m.' simply continued. 'Persevered' describes a person's determination, 'persuaded' means convinced, and 'perpetuated' needs an agent who deliberately keeps something going."
+        "explanation": "An interruption that 'persisted until 2:15 p.m.' simply continued. 'Persevered' describes a person's determination, 'resisted' needs an object, and 'perpetuated' needs an agent who deliberately keeps something going."
       },
       {
         "blank": 2,

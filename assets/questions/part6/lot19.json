@@ -1,0 +1,552 @@
+[
+  {
+    "id": "p6-663",
+    "documentType": "notice",
+    "text": "NOTICE TO INVESTIGATORS AND SITE COORDINATORS\nMerrow Clinical Research – Protocol MCR-214, Amendment 3\n\nThe ethics committee approved Amendment 3 on 21 November, and the revised informed consent form (version 4.0) must be in use at every site from 8 December. Before randomization, coordinators must confirm each participant's [1] against the amended inclusion criteria. [2]\n\nParticipants who no longer meet those criteria must be [3] from the study and followed up for safety only. Version 3.0 of the consent form is withdrawn with immediate effect; [4], any copy still held on site must be returned to the trial master file by 5 December. Sites that fail to comply will be recorded as having a protocol deviation. Questions about the amended form should be sent to the protocol manager, Dr. Ilse Brandt, who will hold a webinar for site staff on 29 November.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "liability",
+          "eligibility",
+          "ability",
+          "availability"
+        ],
+        "answerIndex": 1,
+        "explanation": "Coordinators check a participant's 'eligibility' against inclusion criteria. 'Ability', 'liability' and 'availability' are not what criteria for admission to a study measure."
+      },
+      {
+        "blank": 2,
+        "category": "sentence_insertion",
+        "choices": [
+          "Participants already enrolled were therefore re-screened at their last scheduled visit.",
+          "Participants already enrolled must therefore be re-screened at their next scheduled visit.",
+          "Participants already enrolled may not be re-screened until the ethics committee approves the criteria.",
+          "Participants not yet enrolled must therefore be re-screened at their next scheduled visit."
+        ],
+        "answerIndex": 1,
+        "explanation": "Because the criteria have changed, people already in the trial must be re-screened at the next visit, which leads to the next paragraph about those who no longer qualify. 'Not yet enrolled' people have no visits, 'were ... re-screened' is the wrong tense, and the committee has already approved the criteria."
+      },
+      {
+        "blank": 3,
+        "category": "vocabulary",
+        "choices": [
+          "expelled",
+          "withdrawn",
+          "dismissed",
+          "evicted"
+        ],
+        "answerIndex": 1,
+        "explanation": "In trial terminology a participant is 'withdrawn from the study'. 'Dismissed', 'expelled' and 'evicted' describe employees, pupils and tenants, not trial participants."
+      },
+      {
+        "blank": 4,
+        "category": "connector",
+        "choices": [
+          "accordingly",
+          "otherwise",
+          "similarly",
+          "nevertheless"
+        ],
+        "answerIndex": 0,
+        "explanation": "The withdrawal of version 3.0 leads logically to the instruction to return copies, so 'accordingly' fits. 'Nevertheless', 'otherwise' and 'similarly' express contrast, alternative or comparison, none of which applies."
+      }
+    ]
+  },
+  {
+    "id": "p6-664",
+    "documentType": "article",
+    "text": "Franchise Networks Turn to Data to Police Standards\n\nBellamy Bakehouse, which runs 340 franchised outlets across Europe, has begun using point-of-sale data to check compliance with its brand standards, a move that has unsettled some operators. Instead of relying on occasional visits by regional inspectors, the franchisor now tracks waste levels, opening hours and ingredient purchases in real time.\n\n[1] Operators pay a [2] of 6 percent of turnover, and many argue that this entitles them to a degree of independence. Bellamy's chief executive, Ruth Okonjo, counters that the system protects franchisees as much as the brand, [3] one poorly run outlet can damage trade at every other. Outlets that fall short are given 90 days to improve; the company reserves the right to permanently [4] the agreements of those that fail to do so.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "sentence_insertion",
+        "choices": [
+          "Regional inspectors say the scheme amounts to surveillance, and several have threatened strike action.",
+          "Supporters say the scheme will reduce costs, and several operators have praised it publicly.",
+          "Critics say the scheme amounts to surveillance, and several operators have threatened legal action.",
+          "Critics said the scheme amounted to surveillance, and several operators threatened legal action last year."
+        ],
+        "answerIndex": 2,
+        "explanation": "The sentence follows 'has unsettled some operators' and leads into the operators' complaint about independence. 'Supporters ... praised it' contradicts the unease, the past tense does not match the new system, and 'Regional inspectors' are not the ones who pay fees."
+      },
+      {
+        "blank": 2,
+        "category": "vocabulary",
+        "choices": [
+          "premium",
+          "tariff",
+          "gratuity",
+          "royalty"
+        ],
+        "answerIndex": 3,
+        "explanation": "A franchisee pays the franchisor a 'royalty' calculated as a percentage of turnover. 'Tariff', 'gratuity' and 'premium' are not recurring franchise payments."
+      },
+      {
+        "blank": 3,
+        "category": "connector",
+        "choices": [
+          "so that",
+          "even though",
+          "in order that",
+          "inasmuch as"
+        ],
+        "answerIndex": 3,
+        "explanation": "'Inasmuch as' introduces the reason the system protects franchisees: one weak outlet harms the others. 'Even though' is contrastive, and 'so that' and 'in order that' express purpose, which would make the result illogical."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "modify",
+          "terminate",
+          "postpone",
+          "suspend"
+        ],
+        "answerIndex": 1,
+        "explanation": "'Permanently terminate' an agreement matches the threat to operators who do not improve. 'Suspend' and 'postpone' are temporary, and 'modify' does not end an agreement."
+      }
+    ]
+  },
+  {
+    "id": "p6-665",
+    "documentType": "memo",
+    "text": "To: Court Clerks and Listing Officers\nFrom: Marguerite Dalton, Head of Language Services, Eastbrook Courts Service\nDate: 3 February\nSubject: Revised procedure for booking interpreters\n\nFrom 1 March, all requests for court interpreters must be submitted through the new online portal rather than by telephone. [1] Requests received fewer than 48 hours before a hearing will be treated as urgent and passed directly to the duty coordinator.\n\nInterpreters on the national register hold a diploma in public service interpreting and [2] an enhanced security check every three years. Clerks should not accept informal help from relatives or friends of a defendant, who may be tempted to soften testimony, since [3] cannot be guaranteed. Where no registered interpreter is available, the presiding judge may [4] the hearing until the following day. Please brief your teams before the changeover and contact my office with any questions.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "sentence_insertion",
+        "choices": [
+          "Requests should be lodged no more than five working days after the hearing date wherever possible.",
+          "Requests should ideally be lodged at least five working days before the hearing date wherever possible.",
+          "Requests that are lodged at least five working days before the hearing date were prioritized in the past.",
+          "Requests may continue to be lodged by telephone at least five working days before the hearing date."
+        ],
+        "answerIndex": 1,
+        "explanation": "The sentence sets a normal lead time and contrasts with the following 'fewer than 48 hours' urgent category. A request lodged 'after the hearing' is illogical, telephone requests are abolished, and the past tense does not fit a new procedure."
+      },
+      {
+        "blank": 2,
+        "category": "grammar",
+        "choices": [
+          "undergoing",
+          "undergo",
+          "to undergo",
+          "are undergone"
+        ],
+        "answerIndex": 1,
+        "explanation": "'Interpreters ... hold ... and undergo' needs a plural present-tense verb parallel to 'hold'. 'Undergoing' and 'to undergo' lack a finite verb, and 'are undergone' is not a valid passive here."
+      },
+      {
+        "blank": 3,
+        "category": "vocabulary",
+        "choices": [
+          "complicity",
+          "impunity",
+          "immunity",
+          "impartiality"
+        ],
+        "answerIndex": 3,
+        "explanation": "Relatives tempted to soften testimony threaten 'impartiality', which cannot then be guaranteed. 'Immunity', 'impunity' and 'complicity' do not describe an interpreter's neutrality."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "dismiss",
+          "terminate",
+          "annul",
+          "adjourn"
+        ],
+        "answerIndex": 3,
+        "explanation": "A judge may 'adjourn' a hearing 'until the following day'. 'Dismiss', 'terminate' and 'annul' end or cancel proceedings and cannot be combined with 'until the following day'."
+      }
+    ]
+  },
+  {
+    "id": "p6-666",
+    "documentType": "review",
+    "text": "Review: Beyond the Cellar Door – A Practical Guide to Wine and Spirits Export, by Corinne Valade\n\nValade, a former export director at a Bordeaux négociant, has written the first handbook on the subject that small producers can use without hiring a consultant at every stage. Her chapters on excise duty and bonded warehousing [1] the way duty is levied in markets as different as Japan and Brazil, and the sample documentation in the appendices alone justifies the price. [2]\n\n[3], the book is less convincing on distribution. Valade assumes that producers will always appoint an exclusive importer, and she gives little space to direct-to-consumer sales, which now account for a [4] share of premium spirits exports. A revised edition should address this gap. Until then, the book is recommended as a primer rather than a complete guide.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "demystify",
+          "obscure",
+          "complicate",
+          "mystify"
+        ],
+        "answerIndex": 0,
+        "explanation": "The reviewer praises the chapters for making duty rules clear, so 'demystify' fits. 'Mystify', 'complicate' and 'obscure' would make the praise contradictory."
+      },
+      {
+        "blank": 2,
+        "category": "sentence_insertion",
+        "choices": [
+          "Her account of labelling rules was equally clear in her articles and saved newcomers a number of mistakes.",
+          "Her account of labelling rules is far less clear and will cost newcomers a number of costly mistakes.",
+          "Her account of distribution contracts is equally clear and will save newcomers a number of costly mistakes.",
+          "Her account of labelling rules is equally clear and will save newcomers a great number of costly mistakes."
+        ],
+        "answerIndex": 3,
+        "explanation": "The sentence extends the praise before the shift marked by the next paragraph. 'Far less clear' breaks the positive tone, 'distribution contracts' contradicts the later criticism of distribution, and the past tense does not describe the book under review."
+      },
+      {
+        "blank": 3,
+        "category": "connector",
+        "choices": [
+          "Likewise",
+          "Moreover",
+          "That said",
+          "Hence"
+        ],
+        "answerIndex": 2,
+        "explanation": "'That said' signals a concession: after praise comes a weakness. 'Likewise' and 'Moreover' would add to the praise, and 'Hence' implies a result."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "numerous",
+          "abundant",
+          "plentiful",
+          "substantial"
+        ],
+        "answerIndex": 3,
+        "explanation": "'A substantial share' is the standard collocation for a large proportion. 'Numerous' is used with countable plurals, and 'plentiful' and 'abundant' do not describe a share."
+      }
+    ]
+  },
+  {
+    "id": "p6-667",
+    "documentType": "web_page",
+    "text": "Calder Mason Digital Infrastructure\nData Centre Delivery – Our Approach\n\nSince 2015 we have completed eleven hyperscale data centres across Europe, each handed over on or before its contractual date. [1]\n\nPrefabrication\nUp to 70 percent of mechanical and electrical plant is assembled off site, which shortens the construction programme and [2] the risk of weather delays. The method has also cut average site headcount by a third on our last two projects.\n\nResilience\nEvery facility is designed with N+1 power and cooling so that maintenance can be carried out without [3] to customers' services. Each hall is supplied by two independent grid connections.\n\nCommissioning\nBefore handover, each system is tested under full load, [4] cooling failures and power cuts are simulated for 72 consecutive hours.\n\nTo discuss a project, contact our bid team at least six months before your intended start date.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "sentence_insertion",
+        "choices": [
+          "These records rest on three practices, each of which was described in more detail above.",
+          "This record rests on three practices, none of which is described in any detail below.",
+          "This record depends on one practice, each of which is described in more detail below.",
+          "This record rests on three practices, each of which is described in more detail below."
+        ],
+        "answerIndex": 3,
+        "explanation": "Three headed sections follow, so 'three practices, each of which is described ... below' fits. 'None ... described' contradicts the sections, 'above' and the past tense point the wrong way, and 'one practice, each of which' is ungrammatical."
+      },
+      {
+        "blank": 2,
+        "category": "vocabulary",
+        "choices": [
+          "mitigates",
+          "magnifies",
+          "worsens",
+          "inflates"
+        ],
+        "answerIndex": 0,
+        "explanation": "Prefabrication 'mitigates' the risk of weather delays, meaning it reduces it. 'Inflates', 'worsens' and 'magnifies' would increase the risk, contradicting the benefit."
+      },
+      {
+        "blank": 3,
+        "category": "vocabulary",
+        "choices": [
+          "dispersion",
+          "interruption",
+          "distortion",
+          "distraction"
+        ],
+        "answerIndex": 1,
+        "explanation": "Maintenance without 'interruption to customers' services' is the sensible promise. 'Distraction', 'distortion' and 'dispersion' do not describe a break in service."
+      },
+      {
+        "blank": 4,
+        "category": "grammar",
+        "choices": [
+          "that",
+          "whose",
+          "during which",
+          "which"
+        ],
+        "answerIndex": 2,
+        "explanation": "'During which' links the full-load test to the 72-hour period of simulated failures. 'Which', 'whose' and 'that' cannot start this clause without a preposition or fitting reference."
+      }
+    ]
+  },
+  {
+    "id": "p6-668",
+    "documentType": "job_ad",
+    "text": "Schedules Planning Analyst – Aerion Airways\n\nAerion Airways, a regional carrier serving 42 destinations from its hub in Lisbon, is seeking a Schedules Planning Analyst to join its Network Planning team. The role is based in Lisbon and offers a hybrid working pattern after probation.\n\nResponsibilities\nReporting to the Head of Network Planning, you will build and [1] seasonal flight schedules, balancing aircraft rotations, crew legality and slot constraints at congested airports. [2] You will also model the revenue impact of proposed frequency changes and present your recommendations to the Network Committee each quarter.\n\nRequirements\nYou hold a degree in operations research, engineering or a related discipline and have at least three years' experience in airline scheduling. Strong [3] with IATA slot guidelines is essential. Fluency in English is required; [4], knowledge of Portuguese or Spanish would be an advantage.\n\nApplications close on 12 January.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "ration",
+          "deploy",
+          "dispatch",
+          "optimize"
+        ],
+        "answerIndex": 3,
+        "explanation": "A planner builds and 'optimizes' schedules to balance competing constraints. 'Dispatch', 'deploy' and 'ration' do not take 'seasonal flight schedules' as a natural object."
+      },
+      {
+        "blank": 2,
+        "category": "sentence_insertion",
+        "choices": [
+          "At peak periods this meant negotiating slot changes with airport coordinators, often at very short notice.",
+          "At peak periods this means negotiating slot changes with airport coordinators, often at very short notice.",
+          "At peak periods this means negotiating slot changes with the passengers affected, often at very short notice.",
+          "At peak periods this means negotiating slot changes with airport coordinators, so previous experience is not required."
+        ],
+        "answerIndex": 1,
+        "explanation": "Slot constraints are handled with airport coordinators, which the sentence develops. 'Passengers' is the wrong addressee, 'meant' is the wrong tense for a job description, and 'previous experience is not required' contradicts the three years required below."
+      },
+      {
+        "blank": 3,
+        "category": "vocabulary",
+        "choices": [
+          "affinity",
+          "compliance",
+          "conformity",
+          "familiarity"
+        ],
+        "answerIndex": 3,
+        "explanation": "'Strong familiarity with' guidelines describes an applicant's knowledge. 'Conformity', 'compliance' and 'affinity' do not fit as a skill requirement."
+      },
+      {
+        "blank": 4,
+        "category": "connector",
+        "choices": [
+          "furthermore",
+          "accordingly",
+          "otherwise",
+          "consequently"
+        ],
+        "answerIndex": 0,
+        "explanation": "Portuguese or Spanish is an extra, so the additive 'furthermore' fits. 'Accordingly', 'consequently' and 'otherwise' introduce result or alternative, which the sentence does not express."
+      }
+    ]
+  },
+  {
+    "id": "p6-671",
+    "documentType": "memo",
+    "text": "To: Customer Service Team\nFrom: Hilde Voronov, Quality Assurance Manager\nSubject: Voluntary recall of Model PB-20 portable chargers\n\nLast Friday, Zephyra Electronics confirmed that a batch of Model PB-20 portable chargers, manufactured between 4 and 29 August, may overheat during charging. No injuries have been reported, but customers have been advised to stop using the affected units [1] and to return them. [2] All affected units carry a batch code beginning with ZB8 on the underside of the casing, and callers should be asked to read it out before any further advice is given.\n\n[3] the code matches, agents must offer either a prepaid courier label or a full refund at the point of purchase. Under no circumstances should agents encourage customers to open or repair the device. Any report of swelling or smoke must be [4] to the safety desk at extension 4410 without delay. Calls concerning other models should be handled in the usual way.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "gradually",
+          "immediately",
+          "eventually",
+          "subsequently"
+        ],
+        "answerIndex": 1,
+        "explanation": "'Stop using the affected units immediately' fits a safety recall that carries an overheating risk. 'Eventually', 'gradually' and 'subsequently' all imply delay, which contradicts the urgency of the recall."
+      },
+      {
+        "blank": 2,
+        "category": "sentence_insertion",
+        "choices": [
+          "Our task is to confirm quickly whether a caller's charger belongs to the recalled batch.",
+          "Agents should avoid confirming whether a caller's charger belongs to the recalled batch.",
+          "Our task is to reassure callers that the recalled batch poses no danger to their families.",
+          "Callers whose chargers belong to the recalled batch were refunded in full last month."
+        ],
+        "answerIndex": 0,
+        "explanation": "The next sentence explains how to identify affected units by their batch code, which follows naturally from the task of confirming whether a charger belongs to the recalled batch. 'Reassure callers' contradicts the advice to stop using the units, 'were refunded ... last month' clashes with a recall announced last Friday, and 'avoid confirming' contradicts the instruction to ask for the code."
+      },
+      {
+        "blank": 3,
+        "category": "connector",
+        "choices": [
+          "Unless",
+          "Provided that",
+          "Whereas",
+          "Even though"
+        ],
+        "answerIndex": 1,
+        "explanation": "'Provided that the code matches' sets the condition for the refund or label that follows. 'Unless the code matches' would reverse the logic, and 'Even though' and 'Whereas' do not express a condition."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "deferred",
+          "dismissed",
+          "archived",
+          "escalated"
+        ],
+        "answerIndex": 3,
+        "explanation": "A report of swelling or smoke is a safety risk, so it must be 'escalated' to the safety desk 'without delay'. 'Deferred', 'dismissed' and 'archived' all contradict the urgency."
+      }
+    ]
+  },
+  {
+    "id": "p6-672",
+    "documentType": "letter",
+    "text": "Calderbrook Water Services\n14 Mill Lane, Calderbrook\n\nDear Resident,\n\nFrom 3 February, our engineers will begin replacing all household water meters in the Eastfield and Marsh Green districts with digital models that transmit readings [1]. The work, which takes about forty minutes per property, will be carried out on weekdays between 8 a.m. and 5 p.m. [2] you be away during these hours, an adult must be present or a new appointment must be requested by telephone.\n\nYour water supply will be interrupted for no more than thirty minutes, and engineers will carry official identification at all times. [3] This means that estimated bills will no longer be necessary, since you will be charged only for the water you actually [4].\n\nShould you have any questions, please call our customer helpline on 0800 555 0147.\n\nYours faithfully,\nRutger Halloran\nHead of Customer Operations",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "selectively",
+          "manually",
+          "automatically",
+          "gradually"
+        ],
+        "answerIndex": 2,
+        "explanation": "Digital meters that replace estimated bills must send readings 'automatically'. 'Manually' contradicts the idea of a digital transmitting meter, and 'selectively' and 'gradually' do not describe how readings are sent."
+      },
+      {
+        "blank": 2,
+        "category": "grammar",
+        "choices": [
+          "Having",
+          "Should",
+          "Did",
+          "Had"
+        ],
+        "answerIndex": 1,
+        "explanation": "The inverted conditional 'Should you be away' means 'If you are away'. 'Had', 'Did' and 'Having' cannot introduce this present-or-future conditional with 'be'."
+      },
+      {
+        "blank": 3,
+        "category": "sentence_insertion",
+        "choices": [
+          "The new meter records usage continuously and sends it to our billing office nightly.",
+          "Our engineers record usage manually and send it to our billing office every quarter.",
+          "The old meter records usage occasionally and sends it to our billing office every year.",
+          "The new meter will be removed after a year and replaced by a larger, costlier model."
+        ],
+        "answerIndex": 0,
+        "explanation": "'This means that estimated bills will no longer be necessary' needs a preceding statement that the new meter records and reports usage by itself. The old meter, manual recording by engineers and a meter removed after a year would not explain why estimates become unnecessary."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "retain",
+          "reserve",
+          "consume",
+          "collect"
+        ],
+        "answerIndex": 2,
+        "explanation": "Customers will be charged only for the water they 'consume', that is, use. 'Retain', 'collect' and 'reserve' do not describe water use that can be metered and billed."
+      }
+    ]
+  },
+  {
+    "id": "p6-673",
+    "documentType": "email",
+    "text": "To: Marketing Team\nFrom: Cassian Ndlovu, Director of Communications\nSubject: Renewal of the Riverside Half Marathon sponsorship\n\nFollowing last week's board meeting, I am pleased to confirm that Torrance Logistics will renew its title sponsorship of the Riverside Half Marathon for a further three years. The renewal, worth €240,000 a year, is [1] upon the organizers' agreeing to display our logo on all finish-line banners and participant bibs. The first race under the new agreement takes place on 21 September.\n\n[2] Post-event surveys showed that brand recognition among runners rose by eighteen per cent in the first year. [3], the board has asked us to demonstrate a clearer return on investment before the next renewal. To this end, we will [4] a tracking system that links promotional codes to individual sales from the day registration opens. Please submit your proposals for activations by 15 March, ahead of the planning meeting with our agency partner, Halden Media, on 22 March.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "adjacent",
+          "subsequent",
+          "contingent",
+          "conclusive"
+        ],
+        "answerIndex": 2,
+        "explanation": "'Contingent upon' is the fixed collocation meaning 'dependent on a condition'. 'Conclusive', 'adjacent' and 'subsequent' cannot be followed by 'upon' with this meaning."
+      },
+      {
+        "blank": 2,
+        "category": "sentence_insertion",
+        "choices": [
+          "The decision surprised the strong runners that the sponsorship has attracted so far.",
+          "The decision reflects the strong results that the sponsorship has delivered so far.",
+          "The decision ignores the strong results that the sponsorship has delivered so far.",
+          "The decision depends on the strong results that the sponsorship will deliver next year."
+        ],
+        "answerIndex": 1,
+        "explanation": "The surveys that follow ('brand recognition ... rose by eighteen per cent') are the evidence behind a decision that reflects results already delivered. 'Ignores' conflicts with that evidence, 'will deliver next year' wrongly looks forward, and 'surprised the strong runners' is unrelated to the survey data."
+      },
+      {
+        "blank": 3,
+        "category": "connector",
+        "choices": [
+          "Consequently",
+          "Specifically",
+          "Nevertheless",
+          "Similarly"
+        ],
+        "answerIndex": 2,
+        "explanation": "The board is satisfied with the results but still asks for proof of return, so a contrast is needed: 'Nevertheless'. 'Consequently', 'Similarly' and 'Specifically' do not express this contrast."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "dismantle",
+          "withdraw",
+          "implement",
+          "evaluate"
+        ],
+        "answerIndex": 2,
+        "explanation": "A tracking system that is live 'from the day registration opens' must be put into operation, so 'implement' fits. 'Dismantle' and 'withdraw' contradict the aim of demonstrating return, and 'evaluate' does not suit a system running from a fixed date."
+      }
+    ]
+  },
+  {
+    "id": "p6-674",
+    "documentType": "advertisement",
+    "text": "Whitcombe & Rae – Graduate Programme 2027\n\nAre you about to graduate and looking for a career with genuine opportunities for [1]? Whitcombe & Rae, one of the region's leading engineering consultancies, is now accepting applications for its two-year Graduate Programme, which starts in September. The programme combines on-site placements with a fully funded professional qualification. Successful candidates will rotate through four departments, [2] they will work alongside senior mentors on live client projects.\n\n[3] Applicants need not have studied engineering; degrees in any discipline are welcome, provided that candidates can show strong analytical skills. Those who apply will be [4] on the basis of an online assessment, followed by a half-day interview at our Leeds office. Starting salaries are £32,000, rising to £36,500 after the first rotation.\n\nApplications close on 30 November, and late submissions cannot be considered.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "entitlement",
+          "assessment",
+          "advancement",
+          "appointment"
+        ],
+        "answerIndex": 2,
+        "explanation": "'Opportunities for advancement' is the standard collocation for career progression. 'Assessment', 'appointment' and 'entitlement' do not describe something a career offers as an opportunity in this context."
+      },
+      {
+        "blank": 2,
+        "category": "grammar",
+        "choices": [
+          "which",
+          "when",
+          "whom",
+          "where"
+        ],
+        "answerIndex": 3,
+        "explanation": "'Departments, where they will work' uses the relative adverb for a place. 'When' refers to time, and 'which' and 'whom' would need a preposition or a different structure."
+      },
+      {
+        "blank": 3,
+        "category": "sentence_insertion",
+        "choices": [
+          "Previous consultancy experience is not required, as full training is provided from day one.",
+          "Previous consultancy experience was not required, as full training was provided last year.",
+          "Previous consultancy experience is essential, as no training is provided from day one.",
+          "Previous consultancy experience will be rewarded, as engineering skills are tested from day one."
+        ],
+        "answerIndex": 0,
+        "explanation": "The next sentence says that applicants 'need not have studied engineering', which continues a list of requirements that are not demanded. 'Essential' and 'engineering skills are tested' contradict it, and 'was not required ... last year' refers to a past programme rather than this one."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "shortlisted",
+          "appointed",
+          "enlisted",
+          "promoted"
+        ],
+        "answerIndex": 0,
+        "explanation": "Applicants are 'shortlisted' on the basis of an assessment before being interviewed. 'Appointed' and 'promoted' would come after the interview, and 'enlisted' does not suit a recruitment process."
+      }
+    ]
+  }
+]
