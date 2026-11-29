@@ -1,0 +1,442 @@
+[
+  {
+    "id": "p6-711",
+    "documentType": "email",
+    "text": "To: Customer Support Team\nFrom: Lena Hartmann, Subscriptions Manager\nSubject: Changes to annual plan renewals\n\nFrom 1 February, annual subscribers to the Tallyo budgeting app will receive a renewal reminder thirty days before their card is charged, rather than seven. [1] Several customers complained last quarter that they had been billed for a further year without realizing it, and the resulting refunds cost us almost £40,000. Please note that the longer notice period applies only to annual plans; monthly plans will continue to be [2] automatically, as before.\n\nAgents should not offer a refund on a renewal unless the customer can [3] that the reminder was never delivered. Where a request is made within fourteen days of the charge, [4] the account has not been used since the renewal, a full refund may be granted at your discretion. All other cases must go to the billing team, whose decision is final.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "sentence_insertion",
+        "choices": [
+          "The change is intended to raise the number of subscribers who move from the free tier to paid plans.",
+          "The change was introduced after a review of the pricing structure for our annual plans last year.",
+          "Those customers have since been refunded in full by the billing team, as the company had promised.",
+          "The change is intended to reduce the number of unexpected charges that follow automatic renewals."
+        ],
+        "answerIndex": 3,
+        "explanation": "The next sentence reports complaints about unexpected billing, so the preceding sentence gives the purpose of the change: fewer unwelcome charges. Moving users to paid plans is unrelated to the complaints, 'was introduced' clashes with 'will receive' from 1 February, and 'Those customers' has no antecedent."
+      },
+      {
+        "blank": 2,
+        "category": "vocabulary",
+        "choices": [
+          "restored",
+          "relocated",
+          "renewed",
+          "rescinded"
+        ],
+        "answerIndex": 2,
+        "explanation": "Subscription plans are 'renewed automatically'. 'Restored', 'relocated' and 'rescinded' do not describe what happens to a plan at the end of its term."
+      },
+      {
+        "blank": 3,
+        "category": "vocabulary",
+        "choices": [
+          "ensure",
+          "acknowledge",
+          "establish",
+          "presume"
+        ],
+        "answerIndex": 2,
+        "explanation": "The customer must 'establish' (prove) that the reminder never arrived. 'Ensure' and 'presume' do not fit with 'can ... that', and 'acknowledge' would mean admitting the opposite."
+      },
+      {
+        "blank": 4,
+        "category": "connector",
+        "choices": [
+          "even though",
+          "provided that",
+          "in case",
+          "whereas"
+        ],
+        "answerIndex": 1,
+        "explanation": "'Provided that' sets the condition for a refund: the request is early and the account is unused. 'Even though' and 'whereas' add contrast that makes no sense here, and 'in case' implies precaution rather than a condition."
+      }
+    ]
+  },
+  {
+    "id": "p6-712",
+    "documentType": "letter",
+    "text": "Dear Mr. Duarte,\n\nThank you for your letter of 9 March regarding the contamination charges on your last two invoices. I have reviewed the inspection reports, and I can confirm that both loads were rejected at our sorting plant because they contained a high proportion of laminated paper and food-soiled cardboard. [1] Under clause 6 of our service agreement, any load in which contaminants exceed five percent by weight [2] a surcharge of £85.\n\nTo help you avoid further charges, we will supply six additional bins marked for white paper only, free of charge. Our driver will also run a short [3] for your staff on what can and cannot be recycled during his next visit on 24 March. [4] the problem persist after that date, we shall have to review the frequency of your collections.\n\nYours sincerely,\n\nHelena Marsh\nAccount Manager, Greenleaf Fibre Recovery",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "sentence_insertion",
+        "choices": [
+          "Such materials cannot be pulped with ordinary office waste and are thus classed as contaminants.",
+          "Your complaint should therefore have been addressed to the plant manager rather than to accounts.",
+          "Such materials can be pulped with ordinary office waste and are therefore accepted without charge.",
+          "Such materials will be accepted at our plant again from April, once the new sorting line opens."
+        ],
+        "answerIndex": 0,
+        "explanation": "The next sentence cites the clause on 'contaminants', so the preceding sentence explains why laminated paper and soiled cardboard count as contaminants. 'Accepted without charge' contradicts the surcharge, the plant-manager sentence has the wrong addressee, and a future acceptance date does not explain the rejected loads."
+      },
+      {
+        "blank": 2,
+        "category": "vocabulary",
+        "choices": [
+          "wins",
+          "gains",
+          "incurs",
+          "earns"
+        ],
+        "answerIndex": 2,
+        "explanation": "A load that exceeds the limit 'incurs' a surcharge, meaning it brings the cost upon itself. 'Earns', 'gains' and 'wins' are positive words that cannot be paired with a penalty."
+      },
+      {
+        "blank": 3,
+        "category": "vocabulary",
+        "choices": [
+          "hearing",
+          "audit",
+          "briefing",
+          "inspection"
+        ],
+        "answerIndex": 2,
+        "explanation": "A 'briefing' for staff explains what can be recycled. 'Audit' and 'inspection' are checks carried out on a site, and a 'hearing' is a formal legal procedure."
+      },
+      {
+        "blank": 4,
+        "category": "grammar",
+        "choices": [
+          "Should",
+          "Would",
+          "Could",
+          "Had"
+        ],
+        "answerIndex": 0,
+        "explanation": "'Should the problem persist' is the inverted conditional meaning 'if the problem persists', and it takes the bare verb 'persist'. 'Would' and 'Could' do not form this structure, and 'Had' would require 'persisted'."
+      }
+    ]
+  },
+  {
+    "id": "p6-713",
+    "documentType": "article",
+    "text": "Coaching Moves From Remedy to Routine\n\nExecutive coaching, once reserved for leaders whose performance had begun to slip, is now offered to managers at the height of their careers. A survey of 240 European firms by the consultancy Halden Peake found that 58 percent fund coaching for newly promoted directors, [1] only 31 percent did so five years ago. [2] The growth has not been without critics. Some boards question whether fees of up to £25,000 for a six-month programme are justified, and several coaches admit that results are rarely [3] in financial terms.\n\nProviders have responded by tightening their methods. Most now agree specific objectives with the client and the sponsoring employer before the first session, and progress is [4] at fixed intervals. Even so, the survey suggests that the clearest gains come from programmes in which the manager's own supervisor stays involved, rather than leaving the coach to work alone.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "connector",
+        "choices": [
+          "unless",
+          "provided that",
+          "whereas",
+          "so that"
+        ],
+        "answerIndex": 2,
+        "explanation": "'Whereas' contrasts the present figure of 58 percent with the earlier 31 percent. 'Unless', 'so that' and 'provided that' express condition or purpose, which the comparison does not involve."
+      },
+      {
+        "blank": 2,
+        "category": "sentence_insertion",
+        "choices": [
+          "Analysts expect the proportion to fall further once newly promoted directors complete their programmes.",
+          "Analysts add that coaching remains rare among larger firms, where only a few directors receive it.",
+          "Analysts note that the proportion has barely changed since the first survey was carried out in 2019.",
+          "Analysts attribute this rise to a shortage of experienced directors prepared to lead larger teams."
+        ],
+        "answerIndex": 3,
+        "explanation": "The following sentence begins 'The growth', so the preceding sentence must discuss the rise from 31 to 58 percent, and attributing it to a shortage of directors does so. 'Barely changed', 'fall further' and 'remains rare' all contradict the growth just reported."
+      },
+      {
+        "blank": 3,
+        "category": "vocabulary",
+        "choices": [
+          "implemented",
+          "absorbed",
+          "concluded",
+          "quantified"
+        ],
+        "answerIndex": 3,
+        "explanation": "Results that are 'quantified' in financial terms are given a monetary value, which the coaches admit is rare. 'Absorbed', 'concluded' and 'implemented' do not combine with 'in financial terms'."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "reviewed",
+          "reinstated",
+          "rehearsed",
+          "relocated"
+        ],
+        "answerIndex": 0,
+        "explanation": "Progress is 'reviewed' at fixed intervals, which matches 'tightening their methods'. Progress cannot be 'rehearsed', 'relocated' or 'reinstated'."
+      }
+    ]
+  },
+  {
+    "id": "p6-714",
+    "documentType": "memo",
+    "text": "To: All Regional Managers\nFrom: Sandra Vickery, Head of Fleet Operations\nSubject: Renewal of the company vehicle lease\n\nThe lease on our 85 delivery vans with Carrow Leasing expires on 30 June, and the executive committee has agreed to move to Brightmoor Fleet Solutions from 1 July. [1] The new contract runs for 48 months and includes scheduled servicing, tyre replacement and roadside assistance at a fixed monthly [2] of £412 per vehicle. Mileage is capped at 30,000 per year; any excess will be charged at 7 pence per mile.\n\nVans will be exchanged in three stages, depot by depot, [3] the Leeds depot, which will go first because its current vehicles are the oldest. Managers must ensure that every van is returned clean and with its service history intact, since the cost of any damage beyond fair wear and tear will be [4] to the depot's budget.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "sentence_insertion",
+        "choices": [
+          "The existing vans will remain with us until the new contract has been renewed again in July.",
+          "This decision followed a tender in which four providers were invited to bid for the contract.",
+          "Drivers who prefer to keep their current vans should submit a request to their depot manager.",
+          "Brightmoor's tender was rejected by the executive committee because its rates were the highest."
+        ],
+        "answerIndex": 1,
+        "explanation": "The contract terms that follow are those of the chosen provider, so a sentence about the tender that led to the decision fits. The other sentences conflict with the move on 1 July, the selection of Brightmoor, or the later statement that vans 'will be exchanged'."
+      },
+      {
+        "blank": 2,
+        "category": "vocabulary",
+        "choices": [
+          "deposit",
+          "charge",
+          "grant",
+          "debt"
+        ],
+        "answerIndex": 1,
+        "explanation": "A 'fixed monthly charge' per vehicle is the usual way to price a leasing package. 'Debt' and 'grant' do not describe a price, and a 'deposit' is not a recurring payment for services."
+      },
+      {
+        "blank": 3,
+        "category": "grammar",
+        "choices": [
+          "owing to",
+          "regardless of",
+          "beginning with",
+          "except for"
+        ],
+        "answerIndex": 2,
+        "explanation": "'Beginning with' introduces the depot that will be exchanged first, which the clause 'which will go first' confirms. 'Except for' would exclude the Leeds depot, and 'owing to' and 'regardless of' give no sequence."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "charged",
+          "given",
+          "paid",
+          "sent"
+        ],
+        "answerIndex": 0,
+        "explanation": "The cost of damage is 'charged to' a budget, meaning it is deducted from it. 'Paid', 'given' and 'sent' do not describe how a cost is assigned to a depot."
+      }
+    ]
+  },
+  {
+    "id": "p6-715",
+    "documentType": "notice",
+    "text": "HIGHMOOR REGIONAL AIRPORT\nPublic Consultation: Proposed Changes to Night-Time Operations\n\nThe Highmoor Airport Authority invites residents, airlines and local businesses to comment on a proposal to restrict scheduled and cargo flights between 11.30 p.m. and 6 a.m. [1] The proposal follows a noise survey commissioned last autumn, which found that 14 percent of households within five kilometers of the runway had been [2] by night arrivals at least once a week. Cargo flights, which currently account for two-thirds of night movements, would be limited to a small number of designated slots.\n\nWritten comments must [3] the Authority by 15 May, and a public meeting will be held at Eastfield Town Hall on 28 April. [4] the consultation has closed, the board will publish its findings in July, and any changes will take effect from the winter timetable.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "sentence_insertion",
+        "choices": [
+          "Medical and emergency flights would be exempt from the restriction, as they are at most regional airports.",
+          "Medical and emergency flights would be the first to be banned, as they cause most of the noise complaints.",
+          "Medical and emergency flights were exempt from the restriction until the survey was carried out last autumn.",
+          "Scheduled passenger flights would be exempt from the restriction, as they are at most regional airports."
+        ],
+        "answerIndex": 0,
+        "explanation": "The sentence naturally adds an exemption to a proposal that is only now being put forward. Banning emergency flights first is illogical, the past tense 'were exempt' clashes with a proposal that has not yet taken effect, and exempting scheduled flights contradicts the restriction announced in the opening sentence."
+      },
+      {
+        "blank": 2,
+        "category": "vocabulary",
+        "choices": [
+          "distracted",
+          "displaced",
+          "removed",
+          "disturbed"
+        ],
+        "answerIndex": 3,
+        "explanation": "Households are 'disturbed' by noise at night, which is the point of the survey. 'Removed' and 'displaced' suggest people were forced to leave, and 'distracted' does not describe a night-time effect."
+      },
+      {
+        "blank": 3,
+        "category": "vocabulary",
+        "choices": [
+          "arrive",
+          "reach",
+          "attend",
+          "access"
+        ],
+        "answerIndex": 1,
+        "explanation": "Comments must 'reach' the Authority by the deadline, that is, be received. 'Arrive' and 'attend' cannot take the Authority as a direct object, and 'access' does not fit written comments."
+      },
+      {
+        "blank": 4,
+        "category": "connector",
+        "choices": [
+          "Unless",
+          "Whereas",
+          "Once",
+          "Even if"
+        ],
+        "answerIndex": 2,
+        "explanation": "'Once' links the closing of the consultation to the publication of findings that follows. 'Unless', 'whereas' and 'even if' would make the findings conditional or contrasting."
+      }
+    ]
+  },
+  {
+    "id": "p6-716",
+    "documentType": "advertisement",
+    "text": "Calloway Reeve LLP\nIntellectual Property Disputes: Protect What You Have Built\n\nWhen a competitor copies your product, a former partner uses your trademark, or an employee leaves with a client list, the first weeks matter most. Our disputes team has advised on more than 400 cases across patents, trademarks, copyright and trade secrets since 2008, and we have built a [1] for resolving most of them without a full trial. [2] Our fixed-fee early assessment, priced at £1,800, gives you a candid view of your prospects and likely costs within ten working days.\n\nShould proceedings become unavoidable, our solicitors work alongside specialist barristers and technical experts. [3] the costs of litigation can escalate, clients also benefit from an agreed litigation [4], which we review with you every quarter.\n\nTo arrange a confidential consultation, call 020 5550 1187 or visit calloway-reeve.example.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "custom",
+          "rumor",
+          "reputation",
+          "fashion"
+        ],
+        "answerIndex": 2,
+        "explanation": "A firm 'builds a reputation' for achieving certain results. 'Rumor', 'fashion' and 'custom' do not collocate with 'built' and 'for resolving'."
+      },
+      {
+        "blank": 2,
+        "category": "sentence_insertion",
+        "choices": [
+          "Early advice is the most expensive way to bring a dispute before the courts for a hearing.",
+          "Early advice is the most effective way to keep a dispute from ever reaching the courtroom.",
+          "Late advice is usually the most effective way to keep a dispute from reaching the courtroom.",
+          "Our early assessment is available only to clients who have already begun legal proceedings."
+        ],
+        "answerIndex": 1,
+        "explanation": "The advertisement opens by saying 'the first weeks matter most' and the next sentence presents the early assessment, so early advice is the logical bridge. 'Late advice' contradicts the opening, 'most expensive' contradicts the aim of avoiding court, and restricting the assessment to clients in proceedings contradicts the offer."
+      },
+      {
+        "blank": 3,
+        "category": "connector",
+        "choices": [
+          "Provided that",
+          "Even if",
+          "Unless",
+          "Given that"
+        ],
+        "answerIndex": 3,
+        "explanation": "'Given that' introduces the reason for an agreed budget: costs can escalate. 'Provided that' and 'unless' make the budget a condition, and 'even if' contradicts the idea that clients benefit because of rising costs."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "debt",
+          "allowance",
+          "bonus",
+          "budget"
+        ],
+        "answerIndex": 3,
+        "explanation": "A 'litigation budget' agreed in advance and reviewed quarterly is a standard way of controlling legal costs. 'Debt', 'bonus' and 'allowance' do not describe such a plan."
+      }
+    ]
+  },
+  {
+    "id": "p6-717",
+    "documentType": "web_page",
+    "text": "Northfield School Board: How the Annual Budget Is Prepared\n\nThe Board's budget for the coming fiscal year is prepared between October and May, and residents are encouraged to take part at each stage. Principals submit requests for staffing and equipment in October, and the superintendent presents a consolidated draft in February. [1] The Board then decides how funds are [2] among the district's eleven schools, taking into account enrolment, special-education needs and the age of each building.\n\nFrequently asked questions\n\nMust the budget balance? Yes. State law requires that expenditure not [3] projected revenue, and any shortfall must be covered from reserves or by savings elsewhere.\n\nCan residents propose changes? Written proposals will be considered by the finance committee, [4] they reach the clerk by 5 April.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "sentence_insertion",
+        "choices": [
+          "Residents may comment on the draft at three public hearings held in March, before the Board votes.",
+          "Residents who commented last year saw their proposals reflected in the final budget voted in May.",
+          "Residents may comment on the final budget at three public hearings held after the Board votes in May.",
+          "Principals may comment on the draft at three closed hearings held in March, before residents are told."
+        ],
+        "answerIndex": 0,
+        "explanation": "The next sentence begins 'The Board then decides', so the preceding sentence must describe a step that comes between the February draft and the Board's decision: hearings on the draft. Hearings after the vote reverse the sequence, closed hearings for principals clash with resident participation, and last year's proposals are not part of this year's process."
+      },
+      {
+        "blank": 2,
+        "category": "vocabulary",
+        "choices": [
+          "allocated",
+          "alerted",
+          "allowed",
+          "alleviated"
+        ],
+        "answerIndex": 0,
+        "explanation": "Funds are 'allocated' among schools according to need. 'Allowed', 'alerted' and 'alleviated' do not describe a division of money."
+      },
+      {
+        "blank": 3,
+        "category": "vocabulary",
+        "choices": [
+          "exceed",
+          "recover",
+          "replace",
+          "reflect"
+        ],
+        "answerIndex": 0,
+        "explanation": "The law requires spending not to 'exceed' projected revenue, which the mention of covering a 'shortfall' confirms. 'Reflect', 'replace' and 'recover' do not express a limit on spending."
+      },
+      {
+        "blank": 4,
+        "category": "connector",
+        "choices": [
+          "even though",
+          "in case",
+          "provided that",
+          "whereas"
+        ],
+        "answerIndex": 2,
+        "explanation": "'Provided that' sets the condition for consideration: proposals must arrive by 5 April. 'Even though' and 'whereas' contradict the condition, and 'in case' implies precaution."
+      }
+    ]
+  },
+  {
+    "id": "p6-718",
+    "documentType": "email",
+    "text": "To: All Clinical and Reception Staff\nFrom: Dr. Ravi Menon, Practice Principal\nSubject: Migration to the new practice-management system\n\nFollowing the evaluation completed in September, the partners have chosen DentaFlow to replace our current patient-records and scheduling software, which the supplier will stop supporting in March. [1] Training sessions will be held on 12 and 13 January, and attendance is [2] for all reception and nursing staff, since they will use the new appointment module every day.\n\nThe migration is scheduled for the weekend of 24 January; [3], the practice will be closed on Monday 26 January so that data checks can be completed. Patients booked for that day will be contacted and offered the next available appointment. To protect confidentiality, all records will be [4] before transfer and checked against the old system by Meera Choudhury, our practice manager.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "sentence_insertion",
+        "choices": [
+          "Since security updates ended on that date, we could not postpone the change beyond the spring.",
+          "Although security updates will end on that date, we can postpone the change beyond the spring.",
+          "Since security updates will end on that date, we cannot postpone the change beyond the spring.",
+          "Since training will end on that date, we cannot postpone the change beyond the spring."
+        ],
+        "answerIndex": 2,
+        "explanation": "'That date' refers to the March end of support, and the sentence explains why the change cannot wait. The past tense 'ended' clashes with 'will stop supporting', training is scheduled for January rather than March, and 'we can postpone' contradicts the timetable that follows."
+      },
+      {
+        "blank": 2,
+        "category": "vocabulary",
+        "choices": [
+          "voluntary",
+          "optional",
+          "discretionary",
+          "compulsory"
+        ],
+        "answerIndex": 3,
+        "explanation": "Attendance is 'compulsory' because the staff 'will use the new appointment module every day'. 'Optional', 'voluntary' and 'discretionary' all contradict that reasoning."
+      },
+      {
+        "blank": 3,
+        "category": "connector",
+        "choices": [
+          "meanwhile",
+          "otherwise",
+          "nevertheless",
+          "accordingly"
+        ],
+        "answerIndex": 3,
+        "explanation": "'Accordingly' shows that the closure follows from the weekend migration. 'Otherwise' and 'nevertheless' suggest alternative or contrast, and 'meanwhile' implies a simultaneous but unrelated event."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "entitled",
+          "encrypted",
+          "enrolled",
+          "enclosed"
+        ],
+        "answerIndex": 1,
+        "explanation": "Records are 'encrypted' before transfer to protect confidentiality. 'Enclosed', 'enrolled' and 'entitled' do not describe a security step for data."
+      }
+    ]
+  }
+]

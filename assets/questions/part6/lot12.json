@@ -21,24 +21,24 @@
         "category": "connector",
         "choices": [
           "Nevertheless",
-          "Consequently",
-          "Accordingly",
+          "Regrettably",
+          "Incidentally",
           "Likewise"
         ],
         "answerIndex": 0,
-        "explanation": "The email moves from a setback to a solution, so a contrast marker is needed: 'Nevertheless'. 'Consequently' and 'accordingly' signal a result, and 'likewise' signals similarity."
+        "explanation": "The email moves from a setback to a solution, so a contrast marker is needed: 'Nevertheless'. 'Regrettably' would repeat the bad news, 'incidentally' introduces an aside and 'likewise' signals similarity."
       },
       {
         "blank": 3,
         "category": "vocabulary",
         "choices": [
-          "prolonged",
+          "prioritized",
           "promoted",
           "preceded",
           "postponed"
         ],
         "answerIndex": 3,
-        "explanation": "A migration is 'postponed until' a later date. 'Prolonged' means made longer, 'promoted' means advanced in rank or publicized, and 'preceded' means came before."
+        "explanation": "A migration is 'postponed until' a later date. 'Prioritized' means given precedence, 'promoted' means advanced in rank or publicized, and 'preceded' means came before."
       },
       {
         "blank": 4,
@@ -186,12 +186,12 @@
         "category": "vocabulary",
         "choices": [
           "access",
-          "assert",
+          "ascertain",
           "assess",
-          "assume"
+          "adopt"
         ],
         "answerIndex": 2,
-        "explanation": "Managers 'assess' requests, meaning evaluate them, 'taking into account the nature of the role'. 'Access' means to reach or retrieve, 'assert' means to state forcefully, and 'assume' means to take for granted."
+        "explanation": "Managers 'assess' requests, meaning evaluate them, 'taking into account the nature of the role'. 'Access' means to reach or retrieve, 'ascertain' means to find out a fact, and 'adopt' means to take up as one's own."
       },
       {
         "blank": 3,
@@ -284,9 +284,9 @@
         "category": "sentence_insertion",
         "choices": [
           "Over the next decade, the share of electricity generated from wind and solar power is expected to double in most member states.",
-          "Over the past decade, the cost of installing wind and solar capacity has fallen by more than half in most member states.",
+          "Over the past decade, the cost of installing new wind and solar capacity has fallen by more than half in most member states.",
           "Over the past decade, the share of electricity generated from wind and solar power has more than doubled in most member states.",
-          "Over the past decade, the share of electricity generated from wind and solar power has been capped at a fixed ceiling in most member states."
+          "Over the past decade, the share of electricity from wind and solar power has been capped at a fixed level in most member states."
         ],
         "answerIndex": 2,
         "explanation": "'This trend has been driven largely by falling installation costs' needs a past, ongoing growth in renewable generation as its antecedent, and the following 'wind farms' confirm it. A fall in installation costs would make the next clause circular, a fixed ceiling is not a trend, and a forecast for the 'next decade' does not match the present perfect 'has been driven'."

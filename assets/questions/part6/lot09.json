@@ -20,9 +20,9 @@
         "blank": 2,
         "category": "sentence_insertion",
         "choices": [
-          "Officials described the response as far stronger than anyone in the industry had predicted.",
-          "Officials described the response as far weaker than anyone in the industry had feared.",
-          "Officials described the auction as far costlier than anyone in the industry had predicted.",
+          "Officials described the response as far stronger than anyone in the industry had predicted at the outset.",
+          "Officials described the response as far weaker than anyone in the industry had feared at the very outset.",
+          "Officials described the auction as far costlier than anyone in the industry had predicted at the outset.",
           "Officials described the response as far stronger than expected, though it came from a few small bids."
         ],
         "answerIndex": 0,
@@ -145,10 +145,10 @@
           "eligible",
           "illegal",
           "liable",
-          "elective"
+          "obligatory"
         ],
         "answerIndex": 0,
-        "explanation": "A device that is 'eligible for registration' meets the conditions; 'elective' means optional, 'illegal' means unlawful and 'liable' is not used with 'for registration' in this sense."
+        "explanation": "A device that is 'eligible for registration' meets the conditions; 'obligatory' means compulsory, 'illegal' means unlawful and 'liable' is not used with 'for registration' in this sense."
       },
       {
         "blank": 4,
@@ -173,9 +173,9 @@
         "blank": 1,
         "category": "sentence_insertion",
         "choices": [
-          "The first six months of employment constitute a period of training, during which the department will provide regular one-to-one mentoring.",
+          "The first six months of employment constitute a period of training, during which the department will provide mentoring.",
           "The final six months of the contract constitute a period of notice, during which either party may end the arrangement.",
-          "The first six months of employment constitute a probationary period, during which either party may end the contract at short notice.",
+          "The first six months of employment constitute a probationary period, during which either party may end the contract.",
           "The first six months of employment were treated as a trial, during which the department provided regular mentoring."
         ],
         "answerIndex": 2,
@@ -320,12 +320,12 @@
         "category": "vocabulary",
         "choices": [
           "placed",
-          "tabled",
+          "adjourned",
           "filed",
           "lodged"
         ],
         "answerIndex": 0,
-        "explanation": "One 'places' an order, so the date on which it was 'placed' is the date of purchase. 'Filed', 'lodged' and 'tabled' are used for complaints, claims and proposals, not for orders."
+        "explanation": "One 'places' an order, so the date on which it was 'placed' is the date of purchase. 'Filed' and 'lodged' are used for complaints and claims, and 'adjourned' for meetings, not for orders."
       }
     ]
   },

@@ -1,17 +1,17 @@
 [
   {
     "id": "p6-618",
-    "documentType": "text_message",
-    "text": "Dr. Mei Tanaka [16:41]: Quick update on the coating trial for the Rotterdam client. Batch 7 completed its 500-hour humidity cycle an hour ago.\nDr. Louis Okoye [16:43]: Good timing. Any sign of delamination or cracking?\nDr. Mei Tanaka [16:45]: None at the edges, [1] there is slight clouding on two of the twelve samples. [2]\nDr. Louis Okoye [16:47]: Then we should not move to pilot production yet. Did the supplier change the resin?\nDr. Mei Tanaka [16:50]: Not officially, but their latest data sheet lists a different curing agent. I suspect that explains the sudden [3] in the results.\nDr. Louis Okoye [16:52]: Agreed. [4] I will ask Procurement to request the formulation in writing before Friday.\nDr. Mei Tanaka [16:53]: Please do. I will rerun the two clouded samples with the original resin in the meantime.",
+    "documentType": "email",
+    "text": "To: Dr. Louis Okoye\nFrom: Dr. Mei Tanaka\nSubject: Coating trial for the Rotterdam client, Batch 7\nDate: 20 November\n\nDear Louis,\n\nHere is a quick update on the coating trial for the Rotterdam client. Batch 7 completed its 500-hour humidity cycle yesterday. There is no sign of delamination or cracking at the edges, [1] there is slight clouding on two of the twelve samples. [2] I therefore recommend that we do not move to pilot production yet.\n\nI suspect the supplier has changed the resin. Officially it has not, but its latest data sheet lists a different curing agent, which would explain the sudden [3] in the results. [4] I will therefore ask Procurement to request the formulation in writing before Friday. In the meantime, I will rerun the two clouded samples with the original resin.\n\nKind regards,\nMei Tanaka",
     "questions": [
       {
         "blank": 1,
         "category": "connector",
         "choices": [
-          "once",
-          "although",
           "unless",
-          "since"
+          "although",
+          "since",
+          "once"
         ],
         "answerIndex": 1,
         "explanation": "'although' introduces a concession: no delamination at the edges, although some clouding appeared. 'unless', 'since' and 'once' create conditions, causes or time relations that the sentence does not express."
@@ -20,36 +20,36 @@
         "blank": 2,
         "category": "sentence_insertion",
         "choices": [
-          "Neither Batch 5 nor Batch 6 showed anything similar, so this looks like a genuinely new pattern.",
-          "Batches 5 and 6 showed the same clouding, which the client had already approved in writing.",
+          "The remaining ten samples show no change at all and will be photographed again on Monday.",
+          "Neither Batch 5 nor Batch 6 showed anything similar, so this looks like a truly new pattern.",
           "The clouding is purely cosmetic and falls well within the tolerance set by the client's team.",
-          "The remaining ten samples were returned to the humidity chamber for a further two hundred hours."
+          "Batches 5 and 6 showed the same clouding, which the client had already approved in writing."
         ],
-        "answerIndex": 0,
-        "explanation": "Louis answers 'Then we should not move to pilot production yet. Did the supplier change the resin?', which only follows if the clouding is a new and worrying pattern, as 'Neither Batch 5 nor Batch 6 showed anything similar' states. Approved or cosmetic clouding would not stop production, and extra chamber hours say nothing about a change in the resin."
+        "answerIndex": 1,
+        "explanation": "The author goes on to say 'I therefore recommend that we do not move to pilot production yet' and suspects a resin change, which only follows if the clouding is a new and worrying pattern, as 'Neither Batch 5 nor Batch 6 showed anything similar' states. Approved or cosmetic clouding, or samples that 'show no change at all', would not stop production."
       },
       {
         "blank": 3,
         "category": "grammar",
         "choices": [
-          "deteriorating",
-          "deterioration",
+          "deteriorate",
           "deteriorated",
-          "deteriorate"
+          "deterioration",
+          "deteriorating"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "After 'the sudden' a noun is required: 'the sudden deterioration in the results'. The verb forms and the participle cannot be followed by 'in the results' in this way."
       },
       {
         "blank": 4,
         "category": "sentence_insertion",
         "choices": [
-          "The supplier has confirmed that the resin was changed, and a revised specification is attached.",
-          "Verbal assurances from the supplier will not satisfy the client's quality audit of materials.",
           "A written record of the formulation is already held in the shared project folder on the server.",
-          "Written confirmation would not be accepted by the client, who prefers independent testing."
+          "Written confirmation would not be accepted by the client, who prefers independent testing.",
+          "Verbal assurances from the supplier will not satisfy the client's quality audit of materials.",
+          "The supplier has confirmed that the resin was changed, and a revised specification is attached."
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "The next sentence asks Procurement to get the formulation 'in writing', which is justified by the statement that verbal assurances will not satisfy an audit. If the record already exists, the change is confirmed, or writing is not accepted, requesting it would be pointless."
       }
     ]
@@ -185,10 +185,10 @@
         "blank": 2,
         "category": "sentence_insertion",
         "choices": [
-          "Data used within this threshold is not blocked but billed at £0.012 per megabyte.",
-          "Data used beyond this threshold is not blocked but billed at £0.012 per megabyte.",
-          "Data used beyond this threshold was billed at £0.012 per megabyte until the policy was revised.",
-          "Data used beyond this threshold is blocked automatically until the next billing cycle begins."
+          "Data used within this threshold is not blocked but billed at £0.012 per megabyte at the end of each month.",
+          "Data used beyond this threshold is not blocked but billed at £0.012 per megabyte at the end of each month.",
+          "Data used beyond this threshold was billed at £0.012 per megabyte until the policy was revised last year.",
+          "Data used beyond this threshold is blocked automatically until the next monthly billing cycle begins."
         ],
         "answerIndex": 1,
         "explanation": "The following sentence recommends the Spend Cap 'to avoid unexpected charges', so the blank must say that usage above the limit is billed. 'Within this threshold' contradicts 'no additional charge', 'blocked automatically' would leave no charges to avoid, and the past tense 'was billed ... until the policy was revised' says the charges no longer apply."
@@ -332,7 +332,7 @@
   {
     "id": "p6-626",
     "documentType": "schedule",
-    "text": "NORTHBROOK CHILDREN'S TRUST\nAnnual Gala Dinner – Volunteer Schedule and Briefing Notes\nSaturday 18 October, Grand Hall, Linwood Hotel\n\n5.00 p.m. Volunteer briefing\n6.30 p.m. Doors open; drinks reception\n7.30 p.m. Dinner and keynote address\n9.00 p.m. Live auction\n11.00 p.m. Close\n\nVolunteers are asked to report to the hotel by 5.00 p.m., [1] the events manager will assign stations and issue name badges. Registration staff must, however, be in place by 4.30 p.m. so that the guest list can be checked against the seating plan. Doors open at 6.30 p.m., and guests will be received with drinks in the foyer. [2] Once dinner is served at 7.30 p.m., the registration team is released and should take the reserved seats at the rear tables.\n\nVolunteers [3] to wear the black Northbrook polo shirt, which will be supplied at the briefing, and to keep mobile telephones switched off during the speeches. Light refreshments will be available in the staff room throughout the evening. Thank you for giving your time; [4] your support, the Trust could not provide the 340 places in holiday clubs that it funds each summer.",
+    "text": "NORTHBROOK CHILDREN'S TRUST\nAnnual Gala Dinner – Volunteer Schedule and Briefing Notes\nSaturday 18 October, Grand Hall, Linwood Hotel\n\n5.00 p.m. Volunteer briefing\n6.30 p.m. Doors open; drinks reception\n7.30 p.m. Dinner and keynote address\n9.00 p.m. Live auction\n11.00 p.m. Close\n\nVolunteers are asked to report to the hotel by 5.00 p.m., [1] the events manager will assign stations and issue name badges. Registration staff must, however, be in place by 4.30 p.m. so that the guest list can be checked against the seating plan. Doors open at 6.30 p.m. [2] Once dinner is served at 7.30 p.m., the registration team is released and should take the reserved seats at the rear tables.\n\nVolunteers [3] to wear the black Northbrook polo shirt, which will be supplied at the briefing, and to keep mobile telephones switched off during the speeches. Thank you for giving your time; [4] your support, the Trust could not provide the 340 places in holiday clubs that it funds each summer.",
     "questions": [
       {
         "blank": 1,
@@ -387,7 +387,7 @@
   {
     "id": "p6-627",
     "documentType": "invoice",
-    "text": "KORVEN PHARMACEUTICALS LTD\nInvoice KP-30417 | Date: 28 February | Terms: 30 days net\nCustomer: Ashgrove Hospital Pharmacy\n\nAmoxicillin 500 mg capsules (pack of 100): 40 x £18.50 = £740.00\nInsulin glargine pens (5 x 3 ml): 24 x £42.00 = £1,008.00\nCold-chain delivery surcharge: £65.00\nTOTAL DUE: £1,813.00\n\nPlease find above the invoice for the consignment dispatched on 24 February and delivered to the goods-in bay at your Ashgrove site on 26 February, where the signed receipt is held on file. Payment is due in full within thirty days of the invoice date shown above. A discount of 2 percent will be applied [1] payment is received within ten days.\n\nThe insulin pens were shipped under temperature-controlled conditions, which accounts for the surcharge shown. [2] Any reading outside the range of 2 to 8 degrees Celsius must be reported within 48 hours, so that a replacement can be dispatched without charge. Batch numbers are printed on each carton to enable [3] in the event of a recall.\n\nQueries must be raised within fourteen days of receipt; failure [4] will be taken as acceptance of the invoice.",
+    "text": "KORVEN PHARMACEUTICALS LTD\nInvoice KP-30417 | Date: 28 February | Terms: 30 days net\nCustomer: Ashgrove Hospital Pharmacy\n\nAmoxicillin 500 mg capsules (pack of 100): 40 x £18.50 = £740.00\nInsulin glargine pens (5 x 3 ml): 24 x £42.00 = £1,008.00\nCold-chain delivery surcharge: £65.00\nTOTAL DUE: £1,813.00\n\nPlease find above the invoice for the consignment dispatched on 24 February and delivered to the goods-in bay at your Ashgrove site on 26 February. A discount of 2 percent will be applied [1] payment is received within ten days.\n\nThe insulin pens were shipped under temperature-controlled conditions, which accounts for the surcharge shown. [2] Any reading outside the range of 2 to 8 degrees Celsius must be reported within 48 hours, so that a replacement can be dispatched without charge. Batch numbers are printed on each carton to enable [3] in the event of a recall.\n\nQueries must be raised within fourteen days of receipt; failure [4] will be taken as acceptance of the invoice.",
     "questions": [
       {
         "blank": 1,

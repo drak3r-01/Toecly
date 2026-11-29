@@ -1,0 +1,479 @@
+[
+  {
+    "id": "p7-421",
+    "documents": [
+      {
+        "type": "job_ad",
+        "title": "Warehouse Supervisor, Millford",
+        "text": "Eastbay Distribution is recruiting a Warehouse Supervisor for its new facility in Millford. [A] The successful candidate will lead a team of 22 operatives across two shifts, ensure compliance with safety regulations, and report weekly to the site manager. [B] Applicants should have at least four years' experience in a warehouse environment, including two as a team leader, and a recognised forklift licence. [C] Experience with warehouse management software is desirable but not essential, since training will be provided. [D] The post offers a salary of 38,000 euros per year, 25 days of holiday, and a bonus of up to 8 percent of salary if monthly dispatch targets are met.\n\nShifts rotate between 6:00 to 14:00 and 14:00 to 22:00, with one Saturday in four. Employees who refer a successful candidate receive a 500-euro payment once the new recruit has completed six months of service. Applications close on 31 October. Millford is served by two bus routes and a railway station, and free parking is provided on site. The company also contributes to a private pension scheme once the three-month probationary period has been completed."
+      },
+      {
+        "type": "email",
+        "title": "A friend for the Millford job",
+        "text": "To: Hamza Aziz, Site Manager\nFrom: Tariq Mensah, Shift Leader\nSubject: A friend for the Millford job\n\nHi Hamza,\n\nI have seen the advertisement for the supervisor at Millford, and I would like to recommend a friend, Daniel Kowal. He has six years in warehouses, three of them as a team leader at Brightline Logistics, where he currently works the night shift for 36,500 euros a year. He holds a forklift licence, although he has not used our software. I have worked with him on a joint project in the past and can vouch for his reliability, and I know he is keen to leave night work behind. Daniel could start on 1 December, after serving his notice. Would the referral payment go to me in that case, and roughly when?\n\nThanks,\nTariq"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "In which position marked [A], [B], [C] or [D] does the following sentence best belong? \"Candidates who lack this qualification may be considered if they agree to obtain it within three months.\"",
+        "category": "sentence_insertion",
+        "choices": [
+          "[A]",
+          "[B]",
+          "[C]",
+          "[D]"
+        ],
+        "answerIndex": 2,
+        "explanation": "'This qualification' is the forklift licence, mentioned at the end of the sentence just before [C]."
+      },
+      {
+        "prompt": "The word \"desirable\" in the advertisement is closest in meaning to",
+        "category": "vocabulary_in_context",
+        "choices": [
+          "worth having",
+          "compulsory",
+          "highly attractive",
+          "very costly"
+        ],
+        "answerIndex": 0,
+        "explanation": "Experience that is 'desirable but not essential' is useful to have but not required."
+      },
+      {
+        "prompt": "What is NOT true about Mr. Kowal?",
+        "category": "not_true",
+        "choices": [
+          "He works at night in his present job",
+          "He has never worked as a team leader",
+          "He earns less than the advertised salary",
+          "He has more experience than the minimum asked"
+        ],
+        "answerIndex": 1,
+        "explanation": "He has three years as a team leader. He earns 36,500 against 38,000 and has six years against four required."
+      },
+      {
+        "prompt": "What is the highest annual pay the post could offer, including the bonus?",
+        "category": "detail",
+        "choices": [
+          "38,000 euros",
+          "41,040 euros",
+          "41,500 euros",
+          "39,520 euros"
+        ],
+        "answerIndex": 1,
+        "explanation": "The bonus is up to 8 percent of 38,000, which is 3,040 euros; the total is 41,040 euros."
+      },
+      {
+        "prompt": "When would Mr. Mensah receive the referral payment if Mr. Kowal started on 1 December?",
+        "category": "inference",
+        "choices": [
+          "In December, when the recruit begins work",
+          "In June, six months after the start",
+          "In March, after the first three months",
+          "In September, after the first nine months"
+        ],
+        "answerIndex": 1,
+        "explanation": "The payment is made once the recruit has completed six months of service, so about 1 June."
+      }
+    ]
+  },
+  {
+    "id": "p7-422",
+    "documents": [
+      {
+        "type": "article",
+        "title": "Heatwave Pushes Power Demand to a Record",
+        "text": "Electricity demand in the Southern region reached a record 9.4 gigawatts on Tuesday as temperatures hit 38 degrees for the third consecutive day, prompting the grid operator, Gridco, to appeal to large consumers to cut their use during the evening peak. The appeal covers the hours between 17:00 and 20:00, when demand is highest as offices, factories and homes all draw power at once.\n\nGridco said that it had avoided blackouts by importing 1.2 gigawatts from neighbouring regions, but warned that such imports could not be relied upon if the heat spread. Companies that cut consumption by at least 20 percent during the peak will receive 90 euros for each megawatt-hour saved. Air conditioning accounts for about 40 percent of peak demand, according to the regulator, and consumers have been advised to set thermostats to 25 degrees rather than lower. Forecasters expect the heatwave to last until Sunday."
+      },
+      {
+        "type": "memo",
+        "title": "Heatwave arrangements",
+        "text": "To: All production staff\nFrom: Plant Director, Calloway Plastics\nSubject: Heatwave arrangements\n\n[A] In response to the grid operator's appeal, our two production shifts will change from tomorrow until the heatwave ends. [B] The first shift will run from 5:00 to 13:00 and the second from 13:00 to 21:00, replacing the usual hours of 6:00 to 14:00 and 14:00 to 22:00. [C] The ovens, which consume about 60 percent of the plant's electricity, will be switched off between 17:00 and 20:00, and moulding in that period will be limited to the smaller machines. [D] Employees on the first shift will receive a heat allowance of 12 euros per shift, and extra water and breaks will be provided on both shifts.\n\nThe plant normally uses 2.5 megawatts during peak hours, and management aims to cut this by 20 percent in order to qualify for the grid operator's payment. Please report any concern about working in the heat to your supervisor."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "In which position marked [A], [B], [C] or [D] does the following sentence best belong? \"Both shifts will therefore finish one hour earlier than usual.\"",
+        "category": "sentence_insertion",
+        "choices": [
+          "[A]",
+          "[B]",
+          "[C]",
+          "[D]"
+        ],
+        "answerIndex": 2,
+        "explanation": "The sentence follows the new shift times given just before [C] and compares them with the usual hours."
+      },
+      {
+        "prompt": "The word \"appeal\" in the article is closest in meaning to",
+        "category": "vocabulary_in_context",
+        "choices": [
+          "complaint",
+          "court case",
+          "attraction",
+          "request"
+        ],
+        "answerIndex": 3,
+        "explanation": "Gridco asked large consumers to cut their use; 'appeal' here means a request."
+      },
+      {
+        "prompt": "What is NOT true according to the article?",
+        "category": "not_true",
+        "choices": [
+          "Air conditioning makes up most of the peak demand",
+          "Gridco imported electricity from other regions",
+          "The appeal concerns the evening hours",
+          "The heatwave is expected to continue until Sunday"
+        ],
+        "answerIndex": 0,
+        "explanation": "Air conditioning accounts for about 40 percent of peak demand, which is less than half."
+      },
+      {
+        "prompt": "How much would Calloway Plastics receive each day if it cut its peak use by exactly 20 percent?",
+        "category": "detail",
+        "choices": [
+          "45 euros",
+          "675 euros",
+          "135 euros",
+          "270 euros"
+        ],
+        "answerIndex": 2,
+        "explanation": "20 percent of 2.5 MW is 0.5 MW; over the three peak hours (17:00 to 20:00) that is 1.5 MWh, and 1.5 x 90 = 135 euros."
+      },
+      {
+        "prompt": "Why does the plant switch off its ovens between 17:00 and 20:00?",
+        "category": "inference",
+        "choices": [
+          "The ovens are too hot to be used in the evening",
+          "The second shift cannot work on the ovens",
+          "They use most of the plant's power at the peak",
+          "The grid operator ordered them to be shut down"
+        ],
+        "answerIndex": 2,
+        "explanation": "The ovens consume about 60 percent of the plant's electricity, and the plant aims to cut peak consumption to qualify for the payment."
+      }
+    ]
+  },
+  {
+    "id": "p7-423",
+    "documents": [
+      {
+        "type": "web_page",
+        "title": "Lakeside Hotel: Conference rates",
+        "text": "LAKESIDE HOTEL | Conference and group rates\n\n[A] Our three meeting rooms are available for full-day hire. The Alpine Room (up to 30 people) costs 450 euros a day, the Garden Room (up to 60) 800 euros, and the Ballroom (up to 150) 1,600 euros. [B] Audio-visual equipment is included with the Garden Room and the Ballroom; in the Alpine Room it is available for an extra 120 euros per day. [C] Catering: coffee breaks are 6 euros per person each, and a two-course lunch is 28 euros per person. [D] Guest rooms: 110 euros per night for single occupancy, breakfast included, for blocks of ten rooms or more; 130 euros otherwise.\n\nA deposit of 25 percent of the estimated total is due at booking. Cancellation is free until 30 days before the event; between 30 and 14 days before, 50 percent of the total is charged; within 14 days, the full amount. Vegetarian and gluten-free options are available at no extra charge; please inform us of dietary requirements at least seven days before the event. Free parking is available for all delegates, and the hotel is fifteen minutes from the airport."
+      },
+      {
+        "type": "email",
+        "title": "Quote request: training day",
+        "text": "To: Lakeside Hotel, Events\nFrom: Dalia Ibrahim, Meridian Pharma\nSubject: Quote request: training day\n\nDear Events Team,\n\nWe are planning a one-day training event on 12 March for 24 delegates and would like to book the smallest room that can hold us, with a projector. We shall need two coffee breaks and a lunch for everyone. Twelve of the delegates are travelling from abroad and would need a single room for two nights, with breakfast. We would also be grateful to know whether lunch could be served in a room separate from the meeting space. Could you send us a quotation, and tell us how much we should have to pay at booking?\n\nBest regards,\nDalia Ibrahim"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "In which position marked [A], [B], [C] or [D] does the following sentence best belong? \"The largest of these is also suitable for dinners and receptions.\"",
+        "category": "sentence_insertion",
+        "choices": [
+          "[A]",
+          "[B]",
+          "[C]",
+          "[D]"
+        ],
+        "answerIndex": 1,
+        "explanation": "'The largest of these' refers to the three rooms and their capacities, which are listed just before [B]."
+      },
+      {
+        "prompt": "The word \"estimated\" in the web page is closest in meaning to",
+        "category": "vocabulary_in_context",
+        "choices": [
+          "already confirmed",
+          "slightly reduced",
+          "separately invoiced",
+          "approximate"
+        ],
+        "answerIndex": 3,
+        "explanation": "A deposit of 25 percent of the 'estimated total' is based on an approximate figure agreed before the event."
+      },
+      {
+        "prompt": "What is NOT stated on the web page?",
+        "category": "not_true",
+        "choices": [
+          "The hotel is close to the airport",
+          "Delegates pay a daily parking fee",
+          "Deposits are due when a booking is made",
+          "Some rooms come with breakfast"
+        ],
+        "answerIndex": 1,
+        "explanation": "The page says that free parking is available for all delegates."
+      },
+      {
+        "prompt": "What will Meridian Pharma pay in total, excluding the deposit rules?",
+        "category": "detail",
+        "choices": [
+          "4,050 euros",
+          "4,650 euros",
+          "3,882 euros",
+          "4,170 euros"
+        ],
+        "answerIndex": 3,
+        "explanation": "Alpine Room 450 + projector 120 = 570; coffee 2 x 6 x 24 = 288; lunch 28 x 24 = 672; rooms 12 x 110 x 2 = 2,640. Total 4,170 euros."
+      },
+      {
+        "prompt": "Why is booking twelve rooms an advantage for Ms. Ibrahim's company?",
+        "category": "inference",
+        "choices": [
+          "It earns the lower nightly price",
+          "It exempts the event from the deposit",
+          "It gives free use of the Ballroom",
+          "It allows free cancellation at any time"
+        ],
+        "answerIndex": 0,
+        "explanation": "The 110-euro rate applies to blocks of ten rooms or more; twelve rooms qualify, whereas fewer would cost 130 euros each."
+      }
+    ]
+  },
+  {
+    "id": "p7-424",
+    "documents": [
+      {
+        "type": "memo",
+        "title": "Manual-handling training",
+        "text": "To: Warehouse staff\nFrom: Health and Safety Office\nSubject: Manual-handling training\n\n[A] All warehouse staff must complete the new manual-handling training before 20 December. [B] The course lasts half a day and is offered in four sessions, listed in the attached schedule. [C] Supervisors will be sent the names of staff who have not attended by 15 December. [D] Employees who work night shifts may attend either of the afternoon sessions, and they will be paid for the time at one and a half times their normal hourly rate.\n\nStaff who are on leave during all of the sessions should contact Human Resources to arrange an alternative. Staff who have not completed the course by 20 December will not be permitted to operate lifting equipment until they have done so."
+      },
+      {
+        "type": "schedule",
+        "title": "Training sessions",
+        "text": "MANUAL-HANDLING TRAINING: SESSIONS\n\nTuesday 2 December, 8:00 to 12:00, Room A\nThursday 4 December, 13:00 to 17:00, Room A\nTuesday 9 December, 13:00 to 17:00, Room B\nThursday 11 December, 8:00 to 12:00, Room B\n\nEach session takes a maximum of twenty people. Places are allocated in order of registration through the intranet. Participants who arrive more than ten minutes late will not be admitted and will have to attend another session. Please wear flat, closed shoes."
+      },
+      {
+        "type": "email",
+        "title": "Training for night staff",
+        "text": "To: Health and Safety Office\nFrom: Lucas Meyer, Night Shift\nSubject: Training for night staff\n\nHello,\n\nI work Sunday to Thursday nights, from 22:00 to 6:00, and my hourly rate is 18 euros. I have been with the company for four years and have not attended any training of this kind before, so I should like to make the most of it. I have read the memo and would like to attend an afternoon session. However, I am on holiday from Monday 8 December to Wednesday 10 December. Could you confirm which session I should register for, and how much I would be paid for the time spent in training?\n\nThank you,\nLucas Meyer"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "In which position marked [A], [B], [C] or [D] does the following sentence best belong? \"Each of those sessions is limited to twenty people, so staff are advised to register early.\"",
+        "category": "sentence_insertion",
+        "choices": [
+          "[A]",
+          "[B]",
+          "[C]",
+          "[D]"
+        ],
+        "answerIndex": 2,
+        "explanation": "The sentence comments on the sessions that are introduced in the sentence just before [C]."
+      },
+      {
+        "prompt": "The word \"alternative\" in the memo is closest in meaning to",
+        "category": "vocabulary_in_context",
+        "choices": [
+          "additional fee",
+          "another option",
+          "written warning",
+          "final deadline"
+        ],
+        "answerIndex": 1,
+        "explanation": "Staff who are away for all sessions must arrange 'an alternative', meaning a different way of completing the training."
+      },
+      {
+        "prompt": "What is NOT true according to the documents?",
+        "category": "not_true",
+        "choices": [
+          "Each session has a maximum number of participants",
+          "Late finishers may not use lifting equipment",
+          "Staff who miss the deadline will lose their jobs",
+          "Night staff may attend afternoon sessions"
+        ],
+        "answerIndex": 2,
+        "explanation": "The only consequence stated is that those who have not completed the course by 20 December cannot operate lifting equipment."
+      },
+      {
+        "prompt": "Which session can Mr. Meyer attend?",
+        "category": "inference",
+        "choices": [
+          "The session on Tuesday 9 December",
+          "The session on Thursday 4 December",
+          "The session on Tuesday 2 December",
+          "The session on Thursday 11 December"
+        ],
+        "answerIndex": 1,
+        "explanation": "He needs an afternoon session; the one on 9 December falls during his holiday (8 to 10 December), leaving 4 December."
+      },
+      {
+        "prompt": "How much will Mr. Meyer be paid for attending?",
+        "category": "detail",
+        "choices": [
+          "72 euros",
+          "54 euros",
+          "144 euros",
+          "108 euros"
+        ],
+        "answerIndex": 3,
+        "explanation": "The session lasts four hours (13:00 to 17:00), paid at 1.5 x 18 = 27 euros an hour: 4 x 27 = 108 euros."
+      }
+    ]
+  },
+  {
+    "id": "p7-425",
+    "documents": [
+      {
+        "type": "article",
+        "title": "New Primary School Approved for Oakfield",
+        "text": "The Brindle education authority has approved plans for a new primary school on the Oakfield site, ending months of debate. [A] The school, designed for 420 pupils, is scheduled to open in September two years from now, at a cost of 14.6 million euros. [B] Three existing schools in the district are operating above capacity, and the authority forecasts that the number of children of primary age will rise by 18 percent over the next decade. [C] The site, a former sports ground, was chosen over two alternatives because it lies within walking distance of the new housing estates and has good road access. [D] Some residents oppose the plan, fearing congestion at the start and end of the school day, and the authority has promised a traffic study before building starts.\n\nPupils from the Hollins area will have priority in admissions, with remaining places allocated by distance from the school."
+      },
+      {
+        "type": "letter",
+        "title": "A parent writes",
+        "text": "14 Larch Road, Hollins\n\nDear Sir or Madam,\n\nI live in Hollins and have two children, aged nine and three. My elder child attends Cranmore School, where classes have grown to 34 pupils. I strongly support the plan for a new school, which I believe is long overdue. My concern is the traffic: Oakfield Lane is narrow, and cars already park on both sides. I should like to know whether my younger child, who will start school in the autumn after next, would have priority for a place, and whether my elder child could transfer.\n\nYours faithfully,\nInes Duarte"
+      },
+      {
+        "type": "email",
+        "title": "Re: A parent writes",
+        "text": "To: Ines Duarte\nFrom: Brindle Education Authority\nSubject: Re: A parent writes\n\nDear Ms. Duarte,\n\nThank you for your support. The traffic study will be completed by March and published on our website. As residents of Hollins, your children would have priority in admissions to the new school. Requests from children already in school elsewhere will be considered only if places remain after the new intake has been allocated, and priority will go to pupils from classes of more than 30.\n\nYours sincerely,\nAdmissions Team"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "In which position marked [A], [B], [C] or [D] does the following sentence best belong? \"Its places should therefore relieve the pressure on those schools almost at once.\"",
+        "category": "sentence_insertion",
+        "choices": [
+          "[A]",
+          "[B]",
+          "[C]",
+          "[D]"
+        ],
+        "answerIndex": 2,
+        "explanation": "'Those schools' are the three overcrowded schools mentioned in the sentence just before [C]."
+      },
+      {
+        "prompt": "The word \"congestion\" in the article is closest in meaning to",
+        "category": "vocabulary_in_context",
+        "choices": [
+          "noise at night",
+          "parking charges",
+          "crowded traffic",
+          "road repairs"
+        ],
+        "answerIndex": 2,
+        "explanation": "Residents fear traffic that is crowded and slow around the school at drop-off and pick-up times."
+      },
+      {
+        "prompt": "What is NOT true about the planned school?",
+        "category": "not_true",
+        "choices": [
+          "It will open in the autumn of next year",
+          "It is designed for 420 pupils",
+          "It will stand on a former sports ground",
+          "A traffic study will precede construction"
+        ],
+        "answerIndex": 0,
+        "explanation": "It is scheduled to open 'in September two years from now'."
+      },
+      {
+        "prompt": "What can be inferred about Ms. Duarte's elder child?",
+        "category": "inference",
+        "choices": [
+          "The child has priority over local residents",
+          "The child must leave Cranmore School",
+          "The child will start at the new school automatically",
+          "A transfer is possible but not guaranteed"
+        ],
+        "answerIndex": 3,
+        "explanation": "Transfers will be considered only if places remain, though priority goes to pupils in classes of more than 30, such as hers (34)."
+      },
+      {
+        "prompt": "What is Ms. Duarte's main concern about the school?",
+        "category": "detail",
+        "choices": [
+          "The cost of the building work",
+          "The size of the planned classes",
+          "Traffic on a narrow nearby road",
+          "The loss of the sports ground"
+        ],
+        "answerIndex": 2,
+        "explanation": "She writes that her concern is the traffic on Oakfield Lane, which is narrow and where cars already park on both sides."
+      }
+    ]
+  },
+  {
+    "id": "p7-426",
+    "documents": [
+      {
+        "type": "notice",
+        "title": "Greenfield Community Garden: plots",
+        "text": "GREENFIELD COMMUNITY GARDEN | Plot allocation for the new season\n\n[A] Plots are available from 1 March for residents of the Greenfield district, at an annual rent of 36 euros for a small plot (10 square metres) and 60 euros for a large plot (20 square metres). [B] Residents aged over 65, or those receiving housing benefit, pay half price. [C] Applicants may request one plot only, and if applications exceed the number of plots available, allocation will be by lottery on 10 February. [D] Plot holders must cultivate at least three-quarters of their plot and may not use chemical pesticides; plots left neglected for more than eight weeks will be reassigned without refund.\n\nWater is supplied from tanks, and a tool shed is shared by all plot holders. A deposit of 20 euros for the shed key is refundable when the key is returned. Visitors are welcome in the garden on Saturday mornings, and school groups should contact the garden team in advance. Volunteers are always needed for the monthly working day, held on the first Sunday of each month."
+      },
+      {
+        "type": "form",
+        "title": "Plot application",
+        "text": "GREENFIELD COMMUNITY GARDEN | APPLICATION\n\nName: Walter Penn\nAge: 68\nAddress: 9 Elm Close, Greenfield\nFirst choice: large plot\nSecond choice: small plot\nWilling to join the garden committee: yes\nExperience: I have kept an allotment elsewhere for ten years\nDate: 28 January"
+      },
+      {
+        "type": "email",
+        "title": "Your plot allocation",
+        "text": "To: Walter Penn\nFrom: Greenfield Community Garden\nSubject: Your plot allocation\n\nDear Mr. Penn,\n\nThank you for applying. Because applications for large plots exceeded the number available, a lottery was held on 10 February, and I am sorry to say that your name was not drawn for a large plot. We are, however, pleased to offer you small plot number 14, your second choice. Please pay the rent and the key deposit by 20 February; the key will be handed to you when you attend the induction on 1 March.\n\nBest wishes,\nThe Garden Team"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "In which position marked [A], [B], [C] or [D] does the following sentence best belong? \"The result of the draw will be sent to each applicant by e-mail within three days.\"",
+        "category": "sentence_insertion",
+        "choices": [
+          "[A]",
+          "[B]",
+          "[C]",
+          "[D]"
+        ],
+        "answerIndex": 3,
+        "explanation": "The result follows the lottery, which is described in the sentence just before [D]."
+      },
+      {
+        "prompt": "The word \"neglected\" in the notice is closest in meaning to",
+        "category": "vocabulary_in_context",
+        "choices": [
+          "carefully planted",
+          "left uncared for",
+          "fenced off",
+          "recently sold"
+        ],
+        "answerIndex": 1,
+        "explanation": "A neglected plot is one that is not looked after."
+      },
+      {
+        "prompt": "What is NOT true about Mr. Penn's application?",
+        "category": "not_true",
+        "choices": [
+          "He asked for a large plot first",
+          "He offered to help run the garden",
+          "He lives in the Greenfield district",
+          "He received the plot he wanted most"
+        ],
+        "answerIndex": 3,
+        "explanation": "He was offered his second choice, a small plot. The other statements are on the form."
+      },
+      {
+        "prompt": "How much must Mr. Penn pay by 20 February?",
+        "category": "detail",
+        "choices": [
+          "56 euros",
+          "38 euros",
+          "36 euros",
+          "80 euros"
+        ],
+        "answerIndex": 1,
+        "explanation": "He is over 65, so the small plot costs half of 36, which is 18 euros; adding the 20-euro key deposit gives 38 euros."
+      },
+      {
+        "prompt": "Why was Mr. Penn not allocated a large plot?",
+        "category": "inference",
+        "choices": [
+          "He did not live close enough to the garden",
+          "He failed to apply before the closing date",
+          "More people applied than there were plots",
+          "He was too old to look after a large plot"
+        ],
+        "answerIndex": 2,
+        "explanation": "The e-mail says applications for large plots exceeded the number available, so a lottery was held, in which he was unlucky."
+      }
+    ]
+  }
+]

@@ -9,24 +9,24 @@
         "category": "vocabulary",
         "choices": [
           "relegated",
-          "restrained",
+          "reconsidered",
           "resolved",
           "restricted"
         ],
         "answerIndex": 3,
-        "explanation": "Deliveries can be 'restricted to' certain hours, meaning limited to them. 'Restrained' is followed by 'from', 'resolved' needs a different construction, and 'relegated' implies demotion rather than a scheduling limit."
+        "explanation": "Deliveries can be 'restricted to' certain hours, meaning limited to them. 'Reconsidered' cannot be followed by 'to the hours', 'resolved' needs a different construction, and 'relegated' implies demotion rather than a scheduling limit."
       },
       {
         "blank": 2,
         "category": "sentence_insertion",
         "choices": [
-          "We trust that this arrangement will resolve the problem described by the council and spare local residents further disturbance at night.",
+          "We trust that this arrangement will resolve the problem described by the council and spare residents further disturbance at night.",
           "We regret that this arrangement will not resolve the problem you have described or spare your neighbors further disturbance at night.",
-          "We trust that this arrangement will have resolved the problem you have described before the first of next month.",
+          "We trust that this arrangement will have resolved the problem you have described well before the new hours begin next month.",
           "We trust that this arrangement will resolve the problem you have described and spare your neighbors further disturbance at night."
         ],
         "answerIndex": 3,
-        "explanation": "'The change will, however, inevitably bring...' contrasts with a stated benefit, so the preceding sentence must express the hope that the problem raised in Mr. Abernathy's letter will be resolved. The reference to the council is unsupported, the sentence that says the problem will not be resolved leaves 'however' without a contrast, and 'will have resolved ... before the first of next month' contradicts the start date of the new hours."
+        "explanation": "'The change will, however, inevitably bring...' contrasts with a stated benefit, so the preceding sentence must express the hope that the problem raised in Mr. Abernathy's letter will be resolved. The reference to the council is unsupported, the sentence that says the problem will not be resolved leaves 'however' without a contrast, and 'will have resolved ... well before the new hours begin next month' contradicts the start date of the new hours."
       },
       {
         "blank": 3,
@@ -331,55 +331,55 @@
   },
   {
     "id": "p6-441",
-    "documentType": "online_chat",
-    "text": "Isabel Moreno [10:02]: Have the auditors replied about the revised schedule?\nGareth Pugh [10:05]: They have. They can begin on Tuesday the 14th, [1] they would need access to the accounts ledger by the preceding Friday, and they have asked for the inventory records to be available on the first day.\nIsabel Moreno [10:06]: That is feasible. [2]\nGareth Pugh [10:08]: Agreed. I'll also ask whether they would [3] a joint session with the tax team on the first morning; the conference room on the third floor is free until noon.\nIsabel Moreno [10:09]: Good idea. Please make sure they understand that the migration to the new system is still [4] to be completed by the 10th. Once it is finished, Dario will email them the login details so that nothing is held up.\nGareth Pugh [10:11]: Understood. I'll write to them this afternoon and copy you in.",
+    "documentType": "memo",
+    "text": "MEMORANDUM\nTo: Isabel Moreno, Finance Director\nFrom: Gareth Pugh, Audit Liaison\nCc: Dario Haynes, IT Support\nDate: 3 March\nSubject: Revised audit schedule\n\nThe external auditors have replied about the revised schedule. They can begin on Tuesday the 14th, [1] they will need access to the accounts ledger by the preceding Friday, and they have asked for the inventory records to be available on the first day.\n\nThese requirements are feasible. [2] I will also ask whether they would [3] a joint session with the tax team on the first morning; the conference room on the third floor is free until noon.\n\nPlease note that the migration to the new system is still [4] to be completed by the 10th. Once it is finished, Dario will email the auditors the login details so that nothing is held up. I will write to them this afternoon and copy you in.\n\nGareth Pugh",
     "questions": [
       {
         "blank": 1,
         "category": "connector",
         "choices": [
-          "as though",
           "even if",
           "provided that",
+          "as though",
           "whereas"
         ],
-        "answerIndex": 2,
+        "answerIndex": 1,
         "explanation": "'Provided that' states the condition on which they can start on the 14th: access to the ledger by the preceding Friday. 'Even if', 'as though' and 'whereas' do not make the access a condition."
       },
       {
         "blank": 2,
         "category": "sentence_insertion",
         "choices": [
-          "However, the migration of the ledger will have to be finished before then, otherwise the data may be incomplete.",
+          "However, the migration of the ledger has been finished since then, so the data may still be incomplete.",
           "Therefore, the migration of the ledger is finished, otherwise the auditors would have no data to examine.",
-          "However, the migration of the ledger will have to be postponed until then, otherwise the data may be incomplete.",
-          "However, the migration of the ledger has been finished since then, so the data may be incomplete."
+          "However, the migration of the ledger will have to be finished before then, otherwise the data may be incomplete.",
+          "However, the migration of the ledger will have to be postponed until then, otherwise the data may be incomplete."
         ],
-        "answerIndex": 0,
-        "explanation": "Access is needed 'by the preceding Friday' and the migration is 'still ... to be completed by the 10th', so the message must say the migration has to be finished before the auditors need the ledger. A migration 'postponed until then' would not meet the deadline, 'has been finished since then' contradicts 'still', and 'is finished' also contradicts 'still to be completed'."
+        "answerIndex": 2,
+        "explanation": "Access is needed 'by the preceding Friday' and the migration is 'still ... to be completed by the 10th', so the memo must say the migration has to be finished before the auditors need the ledger. A migration 'postponed until then' would not meet the deadline, 'has been finished since then' contradicts 'still', and 'is finished' also contradicts 'still ... to be completed'."
       },
       {
         "blank": 3,
         "category": "vocabulary",
         "choices": [
-          "accompany",
-          "accommodate",
+          "accumulate",
           "acquaint",
-          "accumulate"
+          "accommodate",
+          "accompany"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "A schedule can 'accommodate' a joint session, meaning make room for it. 'Accumulate' means gather, 'accompany' means go with, and 'acquaint' means make familiar with."
       },
       {
         "blank": 4,
         "category": "grammar",
         "choices": [
-          "scheduled",
-          "scheduling",
           "schedules",
-          "schedule"
+          "scheduled",
+          "schedule",
+          "scheduling"
         ],
-        "answerIndex": 0,
+        "answerIndex": 1,
         "explanation": "'Is still scheduled to be completed' needs the past participle after 'is'. 'Scheduling', 'schedule' and 'schedules' do not form a passive construction here."
       }
     ]
@@ -461,12 +461,12 @@
         "category": "vocabulary",
         "choices": [
           "reimburse",
-          "reinforce",
-          "reiterate",
+          "revoke",
+          "reconsider",
           "reinstate"
         ],
         "answerIndex": 0,
-        "explanation": "A foundation 'reimburses' travel expenses, meaning it repays them on production of receipts; 'reinforce', 'reinstate' and 'reiterate' do not take 'expenses' sensibly."
+        "explanation": "A foundation 'reimburses' travel expenses, meaning it repays them on production of receipts; 'revoke', 'reconsider' and 'reinstate' do not take 'expenses' sensibly in a sentence about what the Foundation will do for members."
       },
       {
         "blank": 3,
@@ -487,10 +487,10 @@
           "confine",
           "conflict",
           "confess",
-          "confront"
+          "collaborate"
         ],
         "answerIndex": 1,
-        "explanation": "An interest that might 'conflict with' a member's duties is the fixed collocation; 'confront' takes a direct object without 'with', 'confine' means restrict, and 'confess' means admit."
+        "explanation": "An interest that might 'conflict with' a member's duties is the fixed collocation; 'collaborate' implies cooperation, 'confine' means restrict, and 'confess' means admit."
       }
     ]
   },

@@ -32,16 +32,21 @@ class LocalNotificationsScheduler implements ReminderScheduler {
   @override
   bool get isSupported => Platform.isAndroid;
 
-  Future<void> _init() => _ready ??= () async {
-    tz_data.initializeTimeZones();
-    final zone = await FlutterTimezone.getLocalTimezone();
-    tz.setLocalLocation(tz.getLocation(zone.identifier));
-    await _plugin.initialize(
-      settings: const InitializationSettings(
-        android: AndroidInitializationSettings('@mipmap/ic_launcher'),
-      ),
-    );
-  }();
+  // A failed start (unknown time zone, plugin error) is retried next time, not cached.
+  Future<void> _init() => _ready ??=
+      () async {
+        tz_data.initializeTimeZones();
+        final zone = await FlutterTimezone.getLocalTimezone();
+        tz.setLocalLocation(tz.getLocation(zone.identifier));
+        await _plugin.initialize(
+          settings: const InitializationSettings(
+            android: AndroidInitializationSettings('@mipmap/ic_launcher'),
+          ),
+        );
+      }().catchError((Object error) {
+        _ready = null;
+        throw error;
+      });
 
   @override
   Future<bool> requestPermission() async {
