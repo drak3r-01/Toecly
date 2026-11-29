@@ -1,263 +1,471 @@
 [
   {
-    "id": "p5-954",
-    "sentence": "A ___ sum was paid to the former employee in settlement of her claim.",
+    "id": "p5-2544",
+    "sentence": "The ward is chronically ___, so management has launched an urgent drive to hire more nurses.",
     "choices": [
-      "loose",
-      "lump",
-      "lean",
-      "lone"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "'A lump sum' is a single payment. The other adjectives do not collocate with 'sum'."
-  },
-  {
-    "id": "p5-1425",
-    "sentence": "The board resolved that the chairman ___ the discussions with the union on its behalf.",
-    "choices": [
-      "lead",
-      "leads",
-      "led",
-      "leading"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Resolved that' takes the base form. The others are indicative or non-finite."
-  },
-  {
-    "id": "p5-1702",
-    "sentence": "Expense claims must be ___ by original receipts before they can be reimbursed by the finance department.",
-    "choices": [
-      "subcontracted",
-      "substantiated",
-      "substituted",
-      "subsidized"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "Claims are substantiated, meaning proven, by receipts. Substituted, subcontracted and subsidized do not fit with by receipts."
-  },
-  {
-    "id": "p5-1731",
-    "sentence": "Companies are struggling to ___ talented engineers in a highly competitive labour market.",
-    "choices": [
-      "reclaim",
-      "retreat",
-      "retort",
-      "retain"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "Retain engineers means keep them. Retort, retreat and reclaim do not take staff as objects here."
-  },
-  {
-    "id": "p5-1711",
-    "sentence": "The confidentiality clause shall remain in ___ even after the contract has expired.",
-    "choices": [
-      "fortress",
-      "fortune",
-      "fate",
-      "force"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "In force means legally valid. In fate, fortune and fortress are not idiomatic after remain."
-  },
-  {
-    "id": "p5-1311",
-    "sentence": "The firm's accounts will be ___ to independent verification before publication.",
-    "choices": [
-      "subtracted",
-      "subsided",
-      "subscribed",
-      "subjected"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "'Subjected to' means made to undergo. The others do not fit."
-  },
-  {
-    "id": "p5-1694",
-    "sentence": "The longer the negotiations drag on, ___ likely a settlement becomes.",
-    "choices": [
-      "the less",
-      "less",
-      "the lesser",
-      "least"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "The correlative needs 'the' plus a comparative. 'less' lacks 'the', 'least' is superlative and 'the lesser' is not an adverb."
-  },
-  {
-    "id": "p5-1059",
-    "sentence": "The auditors found no evidence of ___ in the company's accounts.",
-    "choices": [
-      "maltreatment",
-      "malfunction",
-      "malpractice",
-      "malnutrition"
+      "underused",
+      "underpaid",
+      "understaffed",
+      "overstaffed"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "'Malpractice' means improper professional conduct. 'Malfunction' relates to equipment, and the others relate to health and abuse."
+    "explanation": "Understaffed means having too few employees. Overstaffed is the opposite and would not prompt hiring, while underpaid and underused describe pay and resources rather than staff numbers."
   },
   {
-    "id": "p5-2101",
-    "sentence": "The merger talks have been held in ___ pending the outcome of the regulator's investigation.",
+    "id": "p5-2446",
+    "sentence": "Calls about billing are automatically ___ to the accounts team, which is open until six.",
     "choices": [
-      "oblivion",
-      "retreat",
-      "dormancy",
-      "abeyance"
+      "retained",
+      "reduced",
+      "reimbursed",
+      "redirected"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "In abeyance means temporarily suspended. Retreat, oblivion and dormancy do not form this idiom with 'held in' to mean paused pending an outcome."
+    "explanation": "Redirected means sent to a different destination. Retained means kept, reduced means made smaller, and reimbursed means repaid, so none describes passing a call to another team."
   },
   {
-    "id": "p5-1406",
-    "sentence": "The ruling applies only ___ the contract was concluded after the new law took effect.",
+    "id": "p5-1259",
+    "sentence": "The consultant billed the client for ___ expenses incurred during the on-site assessment.",
     "choices": [
-      "insofar as",
-      "in view of",
-      "on behalf of",
-      "apart from"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Insofar as' limits scope and introduces a clause. The others are prepositional and need nouns."
-  },
-  {
-    "id": "p5-2183",
-    "sentence": "After the court's order, the administrator moved to ___ the company's remaining assets and repay creditors.",
-    "choices": [
-      "liquidate",
-      "capitalise",
-      "amortise",
-      "consolidate"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "Liquidate means to convert assets into cash, typically to pay creditors in an insolvency. Consolidate means to combine, capitalise means to record as an asset, and amortise means to spread a cost, so none produces cash to repay creditors."
-  },
-  {
-    "id": "p5-2163",
-    "sentence": "The union issued an ___ demanding a pay rise within a week or it would strike.",
-    "choices": [
-      "invitation",
-      "injunction",
-      "inquiry",
-      "ultimatum"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "An ultimatum is a final demand backed by a threat. An invitation is a polite request, an injunction is a court order that a union cannot issue, and an inquiry is a request for information, so none of them carries the threat to strike."
-  },
-  {
-    "id": "p5-1255",
-    "sentence": "The accounts were prepared ___ accordance with international financial reporting standards.",
-    "choices": [
-      "on",
-      "in",
-      "under",
-      "by"
+      "sporadic",
+      "incidental",
+      "marginal",
+      "casual"
     ],
     "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "Incidental means minor and secondary to the main work. Casual describes informal attitudes or work, marginal is an economics term, and sporadic means happening at irregular intervals, so none fits expenses billed to a client."
+  },
+  {
+    "id": "p5-1635",
+    "sentence": "The contract will be terminated, ___ the supplier fail to remedy the breach within fourteen days.",
+    "choices": [
+      "should",
+      "would",
+      "might",
+      "whereas"
+    ],
+    "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'In accordance with' is the fixed phrase. 'On', 'under' and 'by' do not combine with 'accordance'."
+    "explanation": "'Should' at the start of an inverted conditional replaces 'if'. 'whereas' contrasts, and 'would' and 'might' do not make this inversion."
   },
   {
-    "id": "p5-1722",
-    "sentence": "The company plans to ___ a hiring freeze until the end of the fiscal year.",
+    "id": "p5-1279",
+    "sentence": "The pay rise was ___ on the union accepting a revised schedule of working hours.",
     "choices": [
-      "impose",
-      "impeach",
-      "impart",
-      "impair"
+      "consistent",
+      "conducive",
+      "contingent",
+      "consequent"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "Impose a freeze means enforce it. Impart, impair and impeach do not collocate with freeze."
+    "explanation": "'Contingent on' means dependent on. 'Consequent' needs 'upon' or 'to', 'conducive' needs 'to', and 'consistent' needs 'with'."
   },
   {
-    "id": "p5-1451",
-    "sentence": "The project manager had to ___ the team's expectations after the first round of budget cuts.",
+    "id": "p5-2438",
+    "sentence": "The sudden departures left the finance team ___ understaffed during the year-end close.",
     "choices": [
-      "temper",
-      "tender",
-      "tamper",
-      "taper"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "'Temper expectations' means moderate them. The others do not collocate."
-  },
-  {
-    "id": "p5-1209",
-    "sentence": "___ the volatility of commodity markets, the treasury team hedges every long-term purchase contract.",
-    "choices": [
-      "Lest",
-      "Despite that",
-      "Given",
-      "Provided"
+      "severity",
+      "severe",
+      "severely",
+      "severed"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'Given' followed by a noun phrase means 'considering'. 'Despite that' needs a different structure, 'Provided' needs 'that', and 'Lest' needs a clause."
+    "explanation": "An adverb is needed to modify 'understaffed', so 'severely' is correct. 'Severe' is an adjective, 'severity' is a noun, and 'severed' is the participle of 'sever', meaning cut off."
   },
   {
-    "id": "p5-2068",
-    "sentence": "By the time regulators noticed the problem, the bank ___ millions in unlawful fees.",
+    "id": "p5-2277",
+    "sentence": "The consultant to ___ the report was originally addressed has since left the firm.",
     "choices": [
-      "has been charging",
-      "would charge",
-      "was charged",
-      "had been charging"
+      "whom",
+      "which",
+      "who",
+      "whose"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "A preposition must be followed by whom when the noun is a person. Who is the subject or informal object form, whose shows possession, and which refers to things."
+  },
+  {
+    "id": "p5-2291",
+    "sentence": "The firm will need ___ three months to complete the audit of its overseas subsidiaries.",
+    "choices": [
+      "one another",
+      "another",
+      "other",
+      "others"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'Another' can precede a plural number with the meaning 'a further'. 'Other' needs 'the' here, 'others' is a pronoun, and 'one another' is a reciprocal pronoun."
+  },
+  {
+    "id": "p5-1453",
+    "sentence": "The firm relies heavily on ___ labour during the peak season, which runs from October to December.",
+    "choices": [
+      "seasonal",
+      "cyclical",
+      "annual",
+      "recurrent"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "Seasonal labour is hired only for a particular time of year. Cyclical describes economic or repeating patterns, annual means once a year, and recurrent means happening repeatedly, none of which describes temporary peak-season workers."
+  },
+  {
+    "id": "p5-2523",
+    "sentence": "The brand paid a popular ___ to feature its trainers in videos watched by her two million followers.",
+    "choices": [
+      "reporter",
+      "critic",
+      "commentator",
+      "influencer"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "An influencer is a social media figure who promotes products to followers. A commentator, critic and reporter comment on or report events and would not be paid to promote trainers to followers."
+  },
+  {
+    "id": "p5-613",
+    "sentence": "Anyone ___ to attend the workshop should register with the HR office before Friday.",
+    "choices": [
+      "to wish",
+      "wishes",
+      "wishing",
+      "wished"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "A present participle reduces an active relative clause ('who wishes to attend'). 'wished' is passive, 'wishes' adds a second finite verb, and 'to wish' does not fit."
+  },
+  {
+    "id": "p5-1679",
+    "sentence": "He ___ the meeting; I saw him board a flight to Singapore an hour before it began.",
+    "choices": [
+      "can't have attended",
+      "should have attended",
+      "needn't have attended",
+      "must have attended"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'Can't have' expresses a logical impossibility. The others express certainty, a missed duty or lack of need."
+  },
+  {
+    "id": "p5-2390",
+    "sentence": "The study was carried out ___ the national institute of statistics, which supplied the raw data.",
+    "choices": [
+      "in competition with",
+      "in opposition to",
+      "in conjunction with",
+      "in contrast with"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'In conjunction with' means together with. 'In contrast with' compares differences, 'in opposition to' means against, and 'in competition with' means rivalling."
+  },
+  {
+    "id": "p5-2001",
+    "sentence": "The vendor built a ___ solution tailored to the client's workflows rather than selling an off-the-shelf package.",
+    "choices": [
+      "peculiar",
+      "bespoke",
+      "generic",
+      "customary"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "Bespoke means made specially for a particular customer. Generic means standard, customary means usual, and peculiar means strange, so none matches a solution tailored rather than off-the-shelf."
+  },
+  {
+    "id": "p5-2328",
+    "sentence": "We will support you in ___ you decide to do about the supplier's revised offer.",
+    "choices": [
+      "whoever",
+      "whatever",
+      "however",
+      "whichever"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'Whatever' stands alone as the object of 'do'. 'Whichever' needs a noun or 'of', 'whoever' refers to people, and 'however' means in whatever way."
+  },
+  {
+    "id": "p5-1253",
+    "sentence": "Funding is ___ on the project meeting its environmental milestones by the end of June.",
+    "choices": [
+      "committed",
+      "obligated",
+      "restricted",
+      "conditional"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "Conditional on means dependent on something happening. Obligated and committed need 'to', and restricted needs 'to' or 'by' and means limited."
+  },
+  {
+    "id": "p5-1248",
+    "sentence": "The new director is known for her ___ attention to detail in contract negotiations.",
+    "choices": [
+      "monotonous",
+      "modest",
+      "momentous",
+      "meticulous"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "'Meticulous' means extremely careful. 'Monotonous' means repetitive, 'momentous' means significant, and 'modest' means humble."
+  },
+  {
+    "id": "p5-1285",
+    "sentence": "The firm's reluctance to ___ its pricing model prompted several loyal clients to switch suppliers.",
+    "choices": [
+      "rebuke",
+      "revise",
+      "revoke",
+      "retrieve"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "'Revise a model' means change it. 'Revoke' means cancel, 'rebuke' means scold, and 'retrieve' means recover."
+  },
+  {
+    "id": "p5-2545",
+    "sentence": "By the time our delegation reached Osaka, the rival firm ___ signed the exclusive distribution agreement.",
+    "choices": [
+      "has already",
+      "would already",
+      "was already",
+      "had already"
     ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "The past perfect continuous shows an action in progress before a past point. 'Has been charging' is present perfect, and 'was charged' and 'would charge' change the meaning."
+    "explanation": "A past event completed before another past event ('reached') takes the past perfect. 'Has already' is a present perfect, 'would already' lacks 'have', and 'was already' cannot combine with a bare participle in this active sense."
   },
   {
-    "id": "p5-2116",
-    "sentence": "Rival firms have started to ___ our customers by offering aggressive introductory rates.",
+    "id": "p5-712",
+    "sentence": "The ceremony will ___ the achievements of employees who have served the company for twenty years.",
     "choices": [
-      "loot",
-      "poach",
-      "ransack",
-      "plunder"
+      "eulogise",
+      "commemorate",
+      "thank",
+      "congratulate"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "To poach customers is to lure them away from a competitor. Plunder, ransack and loot describe violent theft of property and are not used for winning over clients."
+    "explanation": "To commemorate achievements is to mark and honour them. Congratulate and thank take people as objects, and eulogise means to give a speech praising someone, usually who has died."
   },
   {
-    "id": "p5-1676",
-    "sentence": "The invoice does not appear in the system, so the supplier ___ it to the wrong address.",
+    "id": "p5-2331",
+    "sentence": "___ the generous subsidy, the project would never have got off the ground.",
     "choices": [
-      "had to send",
-      "must have sent",
-      "can't have sent",
-      "needn't have sent"
+      "Has it not been for",
+      "Was it not for",
+      "Would it not be for",
+      "Had it not been for"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "Had it not been for is the inverted third conditional meaning if it had not been for. Has it not been, was it not and would it not be do not match the past perfect meaning with would have."
+  },
+  {
+    "id": "p5-2310",
+    "sentence": "Reforms were introduced to strengthen the ___ of directors to the shareholders who elect them.",
+    "choices": [
+      "accountability",
+      "accounting",
+      "accountant",
+      "accountable"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "A noun is needed after 'the' and before 'of': 'accountability' means being answerable for one's actions. 'Accountable' is an adjective, 'accountant' is a person, and 'accounting' is a gerund or noun for bookkeeping."
+  },
+  {
+    "id": "p5-1308",
+    "sentence": "Strong sales in Asia helped to ___ the weakness in the European market.",
+    "choices": [
+      "offset",
+      "offend",
+      "offload",
+      "outset"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "'Offset a weakness' means counterbalance it. 'Outset' is a noun, 'offend' means insult, and 'offload' means unload."
+  },
+  {
+    "id": "p5-1690",
+    "sentence": "We were made ___ our security passes at the reception desk before entering the building.",
+    "choices": [
+      "shown",
+      "to show",
+      "show",
+      "showing"
     ],
     "answerIndex": 1,
     "category": "grammar",
-    "explanation": "'Must have' expresses a logical deduction about the past. The others deny, express no need or obligation."
+    "explanation": "The passive of 'make someone do' takes 'to' plus infinitive. The others are not used in this pattern."
   },
   {
-    "id": "p5-2148",
-    "sentence": "The group has pursued ___ growth through a string of bolt-on acquisitions rather than expanding existing operations.",
+    "id": "p5-2543",
+    "sentence": "The room rate includes ___ breakfast and unlimited access to the fitness centre and spa.",
     "choices": [
-      "artificial",
-      "inorganic",
-      "synthetic",
-      "mechanical"
+      "gratuitous",
+      "indiscriminate",
+      "courteous",
+      "complimentary"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "'Complimentary' means provided free of charge. 'Gratuitous' means unnecessary, 'courteous' means polite, and 'indiscriminate' means done without careful selection, so none describes a free meal."
+  },
+  {
+    "id": "p5-2323",
+    "sentence": "It was not until the regulator intervened that the firm ___ the faulty products.",
+    "choices": [
+      "recalled",
+      "had recalled",
+      "has recalled",
+      "would recall"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "In It was not until ... that, the second clause takes the simple past because both events are narrated in sequence. Had recalled and would recall shift the time frame, and has recalled needs a link to the present."
+  },
+  {
+    "id": "p5-2300",
+    "sentence": "A ___ analysis of the three tenders showed that the cheapest was also the least reliable.",
+    "choices": [
+      "comparing",
+      "comparative",
+      "comparatively",
+      "comparable"
     ],
     "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'Comparative' describes an analysis that sets things side by side. 'Comparable' means similar in quality, 'comparatively' is an adverb that cannot modify a noun, and 'comparing' does not work as a modifier here."
+  },
+  {
+    "id": "p5-1835",
+    "sentence": "The new regulations apply ___ to companies with more than two hundred and fifty employees.",
+    "choices": [
+      "exclusively",
+      "exclusive",
+      "exclusion",
+      "exclusivity"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "An adverb modifies the verb 'apply': 'exclusively'. 'Exclusive' is an adjective; 'exclusion' and 'exclusivity' are nouns."
+  },
+  {
+    "id": "p5-1631",
+    "sentence": "If only the committee ___ more carefully before approving the acquisition last year.",
+    "choices": [
+      "were deliberating",
+      "had deliberated",
+      "has deliberated",
+      "would deliberate"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'If only' with a past regret needs the past perfect. The others refer to present or future."
+  },
+  {
+    "id": "p5-1271",
+    "sentence": "So thorough ___ the investigation that not a single transaction escaped the auditors' attention.",
+    "choices": [
+      "did",
+      "had",
+      "were",
+      "was"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'So + adjective' at the start requires inversion with 'be': 'was the investigation'. 'did' and 'had' do not fit the adjective, and 'were' is plural."
+  },
+  {
+    "id": "p5-1344",
+    "sentence": "The bank has ___ tighter lending criteria in response to rising default rates.",
+    "choices": [
+      "assumed",
+      "espoused",
+      "adopted",
+      "ratified"
+    ],
+    "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "Inorganic growth comes from acquisitions rather than from expanding existing operations. Artificial, synthetic and mechanical do not form this business term, which contrasts with organic growth."
+    "explanation": "To adopt criteria is to start using them. Assumed means taken for granted or taken on, as with a role, espoused applies to beliefs or causes, and ratified means formally approved by a higher authority."
+  },
+  {
+    "id": "p5-2270",
+    "sentence": "The board will not approve the budget unless the forecasts ___ upwards to reflect the new tariffs.",
+    "choices": [
+      "will be revised",
+      "would be revised",
+      "are not revised",
+      "are revised"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "Unless already carries the sense if not, so its verb is affirmative and in the present for future reference. Are not revised doubles the negative, and will be revised and would be revised do not follow unless here."
+  },
+  {
+    "id": "p5-2394",
+    "sentence": "Access to the archive is granted ___ users will not copy or publish any material without permission.",
+    "choices": [
+      "on the understanding that",
+      "in spite of",
+      "for fear that",
+      "in view of"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "On the understanding that introduces a condition accepted by both sides. In view of and in spite of are followed by noun phrases, and for fear that expresses worry about a possible outcome."
+  },
+  {
+    "id": "p5-1611",
+    "sentence": "Employees may work remotely ___ they remain available during core hours and attend mandatory meetings.",
+    "choices": [
+      "as though",
+      "even though",
+      "provided that",
+      "notwithstanding that"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Provided that' introduces a condition. 'notwithstanding that' and 'even though' are concessive, and 'as though' introduces a comparison."
+  },
+  {
+    "id": "p5-2285",
+    "sentence": "The board awarded her a special bonus ___ her role in closing the Asian acquisition.",
+    "choices": [
+      "in the absence of",
+      "in default of",
+      "in recognition of",
+      "in contravention of"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'In recognition of' gives the reason for a reward. 'In contravention of' means breaking a rule, 'in default of' means failing to provide, and 'in the absence of' means without."
+  },
+  {
+    "id": "p5-2110",
+    "sentence": "Had the board consulted shareholders earlier, last spring's takeover ___ less bitterly contested.",
+    "choices": [
+      "would have had",
+      "would have been",
+      "had been",
+      "would surely be"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "An inverted third conditional needs 'would have' plus a past participle in the result clause. 'Would surely be' is present or future, 'had been' is a past perfect that cannot follow a conditional, and 'would have had' cannot take a participle."
   },
   {
     "id": "p5-1327",
@@ -273,250 +481,42 @@
     "explanation": "'Open to negotiation' is the fixed phrase. The others are not."
   },
   {
-    "id": "p5-1681",
-    "sentence": "The new regulations ___ to take effect from the first of January, according to the ministry.",
+    "id": "p5-2535",
+    "sentence": "Retraining grants will be offered to ___ long-term unemployed in the region.",
     "choices": [
-      "are expecting",
-      "are expected",
-      "have expected",
-      "expect"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "A passive reporting verb is used with a thing subject. The active forms need a person subject."
-  },
-  {
-    "id": "p5-2060",
-    "sentence": "The cost of the acquired patent will be ___ on a straight-line basis over its twelve-year legal life.",
-    "choices": [
-      "depleted",
-      "reimbursed",
-      "levied",
-      "amortised"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "Amortise means to spread the cost of an intangible asset over its useful life. Depleted applies to natural resources, reimbursed means repaid, and levied means imposed as a charge, so none describes spreading a patent's cost."
-  },
-  {
-    "id": "p5-1892",
-    "sentence": "The company intends to ___ its combined purchasing volume to secure better terms from key suppliers.",
-    "choices": [
-      "leverage",
-      "levitate",
-      "levy",
-      "level"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "To 'leverage' means to use as an advantage. 'Levy' means to impose a charge, 'levitate' means to float, and 'level' means to flatten."
-  },
-  {
-    "id": "p5-2052",
-    "sentence": "Critics argue that planned ___ forces consumers to replace their devices every few years.",
-    "choices": [
-      "redundancy",
-      "obsolescence",
-      "depreciation",
-      "expiry"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "Planned obsolescence is the deliberate design of products to become outdated. Depreciation is an accounting fall in value, redundancy is a job no longer being needed, and expiry is the end of a validity period, so none forms the fixed phrase."
-  },
-  {
-    "id": "p5-1689",
-    "sentence": "She had her laptop ___ during the flight, so she could not finish the report.",
-    "choices": [
-      "steal",
-      "to steal",
-      "stealing",
-      "stolen"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'Have something done' with an unfortunate event needs a past participle. The others are active."
-  },
-  {
-    "id": "p5-2002",
-    "sentence": "The team will ___ on the prototype after each round of user testing until the design is settled.",
-    "choices": [
-      "recur",
-      "iterate",
-      "rotate",
-      "reiterate"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "Iterate on something means to refine it through repeated cycles. Reiterate means to repeat a statement, recur means to happen again, and rotate means to turn, so none takes 'on the prototype' with this meaning."
-  },
-  {
-    "id": "p5-1716",
-    "sentence": "The firm is seeking legal ___ after a competitor copied its patented design.",
-    "choices": [
-      "recourse",
-      "reprisal",
-      "recital",
-      "remorse"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "Legal recourse means the right to seek a remedy in court. Remorse, recital and reprisal do not fit with seeking legal."
-  },
-  {
-    "id": "p5-2177",
-    "sentence": "It is high time the company ___ its outdated pricing structure, which no longer reflects costs.",
-    "choices": [
-      "revises",
-      "will revise",
-      "revised",
-      "revising"
+      "an",
+      "such",
+      "the",
+      "a"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'It is high time' is followed by the past simple, with a present or future meaning. 'Revises', 'will revise' and 'revising' do not fit."
+    "explanation": "'The' combines with an adjective to refer to a whole group of people ('the unemployed'). 'A' and 'an' cannot be used with plural group reference, and 'such' makes no sense before the adjective."
   },
   {
-    "id": "p5-2140",
-    "sentence": "The client's ___ attitude, rejecting every proposal without discussion, made the negotiation almost impossible.",
+    "id": "p5-2332",
+    "sentence": "Few, ___ any, of the complaints were resolved within the deadline stated in the service agreement.",
     "choices": [
-      "insolvent",
-      "indifferent",
-      "intransigent",
-      "inexperienced"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "Intransigent means refusing to change one's position. Inexperienced means lacking practice, indifferent means not caring, and insolvent means unable to pay debts, so none of them describes someone rejecting every proposal."
-  },
-  {
-    "id": "p5-1653",
-    "sentence": "Several staff objected to ___ asked to relocate without any notice or compensation.",
-    "choices": [
-      "be",
-      "having",
-      "being",
-      "been"
+      "unless",
+      "whether",
+      "if",
+      "when"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'Object to' takes a gerund, and the passive needs 'being asked'. 'be' and 'been' are incomplete and 'having' makes an active form."
+    "explanation": "Few, if any is a fixed elliptical phrase. When, unless and whether cannot form the same elliptical meaning."
   },
   {
-    "id": "p5-1232",
-    "sentence": "The proposal drew ___ criticism from analysts who doubted the projected synergies.",
+    "id": "p5-2274",
+    "sentence": "Several branches have had difficulty ___ qualified staff since the new technology hub opened nearby.",
     "choices": [
-      "scattered",
-      "scanty",
-      "scarce",
-      "scathing"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "'Scathing criticism' is severe. 'Scarce' and 'scanty' mean limited in quantity, and 'scattered' means widespread."
-  },
-  {
-    "id": "p5-1345",
-    "sentence": "The audit uncovered a series of ___ transactions between the firm and its parent company.",
-    "choices": [
-      "irregular",
-      "irritable",
-      "irrelevant",
-      "irrational"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "'Irregular transactions' means improper or unusual. The others do not collocate."
-  },
-  {
-    "id": "p5-2031",
-    "sentence": "Cocoa prices tend to ___ widely depending on harvest conditions in West Africa.",
-    "choices": [
-      "accelerate",
-      "fluctuate",
-      "dwindle",
-      "inflate"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "Fluctuate means to rise and fall irregularly, and it needs no object. Accelerate means to speed up, dwindle means to shrink steadily, and inflate needs an object, so none of them describes prices that swing widely."
-  },
-  {
-    "id": "p5-937",
-    "sentence": "The consultant's recommendations were ___ with scepticism by the senior managers.",
-    "choices": [
-      "resumed",
-      "reproached",
-      "received",
-      "reserved"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "'Received with scepticism' means met with doubt. 'Reserved' means booked, 'reproached' means blamed, and 'resumed' means restarted."
-  },
-  {
-    "id": "p5-2054",
-    "sentence": "Accountants must ___ the bank statement with the cash book at each month-end.",
-    "choices": [
-      "reconcile",
-      "reinforce",
-      "reciprocate",
-      "reimburse"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "Reconcile means to compare two sets of records and make them agree. Reimburse means to repay money, reciprocate means to respond in kind, and reinforce means to strengthen, so none can take 'with the cash book' in this sense."
-  },
-  {
-    "id": "p5-1443",
-    "sentence": "The ___ of the legal team's advice prevented a costly mistake.",
-    "choices": [
-      "timeliness",
-      "timelessly",
-      "timely",
-      "timelier"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "A noun is needed after 'The'. The others are adjectives or an adverb."
-  },
-  {
-    "id": "p5-1633",
-    "sentence": "Provided the deposit ___ in full by the fifth, your reservation will be guaranteed.",
-    "choices": [
-      "is paid",
-      "has paid",
-      "was paid",
-      "pays"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "After 'provided' a present-tense passive refers to the future. 'was paid' has wrong tense, and the active forms do not fit."
-  },
-  {
-    "id": "p5-1249",
-    "sentence": "The court ordered that the funds be ___ pending the outcome of the appeal.",
-    "choices": [
-      "frozen",
-      "fused",
-      "folded",
-      "fixed"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "'Frozen funds' means unavailable for use. 'Fixed', 'fused' and 'folded' do not collocate with 'funds' in this sense."
-  },
-  {
-    "id": "p5-1205",
-    "sentence": "Seldom ___ a company recovered so quickly from a recall of this magnitude.",
-    "choices": [
-      "will",
-      "is",
-      "has",
-      "does"
+      "to retaining",
+      "to retain",
+      "retaining",
+      "retain"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'Seldom' triggers inversion; with a past participle 'recovered' the present perfect 'has' is needed. 'does' and 'will' require a bare verb, and 'is' needs a different participle."
+    "explanation": "Have difficulty is followed by a gerund. To retain, to retaining and retain use the wrong verb form after difficulty."
   }
 ]

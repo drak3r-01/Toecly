@@ -1,523 +1,94 @@
 [
   {
-    "id": "p5-2204",
-    "sentence": "Remarkably ___ of the applicants had any experience in the sector, so the post remained vacant.",
+    "id": "p5-1640",
+    "sentence": "___ as I respect the director, I cannot support her proposal to cut the research budget.",
     "choices": [
-      "a few",
-      "a little",
-      "few",
-      "little"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'Few' has a negative sense that suits 'remarkably' and the vacant post. 'A few' is positive and does not combine with 'any', and 'little' and 'a little' are used with uncountable nouns."
-  },
-  {
-    "id": "p5-2238",
-    "sentence": "Import duties made shipping the equipment ___ expensive for most small manufacturers.",
-    "choices": [
-      "prohibition",
-      "prohibitive",
-      "prohibited",
-      "prohibitively"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "An adverb is needed to modify the adjective 'expensive': 'prohibitively'. 'Prohibitive' and 'prohibited' are adjectives, and 'prohibition' is a noun."
-  },
-  {
-    "id": "p5-2271",
-    "sentence": "The quoted rate is ___ all taxes and handling charges, so nothing further will be added.",
-    "choices": [
-      "conducive to",
-      "contrary to",
-      "exclusive of",
-      "inclusive of"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'Inclusive of' means including, which matches 'nothing further will be added'. 'Exclusive of' means not including, 'conducive to' means helping to bring about, and 'contrary to' means opposed to."
-  },
-  {
-    "id": "p5-2342",
-    "sentence": "The warehouse, the roof ___ was badly damaged in the storm, has been closed for repairs.",
-    "choices": [
-      "whose",
-      "of which",
-      "which",
-      "from which"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "The roof of which links the roof to the warehouse after a determiner. The roof whose would duplicate the article, the roof which lacks the needed preposition, and from which would suggest origin, not possession."
-  },
-  {
-    "id": "p5-2367",
-    "sentence": "Were it not for the weak pound, our UK subsidiary ___ profitable at present.",
-    "choices": [
-      "had been",
-      "would have been",
-      "would be",
-      "will have been"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "Were it not for + noun phrase is an inverted unreal present condition, so the result takes would + base form. Would have been, had been and will have been point to past or future completion and clash with at present."
-  },
-  {
-    "id": "p5-2304",
-    "sentence": "Management was ___ of the junior staff's workload and moved the reporting deadline back a week.",
-    "choices": [
-      "considering",
-      "considered",
-      "considerable",
-      "considerate"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'Considerate of' means thoughtful about other people's needs. 'Considerable' means large, and 'considering' and 'considered' cannot be followed by 'of' with this meaning."
-  },
-  {
-    "id": "p5-2338",
-    "sentence": "By the time the external auditors arrive in March, the finance team ___ the entire ledger.",
-    "choices": [
-      "reconciled",
-      "had reconciled",
-      "will have reconciled",
-      "has reconciled"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "The future perfect (will have + past participle) marks completion before a future point introduced by by the time. Had reconciled and reconciled look back from a past viewpoint, and has reconciled cannot express a completion that is still ahead."
-  },
-  {
-    "id": "p5-2396",
-    "sentence": "Exports to Asia fell by six per cent; ___, sales within the eurozone grew steadily.",
-    "choices": [
-      "likewise",
-      "conversely",
-      "accordingly",
-      "otherwise"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "Conversely introduces an opposite situation. Likewise suggests a similar one, accordingly signals a result, and otherwise means if not, so none marks a contrast between two trends."
-  },
-  {
-    "id": "p5-2400",
-    "sentence": "The delay was more a matter of poor coordination ___ of any technical failure.",
-    "choices": [
-      "but",
-      "than",
-      "rather",
-      "as"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "More ... than is the comparative correlative. As belongs to as ... as, but is a coordinator, and rather needs than."
-  },
-  {
-    "id": "p5-2344",
-    "sentence": "___ of the new hires have a background in logistics rather than finance.",
-    "choices": [
-      "The most",
-      "Mostly",
+      "Much",
+      "Many",
       "Most",
-      "Almost"
+      "Very"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'Most of' is followed by a definite plural noun phrase. 'Almost' and 'mostly' are adverbs that cannot be followed by 'of the', and 'the most' does not combine with 'of the new hires' here."
+    "explanation": "'Much as' introduces a concession meaning 'although'. The others are not used in this fixed pattern."
   },
   {
-    "id": "p5-2341",
-    "sentence": "The compliance officer is directly answerable ___ the audit committee for any failure to report breaches.",
+    "id": "p5-1087",
+    "sentence": "The firm has ___ the market with cheaper alternatives to well-known brands.",
     "choices": [
-      "for",
-      "over",
-      "to",
-      "with"
+      "drowned",
+      "submerged",
+      "flooded",
+      "soaked"
     ],
     "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "One is 'answerable to' a person or body 'for' something. 'For' is already used later in the sentence, and 'with' and 'over' do not follow 'answerable' in this sense."
+    "category": "vocabulary",
+    "explanation": "Flooded means filled with an excessive supply. Drowned and submerged mean covered by water and take 'in', and soaked means made wet, so none pairs with 'the market with'."
   },
   {
-    "id": "p5-2233",
-    "sentence": "The insurer rejected the policyholder's claim ___ insufficient supporting documentation and inconsistent dates.",
+    "id": "p5-2345",
+    "sentence": "The negotiators were on the point of ___ an agreement when the union delegation walked out.",
     "choices": [
-      "on the eve of",
-      "on the grounds of",
-      "on the verge of",
-      "on the point of"
+      "reaching",
+      "to have reached",
+      "to reach",
+      "reach"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "On the point of is followed by a gerund because of is a preposition. To reach, reach and to have reached are not possible after that phrase."
+  },
+  {
+    "id": "p5-1669",
+    "sentence": "By the time the new system goes live in June, the team ___ it for eight months.",
+    "choices": [
+      "had been testing",
+      "would have been testing",
+      "has been testing",
+      "will have been testing"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'By the time' with a present verb requires the future perfect continuous. The others are past or present forms."
+  },
+  {
+    "id": "p5-1756",
+    "sentence": "The company has been placed under close ___ by regulators following repeated safety violations.",
+    "choices": [
+      "scrimmage",
+      "scrutiny",
+      "scripture",
+      "scruple"
     ],
     "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'On the grounds of' introduces the reason for a decision. 'On the verge of' and 'on the point of' mean about to, and 'on the eve of' means just before an event."
+    "category": "vocabulary",
+    "explanation": "Under scrutiny means closely examined. The others do not follow under close."
   },
   {
-    "id": "p5-2375",
-    "sentence": "Counsel strongly advised the directors ___ any public statement until the investigation was complete.",
+    "id": "p5-2090",
+    "sentence": "A well-timed discount can ___ hesitant buyers into completing their purchase before the offer expires.",
     "choices": [
-      "to make",
-      "against making",
-      "from making",
-      "not making"
+      "implore",
+      "coax",
+      "urge",
+      "exhort"
     ],
     "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "Advise someone against + gerund recommends not doing something. Not making and from making do not follow advise, and to make would recommend the opposite action."
+    "category": "vocabulary",
+    "explanation": "Coax means to persuade gently, and it takes the pattern 'coax someone into doing'. Urge, exhort and implore are followed by 'to + infinitive', so they do not work with 'into completing'."
   },
   {
-    "id": "p5-2267",
-    "sentence": "Please countersign the amendment by Friday; ___, the existing terms will remain in force.",
+    "id": "p5-2174",
+    "sentence": "The retailer's generous returns policy is intended to ___ customers' fears about buying online for the first time.",
     "choices": [
-      "otherwise",
-      "nevertheless",
-      "likewise",
-      "moreover"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "Otherwise means if you do not do that, so it states the consequence of non-compliance. Nevertheless, likewise and moreover link ideas without expressing a consequence."
-  },
-  {
-    "id": "p5-2348",
-    "sentence": "___ I am aware, the supplier has not yet been informed of the revised specifications.",
-    "choices": [
-      "As far as",
-      "As long as",
-      "As much as",
-      "As well as"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "As far as I am aware is the fixed phrase for the extent of one's knowledge. As long as sets a condition, as much as compares quantity, and as well as means in addition to, so none can precede I am aware."
-  },
-  {
-    "id": "p5-2352",
-    "sentence": "The vendor needs advance notice of any change to the specifications; the earlier, ___.",
-    "choices": [
-      "the better",
-      "the more",
-      "the best",
-      "the soonest"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "The earlier, the better is the paired comparative structure. The best is a superlative, the more lacks an adjective, and the soonest does not match the earlier."
-  },
-  {
-    "id": "p5-2365",
-    "sentence": "A number of shareholders ___ expressed concern over the proposed cut to the annual dividend.",
-    "choices": [
-      "has",
-      "is",
-      "have",
-      "being"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "A number of is followed by a plural verb because it means several. Has and is are singular, and being is not a finite verb."
-  },
-  {
-    "id": "p5-2310",
-    "sentence": "Reforms were introduced to strengthen the ___ of directors to the shareholders who elect them.",
-    "choices": [
-      "accountability",
-      "accounting",
-      "accountant",
-      "accountable"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "A noun is needed after 'the' and before 'of': 'accountability' means being answerable for one's actions. 'Accountable' is an adjective, 'accountant' is a person, and 'accounting' is a gerund or noun for bookkeeping."
-  },
-  {
-    "id": "p5-2292",
-    "sentence": "The CEO spoke as though the merger ___ been approved, although the regulator had not yet ruled.",
-    "choices": [
-      "would already",
-      "has already",
-      "was already",
-      "had already"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "As though + past perfect describes an unreal or untrue past situation, with had already + been. Has already been is a present perfect not suited to a past report, and would already been and was already been are ungrammatical."
-  },
-  {
-    "id": "p5-2241",
-    "sentence": "The new chief executive intends to devote the first year ___ the company's fragmented supply chain.",
-    "choices": [
-      "for overhauling",
-      "overhauling",
-      "to overhaul",
-      "to overhauling"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "Devote something to is followed by a gerund because to is a preposition. To overhaul and overhauling lack the structure, and for overhauling uses the wrong preposition."
-  },
-  {
-    "id": "p5-2245",
-    "sentence": "The two founders rarely agreed, yet they respected ___ judgement on financial matters.",
-    "choices": [
-      "each other's",
-      "each other",
-      "one another",
-      "themselves"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "A possessive is needed before 'judgement': 'each other's'. 'Each other' and 'one another' lack the possessive ending, and 'themselves' is a reflexive pronoun."
-  },
-  {
-    "id": "p5-2361",
-    "sentence": "It is imperative ___ every invoice be countersigned before any payment is released.",
-    "choices": [
-      "whether",
-      "which",
-      "that",
-      "how"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "After an adjective of necessity such as imperative, a that-clause takes the subjunctive be. Whether suggests doubt, which needs an antecedent, and how would imply manner."
-  },
-  {
-    "id": "p5-2287",
-    "sentence": "The merger collapsed at the last minute, ___ more than two thousand employees without a job.",
-    "choices": [
-      "being left",
-      "to leave",
-      "left",
-      "leaving"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "A present participle clause expresses the result of the main action. To leave and left do not form a result clause, and being left would need a person subject."
-  },
-  {
-    "id": "p5-2388",
-    "sentence": "The board meets ___ month, so only six meetings are held each year.",
-    "choices": [
-      "the other",
-      "every other",
-      "all other",
-      "each and every"
+      "stoke",
+      "allay",
+      "provoke",
+      "fuel"
     ],
     "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'Every other' means alternate. 'Each and every' would mean all twelve months, 'all other' needs a plural noun, and 'the other month' means a recent month."
-  },
-  {
-    "id": "p5-2393",
-    "sentence": "If Ms Reyes were less averse to risk, she ___ the Singapore opportunity when it arose last year.",
-    "choices": [
-      "had taken",
-      "will take",
-      "would have taken",
-      "would take"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "A mixed conditional with a present condition and a past result needs would have + past participle. Would take and will take cannot refer to last year, and had taken is not a hypothetical main-clause form."
-  },
-  {
-    "id": "p5-2311",
-    "sentence": "Staff were instructed to back up all files daily, ___ a system failure should erase months of work.",
-    "choices": [
-      "so that",
-      "unless",
-      "lest",
-      "whereas"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "Lest introduces a feared outcome that the action is meant to prevent. Unless states an exception, so that would make the failure the intended result, and whereas contrasts two facts."
-  },
-  {
-    "id": "p5-2243",
-    "sentence": "The firm's profit margin is considerably higher than ___ of its closest rival.",
-    "choices": [
-      "which",
-      "it",
-      "those",
-      "that"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'That of' replaces the singular noun 'margin' in a comparison. 'Those' is plural, 'it' cannot be followed by 'of' here, and 'which' is a relative pronoun."
-  },
-  {
-    "id": "p5-2278",
-    "sentence": "The bridge loan appears ___ the only realistic option last spring, though few executives admit it.",
-    "choices": [
-      "to be",
-      "having been",
-      "being",
-      "to have been"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "Appear + perfect infinitive refers to a state in the past, matching last spring. To be refers to the present, and being and having been cannot follow appear in this pattern."
-  },
-  {
-    "id": "p5-2307",
-    "sentence": "The board was alarmed by ___ the internal audit revealed about the handling of expense claims.",
-    "choices": [
-      "that",
-      "which",
-      "what",
-      "whichever"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "What introduces a noun clause meaning the things that. After a preposition, that cannot head a noun clause, which needs an antecedent, and whichever implies a choice among known items."
-  },
-  {
-    "id": "p5-2220",
-    "sentence": "The agreement under ___ the royalties are calculated was amended last year.",
-    "choices": [
-      "that",
-      "whom",
-      "whichever",
-      "which"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "A preposition must be followed by which when the noun is a thing. That cannot follow a preposition, whom refers to people, and whichever implies a choice that is not present."
-  },
-  {
-    "id": "p5-2260",
-    "sentence": "Never before had the firm faced ___ a severe liquidity crisis.",
-    "choices": [
-      "so",
-      "too",
-      "very",
-      "such"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'Such' comes before 'a' plus adjective plus noun. 'So', 'too' and 'very' cannot precede 'a severe liquidity crisis' in this way."
-  },
-  {
-    "id": "p5-2279",
-    "sentence": "___ the supplier met the original deadline, we would still hold the Hamburg account today.",
-    "choices": [
-      "Had",
-      "Should",
-      "Unless",
-      "Were"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "Inverted had replaces if in a past unreal condition, and the present result (today) makes it a mixed conditional. Were and should need a to-infinitive or base form after the subject, and unless would reverse the meaning."
-  },
-  {
-    "id": "p5-2293",
-    "sentence": "Three plants were closed within a year, ___ contributed to the sharp decline in local employment.",
-    "choices": [
-      "all of which",
-      "all that",
-      "all of them",
-      "altogether"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "All of which is a relative phrase that refers back to the plants and starts a new clause. All of them would create a comma splice, all that is not used after a comma, and altogether is an adverb with no subject function."
-  },
-  {
-    "id": "p5-2234",
-    "sentence": "The union insisted that no member ___ to work overtime without prior written consent.",
-    "choices": [
-      "be required",
-      "being required",
-      "requiring",
-      "to be required"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "Insist that takes the mandative subjunctive, here be + past participle. Being required, to be required and requiring cannot serve as the finite verb of a that-clause."
-  },
-  {
-    "id": "p5-2321",
-    "sentence": "The committee recommended that the draft report ___ outside the department until legal had cleared it.",
-    "choices": [
-      "not circulated",
-      "not circulating",
-      "not to be circulated",
-      "not be circulated"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "Recommend that takes the subjunctive, negated by placing not before be. Not circulated, not to be circulated and not circulating lack a finite verb in the that-clause."
-  },
-  {
-    "id": "p5-2340",
-    "sentence": "If it ___ been for the arbitration clause, the dispute would have ended up in open court.",
-    "choices": [
-      "would not",
-      "were not",
-      "was not",
-      "had not"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "If it had not been for is the standard past unreal condition meaning without. Was not, were not and would not cannot be followed by been in this conditional clause."
-  },
-  {
-    "id": "p5-2363",
-    "sentence": "By the end of this decade, automation ___ the way most warehouses operate.",
-    "choices": [
-      "will have transformed",
-      "had transformed",
-      "is transforming",
-      "transformed"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "By the end of this decade sets a future deadline, so the future perfect is needed. Transformed and had transformed are past forms, and is transforming describes a process under way rather than one complete by the deadline."
-  },
-  {
-    "id": "p5-2214",
-    "sentence": "The committee has yet to issue guidance ___ the treatment of deferred tax assets.",
-    "choices": [
-      "at the expense of",
-      "in charge of",
-      "by way of",
-      "with regard to"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'With regard to' means concerning. 'By way of' means via, 'in charge of' means responsible for, and 'at the expense of' means to the detriment of."
-  },
-  {
-    "id": "p5-2370",
-    "sentence": "Sales fell sharply last quarter, and ___ did operating profits across all divisions.",
-    "choices": [
-      "also",
-      "nor",
-      "neither",
-      "so"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'So' plus an auxiliary adds a parallel positive statement. 'Nor' and 'neither' add negative statements, and 'also' does not trigger inversion."
-  },
-  {
-    "id": "p5-2325",
-    "sentence": "I wish the warehouse team ___ us about the stock shortage before the client phoned.",
-    "choices": [
-      "warned",
-      "had warned",
-      "has warned",
-      "would warn"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "Wish + past perfect expresses regret about a past event. Would warn and warned refer to present or future time, and has warned cannot follow wish with a past reference."
+    "category": "vocabulary",
+    "explanation": "To allay fears is to calm or reduce them. Stoke, fuel and provoke all mean to increase or cause feelings, which would defeat the purpose of a generous returns policy."
   },
   {
     "id": "p5-2226",
@@ -531,5 +102,421 @@
     "answerIndex": 1,
     "category": "grammar",
     "explanation": "A mixed conditional pairs a past unreal condition with a present result, so would + base form is needed. Had not been is a past-perfect form, will not be treats the condition as real, and would not have lacks the required participle."
+  },
+  {
+    "id": "p5-2259",
+    "sentence": "The question of ___ the supplier should bear liability for the delay remains unresolved.",
+    "choices": [
+      "that",
+      "which",
+      "whether",
+      "what"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "After the question of, whether introduces an open yes-or-no issue. That cannot follow the question of, what and which would require a missing object or noun to refer to."
+  },
+  {
+    "id": "p5-1707",
+    "sentence": "The bank requires collateral to ___ the loan against the risk of default.",
+    "choices": [
+      "seclude",
+      "seduce",
+      "sever",
+      "secure"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "To secure a loan is to back it with collateral. Seclude, sever and seduce do not collocate with loan."
+  },
+  {
+    "id": "p5-1791",
+    "sentence": "The assembly line came to a ___ after a power failure disabled the main conveyor.",
+    "choices": [
+      "stalemate",
+      "standpoint",
+      "standstill",
+      "stopover"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "A standstill is a complete halt. Stalemate applies to disputes; the others do not fit."
+  },
+  {
+    "id": "p5-700",
+    "sentence": "The committee has been ___ with reviewing every application received before the deadline.",
+    "choices": [
+      "tasked",
+      "instructed",
+      "mandated",
+      "assigned"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "Tasked with means given the job of doing something. Assigned takes 'to' a job, instructed takes 'to do', and mandated takes 'to do' or 'that', not 'with reviewing'."
+  },
+  {
+    "id": "p5-2195",
+    "sentence": "The agent's ___ tone only inflamed the customer further, as it sounded dismissive of her complaint.",
+    "choices": [
+      "premeditated",
+      "placid",
+      "plaintive",
+      "patronising"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "A patronising tone is condescending and treats the listener as inferior. Premeditated means planned in advance, plaintive means sadly complaining, and placid means calm, so none of them would sound dismissive and inflame a customer."
+  },
+  {
+    "id": "p5-2358",
+    "sentence": "The directors insisted on having the accounts ___ independently before approving any executive bonuses.",
+    "choices": [
+      "auditing",
+      "audited",
+      "to be audited",
+      "audit"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "Causative have + object + past participle presents the object as receiving the action. Audit, auditing and to be audited cannot follow having the accounts in this pattern."
+  },
+  {
+    "id": "p5-2391",
+    "sentence": "Only a handful of contracts ___ so far, although negotiations have been under way since March.",
+    "choices": [
+      "had been signed",
+      "will be signed",
+      "were signed",
+      "have been signed"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "So far calls for the present perfect passive. Were signed treats the period as finished, had been signed requires a past reference point, and will be signed cannot report a count to date."
+  },
+  {
+    "id": "p5-2298",
+    "sentence": "What concerned the inspectors most ___ the complete absence of written safety procedures.",
+    "choices": [
+      "were",
+      "being",
+      "was",
+      "to be"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "In this pseudo-cleft sentence the verb be agrees with the singular complement absence and matches the past tense. Were is plural, while being and to be are non-finite and cannot be the main verb."
+  },
+  {
+    "id": "p5-2161",
+    "sentence": "The credit union will ___ a modest administration fee on every international transfer.",
+    "choices": [
+      "levy",
+      "inflict",
+      "bestow",
+      "lend"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "To levy a fee is to impose and collect it. Lend means to give temporarily, inflict is used for harm, and bestow is used for honours or gifts, so none of them can take a fee as object."
+  },
+  {
+    "id": "p5-2070",
+    "sentence": "He accepted the position, the terms of ___ were never made public.",
+    "choices": [
+      "them",
+      "those",
+      "which",
+      "whose"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'The terms of which' links the clause to 'the position'. 'Whose' would duplicate 'of', and 'them' and 'those' cannot join two clauses."
+  },
+  {
+    "id": "p5-2302",
+    "sentence": "Any claim ___ five thousand pounds requires the written approval of two directors.",
+    "choices": [
+      "in excess of",
+      "in charge of",
+      "in need of",
+      "in favour of"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'In excess of' means more than. 'In need of' means requiring, 'in charge of' means responsible for, and 'in favour of' means supporting."
+  },
+  {
+    "id": "p5-2180",
+    "sentence": "Banks must meet ___ requirements on capital and liquidity set by the supervisory authority.",
+    "choices": [
+      "cautious",
+      "prudential",
+      "peremptory",
+      "provident"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "Prudential rules are financial regulations designed to keep institutions safe and solvent. Peremptory means commanding, provident means careful with future needs, and cautious means careful, so none is the regulatory term for capital and liquidity rules."
+  },
+  {
+    "id": "p5-2489",
+    "sentence": "The ___ rate of the email campaign was disappointing: few recipients went on to make a purchase.",
+    "choices": [
+      "conversion",
+      "transformation",
+      "translation",
+      "exchange"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "A 'conversion' rate is the share of recipients who take the desired action. 'Transformation' is a change in form, 'translation' is a rendering in another language, and 'exchange' is a swap, so none forms this marketing term."
+  },
+  {
+    "id": "p5-1904",
+    "sentence": "The team agreed to ___ the less critical tasks so the main deliverable could be finished on time.",
+    "choices": [
+      "decentralise",
+      "depreciate",
+      "demolish",
+      "deprioritise"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "To 'deprioritise' means to give lower priority. 'Decentralise' means to spread control, 'depreciate' means to lose value, and 'demolish' means to destroy."
+  },
+  {
+    "id": "p5-1769",
+    "sentence": "The retailer's pricing strategy is ___ to attract bargain hunters during the clearance period.",
+    "choices": [
+      "geared",
+      "gathered",
+      "gutted",
+      "gazed"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "Geared to means designed for a purpose. The others do not fit to attract."
+  },
+  {
+    "id": "p5-1747",
+    "sentence": "The bank was fined for failing to ___ with anti-money-laundering rules.",
+    "choices": [
+      "vie",
+      "comply",
+      "coincide",
+      "compare"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "Comply with means obey. Vie, coincide and compare do not mean follow rules."
+  },
+  {
+    "id": "p5-2019",
+    "sentence": "The keynote speaker had to ___ at the last minute because of illness.",
+    "choices": [
+      "bow down",
+      "cave in",
+      "pull up",
+      "bow out"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "To bow out is to withdraw from an event. Bow down means to show submission, pull up means to stop a vehicle, and cave in means to collapse or give way, so none of them describes withdrawing from a programme."
+  },
+  {
+    "id": "p5-2507",
+    "sentence": "Firms with fewer than ten staff are ___ the new levy, which only larger employers must pay.",
+    "choices": [
+      "exempt from",
+      "entitled to",
+      "liable for",
+      "subject to"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'Exempt from' means not required to pay. 'Subject to' and 'liable for' both mean obliged, which contradicts the clause that only larger employers pay, and 'entitled to' means having a right to receive something."
+  },
+  {
+    "id": "p5-1781",
+    "sentence": "The council granted the developer a ___ from the usual height restrictions.",
+    "choices": [
+      "waterway",
+      "wafer",
+      "waiver",
+      "warrant"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "A waiver exempts from a rule. A warrant authorizes action; the others are unrelated."
+  },
+  {
+    "id": "p5-2118",
+    "sentence": "The provider may ___ connection speeds for customers who exceed their monthly data allowance.",
+    "choices": [
+      "throttle",
+      "stifle",
+      "suffocate",
+      "sever"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "To throttle speeds is to deliberately restrict them. Stifle is used for growth or emotions, suffocate is used for living things, and sever means to cut completely, so none of them describes slowing a connection."
+  },
+  {
+    "id": "p5-1264",
+    "sentence": "The directors were ___ of any wrongdoing by the independent inquiry.",
+    "choices": [
+      "pardoned",
+      "relieved",
+      "excused",
+      "cleared"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "Cleared of wrongdoing means found not guilty. Relieved takes 'of' for burdens or duties, excused takes 'from', and pardoned means forgiven after guilt, which an inquiry does not decide."
+  },
+  {
+    "id": "p5-1286",
+    "sentence": "The agency's findings ___ serious doubt on the reliability of the manufacturer's safety data.",
+    "choices": [
+      "sank",
+      "cast",
+      "poured",
+      "cut"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "'Cast doubt on' is the fixed collocation. 'Cut', 'sank' and 'poured' do not collocate with 'doubt'."
+  },
+  {
+    "id": "p5-2405",
+    "sentence": "Regrettably, the contract ___ when the rival bid arrived, so we had no chance to amend it.",
+    "choices": [
+      "had still drafted",
+      "was still being drafted",
+      "was still drafting",
+      "still drafted"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "A past continuous passive shows the contract was in progress when the rival bid arrived. 'Was still drafting' is active with no agent or object, 'had still drafted' is a past perfect active, and 'still drafted' is a bare past form that cannot take 'contract' as its subject."
+  },
+  {
+    "id": "p5-1309",
+    "sentence": "The arbitrator's decision is final and ___ on both parties.",
+    "choices": [
+      "obligated",
+      "compelling",
+      "binding",
+      "compulsory"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "Binding on means legally obliging someone. Compulsory is not followed by 'on' for a decision, compelling means persuasive or forceful, and obligated takes 'to'."
+  },
+  {
+    "id": "p5-2138",
+    "sentence": "The cloud contract guarantees ninety-nine point nine percent ___, meaning the service is almost always available.",
+    "choices": [
+      "turnover",
+      "downtime",
+      "lag",
+      "uptime"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "Uptime is the share of time a service is operating. Downtime would mean the service is unavailable, turnover is sales or staff change, and lag is a delay, none of which a provider can promise as availability."
+  },
+  {
+    "id": "p5-2064",
+    "sentence": "Please read the ___ terms and conditions carefully before you sign the agreement.",
+    "choices": [
+      "accompanying",
+      "accompanied",
+      "accompaniment",
+      "accompany"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "A present participle used as an adjective means 'that comes with'. 'Accompanied' would mean escorted, 'accompany' is a verb, and 'accompaniment' is a noun."
+  },
+  {
+    "id": "p5-1306",
+    "sentence": "The CEO's departure left a ___ in the leadership team that took months to fill.",
+    "choices": [
+      "vessel",
+      "verge",
+      "vault",
+      "vacuum"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "'Leadership vacuum' is the collocation. The others do not fit."
+  },
+  {
+    "id": "p5-2197",
+    "sentence": "The start-up hopes to ___ a niche among health-conscious commuters rather than compete with mass-market chains.",
+    "choices": [
+      "dig up",
+      "carve out",
+      "weed out",
+      "break out"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "To carve out a niche is to create a small specialised market position for oneself. Break out and weed out do not combine with 'a niche', and dig up means to unearth something that already exists."
+  },
+  {
+    "id": "p5-2081",
+    "sentence": "The firm self-reported breaches that were entirely ___, caused by a software error, and avoided any penalty.",
+    "choices": [
+      "reckless",
+      "premeditated",
+      "wilful",
+      "inadvertent"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "Inadvertent means unintentional. Premeditated, wilful and reckless all imply intent or disregard, which conflicts with a software error that earned no penalty."
+  },
+  {
+    "id": "p5-2439",
+    "sentence": "The decision was ___, with every member of the committee voting in favour of the revised schedule.",
+    "choices": [
+      "universal",
+      "absolute",
+      "uniform",
+      "unanimous"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "Unanimous means agreed by everyone involved. Universal means applying everywhere, uniform means identical in form, and absolute means total or unconditional, none of which describes a vote."
+  },
+  {
+    "id": "p5-1740",
+    "sentence": "Dock workers began a strike, leaving hundreds of containers ___ at the terminal.",
+    "choices": [
+      "suspended",
+      "stalled",
+      "halted",
+      "stranded"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "Stranded means left stuck without a way to move. Stalled describes engines or processes that stop, halted describes things that have been stopped, and suspended describes something paused temporarily, none of which is used for containers left at a terminal."
+  },
+  {
+    "id": "p5-1311",
+    "sentence": "The firm's accounts will be ___ to independent verification before publication.",
+    "choices": [
+      "relegated",
+      "consigned",
+      "exposed",
+      "subjected"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "Subjected to verification means made to undergo it. Exposed to is used for risks or conditions, relegated to for a lower position, and consigned to for an unwelcome fate, none of which pair naturally with verification."
   }
 ]

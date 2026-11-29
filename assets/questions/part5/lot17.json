@@ -1,341 +1,94 @@
 [
   {
-    "id": "p5-2239",
-    "sentence": "It is hardly worth ___ the premises when the lease expires in only two months.",
+    "id": "p5-2173",
+    "sentence": "Each account should be limited to what its role requires, a principle known as least ___.",
     "choices": [
-      "renovating",
-      "to renovate",
-      "to have renovated",
-      "renovate"
+      "privilege",
+      "advantage",
+      "prerogative",
+      "entitlement"
     ],
     "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "Be worth is followed by a gerund. To renovate, renovate and to have renovated are not possible after worth."
+    "category": "vocabulary",
+    "explanation": "Least privilege is the security principle of granting only the access needed. Prerogative, entitlement and advantage are not part of that established term."
   },
   {
-    "id": "p5-2347",
-    "sentence": "The board cannot afford ___ seen to ignore shareholder concerns at the forthcoming annual meeting.",
+    "id": "p5-1290",
+    "sentence": "The minister's statement ___ speculation that the sale of the airline would proceed this year.",
     "choices": [
+      "fastened",
+      "furnished",
+      "fumbled",
+      "fuelled"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "'Fuelled speculation' means increased it. The others do not collocate with 'speculation'."
+  },
+  {
+    "id": "p5-2042",
+    "sentence": "The agency, ___ staff have been laid off, can no longer fulfil its contractual obligations.",
+    "choices": [
+      "who",
+      "which",
+      "of which",
+      "whose"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'Whose staff' expresses possession and links the clause to 'the agency'. 'Which' and 'who' cannot be followed by 'staff' this way, and 'of which' needs a different order."
+  },
+  {
+    "id": "p5-1268",
+    "sentence": "The chairman proposed that the vote ___ deferred until the independent valuation had been completed.",
+    "choices": [
+      "is",
       "be",
-      "to be",
-      "to being",
+      "was",
       "being"
     ],
     "answerIndex": 1,
     "category": "grammar",
-    "explanation": "Cannot afford is followed by a to-infinitive, here to be + past participle. Being and to being use a gerund, and be is a bare infinitive that cannot follow afford."
+    "explanation": "'Proposed that' takes the subjunctive 'be'. The others are indicative or non-finite."
   },
   {
-    "id": "p5-2357",
-    "sentence": "___ the final decision, all affected employees will receive at least three months' notice.",
+    "id": "p5-2311",
+    "sentence": "Staff were instructed to back up all files daily, ___ a system failure should erase months of work.",
     "choices": [
-      "Whatever",
-      "However",
-      "Whenever",
-      "Whoever"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "Whatever followed by a noun phrase means no matter what the decision is. Whenever refers to time, whoever refers to people, and however is an adverb or conjunction of manner."
-  },
-  {
-    "id": "p5-2305",
-    "sentence": "The software is provided free for the first year and billed at a flat annual rate ___.",
-    "choices": [
-      "moreover",
-      "therefore",
-      "thereafter",
-      "thereby"
+      "so that",
+      "unless",
+      "lest",
+      "whereas"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "Thereafter is a time adverb meaning from that point onward. Therefore marks a result, thereby marks a means or consequence, and moreover adds a point, so none expresses sequence."
+    "explanation": "Lest introduces a feared outcome that the action is meant to prevent. Unless states an exception, so that would make the failure the intended result, and whereas contrasts two facts."
   },
   {
-    "id": "p5-2284",
-    "sentence": "The temporary staff were made ___ extra hours without notice during the annual stocktake.",
+    "id": "p5-805",
+    "sentence": "The takeover bid was ___ by the board as significantly undervaluing the company.",
     "choices": [
-      "to work",
-      "worked",
-      "work",
-      "working"
+      "rebuilt",
+      "rebounded",
+      "rebuffed",
+      "recalled"
     ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "In the passive, make is followed by a to-infinitive, whereas the active takes a bare infinitive. Work, working and worked do not follow were made."
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "'Rebuffed' means rejected abruptly. 'Rebounded' means bounced back, 'rebuilt' means constructed again, and 'recalled' means remembered or summoned back."
   },
   {
-    "id": "p5-2210",
-    "sentence": "The clause is unenforceable ___ it contradicts the statutory minimum for notice periods.",
+    "id": "p5-1226",
+    "sentence": "After lengthy talks, the unions agreed to ___ the strike pending a revised pay offer.",
     "choices": [
-      "inasmuch as",
-      "in case of",
-      "even if",
-      "as though"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "Inasmuch as means to the extent that and gives the reason the clause fails. Even if concedes a point, as though compares with an imagined situation, and in case of must be followed by a noun, not a clause."
-  },
-  {
-    "id": "p5-2346",
-    "sentence": "The quarterly presentation ___ when the projector failed, forcing the team to improvise.",
-    "choices": [
-      "will barely have begun",
-      "had barely begun",
-      "barely begins",
-      "has barely begun"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "Barely ... when requires the past perfect for the earlier of two past events. Has barely begun and barely begins have present viewpoints, and will barely have begun looks forward."
-  },
-  {
-    "id": "p5-2203",
-    "sentence": "The campaign's ___ use of social media doubled the brand's reach within a month.",
-    "choices": [
-      "imaginably",
-      "imagined",
-      "imaginary",
-      "imaginative"
+      "step up",
+      "kick off",
+      "set off",
+      "call off"
     ],
     "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'Imaginative' means showing creativity. 'Imaginary' means not real, 'imagined' means only thought of, and 'imaginably' is an adverb that cannot modify 'use'."
-  },
-  {
-    "id": "p5-2317",
-    "sentence": "The partners signed an agreement ___ each side retains control of its own brand.",
-    "choices": [
-      "whereas",
-      "whereby",
-      "whence",
-      "wherever"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'Whereby' means by which, introducing the terms of the agreement. 'Whereas' contrasts two facts, 'whence' means from where, and 'wherever' means in any place."
-  },
-  {
-    "id": "p5-2398",
-    "sentence": "There has been no ___ improvement in delivery times since the new system went live.",
-    "choices": [
-      "perceptible",
-      "perceptibly",
-      "perception",
-      "perceptive"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Perceptible' means noticeable. 'Perceptive' means insightful, 'perceptibly' is an adverb that cannot modify 'improvement', and 'perception' is a noun."
-  },
-  {
-    "id": "p5-2384",
-    "sentence": "The terms were ___ unfavourable as to deter nearly every prospective bidder.",
-    "choices": [
-      "such",
-      "very",
-      "so",
-      "too"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'So ... as to' links an adjective to its result. 'Such' needs a noun phrase, 'very' cannot be followed by 'as to', and 'too' is followed by 'to' without 'as'."
-  },
-  {
-    "id": "p5-2246",
-    "sentence": "The cost of the upgrade is ___ compared with the savings it is projected to deliver.",
-    "choices": [
-      "negligibly",
-      "negligent",
-      "negligible",
-      "neglected"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'Negligible' means too small to matter. 'Negligent' describes careless people, 'neglected' means left uncared for, and 'negligibly' is an adverb that cannot follow 'is'."
-  },
-  {
-    "id": "p5-2349",
-    "sentence": "The bonus will be paid only to ___ who have completed a full year of service.",
-    "choices": [
-      "that",
-      "they",
-      "those",
-      "theirs"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'Those who' means the people who. 'They' is a subject pronoun, 'theirs' is possessive, and 'that' does not refer to a group of people."
-  },
-  {
-    "id": "p5-2319",
-    "sentence": "The dispute stems ___ a misinterpretation of the delivery clause in the original contract.",
-    "choices": [
-      "to",
-      "from",
-      "of",
-      "against"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "The verb 'stem' takes 'from' to show origin. 'Of', 'to' and 'against' are not used after 'stems'."
-  },
-  {
-    "id": "p5-2231",
-    "sentence": "It is the first time in its forty-year history that the company ___ an annual loss.",
-    "choices": [
-      "had posted",
-      "will post",
-      "has been posting",
-      "has posted"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "After It is the first time, English requires the present perfect. Had posted needs a past frame, will post is future, and has been posting suggests repetition, which contradicts first time."
-  },
-  {
-    "id": "p5-2289",
-    "sentence": "Overtime payments are made ___ the line manager and are therefore never guaranteed.",
-    "choices": [
-      "on the verge of",
-      "at the discretion of",
-      "in the wake of",
-      "for the sake of"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'At the discretion of' means according to someone's own judgement. 'On the verge of' means about to, 'in the wake of' means following, and 'for the sake of' means for the benefit of."
-  },
-  {
-    "id": "p5-2263",
-    "sentence": "The restructuring has squandered ___ little trust still remained between the two departments.",
-    "choices": [
-      "what",
-      "which",
-      "that",
-      "as"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "What little means the little that, a fixed noun-clause pattern. That and which need an antecedent or cannot follow the verb in this way, and as lacks the quantifier such."
-  },
-  {
-    "id": "p5-2236",
-    "sentence": "The CEO deeply regrets ___ the early retirement scheme, which cost the firm many of its best engineers.",
-    "choices": [
-      "introduce",
-      "to introduce",
-      "introducing",
-      "introduced"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "Regret + gerund expresses sorrow about a past action, while regret to is limited to delivering bad news. Introduce and introduced cannot follow regret in this way."
-  },
-  {
-    "id": "p5-2328",
-    "sentence": "We will support you in ___ you decide to do about the supplier's revised offer.",
-    "choices": [
-      "whoever",
-      "whatever",
-      "however",
-      "whichever"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'Whatever' stands alone as the object of 'do'. 'Whichever' needs a noun or 'of', 'whoever' refers to people, and 'however' means in whatever way."
-  },
-  {
-    "id": "p5-2268",
-    "sentence": "Of the two risks, the ___ is the more easily covered by standard insurance.",
-    "choices": [
-      "least",
-      "less",
-      "lesser",
-      "lessened"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "Lesser is the adjective used for the smaller of two. Least is for three or more, less is a comparative adverb or determiner, and lessened is a past participle."
-  },
-  {
-    "id": "p5-2256",
-    "sentence": "___ about the delays repeatedly, the contractor made no effort to revise the schedule.",
-    "choices": [
-      "Having been warned",
-      "Warning",
-      "Having warned",
-      "To have been warned"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "A perfect passive participle clause shows that the warning came before the contractor's inaction. Having warned and warning make the contractor the one who warned, and to have been warned expresses purpose rather than time."
-  },
-  {
-    "id": "p5-2336",
-    "sentence": "I will not have my team ___ to work unpaid overtime simply to meet an unrealistic deadline.",
-    "choices": [
-      "to force",
-      "force",
-      "forcing",
-      "forced"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "In the negative will not have + object + past participle, the object is the person on whom something is imposed. Force, forcing and to force would make the team the agent, which cannot precede to work unpaid overtime."
-  },
-  {
-    "id": "p5-2209",
-    "sentence": "The board delayed the announcement ___ protecting the confidentiality of the negotiations.",
-    "choices": [
-      "in the face of",
-      "in the wake of",
-      "in the event of",
-      "in the interest of"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'In the interest of' is followed by a gerund and means for the purpose of. 'In the face of' means despite, 'in the wake of' means following, and 'in the event of' introduces a possible situation."
-  },
-  {
-    "id": "p5-2318",
-    "sentence": "The contract will be awarded to ___ submits the most competitive bid by noon.",
-    "choices": [
-      "whom",
-      "whichever",
-      "whomever",
-      "whoever"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'Whoever' is the subject of 'submits' within the clause. 'Whomever' and 'whom' are object forms, and 'whichever' needs a noun to define it."
-  },
-  {
-    "id": "p5-2335",
-    "sentence": "The delay was caused not so much by poor planning ___ by a shortage of skilled labour.",
-    "choices": [
-      "as",
-      "than",
-      "like",
-      "rather"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "Not so much ... as is the fixed correlative pair. Than belongs to comparatives, like is a preposition of resemblance, and rather needs than to work."
-  },
-  {
-    "id": "p5-2358",
-    "sentence": "The directors insisted on having the accounts ___ independently before approving any executive bonuses.",
-    "choices": [
-      "auditing",
-      "audited",
-      "to be audited",
-      "audit"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "Causative have + object + past participle presents the object as receiving the action. Audit, auditing and to be audited cannot follow having the accounts in this pattern."
+    "category": "vocabulary",
+    "explanation": "To call off a strike is to cancel it. Kick off and set off mean to start, and step up means to intensify, all the opposite of agreeing to end a strike pending an offer."
   },
   {
     "id": "p5-2254",
@@ -351,185 +104,419 @@
     "explanation": "Go on + to-infinitive describes a subsequent stage or achievement. Becoming would mean she continued an activity, and to becoming and become are not possible after go on."
   },
   {
-    "id": "p5-2205",
-    "sentence": "The late founder is said ___ the first prototype in his garage in 1987.",
+    "id": "p5-2402",
+    "sentence": "She is furious that nobody consulted her; you ___ her before changing the delivery deadline.",
     "choices": [
-      "to build",
-      "to have built",
-      "building",
-      "to be building"
+      "needn't have called",
+      "should have called",
+      "should call",
+      "must have called"
     ],
     "answerIndex": 1,
     "category": "grammar",
-    "explanation": "Passive reporting verbs take a perfect infinitive when the reported action precedes the reporting. To build and to be building point to present or future time and clash with in 1987, and building cannot follow the passive of say."
+    "explanation": "'Should have' plus a past participle criticises a missed past duty. 'Must have called' is a deduction that contradicts 'nobody consulted her', 'should call' refers to the present or future, and 'needn't have called' says the call was unnecessary."
   },
   {
-    "id": "p5-2228",
-    "sentence": "Payment falls due within thirty days ___ receipt of the signed delivery note.",
+    "id": "p5-2030",
+    "sentence": "This agreement shall ___ all prior understandings between the parties, whether written or oral.",
     "choices": [
-      "prior to",
-      "subsequent to",
-      "owing to",
-      "in contrast to"
+      "overshadow",
+      "outweigh",
+      "overtake",
+      "supersede"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "'Supersede' means replace or take the place of. 'Overshadow' means make seem less important, 'outweigh' means exceed in importance, and 'overtake' means pass a moving thing."
+  },
+  {
+    "id": "p5-2279",
+    "sentence": "___ the supplier met the original deadline, we would still hold the Hamburg account today.",
+    "choices": [
+      "Had",
+      "Should",
+      "Unless",
+      "Were"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "Inverted had replaces if in a past unreal condition, and the present result (today) makes it a mixed conditional. Were and should need a to-infinitive or base form after the subject, and unless would reverse the meaning."
+  },
+  {
+    "id": "p5-2400",
+    "sentence": "The delay was more a matter of poor coordination ___ of any technical failure.",
+    "choices": [
+      "but",
+      "than",
+      "rather",
+      "as"
     ],
     "answerIndex": 1,
     "category": "grammar",
-    "explanation": "Subsequent to means after, which fixes the start of the period. Prior to reverses the sequence, in contrast to compares two things, and owing to gives a cause, not a time."
+    "explanation": "More ... than is the comparative correlative. As belongs to as ... as, but is a coordinator, and rather needs than."
   },
   {
-    "id": "p5-2326",
-    "sentence": "The site manager got the contractors ___ the foundation work two weeks ahead of schedule.",
+    "id": "p5-2171",
+    "sentence": "The data centre uses ___ power supplies, so operations continue even if one of them fails.",
     "choices": [
-      "completing",
-      "completed",
-      "complete",
-      "to complete"
+      "superfluous",
+      "obsolete",
+      "redundant",
+      "dormant"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "In engineering, redundant means duplicated as a backup. Superfluous means unnecessary, obsolete means outdated, and dormant means inactive, so none of them explains how operations continue after a failure."
+  },
+  {
+    "id": "p5-2445",
+    "sentence": "The interviewer asked ___ questions about how candidates had handled conflict in their previous roles.",
+    "choices": [
+      "hypothetical",
+      "trivial",
+      "rhetorical",
+      "behavioural"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "'Behavioural' questions ask about past conduct. 'Rhetorical' questions need no answer, 'hypothetical' questions concern imagined situations rather than past events, and 'trivial' means unimportant."
+  },
+  {
+    "id": "p5-2143",
+    "sentence": "Employees who contravene the code of conduct ___ disciplinary action, up to and including dismissal.",
+    "choices": [
+      "are liable to",
+      "are liable in",
+      "are liable of",
+      "have liable to"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'Liable to' + noun means exposed to a penalty. 'Of' and 'in' are not used after 'liable' here, and 'have liable' is ungrammatical."
+  },
+  {
+    "id": "p5-2116",
+    "sentence": "Rival firms have started to ___ our customers by offering aggressive introductory rates.",
+    "choices": [
+      "loot",
+      "poach",
+      "ransack",
+      "plunder"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "To poach customers is to lure them away from a competitor. Plunder, ransack and loot describe violent theft of property and are not used for winning over clients."
+  },
+  {
+    "id": "p5-2151",
+    "sentence": "After the first quarter, the programme board decided to ___ its targets in light of the supply shortages.",
+    "choices": [
+      "reciprocate",
+      "recapitulate",
+      "recalibrate",
+      "recompense"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "Recalibrate means to adjust or reset against a new standard. Recapitulate means to summarise, reciprocate means to respond in kind, and recompense means to repay, so none can take 'targets' here."
+  },
+  {
+    "id": "p5-1230",
+    "sentence": "The tender process must be ___ so that no bidder gains an unfair advantage.",
+    "choices": [
+      "lucid",
+      "visible",
+      "transparent",
+      "candid"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "Transparent means open, so the criteria and decisions can be seen and checked. Visible means able to be seen, candid describes frank people, and lucid means clearly expressed, not a process that gives no unfair advantage."
+  },
+  {
+    "id": "p5-2241",
+    "sentence": "The new chief executive intends to devote the first year ___ the company's fragmented supply chain.",
+    "choices": [
+      "for overhauling",
+      "overhauling",
+      "to overhaul",
+      "to overhauling"
     ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "Causative get with a person as object takes a to-infinitive. The bare infinitive complete belongs to have or make, while completing and completed give the wrong sense for people who were asked to do the work."
+    "explanation": "Devote something to is followed by a gerund because to is a preposition. To overhaul and overhauling lack the structure, and for overhauling uses the wrong preposition."
   },
   {
-    "id": "p5-2301",
-    "sentence": "By the time the inspectors arrived, the defective units ___ from the shelves.",
+    "id": "p5-1612",
+    "sentence": "The contract will be renewed ___ the supplier agrees to lower its unit prices by five percent.",
     "choices": [
-      "had withdrawn",
-      "have been withdrawn",
-      "would be withdrawn",
-      "had been withdrawn"
+      "on condition that",
+      "notwithstanding that",
+      "seeing that",
+      "so that"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'On condition that' states a requirement for a future event. 'despite the fact that' is concessive, 'so that' expresses purpose and 'seeing that' gives an existing reason."
+  },
+  {
+    "id": "p5-2527",
+    "sentence": "As of next quarter, all expense claims ___ exclusively through the new online portal.",
+    "choices": [
+      "will process",
+      "have processed",
+      "had processed",
+      "will be processed"
     ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "The past perfect passive marks an event completed before another past event, the arrival. Have been withdrawn is present perfect, would be withdrawn is future-in-the-past, and had withdrawn is active, so it would make the units withdraw themselves."
+    "explanation": "A scheduled change from 'as of next quarter' takes a future passive, since claims are processed by someone. 'Will process' and 'have processed' are active with no object, and 'had processed' is a past perfect that cannot refer to the future."
   },
   {
-    "id": "p5-2339",
-    "sentence": "The extent ___ the new rules will affect smaller suppliers is still unclear.",
+    "id": "p5-1771",
+    "sentence": "The rebranding exercise proved ___ when sales failed to improve despite the heavy spending.",
     "choices": [
-      "to which",
+      "feeble",
+      "fertile",
+      "futile",
+      "fragile"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "Futile means pointless. Fertile, fragile and feeble do not fit proved when sales failed."
+  },
+  {
+    "id": "p5-1257",
+    "sentence": "The firm is committed ___ a more inclusive hiring process across all regional offices.",
+    "choices": [
+      "to implementing",
+      "at implement",
+      "for implement",
+      "in implementing"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'Committed to' takes a gerund. The others use the wrong preposition or form."
+  },
+  {
+    "id": "p5-1905",
+    "sentence": "A project ___ outlines the objectives, scope, timeline and budget, and is signed off before work begins.",
+    "choices": [
+      "constitution",
+      "charter",
+      "covenant",
+      "manifesto"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "A project charter is the document that formally authorises a project and defines its scope. Manifesto is a public declaration of aims, covenant a binding promise, and constitution the rules of a state or organisation, none of which is a project document."
+  },
+  {
+    "id": "p5-1272",
+    "sentence": "The factory, ___ output had fallen sharply, was sold to a rival manufacturer at a steep discount.",
+    "choices": [
       "which",
-      "insofar as",
-      "to that"
+      "whose",
+      "its",
+      "whom"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "category": "grammar",
-    "explanation": "The extent to which is the standard relative phrase for degree. Which alone lacks the preposition, to that is a demonstrative phrase that cannot link a clause, and insofar as is a conjunction that cannot follow the noun extent."
+    "explanation": "'Whose' links the factory to its output in a relative clause. 'its' leaves two clauses unlinked, and 'which' and 'whom' are not possessive."
   },
   {
-    "id": "p5-2217",
-    "sentence": "Nothing could dissuade the chairman ___ the plant, despite sustained protests from the workforce.",
+    "id": "p5-2104",
+    "sentence": "Slow response times are often caused by network ___ during peak hours, when too many users log on.",
     "choices": [
-      "of closing",
-      "closing",
-      "to close",
-      "from closing"
+      "confinement",
+      "congestion",
+      "concentration",
+      "clutter"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "Network congestion is overload caused by too much traffic. Clutter is untidiness, confinement is being shut in, and concentration is focus or density, so none of them is the standard term for overloaded traffic."
+  },
+  {
+    "id": "p5-1711",
+    "sentence": "The confidentiality clause shall remain in ___ even after the contract has expired.",
+    "choices": [
+      "fortress",
+      "fortune",
+      "fate",
+      "force"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "In force means legally valid. In fate, fortune and fortress are not idiomatic after remain."
+  },
+  {
+    "id": "p5-1359",
+    "sentence": "Several creditors have ___ their claims in the hope of recovering part of what they are owed.",
+    "choices": [
+      "petitioned",
+      "tendered",
+      "pleaded",
+      "lodged"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "To lodge a claim is to formally register it. Tendered is used for offers or resignations, pleaded takes 'with' a person or 'guilty', and petitioned takes a person or court as its object, not the claim."
+  },
+  {
+    "id": "p5-1410",
+    "sentence": "The data were collected anonymously, ___ ensuring that no respondent could be identified.",
+    "choices": [
+      "whereas",
+      "hence",
+      "albeit",
+      "thereby"
     ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "Dissuade someone from is followed by a gerund. To close, closing and of closing lack the correct preposition or form."
+    "explanation": "'Thereby' + participle expresses result by that means. 'Hence' needs a noun, 'whereas' contrasts, and 'albeit' concedes."
   },
   {
-    "id": "p5-2300",
-    "sentence": "A ___ analysis of the three tenders showed that the cheapest was also the least reliable.",
+    "id": "p5-2361",
+    "sentence": "It is imperative ___ every invoice be countersigned before any payment is released.",
     "choices": [
-      "comparing",
-      "comparative",
-      "comparatively",
-      "comparable"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'Comparative' describes an analysis that sets things side by side. 'Comparable' means similar in quality, 'comparatively' is an adverb that cannot modify a noun, and 'comparing' does not work as a modifier here."
-  },
-  {
-    "id": "p5-2283",
-    "sentence": "The board rejected the takeover bid ___ the offer significantly undervalued the company's long-term assets.",
-    "choices": [
-      "in order that",
-      "on the grounds that",
-      "provided that",
-      "even if"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "On the grounds that introduces the reason for a decision already taken. Provided that and even if set conditions, and in order that expresses purpose, so none gives the stated reason."
-  },
-  {
-    "id": "p5-2212",
-    "sentence": "The airline is understood ___ talks with two potential buyers at the moment, though it declines to comment.",
-    "choices": [
-      "to be holding",
-      "to have been holding",
-      "to have held",
-      "to be held"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "Passive reporting verbs take a continuous infinitive for an action in progress now, which matches at the moment. To have been holding and to have held refer to earlier time, and to be held is passive, so it cannot take talks as its object."
-  },
-  {
-    "id": "p5-2221",
-    "sentence": "The scandal severely damaged the ___ of the company's earnings guidance.",
-    "choices": [
-      "credibly",
-      "credulous",
-      "credibility",
-      "credible"
+      "whether",
+      "which",
+      "that",
+      "how"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "A noun is needed after 'the' and before 'of': 'credibility'. 'Credible' is an adjective, 'credibly' an adverb, and 'credulous' an adjective meaning too ready to believe."
+    "explanation": "After an adjective of necessity such as imperative, a that-clause takes the subjunctive be. Whether suggests doubt, which needs an antecedent, and how would imply manner."
   },
   {
-    "id": "p5-2250",
-    "sentence": "___ a prolonged strike, the company will activate its contingency plan to keep depots running.",
+    "id": "p5-2129",
+    "sentence": "Under no circumstances ___ client data be disclosed to third parties without written consent.",
     "choices": [
-      "In lieu of",
-      "In the event of",
-      "In contravention of",
-      "In excess of"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'In the event of' introduces a possible future situation. 'In lieu of' means instead of, 'in excess of' means more than, and 'in contravention of' means breaking a rule."
-  },
-  {
-    "id": "p5-2248",
-    "sentence": "___ managed a team before, she found it difficult to delegate tasks in her first month.",
-    "choices": [
-      "Never having",
-      "Never to have",
-      "Never have",
-      "Never had"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "Never having + past participle is a perfect participle clause giving the reason. Never to have, never had and never have cannot open a participle clause in this way."
-  },
-  {
-    "id": "p5-2312",
-    "sentence": "Sales in the eastern region were ___ stronger than analysts had anticipated at the start of the year.",
-    "choices": [
-      "exceptionally",
-      "considerably",
-      "fairly",
-      "highly"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "Considerably can modify a comparative adjective. Exceptionally, highly and fairly modify base adjectives, not comparatives."
-  },
-  {
-    "id": "p5-2343",
-    "sentence": "Payment of the second tranche is ___ the successful completion of the audit.",
-    "choices": [
-      "contrary to",
-      "conducive to",
-      "comparable to",
-      "contingent on"
+      "is",
+      "does",
+      "has",
+      "may"
     ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'Contingent on' means dependent on a condition. 'Comparable to' means similar to, 'contrary to' means opposed to, and 'conducive to' means helping to bring about."
+    "explanation": "A negative adverbial at the start of the clause triggers inversion, and 'may' is followed by the bare passive 'be disclosed'. 'Does', 'is' and 'has' cannot be followed by 'be disclosed'."
+  },
+  {
+    "id": "p5-1426",
+    "sentence": "The firm's accountants were unaware ___ the tax authority had opened an inquiry.",
+    "choices": [
+      "of that",
+      "whether to",
+      "that",
+      "what"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Unaware that' introduces a clause. The others are malformed."
+  },
+  {
+    "id": "p5-2409",
+    "sentence": "A small ___ at the foot of the advertisement states that prices exclude delivery and may change.",
+    "choices": [
+      "headline",
+      "illustration",
+      "slogan",
+      "disclaimer"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "A disclaimer is a statement limiting responsibility or clarifying terms. A slogan is a catchphrase, an illustration is a picture, and a headline is the main title, none of which states delivery terms."
+  },
+  {
+    "id": "p5-2086",
+    "sentence": "By failing to object promptly, the landlord may be deemed to have ___ its right to terminate.",
+    "choices": [
+      "waived",
+      "voided",
+      "quashed",
+      "annulled"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "To waive a right is to give it up, whether expressly or by conduct. Voided, annulled and quashed describe cancelling a contract, decision or document, not a party giving up its own right."
+  },
+  {
+    "id": "p5-2486",
+    "sentence": "Printer ink and paper are classed as ___ and are replenished from the departmental budget every month.",
+    "choices": [
+      "consumables",
+      "infrastructure",
+      "appliances",
+      "utilities"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "Consumables are items that are used up and must be bought again. Appliances are machines, utilities are services such as water and power, and infrastructure is the basic physical systems of an organisation, none of which is used up like ink."
+  },
+  {
+    "id": "p5-1345",
+    "sentence": "The audit uncovered a series of ___ transactions between the firm and its parent company.",
+    "choices": [
+      "irregular",
+      "irritable",
+      "irrelevant",
+      "irrational"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "'Irregular transactions' means improper or unusual. The others do not collocate."
+  },
+  {
+    "id": "p5-1353",
+    "sentence": "The tribunal ruled that the dismissal was ___ and awarded the claimant substantial compensation.",
+    "choices": [
+      "unconstitutional",
+      "illicit",
+      "unlicensed",
+      "unlawful"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "Unlawful means not permitted by law, and it describes a dismissal. Illicit suggests forbidden goods or activities, unlicensed describes something operating without a permit, and unconstitutional applies to laws or state actions, not an employer's dismissal."
+  },
+  {
+    "id": "p5-2386",
+    "sentence": "We honour the warranty ___ the customer has lost the receipt, provided the serial number is registered.",
+    "choices": [
+      "as if",
+      "so that",
+      "only if",
+      "even if"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "Even if signals that the condition makes no difference to the outcome. Only if would make losing the receipt a requirement, as if compares, and so that expresses purpose."
+  },
+  {
+    "id": "p5-1207",
+    "sentence": "Only when the invoice was countersigned ___ the finance department release the payment.",
+    "choices": [
+      "was",
+      "had",
+      "has",
+      "could to"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Only when' at the start triggers inversion: 'did the department release' is the past-simple form. 'was' and 'has' do not fit the bare verb that follows, and 'had' would need a past participle."
+  },
+  {
+    "id": "p5-2017",
+    "sentence": "Airline staff will ___ passengers whose connecting flights were cancelled onto the first available service.",
+    "choices": [
+      "reserve",
+      "reschedule",
+      "rebook",
+      "retain"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "To rebook passengers is to assign them new reservations. Reschedule applies to events or flights rather than people, reserve means to set aside in advance, and retain means to keep, so none of them moves people onto another service."
   }
 ]

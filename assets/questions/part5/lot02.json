@@ -1,522 +1,522 @@
 [
   {
-    "id": "p5-1648",
-    "sentence": "___ with the original estimate, the final cost was nearly forty percent higher.",
+    "id": "p5-2026",
+    "sentence": "Rather than make staff redundant, management chose to ___ them to other departments.",
     "choices": [
-      "Compare",
-      "Having compared",
-      "Compared",
-      "To compare"
+      "retire",
+      "remunerate",
+      "redeploy",
+      "reprimand"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "Redeploy means to move staff to different duties or locations. Reprimand means to scold formally, remunerate means to pay, and retire means to stop working, so none can mean moving staff to a new department."
+  },
+  {
+    "id": "p5-2212",
+    "sentence": "The airline is understood ___ talks with two potential buyers at the moment, though it declines to comment.",
+    "choices": [
+      "to be holding",
+      "to have been holding",
+      "to have held",
+      "to be held"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "Passive reporting verbs take a continuous infinitive for an action in progress now, which matches at the moment. To have been holding and to have held refer to earlier time, and to be held is passive, so it cannot take talks as its object."
+  },
+  {
+    "id": "p5-2133",
+    "sentence": "A government subsidy will help ___ the expense of installing the new production line.",
+    "choices": [
+      "deplete",
+      "deflect",
+      "defray",
+      "deter"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "Defray means to provide money to cover part of a cost. Deplete means to use up, deflect means to turn aside, and deter means to discourage, so none takes 'the expense' with this sense."
+  },
+  {
+    "id": "p5-1881",
+    "sentence": "The acquirer agreed to ___ the target's outstanding debts as part of the purchase price.",
+    "choices": [
+      "resume",
+      "presume",
+      "consume",
+      "assume"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "To 'assume' debts means to take responsibility for them. 'Presume' means to suppose, 'resume' means to continue, and 'consume' means to use up."
+  },
+  {
+    "id": "p5-1696",
+    "sentence": "The firm operates plants in Ohio and Texas; the former makes casings, while ___ produces the batteries.",
+    "choices": [
+      "the last one",
+      "the later",
+      "the latter",
+      "the next"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "A past participle with passive sense: the cost was compared. The other forms have a different meaning or subject."
+    "explanation": "'The former ... the latter' refers back to two items. The other phrases do not refer to the second of two."
   },
   {
-    "id": "p5-2074",
-    "sentence": "The announcement was timed to ___ with the start of the trade fair, maximising media attention.",
+    "id": "p5-1263",
+    "sentence": "The firm hopes to ___ a deal with the union before the current contract lapses.",
     "choices": [
-      "coincide",
-      "collide",
-      "commemorate",
-      "concur"
+      "hit",
+      "knock",
+      "hammer",
+      "strike"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "Strike a deal means to reach an agreement. Hit and knock are physical actions with no such collocation, and hammer needs 'out' to mean negotiate."
+  },
+  {
+    "id": "p5-1355",
+    "sentence": "The analyst described the company's strategy as ___ given the current market volatility.",
+    "choices": [
+      "prodigious",
+      "prudent",
+      "prudish",
+      "pretentious"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "'Prudent' means wise and careful. 'Prudish' means easily shocked, 'pretentious' means showy, and 'prodigious' means enormous."
+  },
+  {
+    "id": "p5-2016",
+    "sentence": "Production will ___ next month once the new robotic arms are fully operational.",
+    "choices": [
+      "wind down",
+      "ramp up",
+      "tail off",
+      "hold up"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "To ramp up is to increase gradually in scale. Wind down and tail off mean to decrease, and hold up means to endure or delay, so none of them describes growth once new machines are running."
+  },
+  {
+    "id": "p5-2135",
+    "sentence": "She spent six months on ___ at the Singapore subsidiary before returning to head office.",
+    "choices": [
+      "secondment",
+      "tenure",
+      "suspension",
+      "furlough"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "To coincide with is to happen at the same time as. Collide with implies a harmful clash, concur with applies to agreement in opinion, and commemorate takes a direct object and does not take 'with'."
+    "explanation": "Secondment is a temporary transfer to another part of an organisation. Suspension means being barred from work, tenure means security of a post, and furlough means leave from work, so none describes working at a subsidiary before returning."
   },
   {
-    "id": "p5-1897",
-    "sentence": "The employer sought to enforce a ___ covenant preventing the former manager from soliciting clients for twelve months.",
+    "id": "p5-1778",
+    "sentence": "The mortgage was ___ against the property, giving the lender a claim if repayments stop.",
+    "choices": [
+      "secured",
+      "sequenced",
+      "secreted",
+      "sealed"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "Secured against property means backed by it. The others do not fit."
+  },
+  {
+    "id": "p5-2427",
+    "sentence": "The lender insists that the borrower not ___ any additional debt without its prior consent.",
+    "choices": [
+      "incurs",
+      "to incur",
+      "incur",
+      "incurred"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "After 'insist that', the mandative subjunctive uses the bare infinitive, and negation puts 'not' before it. 'Incurs' and 'incurred' are inflected, and 'to incur' is an infinitive that cannot follow 'not' after 'that'."
+  },
+  {
+    "id": "p5-1237",
+    "sentence": "The agency's guidelines are not ___ but firms are strongly encouraged to follow them.",
     "choices": [
       "restricted",
-      "restorative",
-      "responsive",
-      "restrictive"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "'Restrictive covenant' is the legal term for such clauses. 'Restricted' means limited, 'restorative' means healing, and 'responsive' means reacting."
-  },
-  {
-    "id": "p5-1403",
-    "sentence": "Prices rose sharply in the south, ___ they remained stable throughout the northern regions.",
-    "choices": [
-      "in case",
-      "so that",
-      "unless",
-      "whereas"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'Whereas' marks contrast between two facts. The others express result, exception and precaution."
-  },
-  {
-    "id": "p5-1833",
-    "sentence": "The board ___ rejected the proposal, seeing no commercial merit in it whatsoever.",
-    "choices": [
-      "summarised",
-      "summarily",
-      "summarising",
-      "summary"
+      "binding",
+      "obligated",
+      "compelled"
     ],
     "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'Summarily' means immediately and without discussion. 'Summary' is a noun or adjective, and 'summarised' and 'summarising' change the meaning and the verb pattern."
-  },
-  {
-    "id": "p5-1725",
-    "sentence": "Her performance review highlighted a need to ___ more tasks to junior team members.",
-    "choices": [
-      "denounce",
-      "deprive",
-      "delegate",
-      "deplete"
-    ],
-    "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "Delegate tasks to means assign to others. Deplete, deprive and denounce do not fit tasks to team members."
+    "explanation": "Binding means legally obliging compliance. Obligated and compelled describe people who are made to act, not guidelines, and restricted describes things limited in scope or access."
   },
   {
-    "id": "p5-2063",
-    "sentence": "The agreement becomes legally effective only once both parties have ___ it in the presence of a witness.",
+    "id": "p5-1757",
+    "sentence": "To ___ the risk of fraud, the bank introduced dual authorization for large transfers.",
     "choices": [
-      "embodied",
-      "enforced",
-      "executed",
-      "enacted"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "A contract is executed when the parties sign it and complete the formalities. Enacted applies to legislation, enforced to rules or rights, and embodied to something given concrete form, so none means signing before a witness."
-  },
-  {
-    "id": "p5-1880",
-    "sentence": "The auditor flagged the unusually high ___ of write-offs in the receivables ledger.",
-    "choices": [
-      "incidence",
-      "incidents",
-      "incentive",
-      "incident"
+      "mitigate",
+      "relieve",
+      "assuage",
+      "appease"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Incidence' means the frequency of occurrence. 'Incident' and 'incidents' refer to individual events, and 'incentive' is a motivation."
+    "explanation": "To mitigate a risk is to reduce its severity. Relieve is used for pain or burdens, assuage for fears or feelings, and appease for people or demands, not for a risk."
   },
   {
-    "id": "p5-1266",
-    "sentence": "The merger remains ___ regulatory approval in at least three jurisdictions.",
+    "id": "p5-2325",
+    "sentence": "I wish the warehouse team ___ us about the stock shortage before the client phoned.",
     "choices": [
-      "conditioned",
+      "warned",
+      "had warned",
+      "has warned",
+      "would warn"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "Wish + past perfect expresses regret about a past event. Would warn and warned refer to present or future time, and has warned cannot follow wish with a past reference."
+  },
+  {
+    "id": "p5-2510",
+    "sentence": "The proposal to merge the two departments is well worth ___ before any final decision is made.",
+    "choices": [
+      "considered",
+      "to consider",
+      "considering",
+      "consider"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Worth' is followed by a gerund. 'To consider' and 'consider' are infinitive forms, and 'considered' is a past participle that cannot follow 'worth'."
+  },
+  {
+    "id": "p5-2078",
+    "sentence": "Property values in the area have ___ steadily since the new rail link opened.",
+    "choices": [
+      "appreciated",
+      "capitalized",
+      "appraised",
+      "enhanced"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "To appreciate is to rise in value, and it needs no object. Appraised and enhanced need an object, and capitalized is not used for values that rise on their own."
+  },
+  {
+    "id": "p5-2218",
+    "sentence": "I would rather you ___ the figures last week; we are now dealing with the fallout.",
+    "choices": [
+      "do not release",
+      "did not release",
+      "had not released",
+      "would not release"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "Would rather + subject + past perfect expresses regret about someone else's past action. Did not release, do not release and would not release refer to present or future time and clash with last week."
+  },
+  {
+    "id": "p5-2262",
+    "sentence": "The agency issued an ___ note urging firms to review their data-handling practices.",
+    "choices": [
+      "advisory",
+      "advisable",
+      "advised",
+      "advisedly"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'Advisory' is the adjective meaning giving guidance, as in 'advisory note'. 'Advised' is a participle, 'advisable' means sensible to do, and 'advisedly' is an adverb."
+  },
+  {
+    "id": "p5-2181",
+    "sentence": "The new policy will take effect ___ the legal team's final review of the revised text.",
+    "choices": [
+      "pended",
       "depending",
-      "subject to",
-      "contingent"
+      "pending on",
+      "pending"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'Subject to approval' is the fixed phrase. 'Contingent' needs 'upon', 'depending' needs 'on', and 'conditioned' does not fit."
+    "explanation": "'Pending' is a preposition meaning until or while awaiting. 'Pended' is not used here, 'pending on' is incorrect, and 'depending' requires 'on'."
   },
   {
-    "id": "p5-1602",
-    "sentence": "The product launch was a success; ___, the campaign cost twice what had been budgeted.",
+    "id": "p5-2372",
+    "sentence": "Although ___ by the board, the plan still requires a vote of the shareholders.",
     "choices": [
-      "therefore",
-      "however",
-      "hence",
-      "moreover"
+      "approved",
+      "to approve",
+      "approve",
+      "approving"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "Although plus a past participle is a reduced passive meaning although it has been approved. Approving is active, while approve and to approve do not form a reduced clause."
+  },
+  {
+    "id": "p5-2006",
+    "sentence": "The authority threatened to ___ the firm's licence unless it corrected the breaches within thirty days.",
+    "choices": [
+      "restore",
+      "revoke",
+      "retract",
+      "repeal"
     ],
     "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'However' marks contrast. 'therefore' and 'hence' give result, and 'moreover' adds."
+    "category": "vocabulary",
+    "explanation": "Revoke means to officially withdraw a licence. Repeal applies to laws, retract to statements, and restore means to give back, so none fits a threat to withdraw a licence."
   },
   {
-    "id": "p5-1025",
-    "sentence": "It is vital that each applicant ___ a valid work permit.",
+    "id": "p5-1415",
+    "sentence": "The company had its accounts ___ by an independent firm before the flotation.",
     "choices": [
-      "hold",
-      "held",
-      "holds",
-      "holding"
+      "auditing",
+      "audit",
+      "to audit",
+      "audited"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'It is vital that' takes the subjunctive: the base form. The others are indicative or non-finite."
+    "explanation": "'Have + object + past participle' is the passive causative. The others do not fit."
   },
   {
-    "id": "p5-1220",
-    "sentence": "The CEO's remarks were widely ___ as an attempt to reassure shareholders ahead of the vote.",
+    "id": "p5-1719",
+    "sentence": "Failure to disclose the conflict of interest constituted a ___ of fiduciary duty.",
     "choices": [
-      "interrupted",
-      "intercepted",
-      "interpreted",
-      "interjected"
+      "brunt",
+      "breeze",
+      "breach",
+      "breadth"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "'Interpreted as' means understood as. 'Intercepted', 'interrupted' and 'interjected' do not take 'as an attempt'."
+    "explanation": "A breach of duty is a violation. Breadth, breeze and brunt do not collocate with of duty."
   },
   {
-    "id": "p5-2172",
-    "sentence": "Staff may ___ up to five unused leave days into the following year.",
+    "id": "p5-2417",
+    "sentence": "We invited representatives from every department so that all key ___ could voice their concerns early.",
     "choices": [
-      "carry on",
-      "carry out",
-      "carry through",
-      "carry over"
+      "eyewitnesses",
+      "bystanders",
+      "stakeholders",
+      "onlookers"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "'Stakeholders' are people with an interest in or affected by a project. 'Bystanders' and 'onlookers' are passive observers, and 'eyewitnesses' are people who saw an event, so none have a say in a business decision."
+  },
+  {
+    "id": "p5-1419",
+    "sentence": "The firm has been ___ to bankruptcy by years of mismanagement and unwise acquisitions.",
+    "choices": [
+      "fallen",
+      "lowered",
+      "dropped",
+      "reduced"
     ],
     "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "To carry over days is to transfer them into the next period. Carry through means to complete a plan, carry on means to continue, and carry out means to perform a task, so none of them transfers leave days."
+    "category": "grammar",
+    "explanation": "'Reduced to bankruptcy' is the fixed phrase. 'lowered' and 'dropped' do not collocate, and 'fallen' is intransitive."
   },
   {
-    "id": "p5-1601",
-    "sentence": "The deal will go through ___ the shareholders vote against it at the meeting on Friday.",
+    "id": "p5-2359",
+    "sentence": "Sales have remained remarkably stable ever since the board ___ the pricing structure two years ago.",
     "choices": [
-      "unless",
-      "since",
-      "once",
-      "whereas"
+      "revised",
+      "had revised",
+      "has been revising",
+      "has revised"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'Unless' introduces an exception. 'since', 'whereas' and 'once' do not."
+    "explanation": "A completed action with a definite past time (two years ago) takes the simple past, even inside a since-clause. Has revised and has been revising clash with a fixed past time, and had revised would need an earlier past reference point."
   },
   {
-    "id": "p5-2088",
-    "sentence": "The firm was fined for failing to ___ customers' personal data in line with privacy regulations.",
+    "id": "p5-1229",
+    "sentence": "Candidates must demonstrate a proven ___ of managing multi-million-pound budgets under tight deadlines.",
     "choices": [
-      "accommodate",
-      "harbour",
-      "conserve",
-      "safeguard"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "To safeguard data is to protect it from loss or misuse. Accommodate means to make room for, harbour means to shelter or hold a feeling, and conserve means to save resources, so none of them describes protecting personal data."
-  },
-  {
-    "id": "p5-1051",
-    "sentence": "The shipping delay was ___ by a dockworkers' strike at the main port.",
-    "choices": [
-      "exacerbated",
-      "exonerated",
-      "excavated",
-      "exaggerated"
+      "track record",
+      "reputation",
+      "portfolio",
+      "credentials"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Exacerbated' means made worse. 'Exaggerated' means overstated, 'excavated' means dug out, and 'exonerated' means cleared of blame."
+    "explanation": "Track record of means a documented history of achievement in something. Portfolio is a set of work samples or investments, reputation takes 'for', and credentials are qualifications, so none is followed by 'of managing'."
   },
   {
-    "id": "p5-1896",
-    "sentence": "Under the whistleblowing policy, staff who report wrongdoing in good faith are protected from ___.",
+    "id": "p5-2531",
+    "sentence": "The retailer reported losses for three ___ quarters before the new management intervened.",
     "choices": [
-      "retaliation",
-      "reflation",
-      "retardation",
-      "reclamation"
+      "succession",
+      "successful",
+      "successive",
+      "successively"
     ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "'Retaliation' is punishment for reporting. 'Reclamation' is recovery, 'retardation' is delay, and 'reflation' is economic stimulus."
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Successive' means following one after another and modifies 'quarters'. 'Successful' would mean prosperous, 'succession' is a noun, and 'successively' is an adverb that cannot sit before a noun."
   },
   {
-    "id": "p5-1270",
-    "sentence": "Never before ___ so many applicants competed for so few senior posts in the logistics sector.",
+    "id": "p5-2208",
+    "sentence": "So severe ___ the supply disruption that the plant suspended production for an entire week.",
     "choices": [
-      "have",
       "were",
-      "has been",
-      "had been"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Never before' at the start requires inversion; 'have so many applicants competed' uses the present perfect. The others do not agree or fit."
-  },
-  {
-    "id": "p5-2147",
-    "sentence": "The firm decided to ___ the outstanding balance against the supplier's counterclaim rather than pay cash.",
-    "choices": [
-      "set back",
-      "set up",
-      "set off",
-      "set down"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "Set off means to cancel one debt against another so that no cash changes hands. Set up, set back and set down do not combine with 'against' to mean offsetting a balance."
-  },
-  {
-    "id": "p5-1619",
-    "sentence": "___ the shipment is delayed beyond Friday, the vendor must refund the full delivery surcharge.",
-    "choices": [
-      "In the sense that",
-      "On the grounds that",
-      "In the event that",
-      "With the result that"
+      "did",
+      "was",
+      "had"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'In the event that' introduces a possible future condition. The others give a reason, a qualification or a result."
+    "explanation": "After so plus an adjective at the start, be is inverted and agrees with the singular disruption. Were is plural, did needs a base verb, and had would require a past participle."
   },
   {
-    "id": "p5-2046",
-    "sentence": "Executives should avoid making ___ claims about future earnings that cannot be supported by data.",
+    "id": "p5-2178",
+    "sentence": "Scheduled maintenance will cause roughly two hours of ___ on Sunday night, mostly affecting overseas users.",
     "choices": [
-      "unsophisticated",
-      "unsubstantiated",
-      "unsatisfactory",
-      "unsustainable"
+      "bandwidth",
+      "downtime",
+      "latency",
+      "throughput"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "Unsubstantiated means not backed by evidence. Unsustainable means unable to continue, unsophisticated means simple, and unsatisfactory means not good enough, so none of them describes claims that lack supporting data."
+    "explanation": "Downtime is a period when a system is unavailable. Latency is a delay in response, bandwidth is capacity, and throughput is the volume processed, and none of them is something maintenance causes for two hours."
   },
   {
-    "id": "p5-2194",
-    "sentence": "The firm decided to ___ the unfinished plant until market conditions improve, rather than abandon the project.",
+    "id": "p5-1878",
+    "sentence": "Auditors are required to remain ___ throughout the engagement and avoid any conflict of interest.",
     "choices": [
-      "mothball",
-      "liquidate",
-      "dismantle",
-      "demolish"
+      "impartial",
+      "impassive",
+      "aloof",
+      "apathetic"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "Mothball means to store something so that it can be revived later. Demolish and dismantle mean to destroy or take apart permanently, and liquidate means to convert to cash, so none fits 'until market conditions improve'."
+    "explanation": "Impartial means fair and not favouring either side. Apathetic means uninterested, aloof means distant and unfriendly, and impassive means showing no emotion, none of which is a professional duty to avoid conflicts."
   },
   {
-    "id": "p5-2152",
-    "sentence": "The tenant is three months in ___ on the rent and risks eviction under the lease.",
+    "id": "p5-2313",
+    "sentence": "Rising interest rates have raised serious doubts about the ___ of highly leveraged buyers.",
     "choices": [
-      "debit",
-      "deficit",
-      "deficiency",
-      "arrears"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "In arrears means behind with a payment that is due. Deficit, debit and deficiency are not used in the fixed phrase 'in ___ on' a payment."
-  },
-  {
-    "id": "p5-1704",
-    "sentence": "The treasury department hedges against currency ___ by using forward contracts.",
-    "choices": [
-      "retaliations",
-      "fluctuations",
-      "fixtures",
-      "fractions"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "Currency fluctuations are rate swings that hedging protects against. Fractions, retaliations and fixtures make no sense with currency here."
-  },
-  {
-    "id": "p5-2082",
-    "sentence": "The new office is ___ to the metro station, so staff can walk to work in minutes.",
-    "choices": [
-      "adhesive",
-      "adjacent",
-      "apparent",
-      "adept"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "Adjacent to means right next to something. Adhesive means sticky, apparent means obvious, and adept means skilful, so none of them can describe a building's position relative to a station."
-  },
-  {
-    "id": "p5-1627",
-    "sentence": "___ any irregularities arise during installation, notify the site engineer at once.",
-    "choices": [
-      "Should",
-      "Would",
-      "Whether",
-      "Did"
+      "solvency",
+      "solving",
+      "solvent",
+      "solvable"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'Should' at the start inverts a possible conditional. 'Whether' gives alternatives, and 'Would' and 'Did' do not form this inversion."
+    "explanation": "A noun is needed after 'the' and before 'of': 'solvency' means ability to pay debts. 'Solvent' and 'solvable' are adjectives, and 'solving' is a gerund that does not fit after 'the'."
   },
   {
-    "id": "p5-2122",
-    "sentence": "The legal team must ___ on every press release before it is sent to journalists.",
+    "id": "p5-1273",
+    "sentence": "The report identified several risks, the most serious of ___ was the dependence on a single supplier.",
     "choices": [
-      "sign off",
-      "sign up",
-      "sign in",
-      "sign over"
+      "those",
+      "which",
+      "them",
+      "what"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'Of which' joins the relative clause after a quantifier and refers to things. 'them' and 'those' leave the clauses unlinked, and 'what' is not relative here."
+  },
+  {
+    "id": "p5-1890",
+    "sentence": "The contractor was disqualified for failing to meet the mandatory ___ criteria set out in the tender.",
+    "choices": [
+      "legitimacy",
+      "credentials",
+      "eligibility",
+      "authenticity"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "Eligibility criteria are the conditions that qualify a bidder to take part. Legitimacy and authenticity concern whether something is lawful or genuine, and credentials is a plural noun that does not work as a modifier before 'criteria'."
+  },
+  {
+    "id": "p5-2457",
+    "sentence": "Wages in the sector are broadly ___ with those paid by competitors in neighbouring countries.",
+    "choices": [
+      "comparison",
+      "comparing",
+      "comparable",
+      "comparative"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Comparable with' means similar in size or value. 'Comparative' means relative or involving comparison and does not take 'with' here, 'comparing' cannot follow 'are broadly' in this sense, and 'comparison' is a noun."
+  },
+  {
+    "id": "p5-1824",
+    "sentence": "Operating expenses were ___ by a one-off restructuring charge in the third quarter.",
+    "choices": [
+      "heightened",
+      "exaggerated",
+      "inflated",
+      "enlarged"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "Inflated means pushed artificially higher. Exaggerated means overstated rather than actually increased, enlarged describes physical size, and heightened is used for feelings or awareness, not expenses."
+  },
+  {
+    "id": "p5-1400",
+    "sentence": "The arbitrator suggested that both parties ___ their claims before the hearing resumed.",
+    "choices": [
+      "withdraw",
+      "withdrawn",
+      "withdrew",
+      "withdraws"
     ],
     "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "To sign off on something is to give formal approval. Sign up means to enrol, sign in means to log in, and sign over means to transfer ownership, and none of them is followed by 'on' with a document."
+    "category": "grammar",
+    "explanation": "'Suggested that' takes the subjunctive base form. The others are indicative or a participle."
   },
   {
-    "id": "p5-2084",
-    "sentence": "___ to alienate its loyal customers, the firm phased in the price rise over two years.",
+    "id": "p5-2483",
+    "sentence": "We ___ the whole shipment overnight; the client has just postponed the launch until March.",
     "choices": [
-      "Not wish",
-      "Not wishing",
-      "Not to wish",
-      "Not wished"
+      "might not have rushed",
+      "needn't have rushed",
+      "mustn't have rushed",
+      "can't have rushed"
     ],
     "answerIndex": 1,
     "category": "grammar",
-    "explanation": "A negative present participle clause expresses reason: 'Not wishing to...'. 'Not wished' is passive, 'not to wish' is an infinitive, and 'not wish' lacks a subject."
+    "explanation": "'Needn't have' plus a past participle says an action was done but turned out unnecessary. 'Mustn't have rushed' is not a normal deduction form, 'can't have rushed' denies that it happened, and 'might not have rushed' expresses doubt about whether it happened."
   },
   {
-    "id": "p5-2170",
-    "sentence": "The board approved the plan, ___ the reservations expressed by two of its non-executive members.",
+    "id": "p5-1305",
+    "sentence": "Local authorities are ___ with enforcing the new waste regulations.",
     "choices": [
-      "unless",
-      "despite",
-      "whereas",
-      "although"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'Despite' is a preposition followed by a noun phrase. 'Whereas', 'unless' and 'although' introduce clauses."
-  },
-  {
-    "id": "p5-2058",
-    "sentence": "Few of the shareholders attended the meeting, and ___ those who did voted against the resolution.",
-    "choices": [
-      "almost of",
-      "most of",
-      "the most",
-      "most"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'Most of' + a determiner and noun means the majority. 'Almost of' is incorrect, 'most' alone cannot precede 'those', and 'the most' is a superlative."
-  },
-  {
-    "id": "p5-1808",
-    "sentence": "Shareholders voted to ___ the chairman after the accounting scandal came to light.",
-    "choices": [
-      "outfit",
-      "ooze",
-      "outgrow",
-      "oust"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "Oust means force out. The others do not take a person as object this way."
-  },
-  {
-    "id": "p5-1259",
-    "sentence": "The consultant billed the client for ___ expenses incurred during the on-site assessment.",
-    "choices": [
-      "coincidental",
-      "incidental",
-      "accidental",
-      "occasional"
+      "chased",
+      "charged",
+      "checked",
+      "chosen"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "'Incidental expenses' are minor extra costs. 'Accidental' means unintended, 'coincidental' means by chance, and 'occasional' means infrequent."
+    "explanation": "'Charged with' means given responsibility for. The others do not fit."
   },
   {
-    "id": "p5-662",
-    "sentence": "Candidates ___ the minimum requirements will not be considered for an interview.",
+    "id": "p5-1282",
+    "sentence": "The merger was ___ off at the last minute when the lead investor withdrew its backing.",
     "choices": [
-      "lacked",
-      "lack",
-      "lacking",
-      "to lack"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "A present participle reduces the active relative clause ('who lack'). 'lacked' would be passive, and 'lack' and 'to lack' do not fit."
-  },
-  {
-    "id": "p5-959",
-    "sentence": "Under the terms of the contract, all intellectual property ___ to the client upon completion.",
-    "choices": [
-      "reverts",
-      "retains",
-      "retreats",
-      "resides"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "'Reverts to' means returns to a former owner. 'Resides' needs 'in', 'retreats' means withdraws, and 'retains' needs an object."
-  },
-  {
-    "id": "p5-2015",
-    "sentence": "The supplier agreed to ___ the buyer against any losses arising from defective components.",
-    "choices": [
-      "refund",
-      "reimburse",
-      "indemnify",
-      "compensate"
+      "cut",
+      "coined",
+      "called",
+      "cast"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "Indemnify means to protect someone against loss and is followed by 'against'. Compensate, reimburse and refund are followed by 'for' or by the sum repaid, so none works with 'against any losses'."
-  },
-  {
-    "id": "p5-1821",
-    "sentence": "The CEO resigned ___ allegations of insider trading, although he denied any wrongdoing.",
-    "choices": [
-      "atop",
-      "amid",
-      "alongside",
-      "aboard"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "Amid means in the midst of. The others do not."
-  },
-  {
-    "id": "p5-2182",
-    "sentence": "Sales rose by an ___ high margin, surprising even the most optimistic analysts.",
-    "choices": [
-      "expectedly",
-      "unexpected",
-      "unexpectedly",
-      "unexpectedness"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "An adverb modifies the adjective 'high'. 'Unexpected' is an adjective, 'unexpectedness' a noun, and 'expectedly' has the opposite meaning."
-  },
-  {
-    "id": "p5-1231",
-    "sentence": "The firm has ___ its reliance on a single supplier by qualifying two alternative sources.",
-    "choices": [
-      "retrieved",
-      "relaxed",
-      "reduced",
-      "redeemed"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "'Reduced reliance' is the collocation. 'Relaxed' means loosened, 'redeemed' means paid off, and 'retrieved' means recovered."
-  },
-  {
-    "id": "p5-2043",
-    "sentence": "The buyer was dismissed for accepting a ___ from a supplier in return for awarding it the contract.",
-    "choices": [
-      "kickback",
-      "windfall",
-      "bounty",
-      "stipend"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "A kickback is an illicit payment made in return for favourable treatment. A windfall is an unexpected gain, a bounty is a reward, and a stipend is a regular allowance, so none implies a bribe for awarding a contract."
-  },
-  {
-    "id": "p5-2094",
-    "sentence": "The borrower undertook not to ___ any of its assets in favour of other creditors.",
-    "choices": [
-      "curb",
-      "obstruct",
-      "encumber",
-      "hamper"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "Encumber means to burden an asset with a charge such as a mortgage. Hamper, obstruct and curb mean to hinder or restrain, so none describes pledging assets to a creditor."
+    "explanation": "'Called off' means cancelled. 'Cast off', 'cut off' and 'coined off' have different meanings or do not exist."
   }
 ]

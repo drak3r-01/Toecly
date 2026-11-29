@@ -1,159 +1,445 @@
 [
   {
-    "id": "p5-2274",
-    "sentence": "Several branches have had difficulty ___ qualified staff since the new technology hub opened nearby.",
+    "id": "p5-1407",
+    "sentence": "Invoices are payable within thirty days; ___, a late fee of two percent will be applied.",
     "choices": [
-      "to retaining",
-      "to retain",
-      "retaining",
-      "retain"
+      "therefore",
+      "moreover",
+      "likewise",
+      "otherwise"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "category": "grammar",
-    "explanation": "Have difficulty is followed by a gerund. To retain, to retaining and retain use the wrong verb form after difficulty."
+    "explanation": "'Otherwise' means if not. 'Therefore' gives result, 'moreover' adds, and 'likewise' means similarly."
   },
   {
-    "id": "p5-2351",
-    "sentence": "Faced with such unfavourable terms, I would rather ___ the contract than sign it as it stands.",
+    "id": "p5-1713",
+    "sentence": "Both parties agreed to submit the dispute to binding ___ rather than pursue lengthy litigation.",
     "choices": [
-      "walking away from",
-      "walk away from",
-      "walked away from",
-      "to walk away from"
+      "conciliation",
+      "arbitration",
+      "negotiation",
+      "settlement"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "Arbitration is a binding process in which a neutral third party decides the dispute. Negotiation is a direct discussion and cannot be binding in this way, conciliation is non-binding, and settlement is an outcome one agrees on, not something a dispute is submitted to."
+  },
+  {
+    "id": "p5-1833",
+    "sentence": "The board ___ rejected the proposal, seeing no commercial merit in it whatsoever.",
+    "choices": [
+      "summarised",
+      "summarily",
+      "summarising",
+      "summary"
     ],
     "answerIndex": 1,
     "category": "grammar",
-    "explanation": "Would rather is followed by the bare infinitive, which matches the parallel sign after than. To walk away from, walking away from and walked away from do not fit that pattern."
+    "explanation": "'Summarily' means immediately and without discussion. 'Summary' is a noun or adjective, and 'summarised' and 'summarising' change the meaning and the verb pattern."
   },
   {
-    "id": "p5-2330",
-    "sentence": "The chairman declined the offer, ___ surprised no one familiar with his priorities.",
+    "id": "p5-2120",
+    "sentence": "Because the borrower had no ___ to offer, the lender required a personal guarantee from the founder.",
     "choices": [
-      "which",
-      "that",
-      "what",
-      "whatever"
+      "counterpart",
+      "precedent",
+      "equivalent",
+      "collateral"
     ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "Which can refer back to a whole clause after a comma. What cannot follow a comma this way, that cannot introduce a non-defining clause, and whatever lacks an antecedent."
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "Collateral is an asset pledged to secure a loan. A counterpart is a person in a similar role, an equivalent is something of equal value, and a precedent is an earlier example, so none of them secures a loan."
   },
   {
-    "id": "p5-2320",
-    "sentence": "The supplier's repeated late deliveries were ___ the terms of the framework agreement.",
+    "id": "p5-2476",
+    "sentence": "The group is firmly committed to ___ its carbon emissions by half before 2030.",
     "choices": [
-      "in step with",
-      "in view of",
-      "in breach of",
-      "in aid of"
+      "reduced",
+      "to reduce",
+      "reducing",
+      "reduce"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'In breach of' means violating. 'In step with' means in harmony with, 'in view of' means considering, and 'in aid of' means in support of."
+    "explanation": "In 'committed to', 'to' is a preposition and must be followed by a gerund. 'Reduce' and 'to reduce' are infinitive forms, and 'reduced' is a past participle that does not take an object here."
   },
   {
-    "id": "p5-2374",
-    "sentence": "The committee has yet to decide ___ to extend the pilot programme beyond the end of June.",
+    "id": "p5-2432",
+    "sentence": "Any flights ___ without prior written approval will not be reimbursed by the company.",
     "choices": [
-      "that",
+      "having booked",
+      "booking",
+      "booked",
+      "to book"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "A reduced relative clause with a passive meaning uses the past participle ('flights that are booked'). 'Booking' is active, 'to book' expresses purpose, and 'having booked' is a perfect active participle with no agent."
+  },
+  {
+    "id": "p5-2367",
+    "sentence": "Were it not for the weak pound, our UK subsidiary ___ profitable at present.",
+    "choices": [
+      "had been",
+      "would have been",
+      "would be",
+      "will have been"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "Were it not for + noun phrase is an inverted unreal present condition, so the result takes would + base form. Would have been, had been and will have been point to past or future completion and clash with at present."
+  },
+  {
+    "id": "p5-1236",
+    "sentence": "The conglomerate intends to ___ its non-core assets to fund the acquisition.",
+    "choices": [
+      "diverge",
+      "devote",
+      "divest",
+      "deplete"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "'Divest assets' means sell them off. 'Devote' needs 'to', 'diverge' is intransitive, and 'deplete' means use up."
+  },
+  {
+    "id": "p5-1402",
+    "sentence": "The rebate applies to all purchases, ___ they are made online or in store.",
+    "choices": [
       "whether",
-      "which",
-      "if"
+      "whereas",
+      "although",
+      "unless"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'Whether... or' offers alternatives. The others do not fit 'or in store'."
+  },
+  {
+    "id": "p5-963",
+    "sentence": "Delivery will take ten working days ___ a stock shortage.",
+    "choices": [
+      "failing",
+      "barring",
+      "pending",
+      "unless"
     ],
     "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "Whether can be followed directly by a to-infinitive. If cannot be, that cannot introduce an infinitive, and which would need an object to choose between."
+    "category": "vocabulary",
+    "explanation": "Barring means except if there is. Unless needs a clause with a verb, failing means 'in the absence of' and reverses the meaning here, and pending means until or while something is awaited."
   },
   {
-    "id": "p5-2380",
-    "sentence": "___ a written agreement, the verbal terms are unlikely to be upheld in court.",
+    "id": "p5-2239",
+    "sentence": "It is hardly worth ___ the premises when the lease expires in only two months.",
     "choices": [
-      "In the absence of",
-      "In defiance of",
-      "In the interest of",
-      "In the wake of"
+      "renovating",
+      "to renovate",
+      "to have renovated",
+      "renovate"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'In the absence of' means without. 'In the interest of' means for the benefit of, 'in the wake of' means following, and 'in defiance of' means openly disobeying."
+    "explanation": "Be worth is followed by a gerund. To renovate, renovate and to have renovated are not possible after worth."
   },
   {
-    "id": "p5-2290",
-    "sentence": "The retailer cut its profit forecast ___ the quarterly results due to be published next week.",
+    "id": "p5-2134",
+    "sentence": "The printer guarantees a forty-eight-hour ___ on all rush orders, from approval to delivery.",
     "choices": [
-      "ahead of",
-      "in charge of",
-      "in lieu of",
-      "on behalf of"
+      "upturn",
+      "turnaround",
+      "turnover",
+      "changeover"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "Turnaround is the time taken to complete a job from start to finish. Changeover is switching a line between products, turnover is sales or staff movement, and upturn is an improvement, none of which is a delivery time."
+  },
+  {
+    "id": "p5-2132",
+    "sentence": "The board is drawing up ___ plans to prepare for the chief executive's retirement in 2028.",
+    "choices": [
+      "legacy",
+      "sequence",
+      "inheritance",
+      "succession"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "Succession plans prepare for who will replace a senior leader. Inheritance concerns property passing on death, sequence an order of events, and legacy what is left behind, so none names a plan to replace a retiring executive."
+  },
+  {
+    "id": "p5-1349",
+    "sentence": "The contractor was ___ to remedy the defects at its own expense within thirty days.",
+    "choices": [
+      "subject",
+      "liable",
+      "restricted",
+      "bound"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "Bound to means legally required to. Liable to and subject to do not take a bare infinitive of obligation, and restricted means limited, not required."
+  },
+  {
+    "id": "p5-1689",
+    "sentence": "She had her laptop ___ during the flight, so she could not finish the report.",
+    "choices": [
+      "steal",
+      "to steal",
+      "stealing",
+      "stolen"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'Have something done' with an unfortunate event needs a past participle. The others are active."
+  },
+  {
+    "id": "p5-1892",
+    "sentence": "The company intends to ___ its combined purchasing volume to secure better terms from key suppliers.",
+    "choices": [
+      "leverage",
+      "levitate",
+      "levy",
+      "level"
     ],
     "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Ahead of' means before a future event. 'On behalf of' means representing, 'in charge of' means responsible for, and 'in lieu of' means instead of."
+    "category": "vocabulary",
+    "explanation": "To 'leverage' means to use as an advantage. 'Levy' means to impose a charge, 'levitate' means to float, and 'level' means to flatten."
   },
   {
-    "id": "p5-2211",
-    "sentence": "Only by renegotiating the lease ___ the Leeds branch last year.",
+    "id": "p5-1618",
+    "sentence": "___ shipping costs have doubled, we should reconsider our reliance on overseas suppliers for bulky components.",
     "choices": [
-      "saved the firm",
-      "the firm saved",
-      "could the firm save",
-      "the firm could save"
+      "Whether",
+      "Unless",
+      "Given that",
+      "Rather than"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "Only by renegotiating requires inversion of auxiliary and subject. The word orders the firm could save and the firm saved keep normal order, and saved the firm lacks an auxiliary and a subject."
+    "explanation": "'Given that' introduces an accepted reason. 'Unless' is a negative condition, 'Whether' offers alternatives and 'Rather than' needs a parallel form."
   },
   {
-    "id": "p5-2302",
-    "sentence": "Any claim ___ five thousand pounds requires the written approval of two directors.",
+    "id": "p5-1727",
+    "sentence": "The firm offers a competitive ___ package including health cover, a pension and stock options.",
     "choices": [
-      "in excess of",
-      "in charge of",
-      "in need of",
-      "in favour of"
+      "payment",
+      "remuneration",
+      "reimbursement",
+      "income"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "A remuneration package is the total pay and benefits offered. Payment is a single transaction, income is what one receives and not a package offered, and reimbursement is repayment of expenses."
+  },
+  {
+    "id": "p5-954",
+    "sentence": "A ___ sum was paid to the former employee in settlement of her claim.",
+    "choices": [
+      "loose",
+      "lump",
+      "lean",
+      "lone"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "'A lump sum' is a single payment. The other adjectives do not collocate with 'sum'."
+  },
+  {
+    "id": "p5-1203",
+    "sentence": "Hardly had the delegation landed ___ the host ministry cancelled the scheduled reception.",
+    "choices": [
+      "while",
+      "when",
+      "as if",
+      "than"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'Hardly... when' is the fixed correlative. 'than' belongs to 'no sooner', 'as if' introduces comparison, and 'while' signals simultaneity."
+  },
+  {
+    "id": "p5-1667",
+    "sentence": "The investors insisted on ___ informed of every material change to the project schedule.",
+    "choices": [
+      "being",
+      "to be",
+      "been",
+      "having"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'In excess of' means more than. 'In need of' means requiring, 'in charge of' means responsible for, and 'in favour of' means supporting."
+    "explanation": "'Insist on' takes a gerund, here passive 'being informed'. 'to be' is wrong, 'having' needs a past participle and 'been' needs 'having'."
   },
   {
-    "id": "p5-2215",
-    "sentence": "The notice was served ___ section twelve of the original supply agreement.",
+    "id": "p5-2114",
+    "sentence": "The employee received a written ___ for repeatedly breaching the company's safety rules.",
     "choices": [
-      "pursuant to",
-      "ahead of",
-      "in pursuit of",
-      "on behalf of"
+      "retribution",
+      "rebuttal",
+      "reprieve",
+      "reprimand"
     ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "Pursuant to means in accordance with a legal provision. On behalf of means representing someone, in pursuit of means chasing a goal, and ahead of refers to time or position, none of which suits a legal clause."
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "A reprimand is a formal expression of disapproval for misconduct. Reprieve is a delay or cancellation of punishment, retribution is revenge, and rebuttal is a reply to an argument, so none is received in writing for breaking rules."
   },
   {
-    "id": "p5-2257",
-    "sentence": "The board is reluctant to dispense ___ the usual consultation process in an emergency.",
+    "id": "p5-1256",
+    "sentence": "The negotiators insisted ___ a binding commitment before they would sign anything.",
     "choices": [
+      "on",
+      "at",
       "to",
-      "from",
-      "with",
-      "against"
+      "for"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'Insist on' + noun phrase is the correct pattern. 'At', 'to' and 'for' do not follow 'insist' in this sense."
+  },
+  {
+    "id": "p5-2075",
+    "sentence": "The migration will be ___ to avoid overloading the helpdesk, with one region going live each month.",
+    "choices": [
+      "rationed",
+      "rotated",
+      "staggered",
+      "dispersed"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "Staggered means arranged at different times in turn. Rotated means passed round in a cycle, rationed means issued in limited shares, and dispersed means scattered widely, none of which describes a one-region-per-month schedule."
+  },
+  {
+    "id": "p5-1284",
+    "sentence": "The new rules aim to ___ the practice of backdating contracts to evade tax liabilities.",
+    "choices": [
+      "outgrow",
+      "outlaw",
+      "outplay",
+      "outbid"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "'Outlaw a practice' means ban it. 'Outplay', 'outbid' and 'outgrow' do not take 'practice' meaningfully."
+  },
+  {
+    "id": "p5-1868",
+    "sentence": "The offer remains valid ___ board approval and the completion of satisfactory due diligence.",
+    "choices": [
+      "subject to",
+      "regardless of",
+      "apart from",
+      "instead of"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'Subject to' makes validity conditional. 'Regardless of' ignores the conditions, 'instead of' replaces them, and 'apart from' excludes them."
+  },
+  {
+    "id": "p5-1299",
+    "sentence": "The legislation seeks to ___ the loophole that allowed firms to avoid paying tax abroad.",
+    "choices": [
+      "lock",
+      "close",
+      "bridge",
+      "mend"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "To close a loophole is to remove it by changing the rules. Bridge is used for gaps or divides, lock for doors or things that need securing, and mend for repairing damaged objects, not for a loophole in a law."
+  },
+  {
+    "id": "p5-2344",
+    "sentence": "___ of the new hires have a background in logistics rather than finance.",
+    "choices": [
+      "The most",
+      "Mostly",
+      "Most",
+      "Almost"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'Dispense with' means do without. 'Dispense from', 'dispense to' and 'dispense against' do not mean this."
+    "explanation": "'Most of' is followed by a definite plural noun phrase. 'Almost' and 'mostly' are adverbs that cannot be followed by 'of the', and 'the most' does not combine with 'of the new hires' here."
   },
   {
-    "id": "p5-2392",
-    "sentence": "Early investors stand ___ a considerable sum if the acquisition falls through next month.",
+    "id": "p5-2049",
+    "sentence": "The board insisted that the director ___ from the vote because of her shareholding in the target.",
     "choices": [
-      "losing",
-      "to lose",
-      "for losing",
-      "to losing"
+      "withdrawing",
+      "withdrew",
+      "withdraw",
+      "withdraws"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "category": "grammar",
-    "explanation": "Stand to + base verb means be likely to experience something. Losing, to losing and for losing cannot follow stand in this fixed pattern."
+    "explanation": "After 'insist that' in the mandative sense, the base form is used. 'Withdraws' and 'withdrew' are indicative, and 'withdrawing' is a participle."
+  },
+  {
+    "id": "p5-1780",
+    "sentence": "The tenants' ___ for the damaged premises was capped at three months' rent.",
+    "choices": [
+      "liability",
+      "literacy",
+      "legibility",
+      "likelihood"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "Liability is legal responsibility. The others cannot be capped at an amount of rent."
+  },
+  {
+    "id": "p5-2231",
+    "sentence": "It is the first time in its forty-year history that the company ___ an annual loss.",
+    "choices": [
+      "had posted",
+      "will post",
+      "has been posting",
+      "has posted"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "After It is the first time, English requires the present perfect. Had posted needs a past frame, will post is future, and has been posting suggests repetition, which contradicts first time."
+  },
+  {
+    "id": "p5-1362",
+    "sentence": "The agency has ___ its estimate of annual growth from two percent to just under one.",
+    "choices": [
+      "revised",
+      "reformed",
+      "rescinded",
+      "retracted"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "To revise an estimate is to change it. Reformed is used for systems or people, retracted for a statement withdrawn entirely, and rescinded for a decision cancelled, none of which can be followed by 'from two percent to just under one'."
+  },
+  {
+    "id": "p5-1813",
+    "sentence": "Minority shareholders sought ___ after the majority owners approved a below-market buyout offer.",
+    "choices": [
+      "redemption",
+      "relapse",
+      "redundancy",
+      "redress"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "Seek redress means seek remedy. The others do not."
+  },
+  {
+    "id": "p5-1729",
+    "sentence": "New hires undergo a six-month ___ period during which either side can end the employment.",
+    "choices": [
+      "probationary",
+      "procedural",
+      "probabilistic",
+      "prohibitive"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "A probationary period is a trial. Prohibitive, procedural and promotional do not describe a trial period."
   },
   {
     "id": "p5-2399",
@@ -169,328 +455,68 @@
     "explanation": "Needn't have + past participle criticises a past action that proved unnecessary. Needn't recheck, mustn't recheck and wouldn't recheck all point to present or future time and cannot combine with last night."
   },
   {
-    "id": "p5-2329",
-    "sentence": "The agreement allows ___ party to terminate it on thirty days' written notice.",
+    "id": "p5-1724",
+    "sentence": "Following the restructuring, forty employees were made ___ and offered generous severance packages.",
     "choices": [
-      "both",
-      "several",
-      "either",
-      "all"
+      "rebellious",
+      "reluctant",
+      "remedial",
+      "redundant"
     ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'Either' takes a singular noun and means one or the other. 'Both', 'all' and 'several' need plural nouns."
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "Made redundant means dismissed as the job is no longer needed. The others do not explain severance."
   },
   {
-    "id": "p5-2369",
-    "sentence": "The two reports proved ___, so the board commissioned an independent review.",
+    "id": "p5-2009",
+    "sentence": "The consultants will advise on ___ the company should enter the Asian market at all.",
     "choices": [
-      "inconclusive",
-      "conclusive",
-      "concluding",
-      "conclusion"
+      "whereby",
+      "wherein",
+      "whereas",
+      "whether"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'Whether ... at all' expresses the yes-or-no decision. 'Whereas' contrasts two clauses, 'wherein' means in which, and 'whereby' means by which."
+  },
+  {
+    "id": "p5-1401",
+    "sentence": "The report is accurate, ___ somewhat dated, and should be read with that caveat in mind.",
+    "choices": [
+      "hence",
+      "whereas",
+      "lest",
+      "albeit"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'Albeit' means although, introducing a concession with an adjective. 'Whereas' needs a clause, 'hence' means therefore, and 'lest' expresses fear."
+  },
+  {
+    "id": "p5-1258",
+    "sentence": "The proposed levy is ___ to hit smaller exporters hardest.",
+    "choices": [
+      "bounded",
+      "bind",
+      "binding",
+      "bound"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'Is bound to' means is certain to. The others do not fit the structure."
+  },
+  {
+    "id": "p5-1292",
+    "sentence": "Strict ___ to the disclosure rules is a condition of the firm's operating licence.",
+    "choices": [
+      "adherence",
+      "loyalty",
+      "observance",
+      "compliance"
     ],
     "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Inconclusive' means failing to settle the matter, which explains why a further review was needed. 'Conclusive' would make a review unnecessary, 'conclusion' is a noun, and 'concluding' does not fit after 'proved'."
-  },
-  {
-    "id": "p5-2381",
-    "sentence": "The pilot scheme demonstrated the ___ of the new payment platform across all branches.",
-    "choices": [
-      "scaled",
-      "scalably",
-      "scalability",
-      "scalable"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "After 'the' and before 'of' a noun is required, and '-ability' forms 'scalability'. 'Scalable' is an adjective, 'scalably' an adverb, and 'scaled' a past participle."
-  },
-  {
-    "id": "p5-2386",
-    "sentence": "We honour the warranty ___ the customer has lost the receipt, provided the serial number is registered.",
-    "choices": [
-      "as if",
-      "so that",
-      "only if",
-      "even if"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "Even if signals that the condition makes no difference to the outcome. Only if would make losing the receipt a requirement, as if compares, and so that expresses purpose."
-  },
-  {
-    "id": "p5-2255",
-    "sentence": "At three o'clock tomorrow the negotiators ___ in the boardroom, so please do not disturb them.",
-    "choices": [
-      "will have met",
-      "will be meeting",
-      "have been meeting",
-      "met"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "The future continuous describes an action in progress at a specific future moment. Will have met presents the meeting as finished, have been meeting is present perfect, and met is past."
-  },
-  {
-    "id": "p5-2331",
-    "sentence": "___ the generous subsidy, the project would never have got off the ground.",
-    "choices": [
-      "Has it not been for",
-      "Was it not for",
-      "Would it not be for",
-      "Had it not been for"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "Had it not been for is the inverted third conditional meaning if it had not been for. Has it not been, was it not and would it not be do not match the past perfect meaning with would have."
-  },
-  {
-    "id": "p5-2395",
-    "sentence": "The new finance director, ___ to have negotiated the deal single-handedly, received a standing ovation.",
-    "choices": [
-      "says",
-      "having said",
-      "said",
-      "saying"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "A reduced relative clause with a past participle (said to have negotiated) reports what people claim about someone. Saying and says would make the director the speaker, and having said cannot introduce a perfect infinitive."
-  },
-  {
-    "id": "p5-2378",
-    "sentence": "The new data protection rules will mean ___ every supplier contract before the end of the year.",
-    "choices": [
-      "review",
-      "to review",
-      "to have reviewed",
-      "reviewing"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "Mean + gerund expresses a consequence or necessary result, whereas mean + to-infinitive expresses intention. To review and to have reviewed would signal intention or past time, and review is a bare form that cannot follow mean here."
-  },
-  {
-    "id": "p5-2376",
-    "sentence": "Persistent ___ with safety regulations led inspectors to close the plant for six weeks.",
-    "choices": [
-      "compliant",
-      "compliance",
-      "non-compliance",
-      "complying"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "A noun with the prefix 'non-' conveys the failure that triggered a closure. 'Compliance' would not lead to a closure, 'compliant' is an adjective, and 'complying' does not fit the sense after 'persistent'."
-  },
-  {
-    "id": "p5-2390",
-    "sentence": "The study was carried out ___ the national institute of statistics, which supplied the raw data.",
-    "choices": [
-      "in competition with",
-      "in opposition to",
-      "in conjunction with",
-      "in contrast with"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'In conjunction with' means together with. 'In contrast with' compares differences, 'in opposition to' means against, and 'in competition with' means rivalling."
-  },
-  {
-    "id": "p5-2269",
-    "sentence": "It is essential that every candidate ___ the confidentiality agreement before the first interview takes place.",
-    "choices": [
-      "having signed",
-      "have signed",
-      "signing",
-      "to have signed"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "After essential that, the mandative subjunctive uses the base form, here have + past participle. To have signed, having signed and signing are non-finite and cannot be the verb of the that-clause."
-  },
-  {
-    "id": "p5-2280",
-    "sentence": "The works council insisted on ___ consulted before any redundancies were announced.",
-    "choices": [
-      "be",
-      "having",
-      "being",
-      "to be"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "Insist on takes a gerund, here being + past participle. To be and be use the wrong verb form, and having consulted would make the council the one doing the consulting."
-  },
-  {
-    "id": "p5-2379",
-    "sentence": "The second-quarter results were markedly inferior ___ those of the first quarter.",
-    "choices": [
-      "from",
-      "against",
-      "than",
-      "to"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "Inferior takes to, not than, for comparison. From and against are not used with inferior."
-  },
-  {
-    "id": "p5-2288",
-    "sentence": "The branch now employs only ___ employees as it did a decade ago.",
-    "choices": [
-      "half more",
-      "half again",
-      "half as many",
-      "half as much"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "Half as many as is used with countable nouns. Half as much is for uncountables, half more lacks as, and half again does not form a comparison with as."
-  },
-  {
-    "id": "p5-2355",
-    "sentence": "Few employees object ___ to work flexible hours, provided they receive adequate notice of any change.",
-    "choices": [
-      "to ask",
-      "being asked",
-      "to be asked",
-      "to being asked"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "Object to is followed by a gerund, here passive, because to is a preposition. To ask and to be asked treat to as an infinitive marker, and being asked lacks the preposition."
-  },
-  {
-    "id": "p5-2207",
-    "sentence": "Back up all the files every night ___ the server fails during the migration.",
-    "choices": [
-      "so that",
-      "in case",
-      "if only",
-      "unless"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "In case introduces a precaution against something that might happen. If only expresses a wish, unless would make the backup depend on the failure not happening, and so that expresses purpose, which a failure cannot be."
-  },
-  {
-    "id": "p5-2223",
-    "sentence": "Seldom ___ such a detailed forecast prove accurate over an entire financial year.",
-    "choices": [
-      "does",
-      "being",
-      "has",
-      "do"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "A negative adverb at the start requires subject-auxiliary inversion with the base verb prove. Do does not agree with the singular forecast, being is non-finite, and has would need a past participle, not prove."
-  },
-  {
-    "id": "p5-2387",
-    "sentence": "___ a minor clerical error, the audit found no irregularities in the accounts.",
-    "choices": [
-      "Later than",
-      "More than",
-      "Rather than",
-      "Other than"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'Other than' means except for. 'Rather than' means instead of, 'later than' compares time, and 'more than' compares quantity."
-  },
-  {
-    "id": "p5-2356",
-    "sentence": "It was ___ a thorough audit that the regulator waived the planned follow-up inspection.",
-    "choices": [
-      "that much",
-      "so",
-      "such",
-      "too"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "Such precedes a, an and a noun phrase with an adjective. So would need the order so thorough an audit, and too and that much cannot introduce the construction."
-  },
-  {
-    "id": "p5-2394",
-    "sentence": "Access to the archive is granted ___ users will not copy or publish any material without permission.",
-    "choices": [
-      "on the understanding that",
-      "in spite of",
-      "for fear that",
-      "in view of"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "On the understanding that introduces a condition accepted by both sides. In view of and in spite of are followed by noun phrases, and for fear that expresses worry about a possible outcome."
-  },
-  {
-    "id": "p5-2323",
-    "sentence": "It was not until the regulator intervened that the firm ___ the faulty products.",
-    "choices": [
-      "recalled",
-      "had recalled",
-      "has recalled",
-      "would recall"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "In It was not until ... that, the second clause takes the simple past because both events are narrated in sequence. Had recalled and would recall shift the time frame, and has recalled needs a link to the present."
-  },
-  {
-    "id": "p5-2247",
-    "sentence": "The firm is restructuring its debt ___ listing on the exchange next year.",
-    "choices": [
-      "on behalf of",
-      "in contravention of",
-      "with the exception of",
-      "with a view to"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'With a view to' means with the intention of, and is followed by a gerund. 'With the exception of' means excluding, 'in contravention of' means breaking, and 'on behalf of' means representing."
-  },
-  {
-    "id": "p5-2377",
-    "sentence": "I wish the project manager ___ stop changing the specifications every other week.",
-    "choices": [
-      "would",
-      "had",
-      "will",
-      "did"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "Wish + would expresses annoyance at someone else's repeated behaviour and a desire for change. Will cannot follow wish, did would need the main verb in a different form, and had cannot be followed by a bare infinitive."
-  },
-  {
-    "id": "p5-2391",
-    "sentence": "Only a handful of contracts ___ so far, although negotiations have been under way since March.",
-    "choices": [
-      "had been signed",
-      "will be signed",
-      "were signed",
-      "have been signed"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "So far calls for the present perfect passive. Were signed treats the period as finished, had been signed requires a past reference point, and will be signed cannot report a count to date."
-  },
-  {
-    "id": "p5-2282",
-    "sentence": "The new logo is ___ the brand's long heritage of understated design.",
-    "choices": [
-      "in excess of",
-      "in lieu of",
-      "in need of",
-      "in keeping with"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'In keeping with' means consistent with. 'In lieu of' means instead of, 'in excess of' means more than, and 'in need of' means requiring."
+    "category": "vocabulary",
+    "explanation": "Adherence to rules means strictly following them. Compliance takes 'with', observance takes 'of', and loyalty is a feeling for people or causes, not a duty to follow rules."
   }
 ]
