@@ -1,10 +1,9 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../app/theme/brand_colors.dart';
-import 'replay_scope.dart';
 
 /// Small friendly illustration for empty states: a soft disc with orbiting dots and an
-/// icon that pops in. Plays again each time the user arrives on a tab (see [ReplayScope]).
+/// icon that pops in. Plays once when it first appears.
 class EmptyIllustration extends StatelessWidget {
   const EmptyIllustration({super.key, required this.icon, this.size = 96});
 
@@ -15,7 +14,6 @@ class EmptyIllustration extends StatelessWidget {
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
     return TweenAnimationBuilder<double>(
-      key: ValueKey(ReplayScope.of(context)),
       tween: Tween(begin: 0, end: 1),
       duration: const Duration(milliseconds: 900),
       curve: Curves.elasticOut,

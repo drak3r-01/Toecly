@@ -1,7 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 
-import 'replay_scope.dart';
-
 /// Smooth line over [values] (each 0.0 to 1.0) with a soft fill underneath and a dot on
 /// the last point. The line draws itself from left to right, again on each tab visit.
 class TrendChart extends StatelessWidget {
@@ -15,7 +13,6 @@ class TrendChart extends StatelessWidget {
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
     return TweenAnimationBuilder<double>(
-      key: ValueKey(ReplayScope.of(context)),
       tween: Tween(begin: 0, end: 1),
       duration: const Duration(milliseconds: 1100),
       curve: Curves.easeOutCubic,

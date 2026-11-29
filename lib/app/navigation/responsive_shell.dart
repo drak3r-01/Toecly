@@ -2,7 +2,6 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/layout/desktop.dart';
-import '../../core/widgets/replay_scope.dart';
 import '../../core/widgets/toecly_logo.dart';
 import '../../l10n/app_localizations.dart';
 import 'app_destination.dart';
@@ -26,17 +25,6 @@ class ResponsiveShell extends StatefulWidget {
 class _ResponsiveShellState extends State<ResponsiveShell> {
   StatefulNavigationShell get navigationShell => widget.navigationShell;
 
-  /// Bumped on each tab change so the bars and gauges of the new tab replay.
-  int _epoch = 0;
-
-  @override
-  void didUpdateWidget(ResponsiveShell oldWidget) {
-    super.didUpdateWidget(oldWidget);
-    if (oldWidget.navigationShell.currentIndex != widget.navigationShell.currentIndex) {
-      _epoch++;
-    }
-  }
-
   void _goToDestination(int index) => navigationShell.goBranch(
     index,
     // Tapping the active tab again goes back to its root.
@@ -44,9 +32,7 @@ class _ResponsiveShellState extends State<ResponsiveShell> {
   );
 
   @override
-  Widget build(BuildContext context) => ReplayScope(epoch: _epoch, child: _frame(context));
-
-  Widget _frame(BuildContext context) {
+  Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final isWide = MediaQuery.sizeOf(context).width >= ResponsiveShell.wideLayoutMinWidth;
     final selectedIndex = navigationShell.currentIndex;

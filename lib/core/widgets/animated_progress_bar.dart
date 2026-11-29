@@ -2,11 +2,9 @@ import 'dart:math' as math;
 
 import 'package:material_ui/material_ui.dart';
 
-import 'replay_scope.dart';
-
 /// Rounded bar that fills like a liquid, from 0 to [value] (0.0 to 1.0): the
-/// leading edge ripples while it rises and settles flat. It plays again each
-/// time the user arrives on a tab (see [ReplayScope]).
+/// leading edge ripples while it rises and settles flat. It fills once when it
+/// first appears, then moves only when [value] changes (not on every tab visit).
 class AnimatedProgressBar extends StatelessWidget {
   const AnimatedProgressBar({super.key, required this.value, this.height = 12, this.color});
 
@@ -19,7 +17,6 @@ class AnimatedProgressBar extends StatelessWidget {
     final scheme = Theme.of(context).colorScheme;
     final fill = color ?? scheme.primary;
     return TweenAnimationBuilder<double>(
-      key: ValueKey(ReplayScope.of(context)),
       tween: Tween(begin: 0, end: value.clamp(0.0, 1.0)),
       duration: const Duration(milliseconds: 1100),
       curve: Curves.easeOutCubic,
