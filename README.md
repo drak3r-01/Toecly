@@ -22,9 +22,25 @@ Toecly est une application d'entraînement au **TOEIC Reading (Parties 5, 6 et 7
 Elle fonctionne **entièrement hors ligne** : aucun compte, aucun appel réseau, aucune donnée qui quitte ton appareil.
 
 <div align="center">
-<img src="docs/screenshots/home-light.png" alt="Accueil, thème clair" width="230">
-<img src="docs/screenshots/practice.png" alt="Écran d'entraînement" width="230">
-<img src="docs/screenshots/home-dark.png" alt="Accueil, thème sombre" width="230">
+
+**Thème clair**, au choix : jaune (par défaut), bordeaux, rose, violet, bleu, vert
+
+<img src="docs/screenshots/home-yellow-light.png" alt="Accueil, thème clair, accent jaune" width="150">
+<img src="docs/screenshots/home-bordeaux-light.png" alt="Accueil, thème clair, accent bordeaux" width="150">
+<img src="docs/screenshots/home-pink-light.png" alt="Accueil, thème clair, accent rose" width="150">
+<img src="docs/screenshots/home-violet-light.png" alt="Accueil, thème clair, accent violet" width="150">
+<img src="docs/screenshots/home-blue-light.png" alt="Accueil, thème clair, accent bleu" width="150">
+<img src="docs/screenshots/home-green-light.png" alt="Accueil, thème clair, accent vert" width="150">
+
+**Thème sombre**
+
+<img src="docs/screenshots/home-yellow-dark.png" alt="Accueil, thème sombre, accent jaune" width="150">
+<img src="docs/screenshots/home-bordeaux-dark.png" alt="Accueil, thème sombre, accent bordeaux" width="150">
+<img src="docs/screenshots/home-pink-dark.png" alt="Accueil, thème sombre, accent rose" width="150">
+<img src="docs/screenshots/home-violet-dark.png" alt="Accueil, thème sombre, accent violet" width="150">
+<img src="docs/screenshots/home-blue-dark.png" alt="Accueil, thème sombre, accent bleu" width="150">
+<img src="docs/screenshots/home-green-dark.png" alt="Accueil, thème sombre, accent vert" width="150">
+
 </div>
 
 ## 🎯 Fonctionnalités
@@ -37,11 +53,13 @@ Elle fonctionne **entièrement hors ligne** : aucun compte, aucun appel réseau,
 | 🎯 **Objectif quotidien** | Nombre de questions par jour au choix, anneau de progression et **série de jours** sur l'accueil. |
 | ⏸️ **Reprise de session** | Une session interrompue (retour Android, application fermée) se reprend là où tu t'es arrêté. |
 | 🧭 **Points faibles** | Les catégories où ton taux de réussite est le plus bas, avec un entraînement ciblé en un clic. |
-| 🃏 **Cartes de mots** | Vocabulaire professionnel du TOEIC en flashcards (50 mots pour l'instant). |
+| 🃏 **Cartes de mots** | Vocabulaire professionnel du TOEIC en cartes à faire défiler (397 mots pour l'instant). |
 | 📊 **Score estimé** | Approximation par paliers à partir de ton taux de réussite : score Reading /495, aussi présenté ×2 sur /990. |
 | 🔀 **Réponses mélangées** | L'ordre des choix change à chaque tirage : impossible de retenir « la réponse B ». |
 | 🌍 **Interface FR / EN** | Langue du système par défaut, réglable à la main. Explications des questions en anglais. |
-| 🎨 **Thèmes clair et sombre** | Palette chaude, dégradés pastel, barre de navigation flottante, animations, taille du texte réglable. |
+| 🎨 **Thèmes clair et sombre** | Fond crème ou cacao, **5 couleurs d'accent au choix** (bordeaux, rose, violet, bleu, vert ; jaune par défaut), barre de navigation flottante, taille du texte réglable. |
+| 🔔 **Sons optionnels** | Retour sonore facultatif, désactivé par défaut. |
+| 🖥️ **Mise en page Windows** | Barre latérale fixe sur ordinateur, navigation par barre du bas sur téléphone. |
 | 📴 **100 % hors ligne** | Questions embarquées dans l'application, progression stockée localement. |
 
 ## 📚 Banque de questions
@@ -51,11 +69,20 @@ Niveau **C1 minimum**, comme le vrai TOEIC, avec une explication pour chaque que
 | Partie | Contenu | Questions |
 |---|---|---|
 | **5** | Phrases à compléter | 783 |
-| **6** | Textes à compléter | 500 |
-| **7** | Compréhension (documents simples et multiples) | 500 |
+| **6** | Textes à compléter | 916 |
+| **7** | Compréhension (documents simples et multiples) | 764 |
 
 Les questions sont des fichiers JSON validés automatiquement en CI.
 Les règles de rédaction sont dans le README de chaque dossier `assets/questions/partN/`.
+
+## 📸 Régénérer les captures
+
+Les captures de `docs/screenshots/` sont produites par un test de widgets qui rend la vraie application :
+
+```bash
+MATERIAL_ICONS_OTF=/chemin/vers/flutter/bin/cache/artifacts/material_fonts/MaterialIcons-Regular.otf \
+  flutter test test/readme_screenshots_test.dart --update-goldens
+```
 
 ## 🧰 Technologies
 
