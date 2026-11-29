@@ -33,3 +33,10 @@
 - The bank now holds 166 sets (40 multi-document) and 702 questions.
 - Checked: no explanation refers to the position of a choice (choices are shuffled at draw time); the correct answer is the only longest choice in about 9% of the new questions; answer positions are balanced.
 - Next: keep adding multi-document sets with different document combinations, and have each new set solved blind by a second reader before merging.
+
+## Rare-category pass (lots 44 and 45)
+- Goal: strengthen the rarest categories after the multi-document pass: sentence insertion (6), vocabulary in context (38) and not-true (46).
+- Added 14 sets (ids p7-413 to p7-426): 8 single-document sets (lot 44) and 6 multi-document sets (lot 45, 3 with two documents and 3 with three). Every set has one insertion question, one vocabulary question and one not-true question.
+- The bank now has 180 sets, 764 questions: 20 insertion, 52 vocabulary and 60 not-true.
+- Insertion rule that worked: the inserted sentence must contain an anchor that only one position satisfies (a pronoun or "those/that" pointing to the previous sentence, a number that is introduced just before, or a contrast). In a blind solve, sentences with a loose anchor ("That figure", "any other documents", "per session") were placed wrongly and were rewritten.
+- Blind solve: every question was answered by a second reader that saw only the documents and the choices. Four insertion questions differed and were rewritten and re-solved.
