@@ -106,8 +106,13 @@ class Question {
   final String explanation;
   final QuestionCategory? category;
 
+  static final _positionMarker = RegExp(r'^\[[A-D]\]$');
+
   /// Copy with the choices in random order and [answerIndex] following the right answer.
+  /// Position markers ([A] to [D], Part 7 sentence insertion) keep their order, or the
+  /// tile lettered A could read "[C]".
   Question shuffled(Random random) {
+    if (choices.every(_positionMarker.hasMatch)) return this;
     final order = List<int>.generate(choices.length, (i) => i)..shuffle(random);
     return Question(
       id: id,
