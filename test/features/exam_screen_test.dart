@@ -32,6 +32,30 @@ Exercise _p5(String id, String sentence) => Exercise(
   ],
 );
 
+const _p6 = Exercise(
+  id: 'p6-x',
+  part: ToeicPart.part6,
+  documents: [
+    ExerciseDocument(type: DocumentType.email, text: 'Thank you for [1] us. See you [2] week.'),
+  ],
+  questions: [
+    Question(
+      id: 'p6-x#1',
+      prompt: '[1]',
+      choices: ['visit', 'visiting', 'visited', 'visits'],
+      answerIndex: 1,
+      explanation: 'Gerund after a preposition.',
+    ),
+    Question(
+      id: 'p6-x#2',
+      prompt: '[2]',
+      choices: ['last', 'next', 'ago', 'since'],
+      answerIndex: 1,
+      explanation: 'Future meaning.',
+    ),
+  ],
+);
+
 final _stock = [_p5('p5-a', 'First sentence ___.'), _p5('p5-b', 'Second sentence ___.')];
 
 void _phone(WidgetTester tester) {
@@ -80,6 +104,31 @@ void main() {
     await _settle(tester);
     expect(find.text('Explanation'), findsNothing);
     expect(find.text('Incorrect'), findsNothing);
+  });
+
+  testWidgets('a Part 6 text shows the pick, not the right answer, while the exam runs', (
+    tester,
+  ) async {
+    _phone(tester);
+    await tester.pumpWidget(
+      MaterialApp(
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        supportedLocales: AppLocalizations.supportedLocales,
+        locale: const Locale('en'),
+        home: ExamView(exercises: const [_p6], onLeave: () {}),
+      ),
+    );
+    await _settle(tester);
+    await tester.tap(find.text('visit')); // wrong: the answer is "visiting"
+    await _settle(tester);
+    await tester.tap(find.text('Next'));
+    await _settle(tester);
+    final text = tester
+        .widgetList<SelectableText>(find.byType(SelectableText))
+        .map((t) => t.textSpan!.toPlainText())
+        .join();
+    expect(text, contains(' visit '));
+    expect(text, isNot(contains('visiting')));
   });
 
   testWidgets('the system back button asks before leaving the exam', (tester) async {

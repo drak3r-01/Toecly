@@ -164,7 +164,7 @@ class QuizView extends StatefulWidget {
   /// Called after every answer and every step, to save the position.
   final void Function(QuizSession session)? onProgress;
 
-  /// Called when the user quits for good, so the saved position is dropped.
+  /// Called when the session ends for good (quit or finished), so the saved position is dropped.
   final VoidCallback? onDiscard;
 
   /// Label of the summary's button; defaults to "Back to practice".
@@ -197,6 +197,7 @@ class _QuizViewState extends State<QuizView> {
     setState(_session.advance);
     if (_session.isFinished) {
       _stopwatch.stop();
+      widget.onDiscard?.call(); // nothing left to resume
       widget.onFinished?.call(_session, _stopwatch.elapsed);
     } else {
       widget.onProgress?.call(_session);

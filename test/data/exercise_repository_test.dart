@@ -38,6 +38,21 @@ void main() {
     expect(moved, greaterThan(0));
   });
 
+  test('position markers ([A] to [D]) are never shuffled', () {
+    const question = Question(
+      id: 'p7-x#1',
+      prompt: 'Where does the sentence belong?',
+      choices: ['[A]', '[B]', '[C]', '[D]'],
+      answerIndex: 2,
+      explanation: 'It follows the sentence before [C].',
+    );
+    for (var seed = 0; seed < 20; seed++) {
+      final shuffled = question.shuffled(Random(seed));
+      expect(shuffled.choices, ['[A]', '[B]', '[C]', '[D]']);
+      expect(shuffled.answerIndex, 2);
+    }
+  });
+
   test('the stock is loaded only once', () async {
     var loads = 0;
     final repository = ExerciseRepository(() async {
