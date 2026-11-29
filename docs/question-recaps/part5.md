@@ -37,3 +37,11 @@
 - Each item was solved blind by an independent reviewer. Items with a second defensible answer, near-duplicates and trivially easy items were dropped (about 20% of the 200 drafted).
 - Choice lengths are no longer equalised: the new items keep natural lengths and no tie was engineered. The README rule now asks for the correct answer to be strictly longest or strictly shortest in at most about a quarter of items each.
 - Next free id: p5-2400.
+
+## Haiku audit follow-up (2026-11-29)
+- 55 questions with rare or legalistic answers were removed (ab initio, pari passu, subrogation, severalty-style items), plus 8 more flagged by the blind review (double keys, insurance-only senses).
+- 109 vocabulary items had look-alike or shared-prefix distractors (temper/tender/tamper/taper, flags/flaps). Their distractors were rewritten as plausible choices from the same field of meaning, then solved blind again; 5 items with no good alternative were dropped.
+- 154 new questions were added (ids p5-2401 and above): grammar (word forms, prepositions, tenses, conditionals, non-finite clauses) and vocabulary on business travel, meetings, purchasing, recruitment, customer service, catering and marketing.
+- Of the 180 drafted new items, 26 were dropped after the blind review (rare words, double keys, B1 level) and 30 more to avoid worsening the length bias.
+- Bank is now 783 questions (415 grammar, 368 vocabulary). The correct answer is at an extreme length (ties included) in 53% of the bank, down from 55%.
+- Next free id: p5-2600.

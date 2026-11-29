@@ -43,7 +43,9 @@ Target: **C1**, the real TOEIC level. No B1 or B2 basics (e.g. `their`/`them`, c
 3. All four choices share the same part of speech.
 4. **No length bias**: choice lengths look natural and vary. Never pad or trim choices to make them equal, and never engineer ties to hide the answer. Across the bank the correct answer should be strictly the longest in at most about a quarter of items and strictly the shortest in at most about a quarter, so at least half sit in between.
 5. **Balanced position**: across a lot, the correct answer falls about 25% on each of A, B, C, D.
-6. **Grammar / vocabulary mix**: keep the bank close to 50% grammar and 50% vocabulary, as on the real test.
+6. **Plausible distractors**: wrong choices are real words of the same field of meaning that fail through collocation, preposition or exact meaning. No look-alike spellings (temper/tender/tamper/taper), no shared-prefix sets, no nonsense words.
+7. **Common vocabulary**: answers are words a professional meets often (travel, meetings, purchasing, recruitment, customer service, catering, marketing, as well as finance). No Latin or legal jargon (ab initio, pari passu) and no rare words (bulwark, severalty). Keep contracts, insurance and law to a small share of the bank.
+8. **Grammar / vocabulary mix**: keep the bank close to 50% grammar and 50% vocabulary, as on the real test.
 
 **Sentence**: 10 to 18 words, realistic business context, one blank `___`.
 

@@ -1,522 +1,522 @@
 [
   {
-    "id": "p5-2165",
-    "sentence": "The firm's new products, ___ rival goods in both quality and price, now dominate the market.",
+    "id": "p5-2207",
+    "sentence": "Back up all the files every night ___ the server fails during the migration.",
     "choices": [
-      "outperformed",
-      "outperforming",
-      "to outperform",
-      "outperform"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "A present participle gives an active, simultaneous action with the subject 'products'. 'Outperformed' is passive, 'to outperform' expresses purpose, and 'outperform' is finite with no subject."
-  },
-  {
-    "id": "p5-1216",
-    "sentence": "Several creditors have ___ the administrator's proposal for a debt-for-equity swap.",
-    "choices": [
-      "enthused",
-      "enthralled",
-      "endorsed",
-      "entailed"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "'Endorsed' means publicly supported. 'Enthused' is intransitive, 'entailed' means involved, and 'enthralled' means captivated."
-  },
-  {
-    "id": "p5-1276",
-    "sentence": "The consortium's bid was ___ on the assumption that fuel prices would remain stable.",
-    "choices": [
-      "promoted",
-      "pursued",
-      "propelled",
-      "premised"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "'Premised on' means based on. 'Promoted' means advanced, 'propelled' means driven forward, and 'pursued' means chased."
-  },
-  {
-    "id": "p5-1378",
-    "sentence": "The firm has taken ___ steps to prevent a repeat of the data breach.",
-    "choices": [
-      "rustic",
-      "robust",
-      "rugged",
-      "ruthless"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "'Robust steps' means strong measures. The others do not collocate."
-  },
-  {
-    "id": "p5-1241",
-    "sentence": "The firm ___ its forecast after the unexpectedly weak consumer data.",
-    "choices": [
-      "downsized",
-      "downgraded",
-      "downturned",
-      "downloaded"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "'Downgraded a forecast' means lowered it. 'Downloaded' means copied data, 'downsized' means reduced in size, and 'downturned' is not used this way."
-  },
-  {
-    "id": "p5-1778",
-    "sentence": "The mortgage was ___ against the property, giving the lender a claim if repayments stop.",
-    "choices": [
-      "secured",
-      "sequenced",
-      "secreted",
-      "sealed"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "Secured against property means backed by it. The others do not fit."
-  },
-  {
-    "id": "p5-2191",
-    "sentence": "The supplier is under no obligation ___ the order if the buyer fails to pay the deposit.",
-    "choices": [
-      "fulfilling",
-      "fulfils",
-      "fulfilled",
-      "to fulfil"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'Obligation' is followed by an infinitive: 'to fulfil'. 'Fulfilling' and 'fulfilled' are participles, and 'fulfils' is a finite verb that cannot follow the noun."
-  },
-  {
-    "id": "p5-820",
-    "sentence": "The manager was reluctant to ___ the new procedure without first consulting the staff.",
-    "choices": [
-      "imply",
-      "implicate",
-      "implant",
-      "implement"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "'Implement' means put into effect. 'Implant' is to insert, 'implicate' is to involve in wrongdoing, and 'imply' is to suggest."
-  },
-  {
-    "id": "p5-1629",
-    "sentence": "But for the timely intervention of the auditors, the fraud ___ undetected for several more years.",
-    "choices": [
-      "would not go",
-      "had not gone",
-      "would have gone",
-      "would not have gone"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'But for' with a past event needs a third-conditional result clause. The others do not match."
-  },
-  {
-    "id": "p5-1603",
-    "sentence": "The factory has two shifts; ___, the distribution centre operates around the clock.",
-    "choices": [
-      "whereas",
-      "in case",
       "so that",
+      "in case",
+      "if only",
       "unless"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "category": "grammar",
-    "explanation": "'Whereas' marks contrast between the two sites. The others do not."
+    "explanation": "In case introduces a precaution against something that might happen. If only expresses a wish, unless would make the backup depend on the failure not happening, and so that expresses purpose, which a failure cannot be."
   },
   {
-    "id": "p5-2132",
-    "sentence": "The board is drawing up ___ plans to prepare for the chief executive's retirement in 2028.",
+    "id": "p5-1797",
+    "sentence": "The outage was caused by a ___ failure in the primary data centre's cooling system.",
     "choices": [
-      "legacy",
-      "sequence",
-      "inheritance",
-      "succession"
+      "streaming",
+      "cascading",
+      "flowing",
+      "plunging"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "A cascading failure is one that triggers further failures in sequence. Streaming and flowing describe liquids or data, and plunging describes a steep fall, none of which describes a spreading failure."
+  },
+  {
+    "id": "p5-2141",
+    "sentence": "Neither the CEO nor her deputies ___ aware of the discrepancy until the audit began.",
+    "choices": [
+      "has been",
+      "is",
+      "was",
+      "were"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "With 'neither ... nor' the verb agrees with the nearer subject, the plural 'deputies', so 'were' is needed. 'Was', 'has been' and 'is' are singular or present."
+  },
+  {
+    "id": "p5-2223",
+    "sentence": "Seldom ___ such a detailed forecast prove accurate over an entire financial year.",
+    "choices": [
+      "does",
+      "being",
+      "has",
+      "do"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "A negative adverb at the start requires subject-auxiliary inversion with the base verb prove. Do does not agree with the singular forecast, being is non-finite, and has would need a past participle, not prove."
+  },
+  {
+    "id": "p5-2198",
+    "sentence": "Existing holders objected to the ___ of their stakes caused by the discounted share placement.",
+    "choices": [
+      "dispersion",
+      "dissolution",
+      "dilemma",
+      "dilution"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "Succession plans prepare for who will replace a senior leader. Inheritance concerns property passing on death, sequence an order of events, and legacy what is left behind, so none names a plan to replace a retiring executive."
+    "explanation": "'Dilution' is the reduction of an existing holder's percentage when new shares are issued. 'Dissolution' means winding up, 'dispersion' means scattering, and 'dilemma' is a difficult choice."
   },
   {
-    "id": "p5-1793",
-    "sentence": "Components must fall within a strict ___ of 0.05 millimetres to pass inspection.",
+    "id": "p5-1621",
+    "sentence": "The warranty remains valid ___ the equipment is serviced annually by an authorized technician.",
     "choices": [
-      "tolerance",
-      "temperament",
-      "tonnage",
-      "tension"
+      "as though",
+      "so long as",
+      "as soon as",
+      "as far as"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'So long as' states a condition. 'as far as' marks extent, 'as soon as' marks time and 'as though' compares."
+  },
+  {
+    "id": "p5-626",
+    "sentence": "The newly appointed director, ___ experience in logistics is unmatched, will oversee the relocation.",
+    "choices": [
+      "whose",
+      "her",
+      "of whom",
+      "that"
     ],
     "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "Tolerance is allowed deviation. The others are not measures of permitted variation."
+    "category": "grammar",
+    "explanation": "'Whose' introduces a non-restrictive relative clause with a possessive meaning. 'her' leaves two clauses without a link, 'that' cannot be possessive, and 'of whom' needs a different structure."
   },
   {
-    "id": "p5-1903",
-    "sentence": "To prevent scope ___, every change request must be approved in writing by the steering committee.",
+    "id": "p5-2187",
+    "sentence": "The apartment is sold on a ___ basis, meaning the buyer owns the land outright.",
     "choices": [
-      "crawl",
-      "crest",
-      "creep",
-      "crop"
+      "tenancy",
+      "sublease",
+      "freehold",
+      "leasehold"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "'Scope creep' is the gradual uncontrolled growth of project scope. 'Crawl', 'crest' and 'crop' do not form the term."
+    "explanation": "Freehold means outright ownership of property and the land. Leasehold, tenancy and sublease all describe rights to use property for a limited time, which contradicts owning it outright."
   },
   {
-    "id": "p5-1786",
-    "sentence": "The plant must ___ its machinery regularly to avoid unplanned downtime.",
+    "id": "p5-2488",
+    "sentence": "The consultant's report was far more ___ than the internal analysis the board had commissioned earlier.",
     "choices": [
-      "overturn",
+      "persuasion",
+      "persuadable",
+      "persuasive",
+      "persuaded"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Persuasive' describes a document that convinces readers. 'Persuaded' describes a person who has been convinced, 'persuasion' is a noun that cannot follow 'more', and 'persuadable' describes someone open to being convinced, not a report."
+  },
+  {
+    "id": "p5-2326",
+    "sentence": "The site manager got the contractors ___ the foundation work two weeks ahead of schedule.",
+    "choices": [
+      "completing",
+      "completed",
+      "complete",
+      "to complete"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "Causative get with a person as object takes a to-infinitive. The bare infinitive complete belongs to have or make, while completing and completed give the wrong sense for people who were asked to do the work."
+  },
+  {
+    "id": "p5-2322",
+    "sentence": "If only the former CFO ___ the warning signs last spring, the firm would not be insolvent today.",
+    "choices": [
+      "had noticed",
+      "noticed",
+      "would notice",
+      "has noticed"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "If only + past perfect expresses regret about a past event. Noticed and would notice refer to present or future time, and has noticed does not fit last spring."
+  },
+  {
+    "id": "p5-2306",
+    "sentence": "The old billing system was slow and error-prone; the new ___ is far more accurate.",
+    "choices": [
+      "ones",
+      "one",
+      "it",
+      "that"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'One' replaces a singular countable noun after an adjective. 'It' and 'that' cannot follow 'the new', and 'ones' is plural and disagrees with 'is'."
+  },
+  {
+    "id": "p5-2238",
+    "sentence": "Import duties made shipping the equipment ___ expensive for most small manufacturers.",
+    "choices": [
+      "prohibition",
+      "prohibitive",
+      "prohibited",
+      "prohibitively"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "An adverb is needed to modify the adjective 'expensive': 'prohibitively'. 'Prohibitive' and 'prohibited' are adjectives, and 'prohibition' is a noun."
+  },
+  {
+    "id": "p5-2349",
+    "sentence": "The bonus will be paid only to ___ who have completed a full year of service.",
+    "choices": [
+      "that",
+      "they",
+      "those",
+      "theirs"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Those who' means the people who. 'They' is a subject pronoun, 'theirs' is possessive, and 'that' does not refer to a group of people."
+  },
+  {
+    "id": "p5-1333",
+    "sentence": "Provided ___ the subsidy is renewed, the plant will remain open for at least another decade.",
+    "choices": [
+      "if so",
+      "when",
+      "as",
+      "that"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'Provided that' is the fixed conditional connector. The others do not form it."
+  },
+  {
+    "id": "p5-2401",
+    "sentence": "The campaign generated a sharp rise in website ___, though few visitors went on to buy anything.",
+    "choices": [
+      "circulation",
+      "traffic",
+      "transport",
+      "transit"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "Website traffic is the number of visitors to a site. Transport, circulation and transit refer to movement of goods, blood or vehicles, and are not used for web visitors."
+  },
+  {
+    "id": "p5-2506",
+    "sentence": "Our current ___ for custom orders is about six weeks from confirmation to delivery.",
+    "choices": [
+      "shelf life",
+      "deadline",
+      "stopgap",
+      "lead time"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "'Lead time' is the delay between placing an order and receiving it. A 'deadline' is a final date, 'shelf life' is how long a product stays usable, and a 'stopgap' is a temporary measure."
+  },
+  {
+    "id": "p5-1613",
+    "sentence": "The new policy is effective ___ it reduces duplicated reporting across the regional offices.",
+    "choices": [
+      "ever since",
+      "even if",
+      "so that",
+      "insofar as"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'Insofar as' means 'to the extent that'. 'ever since' marks time, 'even if' is concessive and 'so that' expresses purpose."
+  },
+  {
+    "id": "p5-2398",
+    "sentence": "There has been no ___ improvement in delivery times since the new system went live.",
+    "choices": [
+      "perceptible",
+      "perceptibly",
+      "perception",
+      "perceptive"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'Perceptible' means noticeable. 'Perceptive' means insightful, 'perceptibly' is an adverb that cannot modify 'improvement', and 'perception' is a noun."
+  },
+  {
+    "id": "p5-2458",
+    "sentence": "The travel policy sets a ___ of 150 dollars a night on hotels, with exceptions for major cities.",
+    "choices": [
+      "roof",
+      "pinnacle",
+      "summit",
+      "ceiling"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "A ceiling is an upper limit on an amount. Summit, roof and pinnacle all refer to a high point physically, but none is used for a limit on prices."
+  },
+  {
+    "id": "p5-1246",
+    "sentence": "The firm's growth was ___ largely on acquisitions rather than organic expansion.",
+    "choices": [
+      "prevailed",
+      "preoccupied",
+      "predicated",
+      "predisposed"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "'Predicated on' means based on. 'Predisposed' means inclined, 'preoccupied' means absorbed, and 'prevailed' means won out."
+  },
+  {
+    "id": "p5-1754",
+    "sentence": "The inspector issued an ___ notice requiring the factory to fix the safety violations within thirty days.",
+    "choices": [
+      "enforcement",
+      "injunction",
+      "obligation",
+      "inspection"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "An enforcement notice is an official order that compels compliance. An inspection notice announces a visit, an injunction comes from a court, and an obligation is a duty rather than a type of notice."
+  },
+  {
+    "id": "p5-1728",
+    "sentence": "Interviewers should avoid questions that could be construed as ___ against older applicants.",
+    "choices": [
+      "discretion",
+      "disapproval",
+      "discrimination",
+      "disillusionment"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "Discrimination against is unfair treatment. Discretion, disillusionment and disapproval do not fit against applicants."
+  },
+  {
+    "id": "p5-2095",
+    "sentence": "The minister resigned ___ allegations that she had misused public funds.",
+    "choices": [
+      "in the wake of",
+      "by way of",
+      "on the verge of",
+      "in the event of"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'In the wake of' means following, as a consequence. 'On the verge of' means about to, 'in the event of' introduces a possibility, and 'by way of' means via."
+  },
+  {
+    "id": "p5-1354",
+    "sentence": "The firm has ___ no effort to ensure that its employees understand the new safety rules.",
+    "choices": [
+      "spared",
+      "left",
+      "saved",
+      "wasted"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "'Spared no effort' is the fixed phrase. 'Saved no effort' is not used, 'wasted' means misused, and 'left' does not fit."
+  },
+  {
+    "id": "p5-1079",
+    "sentence": "The retailer ___ its prices by an average of eight percent this quarter.",
+    "choices": [
+      "shrank",
+      "slashed",
+      "lessened",
+      "declined"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "Slashed means cut sharply. Lessened is used for effects or pain, shrank is intransitive, and declined is intransitive or means refused, so none takes 'its prices' as an object."
+  },
+  {
+    "id": "p5-2412",
+    "sentence": "Delegates who ___ their daily allowance must justify the difference in writing before their claim is processed.",
+    "choices": [
+      "overtake",
       "overrule",
       "overlook",
+      "overspend"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "To overspend an allowance is to spend more than the limit. Overtake means to pass, overrule means to reject a decision, and overlook means to fail to notice, none of which describes exceeding an allowance."
+  },
+  {
+    "id": "p5-1829",
+    "sentence": "The tribunal ruled that the dismissal was ___ unfair because no warning had been issued beforehand.",
+    "choices": [
+      "proceeding",
+      "procedurally",
+      "procedural",
+      "proceduralism"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "An adverb is needed to modify the adjective 'unfair'. 'Procedural' is an adjective, while 'proceduralism' and 'proceeding' are nouns."
+  },
+  {
+    "id": "p5-1807",
+    "sentence": "Non-executive directors provide independent ___ over the management's strategic decisions.",
+    "choices": [
+      "oversight",
+      "overtone",
+      "overdraft",
       "overhaul"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "Overhaul machinery means thoroughly service it. The others would not avoid downtime."
+    "explanation": "Oversight is supervision. The others do not describe supervision."
   },
   {
-    "id": "p5-1283",
-    "sentence": "The firm's survival will ___ largely on its ability to renegotiate the terms of its debt.",
+    "id": "p5-2067",
+    "sentence": "The contract is understood ___ renewed in the spring, subject to board approval.",
     "choices": [
-      "hitch",
-      "hang up",
-      "hook",
-      "hinge"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "'Hinge on' means depend on. 'Hang up', 'hook' and 'hitch' do not take 'on' in this meaning."
-  },
-  {
-    "id": "p5-1081",
-    "sentence": "The directors have ___ to the proposal to move the head office to Rotterdam.",
-    "choices": [
-      "obliged",
-      "objected",
-      "observed",
-      "obtained"
+      "being",
+      "to be",
+      "that is",
+      "to have"
     ],
     "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "'Objected to' means expressed opposition. 'Obtained' means acquired, 'obliged' means forced, and 'observed' means noticed."
+    "category": "grammar",
+    "explanation": "'Is understood to be renewed' is a passive reporting structure for a future event. 'Being', 'to have' and 'that is' do not complete it."
   },
   {
-    "id": "p5-704",
-    "sentence": "The product launch was ___ until the final safety tests could be completed.",
+    "id": "p5-1608",
+    "sentence": "A growing proportion of the firm's revenue ___ from overseas subscriptions.",
     "choices": [
-      "deprecated",
-      "deterred",
-      "deprived",
-      "deferred"
+      "have come",
+      "comes",
+      "are coming",
+      "come"
     ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "'Deferred' means postponed. 'Deterred' means discouraged, 'deprived' means denied, and 'deprecated' means criticised."
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'A proportion of the revenue' takes a singular verb. The others are plural."
   },
   {
-    "id": "p5-1824",
-    "sentence": "Operating expenses were ___ by a one-off restructuring charge in the third quarter.",
+    "id": "p5-1840",
+    "sentence": "Any employee ___ to have breached the code of conduct may face disciplinary action.",
     "choices": [
-      "infested",
-      "inflicted",
-      "inflated",
-      "inflamed"
+      "finding",
+      "finds",
+      "found",
+      "find"
     ],
     "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "Inflated by means increased by. The others do not."
+    "category": "grammar",
+    "explanation": "'Found to have breached' is a reduced passive relative clause. 'Finding' is active, and 'find' and 'finds' are finite verbs."
   },
   {
-    "id": "p5-2016",
-    "sentence": "Production will ___ next month once the new robotic arms are fully operational.",
+    "id": "p5-2280",
+    "sentence": "The works council insisted on ___ consulted before any redundancies were announced.",
     "choices": [
-      "wind down",
-      "ramp up",
-      "tail off",
-      "hold up"
+      "be",
+      "having",
+      "being",
+      "to be"
     ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "To ramp up is to increase gradually in scale. Wind down and tail off mean to decrease, and hold up means to endure or delay, so none of them describes growth once new machines are running."
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "Insist on takes a gerund, here being + past participle. To be and be use the wrong verb form, and having consulted would make the council the one doing the consulting."
   },
   {
-    "id": "p5-2197",
-    "sentence": "The start-up hopes to ___ a niche among health-conscious commuters rather than compete with mass-market chains.",
+    "id": "p5-2057",
+    "sentence": "Running the test environment ___ with the live system could corrupt customer records.",
     "choices": [
-      "dig up",
-      "carve out",
-      "weed out",
-      "break out"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "To carve out a niche is to create a small specialised market position for oneself. Break out and weed out do not combine with 'a niche', and dig up means to unearth something that already exists."
-  },
-  {
-    "id": "p5-1635",
-    "sentence": "The contract will be terminated, ___ the supplier fail to remedy the breach within fourteen days.",
-    "choices": [
-      "should",
-      "would",
-      "might",
-      "whereas"
+      "concurrently",
+      "collectively",
+      "coincidentally",
+      "consecutively"
     ],
     "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Should' at the start of an inverted conditional replaces 'if'. 'whereas' contrasts, and 'would' and 'might' do not make this inversion."
-  },
-  {
-    "id": "p5-805",
-    "sentence": "The takeover bid was ___ by the board as significantly undervaluing the company.",
-    "choices": [
-      "rebuilt",
-      "rebounded",
-      "rebuffed",
-      "recalled"
-    ],
-    "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "'Rebuffed' means rejected abruptly. 'Rebounded' means bounced back, 'rebuilt' means constructed again, and 'recalled' means remembered or summoned back."
+    "explanation": "Concurrently means at the same time. Collectively means as a group, coincidentally means by chance, and consecutively means one after another, which would not corrupt records."
   },
   {
-    "id": "p5-1865",
-    "sentence": "The company holds the exclusive licence ___ a long-standing agreement with the patent owner.",
+    "id": "p5-1210",
+    "sentence": "Employees may use personal vehicles ___ the company shuttle, subject to prior written approval.",
     "choices": [
-      "in advance of",
-      "in spite of",
       "by virtue of",
+      "on behalf of",
+      "in view of",
       "in lieu of"
     ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'By virtue of' means because of the power or authority of. 'In lieu of' means instead of, 'in advance of' means before, and 'in spite of' means despite."
-  },
-  {
-    "id": "p5-2108",
-    "sentence": "The firm will never forget ___ the keynote address at the industry summit three years ago.",
-    "choices": [
-      "to delivering",
-      "to deliver",
-      "deliver",
-      "delivering"
-    ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'Forget' + gerund refers to remembering a past action. 'To deliver' would mean failing to do it, and 'deliver' and 'to delivering' are ungrammatical."
+    "explanation": "'In lieu of' means instead of. 'In view of' means considering, 'on behalf of' means representing, and 'by virtue of' means because of."
   },
   {
-    "id": "p5-979",
-    "sentence": "Few of the proposals were as ___ as the one submitted by the engineering team.",
+    "id": "p5-1784",
+    "sentence": "The factory installed sensors to detect ___ in the assembly line before they cause breakdowns.",
     "choices": [
-      "vital",
-      "viable",
-      "vivid",
-      "visible"
+      "analogies",
+      "anomalies",
+      "anecdotes",
+      "anthems"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "'Viable' means workable. 'Vital' means essential, 'vivid' means bright or lifelike, and 'visible' means able to be seen."
+    "explanation": "Anomalies are irregularities. Anecdotes, analogies and anthems cannot be detected by sensors."
   },
   {
-    "id": "p5-613",
-    "sentence": "Anyone ___ to attend the workshop should register with the HR office before Friday.",
+    "id": "p5-1243",
+    "sentence": "The manager's decision was ___ by a desire to avoid litigation rather than by commercial logic.",
     "choices": [
-      "to wish",
-      "wishes",
-      "wishing",
-      "wished"
+      "drawn",
+      "drafted",
+      "driven",
+      "drained"
     ],
     "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "A present participle reduces an active relative clause ('who wishes to attend'). 'wished' is passive, 'wishes' adds a second finite verb, and 'to wish' does not fit."
-  },
-  {
-    "id": "p5-1640",
-    "sentence": "___ as I respect the director, I cannot support her proposal to cut the research budget.",
-    "choices": [
-      "Much",
-      "Many",
-      "Most",
-      "Very"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Much as' introduces a concession meaning 'although'. The others are not used in this fixed pattern."
-  },
-  {
-    "id": "p5-1773",
-    "sentence": "The lease includes a rent ___ clause allowing annual increases linked to inflation.",
-    "choices": [
-      "escalation",
-      "elaboration",
-      "escapade",
-      "elevation"
-    ],
-    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "An escalation clause allows scheduled increases. The others do not form this term."
+    "explanation": "'Driven by' means motivated by. 'Drawn', 'drained' and 'drafted' do not fit 'by a desire'."
   },
   {
-    "id": "p5-1305",
-    "sentence": "Local authorities are ___ with enforcing the new waste regulations.",
+    "id": "p5-962",
+    "sentence": "The firm's management structure is ___ and hampers swift decision-making.",
     "choices": [
-      "chased",
-      "charged",
-      "checked",
-      "chosen"
+      "competent",
+      "cumbersome",
+      "commendable",
+      "considerate"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "'Charged with' means given responsibility for. The others do not fit."
+    "explanation": "'Cumbersome' means unwieldy. 'Considerate', 'competent' and 'commendable' are positive and do not fit 'hampers'."
   },
   {
-    "id": "p5-2110",
-    "sentence": "Had the board consulted shareholders earlier, last spring's takeover ___ less bitterly contested.",
+    "id": "p5-1763",
+    "sentence": "The boutique has cultivated an exclusive ___ of high-net-worth shoppers over many years.",
     "choices": [
-      "would have had",
-      "would have been",
-      "had been",
-      "would surely be"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "An inverted third conditional needs 'would have' plus a past participle in the result clause. 'Would surely be' is present or future, 'had been' is a past perfect that cannot follow a conditional, and 'would have had' cannot take a participle."
-  },
-  {
-    "id": "p5-1304",
-    "sentence": "The tender document ___ that bidders must provide references from three previous clients.",
-    "choices": [
-      "strains",
-      "stipulates",
-      "stifles",
-      "stimulates"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "'Stipulates that' means specifies as a condition. The others do not take 'that' clauses."
-  },
-  {
-    "id": "p5-2070",
-    "sentence": "He accepted the position, the terms of ___ were never made public.",
-    "choices": [
-      "them",
-      "those",
-      "which",
-      "whose"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'The terms of which' links the clause to 'the position'. 'Whose' would duplicate 'of', and 'them' and 'those' cannot join two clauses."
-  },
-  {
-    "id": "p5-2047",
-    "sentence": "The provision is ___ to the general rule that contracts must be concluded in writing.",
-    "choices": [
-      "an exception",
-      "excepting",
-      "exceptionally",
-      "exceptional"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'An exception to' is a noun phrase that completes 'is'. 'Exceptional' and 'exceptionally' cannot take 'to the rule', and 'excepting' is a participle."
-  },
-  {
-    "id": "p5-1758",
-    "sentence": "Under data-protection law, organisations must obtain ___ consent before processing personal data.",
-    "choices": [
-      "expedient",
-      "exquisite",
-      "explicit",
-      "exempt"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "Explicit consent is clearly stated. Exempt, expedient and exquisite do not describe consent."
-  },
-  {
-    "id": "p5-1211",
-    "sentence": "The supplier's liability is capped, ___ the damage resulted from gross negligence.",
-    "choices": [
-      "whereas",
-      "lest",
-      "unless",
-      "insofar"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'Unless' introduces an exception to the cap. 'lest' means for fear that, 'whereas' contrasts, and 'insofar' needs 'as'."
-  },
-  {
-    "id": "p5-1630",
-    "sentence": "___ for the generous donation, the foundation would have been forced to close its doors.",
-    "choices": [
-      "Even",
-      "Only",
-      "Not",
-      "But"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'But for' means 'without'. The other words cannot form this phrase."
-  },
-  {
-    "id": "p5-1798",
-    "sentence": "Administrators should ___ access privileges to the minimum necessary for each employee's role.",
-    "choices": [
-      "reconstitute",
-      "restore",
-      "restrict",
-      "restate"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "Restrict privileges means limit them. The others do not mean limit."
-  },
-  {
-    "id": "p5-1408",
-    "sentence": "The proposal was well received; ___, several details still require clarification before approval.",
-    "choices": [
-      "likewise",
-      "accordingly",
-      "nevertheless",
-      "consequently"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'Nevertheless' signals contrast with the previous clause. 'Accordingly', 'consequently' and 'likewise' do not."
-  },
-  {
-    "id": "p5-2097",
-    "sentence": "Our carriers add a fuel ___ that rises and falls with the price of diesel.",
-    "choices": [
-      "reimbursement",
-      "subsidy",
-      "rebate",
-      "surcharge"
+      "clearance",
+      "clemency",
+      "cliche",
+      "clientele"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "A surcharge is an extra fee added to a base price. Reimbursement, subsidy and rebate are payments or reductions in the customer's favour, so a carrier could not add them to a bill."
+    "explanation": "Clientele means a business's customers. Clemency, cliche and clearance do not."
   },
   {
-    "id": "p5-1340",
-    "sentence": "The consortium has ___ every attempt to renegotiate the terms of the concession.",
+    "id": "p5-2425",
+    "sentence": "An agent will ___ with you within twenty-four hours to confirm that the problem has been fixed.",
     "choices": [
-      "resumed",
-      "reversed",
-      "resisted",
-      "revoked"
+      "follow on",
+      "follow up",
+      "follow around",
+      "follow out"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "'Resisted an attempt' means opposed it. 'Resumed' means restarted, 'reversed' means turned round, and 'revoked' means cancelled."
+    "explanation": "Follow up with someone means to contact them again to check progress. Follow on, follow out and follow around are not used with 'with you' to mean contacting someone again."
   }
 ]

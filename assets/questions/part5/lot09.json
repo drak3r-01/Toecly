@@ -1,432 +1,237 @@
 [
   {
-    "id": "p5-2003",
-    "sentence": "The software's ___ with legacy operating systems remains a concern for the IT department.",
+    "id": "p5-2082",
+    "sentence": "The new office is ___ to the metro station, so staff can walk to work in minutes.",
     "choices": [
-      "compatibilities",
-      "compatibility",
-      "compatible",
-      "compatibly"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "A noun is needed after 'software's', and a singular noun agrees with 'remains'. 'Compatible' is an adjective, 'compatibly' an adverb, and 'compatibilities' is plural."
-  },
-  {
-    "id": "p5-1713",
-    "sentence": "Both parties agreed to submit the dispute to binding ___ rather than pursue lengthy litigation.",
-    "choices": [
-      "arbitrage",
-      "arbitration",
-      "abrogation",
-      "arbitrariness"
+      "adhesive",
+      "adjacent",
+      "apparent",
+      "adept"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "Binding arbitration is a private ruling procedure. Arbitrage is trading, arbitrariness is randomness, abrogation is repeal."
+    "explanation": "Adjacent to means right next to something. Adhesive means sticky, apparent means obvious, and adept means skilful, so none of them can describe a building's position relative to a station."
   },
   {
-    "id": "p5-2023",
-    "sentence": "Employees on ___ can be dismissed with only one week's notice during their first six months.",
+    "id": "p5-2455",
+    "sentence": "A short video of the new trainers went ___ and attracted two million views within a week.",
     "choices": [
-      "sabbatical",
-      "secondment",
-      "probation",
-      "tenure"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "Probation is a trial period at the start of a job, during which dismissal is easier. Secondment is a temporary transfer, sabbatical is extended leave, and tenure is secure employment, so none carries a short notice rule for new starters."
-  },
-  {
-    "id": "p5-1864",
-    "sentence": "The tenant offered a cash deposit ___ a bank guarantee, which the landlord accepted.",
-    "choices": [
-      "in spite of",
-      "in line with",
-      "in view of",
-      "in lieu of"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'In lieu of' means instead of. 'In view of' means considering, 'in line with' means consistent with, and 'in spite of' means despite."
-  },
-  {
-    "id": "p5-1649",
-    "sentence": "The report, ___ in haste, contained numerous factual errors that embarrassed the entire department.",
-    "choices": [
-      "writing",
-      "written",
-      "wrote",
-      "having written"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "A past participle gives a passive reduced clause. 'writing' and 'having written' are active, and 'wrote' cannot start a reduced clause."
-  },
-  {
-    "id": "p5-1252",
-    "sentence": "The retailer's decision to close three stores was ___ by weak holiday sales.",
-    "choices": [
-      "participated",
-      "perpetuated",
-      "precipitated",
-      "predicated"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "'Precipitated' means triggered. 'Participated' needs 'in', 'perpetuated' means prolonged, and 'predicated' means based."
-  },
-  {
-    "id": "p5-1412",
-    "sentence": "The consultant, ___ for his tough negotiating style, was hired to lead the talks.",
-    "choices": [
-      "knowing",
-      "having known",
-      "known",
-      "knew"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'Known for' is the reduced passive clause. The others are active or finite."
-  },
-  {
-    "id": "p5-2159",
-    "sentence": "A ___ right allows minority shareholders to sell their shares alongside the majority holder on identical terms.",
-    "choices": [
-      "drag-along",
-      "tag-along",
-      "roll-over",
-      "buy-back"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "A tag-along right lets minority holders join a sale by the majority on the same terms. Drag-along forces minority holders to sell, roll-over means reinvesting proceeds, and buy-back means a company repurchasing its shares, so none matches the definition."
-  },
-  {
-    "id": "p5-2180",
-    "sentence": "Banks must meet ___ requirements on capital and liquidity set by the supervisory authority.",
-    "choices": [
-      "cautious",
-      "prudential",
-      "peremptory",
-      "provident"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "Prudential rules are financial regulations designed to keep institutions safe and solvent. Peremptory means commanding, provident means careful with future needs, and cautious means careful, so none is the regulatory term for capital and liquidity rules."
-  },
-  {
-    "id": "p5-1807",
-    "sentence": "Non-executive directors provide independent ___ over the management's strategic decisions.",
-    "choices": [
-      "oversight",
-      "overtone",
-      "overdraft",
-      "overhaul"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "Oversight is supervision. The others do not describe supervision."
-  },
-  {
-    "id": "p5-1823",
-    "sentence": "The regulator is ___ to approve the merger provided certain assets are sold.",
-    "choices": [
-      "inept",
-      "inclined",
-      "inclusive",
-      "incidental"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "Inclined to means disposed to. The others do not."
-  },
-  {
-    "id": "p5-1411",
-    "sentence": "Companies ___ to meet the new emissions targets will face escalating financial penalties.",
-    "choices": [
-      "failing",
-      "failed",
-      "to fail",
-      "having failed"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "A present participle reduces an active relative clause ('that fail'). 'failed' would be passive, and the others do not fit."
-  },
-  {
-    "id": "p5-2065",
-    "sentence": "Retailers are under pressure to prove the ___ of their raw materials, including where the cotton was grown.",
-    "choices": [
-      "inheritance",
-      "heritage",
-      "provenance",
-      "ancestry"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "Provenance is the place of origin and the recorded history of something. Heritage, inheritance and ancestry concern cultural legacy, property passing on death, and family descent, so none describes where cotton was grown."
-  },
-  {
-    "id": "p5-1810",
-    "sentence": "Directors owe a ___ duty to act in the best interests of the company.",
-    "choices": [
-      "fickle",
-      "fiduciary",
-      "fragile",
-      "fictitious"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "Fiduciary duty is a legal duty of trust. The others do not describe duty."
-  },
-  {
-    "id": "p5-1700",
-    "sentence": "The board approved a one-off ___ of $2 million to cover the unexpected legal settlement.",
-    "choices": [
-      "proviso",
-      "provenance",
-      "provision",
-      "provider"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "A provision is money set aside for a future liability. A proviso is a condition, provenance is origin, a provider is a supplier."
-  },
-  {
-    "id": "p5-1339",
-    "sentence": "The firm's lawyers were unable to ___ the claim that the clause was unambiguous.",
-    "choices": [
-      "refuse",
-      "refute",
-      "refine",
-      "refund"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "'Refute a claim' means disprove it. 'Refuse' means decline, 'refund' means repay, and 'refine' means purify."
-  },
-  {
-    "id": "p5-1669",
-    "sentence": "By the time the new system goes live in June, the team ___ it for eight months.",
-    "choices": [
-      "had been testing",
-      "would have been testing",
-      "has been testing",
-      "will have been testing"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'By the time' with a present verb requires the future perfect continuous. The others are past or present forms."
-  },
-  {
-    "id": "p5-2188",
-    "sentence": "Fire regulations require every stairwell to remain ___ at all times, with no boxes or equipment stored there.",
-    "choices": [
-      "unobstructed",
-      "unobtrusive",
-      "unrestricted",
-      "uninterrupted"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "Unobstructed means with nothing blocking the way. Uninterrupted describes a continuous flow, unrestricted describes freedom from limits on access, and unobtrusive means not noticeable, so none of them matches the ban on stored items."
-  },
-  {
-    "id": "p5-1377",
-    "sentence": "The investor's ___ stake in the company gives her considerable influence over strategy.",
-    "choices": [
-      "substantial",
-      "sustainable",
-      "substantive",
-      "substitute"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "'Substantial stake' means large. 'Substantive' means real, 'sustainable' means maintainable, and 'substitute' means replacement."
-  },
-  {
-    "id": "p5-2034",
-    "sentence": "Customs duty is levied ___, meaning it is calculated as a percentage of the goods' declared value.",
-    "choices": [
-      "ad hoc",
-      "per se",
-      "ad valorem",
-      "inter alia"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "Ad valorem means 'according to value' and describes a charge calculated as a percentage of worth. Inter alia means among various things, ad hoc means for a particular purpose, and per se means in itself, so none describes a percentage-based levy."
-  },
-  {
-    "id": "p5-2139",
-    "sentence": "Software development costs may be ___ as an intangible asset once technical feasibility has been demonstrated.",
-    "choices": [
-      "expensed",
-      "capitalised",
-      "impaired",
-      "apportioned"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "To capitalise a cost is to record it as an asset on the balance sheet. Expensed is the opposite treatment, apportioned means divided up, and impaired means reduced in value, so none fits 'as an intangible asset' here."
-  },
-  {
-    "id": "p5-1678",
-    "sentence": "That cannot be the final figure; someone ___ a decimal point when entering the data.",
-    "choices": [
-      "must have misplaced",
-      "should have misplaced",
-      "can't have misplaced",
-      "would misplace"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Must have' expresses a strong deduction. The others express obligation or impossibility."
-  },
-  {
-    "id": "p5-2169",
-    "sentence": "The vendor will ___ the property to a family trust to avoid disputes among her heirs.",
-    "choices": [
-      "ferry",
-      "relay",
-      "transport",
-      "convey"
+      "contagious",
+      "pandemic",
+      "epidemic",
+      "viral"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "To convey property is to transfer legal ownership of it. Relay means to pass on a message, while transport and ferry mean to carry something physically, which is not how ownership moves to a trust."
+    "explanation": "To 'go viral' means to spread rapidly online. 'Epidemic' and 'pandemic' are nouns, and 'contagious' describes diseases or emotions, so none is used with go in this idiom."
   },
   {
-    "id": "p5-1757",
-    "sentence": "To ___ the risk of fraud, the bank introduced dual authorization for large transfers.",
+    "id": "p5-2076",
+    "sentence": "Little ___ the board realise that the audit would expose the irregularities so quickly.",
     "choices": [
-      "mitigate",
-      "militate",
-      "mutilate",
-      "meditate"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "Mitigate risk means reduce it. Militate (act against), mutilate and meditate do not take risk as object."
-  },
-  {
-    "id": "p5-1890",
-    "sentence": "The contractor was disqualified for failing to meet the mandatory ___ criteria set out in the tender.",
-    "choices": [
-      "electability",
-      "elasticity",
-      "eligibility",
-      "legibility"
+      "had",
+      "was",
+      "did",
+      "has"
     ],
     "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "'Eligibility criteria' are the conditions for qualifying. 'Legibility' is readability, 'elasticity' is flexibility, and 'electability' is the chance of winning an election."
+    "category": "grammar",
+    "explanation": "'Little' in initial position takes inversion with 'did' plus the bare verb 'realise'. 'Had', 'was' and 'has' cannot be followed by a bare infinitive."
   },
   {
-    "id": "p5-1813",
-    "sentence": "Minority shareholders sought ___ after the majority owners approved a below-market buyout offer.",
+    "id": "p5-1648",
+    "sentence": "___ with the original estimate, the final cost was nearly forty percent higher.",
     "choices": [
-      "redemption",
-      "relapse",
-      "redundancy",
-      "redress"
+      "Compare",
+      "Having compared",
+      "Compared",
+      "To compare"
     ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "Seek redress means seek remedy. The others do not."
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "A past participle with passive sense: the cost was compared. The other forms have a different meaning or subject."
   },
   {
-    "id": "p5-2067",
-    "sentence": "The contract is understood ___ renewed in the spring, subject to board approval.",
+    "id": "p5-2261",
+    "sentence": "It is no use ___ the client to accept terms that the regulator is certain to reject.",
     "choices": [
-      "being",
-      "to be",
-      "that is",
-      "to have"
+      "expect",
+      "expecting",
+      "to expect",
+      "to have expected"
     ],
     "answerIndex": 1,
     "category": "grammar",
-    "explanation": "'Is understood to be renewed' is a passive reporting structure for a future event. 'Being', 'to have' and 'that is' do not complete it."
+    "explanation": "It is no use is followed by a gerund. To expect, expect and to have expected are not possible after that fixed phrase."
   },
   {
-    "id": "p5-2156",
-    "sentence": "Investors may ___ their bonds without penalty only after the five-year term has ended.",
+    "id": "p5-2436",
+    "sentence": "Teaching experience provides many ___ skills, such as presenting and managing groups, that employers in other sectors value.",
     "choices": [
-      "redeem",
-      "refund",
-      "reimburse",
-      "rescind"
+      "transferable",
+      "adjustable",
+      "detachable",
+      "exchangeable"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "To redeem a bond is to exchange it for cash at maturity. Refund and reimburse mean to pay money back to someone else, and rescind means to cancel an agreement, so none of them is done by the bondholder."
+    "explanation": "Transferable skills are abilities that can be applied in different jobs. Exchangeable describes goods that can be swapped, adjustable describes things that can be altered, and detachable describes parts that can be removed, so none collocates with skills."
   },
   {
-    "id": "p5-2171",
-    "sentence": "The data centre uses ___ power supplies, so operations continue even if one of them fails.",
+    "id": "p5-2083",
+    "sentence": "Disputes of this kind are best settled ___, without involving lawyers or the courts.",
     "choices": [
-      "superfluous",
-      "obsolete",
-      "redundant",
-      "dormant"
+      "ardently",
+      "ambiguously",
+      "amicably",
+      "adamantly"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "In engineering, redundant means duplicated as a backup. Superfluous means unnecessary, obsolete means outdated, and dormant means inactive, so none of them explains how operations continue after a failure."
+    "explanation": "Amicably means in a friendly way that avoids conflict. Ambiguously means unclearly, adamantly means with firm refusal, and ardently means passionately, so none of them describes a peaceful settlement."
   },
   {
-    "id": "p5-1685",
-    "sentence": "She got the vendor ___ the delivery date by two weeks without any penalty.",
+    "id": "p5-1903",
+    "sentence": "To prevent scope ___, every change request must be approved in writing by the steering committee.",
     "choices": [
-      "postpone",
-      "to postponing",
-      "to postpone",
-      "postponed"
+      "crawl",
+      "crest",
+      "creep",
+      "crop"
     ],
     "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'Get someone to do' takes an infinitive. 'postpone' is the wrong form and 'postponed' implies a passive."
+    "category": "vocabulary",
+    "explanation": "'Scope creep' is the gradual uncontrolled growth of project scope. 'Crawl', 'crest' and 'crop' do not form the term."
   },
   {
-    "id": "p5-1332",
-    "sentence": "If the board had listened to the auditors, the company ___ in such a difficult position today.",
+    "id": "p5-2069",
+    "sentence": "The distributor holds a large ___ of spare parts in case of sudden demand from repair shops.",
     "choices": [
-      "will not be",
-      "would not have",
-      "would not be",
-      "had not been"
+      "stockpile",
+      "backlog",
+      "quota",
+      "deficiency"
     ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "A mixed conditional: past condition, present result ('would not be'). 'will not be' is a first conditional, and the others do not fit."
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "A stockpile is a large store of goods kept in reserve. A deficiency is a shortage, a backlog is unfinished work, and a quota is an assigned limit, so none of them is a store that is held."
   },
   {
-    "id": "p5-1830",
-    "sentence": "The contractor was found ___ for the structural defects discovered shortly after handover.",
+    "id": "p5-2536",
+    "sentence": "The news from the Asian subsidiaries ___ far from encouraging for the board.",
     "choices": [
-      "liably",
-      "liability",
-      "liabilities",
-      "liable"
+      "are",
+      "were",
+      "have been",
+      "was"
     ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'Found liable for' is a fixed adjective phrase meaning legally responsible. 'Liability' and 'liabilities' are nouns; 'liably' is not a standard adverb here."
+    "explanation": "'News' is an uncountable noun with a singular verb, and the past reference fits 'was'. 'Were', 'have been' and 'are' are plural forms."
   },
   {
-    "id": "p5-2179",
-    "sentence": "The results are under ___ until nine o'clock tomorrow morning, when the markets open.",
+    "id": "p5-2245",
+    "sentence": "The two founders rarely agreed, yet they respected ___ judgement on financial matters.",
     "choices": [
-      "embargo",
-      "siege",
-      "quarantine",
-      "oath"
+      "each other's",
+      "each other",
+      "one another",
+      "themselves"
     ],
     "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "A possessive is needed before 'judgement': 'each other's'. 'Each other' and 'one another' lack the possessive ending, and 'themselves' is a reflexive pronoun."
+  },
+  {
+    "id": "p5-2269",
+    "sentence": "It is essential that every candidate ___ the confidentiality agreement before the first interview takes place.",
+    "choices": [
+      "having signed",
+      "have signed",
+      "signing",
+      "to have signed"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "After essential that, the mandative subjunctive uses the base form, here have + past participle. To have signed, having signed and signing are non-finite and cannot be the verb of the that-clause."
+  },
+  {
+    "id": "p5-2124",
+    "sentence": "Seldom if ever ___ a negotiation of this complexity been concluded in so short a time.",
+    "choices": [
+      "was",
+      "has",
+      "does",
+      "is"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'Seldom' triggers inversion, and 'has ... been concluded' is the present perfect passive. 'Is', 'does' and 'was' cannot precede 'been concluded'."
+  },
+  {
+    "id": "p5-2364",
+    "sentence": "There is very ___ prospect of an agreement before the deadline.",
+    "choices": [
+      "few",
+      "little",
+      "a few",
+      "a little"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'Very little' is used with an uncountable noun and is negative. 'Few' and 'a few' need plural nouns, and 'a little' cannot follow 'very'."
+  },
+  {
+    "id": "p5-1638",
+    "sentence": "Only by renegotiating the lease ___ been able to remain profitable.",
+    "choices": [
+      "did the firm",
+      "the firm has",
+      "does the firm",
+      "has the firm"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "After 'Only by' the auxiliary precedes the subject. The firm needs 'has' with 'been', so 'does' and 'did' fail and 'the firm has' is not inverted."
+  },
+  {
+    "id": "p5-1413",
+    "sentence": "It was the quality of the service, not the price, ___ persuaded the client to renew.",
+    "choices": [
+      "who",
+      "that",
+      "how",
+      "what"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "A cleft sentence uses 'that'. 'what' and 'how' do not fit, and 'who' is for people."
+  },
+  {
+    "id": "p5-2435",
+    "sentence": "The supplier agreed to a ___ discount on all orders above five hundred units.",
+    "choices": [
+      "size",
+      "volume",
+      "weight",
+      "mass"
+    ],
+    "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "An embargo here is a ban on publication until a set time. Quarantine is isolation for health reasons, siege is a military blockade, and oath is a sworn promise, so none of them restricts release of results until a given hour."
+    "explanation": "A volume discount is a price reduction for ordering large quantities. Weight, size and mass do not form this expression."
+  },
+  {
+    "id": "p5-1882",
+    "sentence": "Regulators ordered the merged entity to ___ several regional branches to preserve competition in local markets.",
+    "choices": [
+      "deprive",
+      "divest",
+      "relegate",
+      "dispose"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "Divest means to sell off or give up an asset. Dispose needs 'of', deprive needs a person and 'of', and relegate means demote to a lower position."
   },
   {
     "id": "p5-2158",
@@ -442,81 +247,276 @@
     "explanation": "Rescind means to cancel a contract so that the parties return to their earlier position. Repeal applies to laws, retract to a statement or offer, and refute to an argument, so none takes 'the contract' with this meaning."
   },
   {
-    "id": "p5-2059",
-    "sentence": "If the supplier were to default again, we ___ obliged to terminate the contract.",
+    "id": "p5-1427",
+    "sentence": "The contract expressly forbids the supplier ___ subcontracting any part of the work.",
     "choices": [
-      "have been",
-      "will be",
-      "would be",
-      "would have been"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'If ... were to' marks a hypothetical future condition and takes 'would' in the result clause. 'Will be' belongs to a real condition, and the two perfect forms refer to the past."
-  },
-  {
-    "id": "p5-720",
-    "sentence": "The company's performance was ___ by a prolonged strike at its main assembly plant.",
-    "choices": [
-      "harnessed",
-      "hammered out",
-      "hampered",
-      "hatched"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "'Hampered' means hindered. 'Hammered out' is for agreements, 'harnessed' means controlled for use, and 'hatched' means devised or emerged."
-  },
-  {
-    "id": "p5-2145",
-    "sentence": "The campaign was designed to ___ the brand's image among younger shoppers who see it as old-fashioned.",
-    "choices": [
-      "rejuvenate",
-      "replenish",
-      "reciprocate",
-      "reinstate"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "Rejuvenate means to make something seem young and fresh again. Reciprocate means to return a gesture, replenish means to refill a supply, and reinstate means to restore something to a former position, so none of them suits an outdated image."
-  },
-  {
-    "id": "p5-1761",
-    "sentence": "The campaign aims to ___ brand awareness among consumers aged eighteen to twenty-five.",
-    "choices": [
-      "harmonize",
-      "hamper",
-      "heighten",
-      "hasten"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "Heighten awareness means raise it. Hasten, harmonize and hamper do not take awareness."
-  },
-  {
-    "id": "p5-1867",
-    "sentence": "The statement was made ___ prejudice, so it cannot be cited in any later proceedings.",
-    "choices": [
-      "with",
-      "under",
-      "lacking",
-      "without"
+      "of",
+      "to",
+      "against",
+      "from"
     ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'Without prejudice' is a legal term meaning the statement cannot be used as evidence. 'With prejudice' has the opposite effect, and 'under' and 'lacking' do not form the phrase."
+    "explanation": "'Forbid from + gerund' is the pattern here. 'to' and 'of' do not fit, and 'against' is used after 'warn'."
   },
   {
-    "id": "p5-1416",
-    "sentence": "The director got the project ___ despite repeated budget cuts and two changes of leadership.",
+    "id": "p5-1238",
+    "sentence": "Profit margins have been ___ eroded by rising energy costs over the past year.",
     "choices": [
-      "completed",
-      "completing",
-      "complete",
-      "to complete"
+      "steadily",
+      "steady",
+      "steadiness",
+      "steadied"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'Get + object + past participle' means cause something to be done. 'complete' and 'completing' do not fit, and 'to complete' implies persuading someone."
+    "explanation": "An adverb modifies 'eroded'. The others are an adjective, a participle and a noun."
+  },
+  {
+    "id": "p5-1252",
+    "sentence": "The retailer's decision to close three stores was ___ by weak holiday sales.",
+    "choices": [
+      "instigated",
+      "aggravated",
+      "precipitated",
+      "incited"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "Precipitated means triggered or brought about suddenly. Instigated and incited need a person or group as the agent, and aggravated means made an existing problem worse, not prompted a decision."
+  },
+  {
+    "id": "p5-1217",
+    "sentence": "The ministry plans to ___ the tariff on imported steel until domestic production recovers.",
+    "choices": [
+      "succumb",
+      "suspend",
+      "surmount",
+      "suppress"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "'Suspend a tariff' means temporarily stop applying it. 'Suppress' means crush or hide, 'succumb' is intransitive, and 'surmount' means overcome."
+  },
+  {
+    "id": "p5-1448",
+    "sentence": "The inspector's report is likely to ___ widespread criticism of the firm's safety record.",
+    "choices": [
+      "proclaim",
+      "prevent",
+      "provide",
+      "provoke"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "'Provoke criticism' means cause it. 'Provide' means supply, 'prevent' means stop, and 'proclaim' means announce publicly."
+  },
+  {
+    "id": "p5-2182",
+    "sentence": "Sales rose by an ___ high margin, surprising even the most optimistic analysts.",
+    "choices": [
+      "expectedly",
+      "unexpected",
+      "unexpectedly",
+      "unexpectedness"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "An adverb modifies the adjective 'high'. 'Unexpected' is an adjective, 'unexpectedness' a noun, and 'expectedly' has the opposite meaning."
+  },
+  {
+    "id": "p5-2058",
+    "sentence": "Few of the shareholders attended the meeting, and ___ those who did voted against the resolution.",
+    "choices": [
+      "almost of",
+      "most of",
+      "the most",
+      "most"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'Most of' + a determiner and noun means the majority. 'Almost of' is incorrect, 'most' alone cannot precede 'those', and 'the most' is a superlative."
+  },
+  {
+    "id": "p5-2341",
+    "sentence": "The compliance officer is directly answerable ___ the audit committee for any failure to report breaches.",
+    "choices": [
+      "for",
+      "over",
+      "to",
+      "with"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "One is 'answerable to' a person or body 'for' something. 'For' is already used later in the sentence, and 'with' and 'over' do not follow 'answerable' in this sense."
+  },
+  {
+    "id": "p5-2080",
+    "sentence": "The team chose to ___ the riskiest tasks, so problems surface while there is still time to react.",
+    "choices": [
+      "front-load",
+      "decentralise",
+      "back-load",
+      "offload"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "Front-load means to put the most demanding work at the start. Back-load means the opposite, decentralise means to spread authority, and offload means to hand off, so none brings risky tasks forward."
+  },
+  {
+    "id": "p5-2061",
+    "sentence": "All attendees must ___ to the event's code of conduct, which prohibits recording any session.",
+    "choices": [
+      "obey",
+      "adhere",
+      "comply",
+      "abide"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "To adhere to rules is to follow them, and the verb takes 'to'. Comply takes 'with', abide takes 'by', and obey takes no preposition, so none of them can be followed by 'to'."
+  },
+  {
+    "id": "p5-2508",
+    "sentence": "The ___ of surplus staff to other departments avoided any compulsory redundancies.",
+    "choices": [
+      "redeployable",
+      "redeploy",
+      "redeployed",
+      "redeployment"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "After 'The' a noun is required, and 'redeployment' names the act of moving staff to new roles. 'Redeploy' is a verb, 'redeployed' a participle, and 'redeployable' an adjective."
+  },
+  {
+    "id": "p5-2170",
+    "sentence": "The board approved the plan, ___ the reservations expressed by two of its non-executive members.",
+    "choices": [
+      "unless",
+      "despite",
+      "whereas",
+      "although"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'Despite' is a preposition followed by a noun phrase. 'Whereas', 'unless' and 'although' introduce clauses."
+  },
+  {
+    "id": "p5-1706",
+    "sentence": "Investors demanded greater ___ regarding how executive bonuses are calculated and approved.",
+    "choices": [
+      "sincerity",
+      "publicity",
+      "transparency",
+      "legitimacy"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "Transparency means openness about how decisions are made. Publicity is attention from the public, sincerity means honest feeling, and legitimacy means lawful standing, none of which means being open about a calculation."
+  },
+  {
+    "id": "p5-2516",
+    "sentence": "If the CEO had not resigned last spring, the company ___ in such a precarious position now.",
+    "choices": [
+      "had not been",
+      "will not be",
+      "would not have been",
+      "would not be"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "A mixed conditional combines a past condition with a present result, and 'now' marks the present. 'Had not been' is a past perfect that does not fit the main clause, 'will not be' is a real future, and 'would not have been' refers to the past."
+  },
+  {
+    "id": "p5-2529",
+    "sentence": "The package includes a ___ allowance for candidates who must move to another city for the post.",
+    "choices": [
+      "relocation",
+      "migration",
+      "displacement",
+      "evacuation"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "A relocation allowance helps an employee pay to move home for work. Migration, evacuation and displacement describe large-scale or forced movement and do not form this expression."
+  },
+  {
+    "id": "p5-986",
+    "sentence": "The manager would have approved the leave request had she ___ of the family emergency.",
+    "choices": [
+      "known",
+      "knew",
+      "know",
+      "been known"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "Third conditional: 'had + past participle'. The others do not complete the inverted conditional."
+  },
+  {
+    "id": "p5-1850",
+    "sentence": "Only a ___ of shareholders attended the meeting, so the quorum was not reached.",
+    "choices": [
+      "handful",
+      "lot",
+      "amount",
+      "multitude"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'A handful of' means a very small number, matching 'only' and the missing quorum. 'Lot' and 'multitude' suggest large numbers, and 'amount' is used with uncountable nouns."
+  },
+  {
+    "id": "p5-2379",
+    "sentence": "The second-quarter results were markedly inferior ___ those of the first quarter.",
+    "choices": [
+      "from",
+      "against",
+      "than",
+      "to"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "Inferior takes to, not than, for comparison. From and against are not used with inferior."
+  },
+  {
+    "id": "p5-2327",
+    "sentence": "The company reported ___ quarterly losses for the first time since its flotation in 2009.",
+    "choices": [
+      "successively",
+      "successful",
+      "successor",
+      "successive"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'Successive' means following one another in a row. 'Successful' means achieving a goal, 'successor' is a noun for someone who follows, and 'successively' is an adverb."
+  },
+  {
+    "id": "p5-2156",
+    "sentence": "Investors may ___ their bonds without penalty only after the five-year term has ended.",
+    "choices": [
+      "redeem",
+      "refund",
+      "reimburse",
+      "rescind"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "To redeem a bond is to exchange it for cash at maturity. Refund and reimburse mean to pay money back to someone else, and rescind means to cancel an agreement, so none of them is done by the bondholder."
+  },
+  {
+    "id": "p5-2185",
+    "sentence": "The refund policy applies ___ the size of the order or the method of payment.",
+    "choices": [
+      "in consideration of",
+      "in lieu of",
+      "by reason of",
+      "irrespective of"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'Irrespective of' means regardless of. 'By reason of' means because of, 'in consideration of' means in exchange for, and 'in lieu of' means instead of."
   }
 ]

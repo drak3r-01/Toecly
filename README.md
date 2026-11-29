@@ -50,7 +50,7 @@ Niveau **C1 minimum**, comme le vrai TOEIC, avec une explication pour chaque que
 
 | Partie | Contenu | Questions |
 |---|---|---|
-| **5** | Phrases à compléter | 727 |
+| **5** | Phrases à compléter | 783 |
 | **6** | Textes à compléter | 500 |
 | **7** | Compréhension (documents simples et multiples) | 500 |
 
