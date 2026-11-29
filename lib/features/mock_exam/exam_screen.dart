@@ -360,6 +360,7 @@ class _ExamViewState extends State<ExamView> {
                 questionIndex: entry.questionIndex,
                 answers: _session.answers,
                 revealed: false,
+                showCorrectAnswers: false,
                 onSelect: (index) {
                   setState(() => _session.select(index));
                   _saveProgress();

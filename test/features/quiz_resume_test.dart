@@ -121,6 +121,43 @@ void main() {
     expect(find.text('Blank 2'), findsOneWidget);
   });
 
+  testWidgets('a finished session is no longer offered for resume', (tester) async {
+    tester.view.physicalSize = const Size(400, 900);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    tester.platformDispatcher.localesTestValue = [const Locale('en')];
+    addTearDown(tester.platformDispatcher.clearLocalesTestValue);
+    final store = InMemoryStore();
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [
+          localStoreProvider.overrideWithValue(store),
+          exerciseRepositoryProvider.overrideWithValue(ExerciseRepository(() async => [_p6])),
+        ],
+        child: const ToeclyApp(),
+      ),
+    );
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Practice').last);
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Start'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('visit'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Next'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('next'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Finish'));
+    await tester.pumpAndSettle();
+    expect(QuizProgressProbe(store).isEmpty, isTrue);
+    await tester.tap(find.text('Back to practice'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Home').last);
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Resume your session', skipOffstage: false), findsNothing);
+  });
+
   testWidgets('quitting for good drops the saved session', (tester) async {
     tester.view.physicalSize = const Size(400, 900);
     tester.view.devicePixelRatio = 1;

@@ -18,6 +18,7 @@ class ExercisePage extends StatelessWidget {
     required this.answers,
     required this.revealed,
     required this.onSelect,
+    this.showCorrectAnswers = true,
   });
 
   final Exercise exercise;
@@ -27,6 +28,10 @@ class ExercisePage extends StatelessWidget {
   final Map<String, int> answers;
   final bool revealed;
   final ValueChanged<int> onSelect;
+
+  /// Part 6: answered blanks show the right answer in green. False while an exam runs,
+  /// where they show the user's own pick, uncoloured.
+  final bool showCorrectAnswers;
 
   /// Width from which documents and question are shown side by side.
   static const double wideMinWidth = 1000;
@@ -123,15 +128,17 @@ class ExercisePage extends StatelessWidget {
       }
       final question = exercise.questions[blank];
       final isCurrent = blank == questionIndex;
-      final answered = answers.containsKey(question.id) && (!isCurrent || revealed);
+      final picked = answers[question.id];
+      final answered = picked != null && (!isCurrent || revealed);
+      final shown = showCorrectAnswers ? question.answerIndex : picked;
       spans.add(
         TextSpan(
-          text: answered
-              ? ' ${question.choices[question.answerIndex]} '
-              : ' (${blank + 1}) ______ ',
+          text: answered ? ' ${question.choices[shown!]} ' : ' (${blank + 1}) ______ ',
           style: TextStyle(
             fontWeight: FontWeight.bold,
-            color: answered ? colors.correct : (isCurrent ? scheme.primary : null),
+            color: answered
+                ? (showCorrectAnswers ? colors.correct : null)
+                : (isCurrent ? scheme.primary : null),
             backgroundColor: isCurrent ? scheme.primaryContainer : null,
           ),
         ),
