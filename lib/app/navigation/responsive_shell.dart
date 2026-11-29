@@ -10,7 +10,7 @@ import 'desktop_sidebar.dart';
 import 'floating_nav_bar.dart';
 
 /// Common frame: floating pill bar at the bottom on phones,
-/// `NavigationRail` on the side on wide screens (PC, tablet).
+/// side panel/rail on wide landscape screens (PC, landscape tablet).
 class ResponsiveShell extends StatefulWidget {
   const ResponsiveShell({super.key, required this.navigationShell});
 
@@ -48,7 +48,11 @@ class _ResponsiveShellState extends State<ResponsiveShell> {
 
   Widget _frame(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final isWide = MediaQuery.sizeOf(context).width >= ResponsiveShell.wideLayoutMinWidth;
+    final size = MediaQuery.sizeOf(context);
+    // A portrait tablet keeps the bottom bar; desktop windows always use the side panel.
+    final isWide =
+        size.width >= ResponsiveShell.wideLayoutMinWidth &&
+        (size.width > size.height || isDesktop(context));
     final selectedIndex = navigationShell.currentIndex;
 
     if (isDesktop(context) && isWide) {

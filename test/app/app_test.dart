@@ -46,6 +46,12 @@ void main() {
     expect(find.byType(FloatingNavBar), findsNothing);
   });
 
+  testWidgets('portrait tablet: bottom navigation bar', (tester) async {
+    await pumpApp(tester, size: const Size(800, 1280));
+    expect(find.byType(FloatingNavBar), findsOneWidget);
+    expect(find.byType(NavigationRail), findsNothing);
+  });
+
   testWidgets('Windows: desktop sidebar', (tester) async {
     debugDefaultTargetPlatformOverride = TargetPlatform.windows;
     addTearDown(() => debugDefaultTargetPlatformOverride = null);
