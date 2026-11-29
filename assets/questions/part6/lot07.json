@@ -32,13 +32,13 @@
         "blank": 3,
         "category": "vocabulary",
         "choices": [
-          "attain",
+          "reply",
           "attest",
-          "attach",
+          "attribute",
           "attend"
         ],
         "answerIndex": 1,
-        "explanation": "A referee 'attests to' someone's capacity, meaning confirms it. 'Attend to', 'attach to' and 'attain to' do not produce a sensible statement about a candidate's capacity for study."
+        "explanation": "A referee 'attests to' someone's capacity, meaning confirms it. 'Attend to', 'attribute to' and 'reply to' do not produce a sensible statement about a candidate's capacity for study."
       },
       {
         "blank": 4,
@@ -229,9 +229,9 @@
         "category": "sentence_insertion",
         "choices": [
           "Its quality management system fails to meet several requirements of the standard on which our certification depends.",
-          "Its quality management system will be re-examined within sixty days against the standard on which our certification depends.",
+          "Its quality management system will be re-examined within sixty days against the standard on which our certification rests.",
           "The quality management systems of the other two suppliers fail to meet the standard on which our certification depends.",
-          "Its quality management system meets most requirements of the standard on which our certification depends."
+          "Its quality management system meets most requirements of the standard on which our certification currently depends."
         ],
         "answerIndex": 0,
         "explanation": "'In particular' narrows a general criticism down to one example, so the preceding sentence must state that the system 'fails to meet several requirements'. A positive verdict conflicts with 'fell short', the planned re-examination anticipates the next paragraph without describing the shortcomings, and criticising the other two suppliers contradicts 'Two met every requirement'."
@@ -265,12 +265,12 @@
         "category": "vocabulary",
         "choices": [
           "disclosed",
-          "dispensed",
+          "discontinued",
           "displaced",
           "disposed"
         ],
         "answerIndex": 0,
-        "explanation": "A confidential report must not be 'disclosed', meaning revealed, outside the company; 'disposed' needs 'of', 'displaced' means moved from its place and 'dispensed' means distributed or done without."
+        "explanation": "A confidential report must not be 'disclosed', meaning revealed, outside the company; 'disposed' needs 'of', 'displaced' means moved from its place and 'discontinued' means stopped."
       }
     ]
   },
@@ -295,9 +295,9 @@
         "blank": 2,
         "category": "sentence_insertion",
         "choices": [
-          "Equally important is the assurance that every guest can reach the venue easily by rail.",
-          "Equally important is the option to postpone an event at no charge up to a fortnight beforehand.",
-          "Equally important is the freedom to adapt a space to the size, style and format of each event.",
+          "Equally important is the assurance that every guest can reach the venue easily by rail or by road.",
+          "Equally important is the option to postpone an event at no charge up to a fortnight before the booked date.",
+          "Equally important is the freedom to adapt a space to the size, style and format of each individual event.",
           "Equally important is the reassurance that all rooms are fully accessible to guests with limited mobility."
         ],
         "answerIndex": 2,
@@ -374,13 +374,13 @@
         "blank": 4,
         "category": "vocabulary",
         "choices": [
-          "occurred",
+          "undertaken",
           "incurred",
           "assured",
           "endured"
         ],
         "answerIndex": 1,
-        "explanation": "Travel costs are 'incurred' when a person has to pay them in the course of a trip, which is what the Institute will reimburse. 'Occurred' is intransitive, 'endured' means suffered, and 'assured' means guaranteed, so none of them takes 'travel costs' as an object."
+        "explanation": "Travel costs are 'incurred' when a person has to pay them in the course of a trip, which is what the Institute will reimburse. 'Undertaken' is used of tasks, not costs, 'endured' means suffered, and 'assured' means guaranteed."
       }
     ]
   },
@@ -474,11 +474,11 @@
         "choices": [
           "refuse",
           "refrain",
-          "retreat",
+          "reconsider",
           "retain"
         ],
         "answerIndex": 1,
-        "explanation": "'Refrain from visiting' is the fixed expression meaning to hold back from visiting. 'Retreat', 'retain' and 'refuse' are not followed by 'from visiting' in this sense."
+        "explanation": "'Refrain from visiting' is the fixed expression meaning to hold back from visiting. 'Reconsider', 'retain' and 'refuse' are not followed by 'from visiting' in this sense."
       },
       {
         "blank": 4,
@@ -515,10 +515,10 @@
         "blank": 2,
         "category": "sentence_insertion",
         "choices": [
-          "Unfortunately, some of your mentors will be assigned a participant whom they did not rank first.",
+          "Unfortunately, some of your mentors will be given a participant whom they did not rank as first choice.",
           "Unfortunately, some of you will be placed in a department that you did not rank as your first choice.",
-          "Unfortunately, some of you will be placed in a department that you did not rank, so negotiation is possible.",
-          "Fortunately, all of you will be placed in a department that you ranked as your first choice."
+          "Unfortunately, some of you will be placed in a department you did not rank, so negotiation is possible.",
+          "Fortunately, all of you will be placed in the department that you ranked as your very first choice."
         ],
         "answerIndex": 1,
         "explanation": "The next sentence explains that the allocations reflect 'your ranked preferences' and are 'not open to negotiation', which justifies admitting that some placements will disappoint. A promise that everyone gets their top-ranked department, a statement about mentors' rankings, or the claim that negotiation is possible, does not fit that explanation."

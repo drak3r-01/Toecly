@@ -8,13 +8,13 @@
         "blank": 1,
         "category": "vocabulary",
         "choices": [
-          "terminating",
+          "discontinuing",
           "restricting",
           "maintaining",
           "suspending"
         ],
         "answerIndex": 2,
-        "explanation": "The terminal installed equipment 'while maintaining operations around the clock', meaning it kept running. 'Suspending', 'terminating' and 'restricting' contradict 'around the clock'."
+        "explanation": "The terminal installed equipment 'while maintaining operations around the clock', meaning it kept running. 'Suspending', 'discontinuing' and 'restricting' contradict 'around the clock'."
       },
       {
         "blank": 2,
@@ -75,10 +75,10 @@
         "blank": 2,
         "category": "sentence_insertion",
         "choices": [
-          "The new platform will become available at 8 a.m. on Friday 13 March.",
+          "The new platform will become available at 8 a.m. on Friday 13 March, as planned.",
           "The old platform will become available again at 8 a.m. on Monday 16 March.",
-          "The new platform became available at 8 a.m. on Monday 16 March.",
-          "The new platform will become available at 8 a.m. on Monday 16 March."
+          "The new platform became available at 8 a.m. on Monday 16 March, as planned.",
+          "The new platform will become available at 8 a.m. on Monday 16 March, as planned."
         ],
         "answerIndex": 3,
         "explanation": "'Between those dates' needs two dates: the Friday read-only start and the Monday availability of the new platform. A Friday launch contradicts the read-only period, the old platform is being replaced, and the past tense 'became' clashes with the future migration."
@@ -186,12 +186,12 @@
         "category": "sentence_insertion",
         "choices": [
           "The financial terms of every licence are identical for all, regardless of the technology concerned.",
-          "The financial terms of each licence reflect the commercial value of the technology concerned.",
-          "The financial terms of each licence were settled long before the technology was patented.",
-          "The financial terms of each licence are fixed by statute and cannot be negotiated."
+          "The financial terms of each licence reflect the commercial value and development stage of the technology.",
+          "The financial terms of each licence were settled long before the technology concerned was even patented.",
+          "The financial terms of each licence are fixed by national statute and so cannot be negotiated with licensees."
         ],
         "answerIndex": 1,
-        "explanation": "The next sentence says rates are 'negotiated individually' and depend on the stage of development, which supports terms that reflect each technology's value. 'Identical' and 'fixed by the government' contradict negotiation, and terms settled before patenting are illogical."
+        "explanation": "The next sentence says rates are 'negotiated individually' and depend on the stage of development, which supports terms that reflect each technology's value. 'Identical' terms and terms 'fixed by national statute' contradict negotiation, and terms settled before patenting are illogical."
       },
       {
         "blank": 3,
@@ -210,12 +210,12 @@
         "category": "vocabulary",
         "choices": [
           "required",
-          "eligible",
+          "accustomed",
           "entitled",
           "exempt"
         ],
         "answerIndex": 0,
-        "explanation": "A maintenance fee is an obligation, so licensees are 'required to pay' it. 'Entitled' and 'eligible' describe privileges, and 'exempt' would need 'from'."
+        "explanation": "A maintenance fee is an obligation, so licensees are 'required to pay' it. 'Entitled' describes a privilege, 'accustomed' would need 'to paying', and 'exempt' would need 'from'."
       }
     ]
   },
@@ -406,12 +406,12 @@
         "category": "vocabulary",
         "choices": [
           "explicit",
-          "presumed",
+          "unverified",
           "implicit",
-          "tacit"
+          "assumed"
         ],
         "answerIndex": 0,
-        "explanation": "Recording 'only with' consent requires 'explicit' consent, meaning clearly given. 'Implicit', 'tacit' and 'presumed' all mean consent that is merely assumed, which would make 'only' meaningless."
+        "explanation": "Recording 'only with' consent requires 'explicit' consent, meaning clearly given. 'Implicit' and 'assumed' describe consent that is merely inferred, and 'unverified' describes consent that has not been checked, so none of them satisfies 'only with'."
       },
       {
         "blank": 3,
@@ -518,10 +518,10 @@
           "nominal",
           "cursory",
           "itemized",
-          "symbolic"
+          "perfunctory"
         ],
         "answerIndex": 2,
-        "explanation": "Budget tables are backed by 'itemized' quotations that list each cost. 'Nominal', 'cursory' and 'symbolic' suggest token or superficial support, which would not justify a purchase above £500."
+        "explanation": "Budget tables are backed by 'itemized' quotations that list each cost. 'Nominal', 'cursory' and 'perfunctory' suggest token or superficial support, which would not justify a purchase above £500."
       },
       {
         "blank": 3,

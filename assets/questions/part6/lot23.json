@@ -1,0 +1,442 @@
+[
+  {
+    "id": "p6-701",
+    "documentType": "letter",
+    "text": "Dear Ms. Okonjo,\n\nI am writing on behalf of the Staffing Office at St. Aldric's Hospital regarding your request for a compressed rota. After consulting the Director of Nursing, we are pleased to approve a six-month trial of three twelve-hour shifts per week on the cardiac ward, starting on 6 January. [1]\n\nParticipants must nevertheless remain available for one weekend in every four, since the ward cannot operate safely without adequate staff [2]. The first rota under the trial will be published on 16 December, and your current Monday-to-Friday pattern will end on the same date. [3] the trial proves successful, the arrangement will be [4] to other nurses in the department by the end of June.\n\nPlease confirm your acceptance in writing by 10 December so that the ward manager can finalise the schedule.\n\nYours sincerely,\nHelena Marchetti\nRota Coordinator",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "sentence_insertion",
+        "choices": [
+          "This pattern will require you to work four full days every week, instead of the two you currently work.",
+          "Your previous pattern gave you four full days off every week, instead of the two you now receive.",
+          "This pattern will give you four full days off every week, instead of the two you currently receive.",
+          "This pattern would have given you four full days off every week, instead of the two you currently receive."
+        ],
+        "answerIndex": 2,
+        "explanation": "The next paragraph opens with 'nevertheless', so the preceding sentence must state a benefit of the trial to the reader; 'This pattern will give you four full days off' does so in the right tense. 'would have given' is counterfactual and clashes with the approval, 'require you to work four full days' contradicts three shifts a week, and 'Your previous pattern gave you' describes the past rather than the trial."
+      },
+      {
+        "blank": 2,
+        "category": "vocabulary",
+        "choices": [
+          "reserve",
+          "relief",
+          "cover",
+          "supply"
+        ],
+        "answerIndex": 2,
+        "explanation": "'Staff cover' is the fixed phrase for having enough nurses to run a ward safely. 'Supply', 'relief' and 'reserve' do not combine with 'staff' in this sense."
+      },
+      {
+        "blank": 3,
+        "category": "connector",
+        "choices": [
+          "Whereas",
+          "Although",
+          "Provided that",
+          "Unless"
+        ],
+        "answerIndex": 2,
+        "explanation": "The extension to other nurses depends on the trial succeeding, so 'Provided that' is needed. 'Unless' reverses the logic, 'Whereas' and 'Although' express contrast, which makes no sense before 'the trial proves successful'."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "assigned",
+          "delegated",
+          "extended",
+          "relayed"
+        ],
+        "answerIndex": 2,
+        "explanation": "An arrangement is 'extended to' a wider group of staff. 'Relayed', 'delegated' and 'assigned' do not take an arrangement as their object followed by 'to other nurses'."
+      }
+    ]
+  },
+  {
+    "id": "p6-702",
+    "documentType": "memo",
+    "text": "To: Portfolio Managers\nFrom: Anika Brandt, Head of Leasing\nSubject: Revised procedure for lease renewals\n\nFrom 1 April, every commercial lease due to expire within eighteen months must be [1] by the leasing team before any approach is made to the tenant. The review should establish whether the premises are used for the permitted purpose, whether the rent is consistent with current market levels, and whether the tenant has any outstanding arrears. [2]\n\nManagers who discover a [3] of covenant must report it to Legal Services within five working days; they must not attempt to negotiate a settlement independently. Please brief your teams accordingly. Renewal terms may be discussed with the tenant only after the review [4] signed off by the Director of Asset Management. Any exception to this order requires the written consent of the Head of Leasing.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "reviewed",
+          "revised",
+          "revoked",
+          "renewed"
+        ],
+        "answerIndex": 0,
+        "explanation": "The following sentence begins 'The review should establish', so the lease must first be 'reviewed'. 'Revised', 'renewed' and 'revoked' do not describe a check carried out before approaching the tenant."
+      },
+      {
+        "blank": 2,
+        "category": "sentence_insertion",
+        "choices": [
+          "The findings were summarized in a short report and filed with the lease record before the new procedure began.",
+          "The findings must be summarized in a short formal report and filed with the lease record before any contact begins.",
+          "The tenant must summarize the findings in a short report and file them with the lease record before any contact begins.",
+          "The findings should be summarized in a short report only after the first contact with the tenant has been made."
+        ],
+        "answerIndex": 1,
+        "explanation": "The procedure takes effect 'From 1 April' and the review comes 'before any approach is made to the tenant', so the sentence must use a present obligation and put the report before contact. 'were summarized' is past, 'The tenant must summarize' gives the task to the wrong party, and 'only after the first contact' reverses the sequence."
+      },
+      {
+        "blank": 3,
+        "category": "vocabulary",
+        "choices": [
+          "lapse",
+          "breach",
+          "omission",
+          "default"
+        ],
+        "answerIndex": 1,
+        "explanation": "'Breach of covenant' is the legal expression for failing to observe a lease obligation. 'Default of covenant', 'lapse of covenant' and 'omission of covenant' are not used."
+      },
+      {
+        "blank": 4,
+        "category": "grammar",
+        "choices": [
+          "had been",
+          "is being",
+          "has been",
+          "will have been"
+        ],
+        "answerIndex": 2,
+        "explanation": "After 'only after', the present perfect 'has been signed off' expresses a completed action before a future event. 'had been' is a past perfect, 'will have been' is not used after 'after' in a future time clause, and 'is being' suggests the sign-off is still in progress."
+      }
+    ]
+  },
+  {
+    "id": "p6-703",
+    "documentType": "email",
+    "text": "To: All Plant Managers\nFrom: Corinne Vasquez, Quality Assurance\nSubject: Food safety certification assessment\n\nOur annual food safety certification assessment is scheduled for the week of 9 June. Assessors from the Nordic Standards Institute will carry out an unannounced [1] at each site on one of the five days, so every facility must be ready from Monday morning. They will examine hygiene routines, allergen controls and the traceability of all raw ingredients. [2]\n\nIn particular, the temperature logs for the chilled storage rooms must be [3] on site for a full twelve months, [4] assessors treat missing entries as evidence that a control has failed. Sites that fall short of the standard will have their certificate suspended until a corrective plan is accepted, which would halt deliveries to our largest retail customers. Please brief your site teams and confirm their readiness to me by 30 May.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "inspection",
+          "excursion",
+          "enquiry",
+          "survey"
+        ],
+        "answerIndex": 0,
+        "explanation": "'Unannounced inspection' is the standard collocation for a surprise site visit by assessors. A 'survey' gathers opinions, an 'enquiry' investigates a complaint and an 'excursion' is a leisure trip."
+      },
+      {
+        "blank": 2,
+        "category": "sentence_insertion",
+        "choices": [
+          "Documentation will receive the closest attention, although most previous failures arose from gaps in record keeping.",
+          "Documentation will receive the least attention, as most previous failures arose from gaps in record keeping.",
+          "Staff conduct will receive the closest attention, as most previous failures arose from gaps in record keeping.",
+          "Documentation will receive the closest attention, as most previous failures arose from gaps in record keeping."
+        ],
+        "answerIndex": 3,
+        "explanation": "'In particular, the temperature logs' narrows down a general statement about records, and the reason given must be consistent with it. 'although' creates an illogical contrast, 'Staff conduct' does not lead into logs, and 'the least attention' contradicts both the reason and the emphasis of 'In particular'."
+      },
+      {
+        "blank": 3,
+        "category": "vocabulary",
+        "choices": [
+          "retained",
+          "reported",
+          "deleted",
+          "retrieved"
+        ],
+        "answerIndex": 0,
+        "explanation": "Logs must be 'retained on site for a full twelve months' so they can be checked. 'Retrieved', 'reported' and 'deleted' do not fit the idea of keeping records for a set period."
+      },
+      {
+        "blank": 4,
+        "category": "connector",
+        "choices": [
+          "given that",
+          "whereas",
+          "even if",
+          "provided that"
+        ],
+        "answerIndex": 0,
+        "explanation": "'given that' introduces the reason for the strict rule: assessors treat gaps as a failed control. 'whereas' contrasts, 'provided that' sets a condition and 'even if' concedes, none of which explains the requirement."
+      }
+    ]
+  },
+  {
+    "id": "p6-704",
+    "documentType": "review",
+    "text": "Review: Fares Without Frontiers by Mirela Dvorak\n\nDvorak's study of the Calder Valley reform, which replaced six fare zones with a single [1] fare, is the most thorough account yet of how tariffs shape passenger behaviour. Drawing on three years of ticketing data, she shows that the change raised weekday ridership by nine percent, a result [2] by the operator's own figures, although revenue per journey fell by almost as much. The author is candid about this trade-off, and her chapter on the public subsidy needed to sustain the scheme is the strongest in the book.\n\n[3] Her proposals for peak-time pricing, for example, occupy a mere six pages, and the reader is given no estimate of how commuters would respond. The same is true of free [4] between bus and tram services, which are mentioned only in passing. These are minor shortcomings, however, in a work that every transport planner should read.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "smooth",
+          "flat",
+          "level",
+          "plain"
+        ],
+        "answerIndex": 1,
+        "explanation": "'Flat fare' is the set term for one price regardless of distance, which is what replacing six zones with 'a single' fare implies. 'Level', 'plain' and 'smooth' are not used to describe a fare."
+      },
+      {
+        "blank": 2,
+        "category": "grammar",
+        "choices": [
+          "confirming",
+          "having confirmed",
+          "confirmed",
+          "confirm"
+        ],
+        "answerIndex": 2,
+        "explanation": "The past participle 'confirmed' works as a reduced passive relative clause: 'a result confirmed by the operator's own figures'. 'confirming', 'confirm' and 'having confirmed' cannot be followed by 'by' with the result as the thing confirmed."
+      },
+      {
+        "blank": 3,
+        "category": "sentence_insertion",
+        "choices": [
+          "Later in the book, the author's analysis becomes noticeably thinner, and key questions receive little attention from readers.",
+          "Later in the book, the analysis becomes noticeably thinner, and several important questions receive little attention.",
+          "Throughout the book, the analysis is noticeably thin, and even the chapter on subsidy proves to be the weakest of all.",
+          "Later in the book, the analysis becomes noticeably richer, and several important questions receive close attention."
+        ],
+        "answerIndex": 1,
+        "explanation": "The paragraph introduces weaknesses, and 'for example' then cites a topic given 'a mere six pages', so the sentence must describe thinning analysis. 'richer' contradicts the example, 'the chapter on subsidy is the weakest' contradicts the previous paragraph, and 'from readers' shifts the subject so the example no longer illustrates it."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "lifts",
+          "shifts",
+          "transfers",
+          "swaps"
+        ],
+        "answerIndex": 2,
+        "explanation": "'Free transfers between bus and tram services' is the standard transport term for changing from one service to another without paying again. 'Lifts', 'swaps' and 'shifts' do not carry that meaning in this phrase."
+      }
+    ]
+  },
+  {
+    "id": "p6-705",
+    "documentType": "article",
+    "text": "Kestrel Mills Bets on Recycled Fibre\n\nKestrel Mills, one of the last large wool spinners in northern England, has announced a £14 million investment in a plant that will turn discarded garments into new yarn. The facility, due to open in Halifax next spring, is expected to [1] eight thousand tonnes of used clothing a year and to create sixty skilled jobs in a town that has lost three mills since 2010.\n\nChief executive Ingrid Falk says the project responds to a clear shift in demand. [2] Few spinners, however, have been able to deliver recycled yarn in the volumes required, which is the gap Kestrel hopes to fill. Critics question whether the process can deliver fibre of sufficient quality, [3] mechanical recycling tends to shorten the fibres and [4] the strength of the finished cloth.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "assemble",
+          "harvest",
+          "process",
+          "refine"
+        ],
+        "answerIndex": 2,
+        "explanation": "A plant that turns used clothing into yarn will 'process' a given tonnage per year. 'Refine' applies to oil or sugar, 'harvest' to crops, and 'assemble' to components."
+      },
+      {
+        "blank": 2,
+        "category": "sentence_insertion",
+        "choices": [
+          "Several leading brands have abandoned plans to use a minimum share of recycled content in their collections by 2030.",
+          "They have pledged to use a minimum share of recycled content in all of their new collections by 2030.",
+          "Several leading brands have pledged to use a minimum share of recycled content in their collections by 2030.",
+          "Most leading brands expect recycled content to remain only a niche concern in their collections by 2030."
+        ],
+        "answerIndex": 2,
+        "explanation": "The sentence must support 'a clear shift in demand' and set up the contrast in 'Few spinners, however'. 'abandoned plans' and 'remain a niche concern' contradict the shift, and 'They' has no antecedent in the previous sentence."
+      },
+      {
+        "blank": 3,
+        "category": "connector",
+        "choices": [
+          "provided that",
+          "given that",
+          "whereas",
+          "even if"
+        ],
+        "answerIndex": 1,
+        "explanation": "'given that' introduces the reason for the critics' doubt: mechanical recycling shortens the fibres. 'whereas' contrasts, 'provided that' sets a condition and 'even if' concedes, none of which supports the doubt."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "secure",
+          "enhance",
+          "sustain",
+          "compromise"
+        ],
+        "answerIndex": 3,
+        "explanation": "The critics' point is that shorter fibres will 'compromise' the strength of the cloth. 'Sustain', 'secure' and 'enhance' suggest a benefit and contradict the critical tone."
+      }
+    ]
+  },
+  {
+    "id": "p6-706",
+    "documentType": "notice",
+    "text": "TRAVEL POLICY UPDATE – EFFECTIVE 1 SEPTEMBER\nBrindle & Hayes Consulting\n\nThe following changes apply to all trips booked on or after 1 September.\n\nFlights: Economy class is mandatory for all journeys of under six hours. Staff travelling longer distances may book premium economy with the prior approval of their department head. Tickets at the lowest fare are generally non-[1], so travellers should confirm their dates before booking.\n\nHotels: All accommodation must be booked through the Brindle & Hayes portal, [2] negotiated rates are available at more than 400 hotels worldwide.\n\nGround transport: Rail is the preferred mode for domestic journeys of under 300 kilometres. Employees who use a private vehicle will be reimbursed at the standard mileage [3] of 45 pence per mile. [4] Requests for exceptions must reach the Travel Desk at least five working days before departure.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "recoverable",
+          "repayable",
+          "redeemable",
+          "refundable"
+        ],
+        "answerIndex": 3,
+        "explanation": "'Non-refundable' is the standard term for a ticket whose price cannot be returned, which is why dates must be confirmed first. 'Repayable' applies to loans, 'redeemable' to vouchers, and 'non-recoverable' is not used for fares."
+      },
+      {
+        "blank": 2,
+        "category": "grammar",
+        "choices": [
+          "when",
+          "whose",
+          "where",
+          "which"
+        ],
+        "answerIndex": 2,
+        "explanation": "'where' refers back to the portal as the place in which negotiated rates are available. 'which' and 'whose' leave the clause without a correct subject or object, and 'when' refers to time."
+      },
+      {
+        "blank": 3,
+        "category": "vocabulary",
+        "choices": [
+          "margin",
+          "price",
+          "quota",
+          "rate"
+        ],
+        "answerIndex": 3,
+        "explanation": "'Mileage rate' is the fixed phrase for the amount paid per mile. 'Price', 'quota' and 'margin' do not combine with 'mileage'."
+      },
+      {
+        "blank": 4,
+        "category": "sentence_insertion",
+        "choices": [
+          "Hire cars may be used only where no practicable rail connection exists, and the reason must be recorded.",
+          "They may be used only where no practicable rail connection exists, and the reason must be recorded.",
+          "Hire cars may be used wherever a practicable rail connection exists, and the reason must be recorded.",
+          "Hire cars may be used only where no practicable airline connection exists, and the reason must be recorded."
+        ],
+        "answerIndex": 0,
+        "explanation": "The previous paragraph says rail is 'the preferred mode', and 'Requests for exceptions' follows, so the sentence must state a restriction tied to rail. 'wherever a practicable rail connection exists' contradicts the preference, 'air connection' ignores the rail rule, and 'They' has no plural antecedent."
+      }
+    ]
+  },
+  {
+    "id": "p6-707",
+    "documentType": "job_ad",
+    "text": "Rights Acquisition Manager – Halcyon Sports Network\n\nHalcyon Sports Network, a leading broadcaster of live football and tennis in fourteen countries, is seeking a Rights Acquisition Manager for its Brussels office. The successful candidate will [1] the renewal of existing broadcast agreements and lead bids for new territories. [2] Applicants should therefore have at least six years' experience of negotiating sports media rights, together with a thorough knowledge of competition law as it [3] to exclusive broadcasting deals. Fluency in English and French is essential; Dutch is an advantage, and experience of managing external agents and legal advisers is also desirable.\n\nIn return, we offer a competitive salary, an annual performance-related [4] and generous relocation support. The position offers hybrid working, with two days a week in the office. To apply, send your CV and a covering letter to the Human Resources Department by 15 January.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "assume",
+          "oversee",
+          "attend",
+          "advise"
+        ],
+        "answerIndex": 1,
+        "explanation": "A manager can 'oversee' the renewal of agreements, meaning supervise it. 'Assume', 'attend' and 'advise' do not take 'the renewal' as a direct object in this sense."
+      },
+      {
+        "blank": 2,
+        "category": "sentence_insertion",
+        "choices": [
+          "Some renewals involved multimillion-euro commitments, but the leagues have since relaxed deadlines.",
+          "Each renewal involves multimillion-euro commitments and demanding deadlines set by the leagues.",
+          "Most renewals involve modest commitments and rather flexible deadlines agreed with the leagues.",
+          "These commitments and deadlines will be set by the successful candidate rather than by the leagues."
+        ],
+        "answerIndex": 1,
+        "explanation": "'Therefore' needs a premise that makes experience essential. 'modest commitments and flexible deadlines' and 'relaxed their deadlines' remove the pressure, and 'These commitments and deadlines' has nothing earlier to refer to."
+      },
+      {
+        "blank": 3,
+        "category": "grammar",
+        "choices": [
+          "relating",
+          "relate",
+          "related",
+          "relates"
+        ],
+        "answerIndex": 3,
+        "explanation": "'as it relates to' uses the singular present verb after 'it', agreeing with 'competition law'. 'relating' and 'relate' do not agree, and 'related' puts the law in the past."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "reward",
+          "bonus",
+          "dividend",
+          "premium"
+        ],
+        "answerIndex": 1,
+        "explanation": "'Performance-related bonus' is the standard pay term. 'Reward' is not a payment type, 'premium' relates to insurance, and 'dividend' relates to shareholdings."
+      }
+    ]
+  },
+  {
+    "id": "p6-708",
+    "documentType": "web_page",
+    "text": "Harrow & Pike Assurance – Charity Audit Services\n\nRegistered charities with an annual income above £250,000 must have their accounts independently audited. Harrow & Pike has worked with the voluntary sector for over thirty years, and our specialist team understands the pressures that trustees face, from the treatment of [1] funds to the reporting demands of major donors.\n\nOur audits are designed to give trustees confidence without placing an undue burden on staff. [2] We also agree a timetable with your finance team in advance, and fieldwork is normally completed within ten working days. Where no material errors are found, we issue an unqualified audit [3] together with a short management letter. All findings are discussed with trustees before the report is finalised, [4] any concerns can be addressed promptly.\n\nTo arrange an initial consultation, please complete the enquiry form below.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "confined",
+          "capped",
+          "constrained",
+          "restricted"
+        ],
+        "answerIndex": 3,
+        "explanation": "'Restricted funds' is the accounting term for money donors have earmarked for a specific purpose. 'Constrained', 'confined' and 'capped' are not used as labels for categories of funds."
+      },
+      {
+        "blank": 2,
+        "category": "sentence_insertion",
+        "choices": [
+          "Your team works from the records we already hold, rather than asking for documents to be recreated.",
+          "Our team works from the records you already hold, rather than asking for documents to be recreated.",
+          "Our team works from the records you already hold, and will ask for documents to be recreated if necessary.",
+          "Our team will have worked from the records you already hold, rather than asking for documents to be recreated."
+        ],
+        "answerIndex": 1,
+        "explanation": "The sentence must show how the audit avoids an 'undue burden on staff', which the following 'We also agree a timetable' continues. 'will ask for documents to be recreated' increases the burden, 'Your team works from the records we already hold' reverses the roles, and 'will have worked' puts the process in the wrong time."
+      },
+      {
+        "blank": 3,
+        "category": "vocabulary",
+        "choices": [
+          "opinion",
+          "view",
+          "ruling",
+          "decision"
+        ],
+        "answerIndex": 0,
+        "explanation": "An auditor issues an 'audit opinion', and 'unqualified' describes it. 'Ruling' and 'decision' belong to courts or committees, and 'view' is not the formal term."
+      },
+      {
+        "blank": 4,
+        "category": "connector",
+        "choices": [
+          "even though",
+          "whereas",
+          "so that",
+          "unless"
+        ],
+        "answerIndex": 2,
+        "explanation": "'so that' states the purpose of discussing findings before finalising the report. 'unless' sets a negative condition, 'whereas' contrasts, and 'even though' concedes, none of which fits."
+      }
+    ]
+  }
+]

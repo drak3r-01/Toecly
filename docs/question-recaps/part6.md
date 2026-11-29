@@ -1,7 +1,7 @@
 # Recap: corrections and level for Part 6 (Text Completion)
 
 ## Current state (2026-11-28)
-- **199 exercises, 796 questions** in `lot01.json` to `lot21.json` (plus the two sample files). Lots 18 to 21 are the vocabulary length-bias round described below.
+- **231 exercises, 924 questions** in `lot01.json` to `lot25.json` (plus the two sample files). Lots 18 to 21 are the first vocabulary length-bias round and lots 22 to 25 the second (see below).
 - Earlier state: 165 exercises, 660 questions in `lot01.json` to `lot17.json`. The 125 exercises of the previous bank (500 questions, 436 in the numbered lots plus 64 in the old legacy lot) were all rewritten, and 40 new exercises (`p6-601` to `p6-648`) were added. Ids of rewritten exercises are unchanged.
 - Texts: 135 to 190 words (average 147), several paragraphs, figures, dates and names to cross-check. Nothing under 120 words.
 - Explanations: every explanation quotes the word or sentence that decides the answer. None mentions the position of a choice, because choices are shuffled at draw time.
@@ -16,6 +16,14 @@
 - Result on 199 vocabulary blanks: answer shortest or tied-shortest in 19%, strictly longest in 26%, middle in 36%, tied-longest in 20%.
 - Rule for new vocabulary blanks: the answer is never the shortest or tied-shortest choice and never more than twice the shortest length. Use `check.py --vocab`-style checks (or equivalent) before submitting.
 - All new and edited exercises were solved blind by separate reviewers: every key matched, and the few ambiguous blanks (p6-651, p6-668, p6-684, p6-466) were fixed.
+
+## Second audit round (2026-11-29)
+- The first fix overshot: the correct vocabulary answer was now the longest (or tied-longest) in 47% of cases and the shortest in 17%. The 42 questions where the answer tied for the longest choice got new distractors, so it is now longest-or-tied in 26% and shortest-or-tied in 19% over 263 vocabulary blanks.
+- Eight insertion blanks were slightly outside +-20% in length (p6-263, 402, 435, 450, 488, 656, 678, 687). Every insertion blank now has longest/shortest of at most 1.12 to 1.2, and 22 borderline ones were tightened to 1.12 or less.
+- p6-626, p6-627 and p6-655 (186-187 words) were trimmed to 165-168 words. Two stray double punctuation marks were fixed.
+- Chat and text-message formats belong to Part 7 in the real TOEIC. The six `text_message` and `online_chat` exercises (p6-309, 441, 480, 481, 614, 618) became emails, memos or notices. Part 6 must not use these two document types.
+- 32 new exercises (`p6-691` to `p6-728`) in `lot22` to `lot25`, with two vocabulary blanks each: answers strictly shortest, strictly longest or in the middle, never tied for an extreme. Formats: email, letter, memo, notice, article, web page, advertisement, review, job ad, form.
+- New and modified exercises were solved blind: every key matched. The few blanks reviewers found arguable (p6-495, 441, 674, 692, 703, 704, 721) were fixed.
 
 ## Problems found in the previous corpus (all fixed)
 - 32+ explanations referred to "the first option" or "first sentence", which is wrong after shuffling.
@@ -35,4 +43,4 @@
 8. `dart run tool/validate_questions.dart` must stay green.
 
 ## Next free ids
-New exercises continue at `p6-691` and `lot22.json` (ids `p6-2xx` to `p6-5xx`, `p6-601` to `p6-648` and `p6-651` to `p6-688` are used).
+New exercises continue at `p6-731` and `lot26.json` (ids `p6-2xx` to `p6-5xx`, `p6-601` to `p6-728` are used).

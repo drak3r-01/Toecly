@@ -118,13 +118,13 @@
         "blank": 1,
         "category": "vocabulary",
         "choices": [
-          "securities",
+          "reservations",
           "sureties",
           "safeguards",
           "pledges"
         ],
         "answerIndex": 2,
-        "explanation": "'Without adequate safeguards' is the standard collocation for missing protective measures on stored data; 'securities' and 'sureties' are financial terms, and 'pledges' are promises, not protective measures."
+        "explanation": "'Without adequate safeguards' is the standard collocation for missing protective measures on stored data; 'reservations' are doubts or bookings, 'sureties' are financial guarantees, and 'pledges' are promises, not protective measures."
       },
       {
         "blank": 2,
@@ -156,11 +156,11 @@
         "choices": [
           "constituted",
           "consisted",
-          "contributed",
+          "participated",
           "composed"
         ],
         "answerIndex": 0,
-        "explanation": "'Constituted a breach' means amounted to a breach; 'composed' needs a whole made of parts, 'consisted' needs 'of' and 'contributed' needs 'to', so none of them can take 'a breach' directly."
+        "explanation": "'Constituted a breach' means amounted to a breach; 'composed' needs a whole made of parts, 'consisted' needs 'of' and 'participated' needs 'in', so none of them can take 'a breach' directly."
       }
     ]
   },

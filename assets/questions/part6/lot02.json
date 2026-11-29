@@ -1,31 +1,31 @@
 [
   {
     "id": "p6-309",
-    "documentType": "text_message",
-    "text": "Good morning, Mr. Wilkins. This is Dr. Shapiro's office writing to remind you of your appointment on Thursday at 11:15 a.m. Please arrive ten minutes early to complete a short questionnaire. [1] If you are taking any new medication, kindly bring a list. Unfortunately, the doctor has [2] a meeting that morning, so there is a chance the appointment may begin a little late. [3] this happen, our receptionist will let you know as soon as you arrive. To confirm your attendance, reply YES to this message. If you are [4] to attend, please call us at least a day in advance so that we can offer the slot to another patient. Our clinic is at 14 Larch Street, and parking is available behind the building. The reception desk is open from 8:00 a.m. to 5:30 p.m., Monday to Friday. Thank you, and we look forward to seeing you.",
+    "documentType": "email",
+    "text": "To: Mr. Anthony Wilkins\nFrom: Reception, Shapiro Family Practice\nSubject: Reminder of your appointment on Thursday\nDate: Monday 8 June\n\nDear Mr. Wilkins,\n\nThis is a reminder of your appointment with Dr. Shapiro on Thursday at 11:15 a.m. Please arrive ten minutes early to complete a short questionnaire. [1] If you are taking any new medication, kindly bring a list.\n\nUnfortunately, the doctor has [2] a meeting that morning, so there is a chance the appointment may begin a little late. [3] this happen, our receptionist will let you know as soon as you arrive. To confirm your attendance, please reply to this email. If you are [4] to attend, please call us at least a day in advance so that we can offer the slot to another patient.\n\nOur clinic is at 14 Larch Street, and parking is available behind the building. The reception desk is open from 8:00 a.m. to 5:30 p.m., Monday to Friday.\n\nSincerely,\nReception team, Shapiro Family Practice",
     "questions": [
       {
         "blank": 1,
         "category": "sentence_insertion",
         "choices": [
+          "It asks about your general health and any changes since your last visit, and must be returned within ten days.",
           "It asks about your general health and any changes since your last visit, and will be posted to you next week.",
-          "It asks about your general health and any changes since your last visit, and takes about forty minutes.",
           "It asks about your general health and any changes since your last visit, and takes about eight minutes.",
-          "It asks about your general health and any changes since your last visit, and must be returned within ten days."
+          "It asks about your general health and any changes since your last visit, and takes about forty minutes."
         ],
         "answerIndex": 2,
-        "explanation": "The patient is asked to arrive 'ten minutes early to complete a short questionnaire', so the form must take less than ten minutes. A form that takes forty minutes, must be returned within ten days or will be posted next week contradicts completing it on arrival."
+        "explanation": "The patient is asked to arrive 'ten minutes early to complete a short questionnaire', so the form must take less than ten minutes. A form that 'takes about forty minutes', 'must be returned within ten days' or 'will be posted to you next week' contradicts completing it on arrival."
       },
       {
         "blank": 2,
         "category": "vocabulary",
         "choices": [
-          "been called into",
-          "been called out",
           "been called up",
-          "been called off"
+          "been called off",
+          "been called out",
+          "been called into"
         ],
-        "answerIndex": 0,
+        "answerIndex": 3,
         "explanation": "'Has been called into a meeting' means summoned to attend it, and a direct object follows. 'Called off' means cancelled, 'called out' means summoned to an emergency, and 'called up' means enlisted or telephoned, so none can take 'a meeting' as a destination."
       },
       {
@@ -33,23 +33,23 @@
         "category": "connector",
         "choices": [
           "Would",
-          "Should",
+          "Could",
           "Might",
-          "Could"
+          "Should"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "'Should this happen' is an inverted conditional meaning 'If this happens', and it is the only form that works with the base verb 'happen'. 'Would', 'could' and 'might' inverted in this way do not form a conditional clause."
       },
       {
         "blank": 4,
         "category": "grammar",
         "choices": [
-          "incapable",
           "unable",
+          "disabled",
           "unavailable",
-          "disabled"
+          "incapable"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "'Unable to attend' is the fixed expression for a person who cannot come. 'Unavailable' does not take an infinitive, 'incapable' needs 'of' plus a gerund, and 'disabled' describes a physical condition."
       }
     ]
@@ -406,9 +406,9 @@
         "category": "sentence_insertion",
         "choices": [
           "Implementation, moreover, will be monitored closely by inspectors in each of the major port cities concerned.",
-          "Environmental groups, however, regard the expected reduction as far too modest to matter.",
-          "Shipping lines, however, have long argued that the rule should cover passenger ferries only.",
-          "Implementation, however, will prove considerably harder than the commission's announcement implies."
+          "Environmental groups, however, regard the expected reduction of nearly a third as far too modest to matter.",
+          "Shipping lines, however, have long argued that the rule should cover passenger ferries rather than cargo vessels.",
+          "Implementation, however, will prove considerably harder in practice than the commission's announcement implies."
         ],
         "answerIndex": 3,
         "explanation": "The next sentence ('Few terminals possess the electrical capacity...') illustrates a practical difficulty, so the previous sentence must announce that implementation will be hard. Inspections, the position of shipping lines and the views of environmental groups do not lead into the problem of terminal capacity."
@@ -449,12 +449,12 @@
         "category": "vocabulary",
         "choices": [
           "relevant",
-          "dependable",
+          "respectable",
           "contingent",
           "consistent"
         ],
         "answerIndex": 2,
-        "explanation": "'Contingent upon' is the fixed collocation meaning dependent on a condition, as in 'is contingent upon the satisfactory completion of an ethical review'. 'Dependable', 'consistent' and 'relevant' cannot be followed by 'upon' in this sense."
+        "explanation": "'Contingent upon' is the fixed collocation meaning dependent on a condition, as in 'is contingent upon the satisfactory completion of an ethical review'. 'Respectable', 'consistent' and 'relevant' cannot be followed by 'upon' in this sense."
       },
       {
         "blank": 2,

@@ -1,0 +1,442 @@
+[
+  {
+    "id": "p6-721",
+    "documentType": "memo",
+    "text": "To: Scheme Administrators, Halden Staff Pension Fund\nFrom: Rosalind Verhoeven, Head of Member Services\nSubject: Revised procedure for transfer-out requests\n\nFrom 3 February, every request to transfer a member's accrued benefits to another scheme must be [1] through the new Member Portal rather than by post. Paper forms received up to 31 January will still be processed, but only if they arrive with a certified copy of the member's identification. [2]\n\nAdministrators should note that a transfer value remains guaranteed for ninety days from the date of the quotation. [3] the member fail to return the signed discharge form within that period, a fresh quotation must be issued at current market rates. Members under fifty-five are to be warned that early withdrawal may attract a tax charge, and the warning must be recorded on the file before any payment is [4].\n\nPlease direct questions to the Member Services desk on extension 4417.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "instructed",
+          "initiated",
+          "initialled",
+          "instituted"
+        ],
+        "answerIndex": 1,
+        "explanation": "Requests are 'initiated' through the portal, meaning started by the member. 'Instructed' needs a person as its object, 'instituted' suits proceedings or rules, and 'initialled' means signed with initials."
+      },
+      {
+        "blank": 2,
+        "category": "sentence_insertion",
+        "choices": [
+          "Paper forms will continue to be accepted indefinitely, provided that the identification has been certified.",
+          "Any paper form received before that date will be returned to the sender with a note explaining the procedure.",
+          "After that date, the portal will be unavailable to members while the administration system is upgraded.",
+          "Thereafter, any paper form will be returned to the sender with a short note explaining the new procedure."
+        ],
+        "answerIndex": 3,
+        "explanation": "'Thereafter' follows the 31 January cut-off and matches 'rather than by post'. The sentence about forms received 'before that date' contradicts 'will still be processed', accepting paper 'indefinitely' contradicts the new rule, and a portal that is 'unavailable' contradicts 'must be submitted through the new Member Portal'."
+      },
+      {
+        "blank": 3,
+        "category": "grammar",
+        "choices": [
+          "Should",
+          "Were",
+          "Had",
+          "Did"
+        ],
+        "answerIndex": 0,
+        "explanation": "'Should the member fail' is a formal inversion meaning 'if the member fails', and it takes the base verb 'fail'. 'Were' needs 'to fail', 'Had' needs a past participle ('failed'), and 'Did' cannot start a conditional inversion."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "diverted",
+          "deferred",
+          "deducted",
+          "disbursed"
+        ],
+        "answerIndex": 3,
+        "explanation": "A payment is 'disbursed', meaning paid out, once the warning has been recorded. 'Deducted' and 'diverted' describe taking money away or redirecting it, and 'deferred' would mean postponed, none of which is the final release of funds."
+      }
+    ]
+  },
+  {
+    "id": "p6-722",
+    "documentType": "email",
+    "text": "To: Dr. Imogen Strand\nFrom: Callum Reyes, Procurement Officer\nSubject: Quotations for the mass spectrometer\n\nDear Dr. Strand,\n\nThank you for forwarding the specification for the new liquid-chromatography mass spectrometer. We have received quotations from Veridian Analytics, Korbel Instruments and Nordlicht Scientific, all of which remain [1] until 30 April. Each instrument meets the sensitivity [2] of 0.5 picograms, although only Korbel includes the vacuum pump in its price of £214,000. [3]\n\nBecause the purchase exceeds the departmental limit of £150,000, it requires the approval of the Capital Equipment Committee, which meets on 12 March. The committee will not consider any proposal lacking a written justification from the principal investigator. I would therefore suggest that you send me your draft by 5 March, [4] I can check the figures and attach the supplier comparison.\n\nKind regards,\nCallum Reyes\nProcurement Officer",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "valid",
+          "viable",
+          "tenable",
+          "void"
+        ],
+        "answerIndex": 0,
+        "explanation": "Quotations 'remain valid until' a date, meaning they can still be accepted. 'Void' means the opposite, while 'viable' and 'tenable' describe plans or arguments rather than offers."
+      },
+      {
+        "blank": 2,
+        "category": "vocabulary",
+        "choices": [
+          "threshold",
+          "tariff",
+          "quota",
+          "margin"
+        ],
+        "answerIndex": 0,
+        "explanation": "A 'sensitivity threshold' is the minimum level an instrument must reach, matching 'meets ... of 0.5 picograms'. 'Margin', 'quota' and 'tariff' do not combine with 'sensitivity' in this technical sense."
+      },
+      {
+        "blank": 3,
+        "category": "sentence_insertion",
+        "choices": [
+          "Both of the other suppliers have confirmed that the pump is already built into their instruments.",
+          "Korbel's quotation is therefore the most expensive, because it omits the pump from the price.",
+          "The committee has already approved the pump, so no further quotation will be required for it.",
+          "The other two quotations list the pump as a separate, optional extra costing roughly £9,000 more."
+        ],
+        "answerIndex": 3,
+        "explanation": "The sentence about the other quotations listing the pump as an 'optional extra' continues from 'only Korbel includes the vacuum pump'. Saying both others include it, or that Korbel omits it, contradicts 'only Korbel includes', and the committee 'meets on 12 March', so it cannot have approved anything yet."
+      },
+      {
+        "blank": 4,
+        "category": "connector",
+        "choices": [
+          "in order that",
+          "in case",
+          "even if",
+          "as long as"
+        ],
+        "answerIndex": 0,
+        "explanation": "'In order that' introduces the purpose of sending the draft early: so that the figures can be checked. 'Even if', 'as long as' and 'in case' express concession, condition or precaution, none of which explains why the draft is needed by 5 March."
+      }
+    ]
+  },
+  {
+    "id": "p6-723",
+    "documentType": "letter",
+    "text": "Brightwater International Film Festival\n22 Quay Street, Plymouth\n\nDear Ms. Okonjo,\n\nThank you for agreeing to lend your 35mm print of Salt Road for the festival's retrospective, which runs from 9 to 15 June. The film will be [1] at the Grand Theatre on 11 June at 7 p.m., and we would be honoured if you could introduce the screening. [2]\n\nPlease note that the print must be insured for its full value of £28,000 from the moment it leaves your premises until its safe return. Our logistics coordinator, Mr. Dario Venn, will arrange collection by a specialist courier on 6 June, [3] the print is available by that date. Should you wish to travel to Plymouth, we would also be pleased to [4] a room for you at the Harbour Hotel for two nights.\n\nYours sincerely,\nHenrietta Marsh\nFestival Director",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "staged",
+          "broadcast",
+          "screened",
+          "performed"
+        ],
+        "answerIndex": 2,
+        "explanation": "A film is 'screened' at a theatre. A play is 'staged' or 'performed', and 'broadcast' refers to radio or television, not a festival showing."
+      },
+      {
+        "blank": 2,
+        "category": "sentence_insertion",
+        "choices": [
+          "The film will be introduced by its director, Mr. Pavel Roth, who has agreed to travel from Prague.",
+          "Your introduction need last no more than five minutes, and a short discussion with guests would follow.",
+          "The screening was introduced last year by the festival's patron, and it drew an audience of four hundred.",
+          "Your introduction was greatly appreciated by the audience, who filled every seat in the theatre."
+        ],
+        "answerIndex": 1,
+        "explanation": "The sentence about the five-minute introduction develops 'if you could introduce the screening' in the future. The past-tense sentences about an introduction already given or held 'last year' do not fit an event on 11 June, and naming Mr. Pavel Roth as introducer contradicts the invitation to Ms. Okonjo."
+      },
+      {
+        "blank": 3,
+        "category": "connector",
+        "choices": [
+          "provided that",
+          "in case",
+          "even though",
+          "as though"
+        ],
+        "answerIndex": 0,
+        "explanation": "'Provided that' makes the 6 June collection conditional on availability: 'provided that the print is available by that date'. 'Even though', 'as though' and 'in case' give concession, comparison or precaution, which do not fit an arrangement that depends on the print being ready."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "charter",
+          "reserve",
+          "dispense",
+          "lease"
+        ],
+        "answerIndex": 1,
+        "explanation": "One 'reserves' a room at a hotel. 'Charter' applies to vehicles, 'dispense' to goods or advice, and 'lease' to long-term property rental, not a two-night stay."
+      }
+    ]
+  },
+  {
+    "id": "p6-724",
+    "documentType": "article",
+    "text": "Banks Tighten Compliance Training After Record Penalties\n\nBanks across the region are [1] their compliance training after regulators issued fines totalling €1.2 billion last year for failures to detect suspicious transactions. Rather than relying on a single annual e-learning module, several lenders now test staff through short, scenario-based exercises throughout the year. [2]\n\nMoreau Capital, which was fined €48 million in March, has made training attendance a formal [3] in its annual performance reviews. Its head of compliance, Elodie Ferrand, said that employees who handle high-risk accounts must complete an advanced course [4] six months of taking up the role, failing which their access to those accounts will be suspended. 'Compliance cannot be seen as a box-ticking exercise,' she said. Critics argue that training alone will not change behaviour unless senior managers are held personally accountable for breaches.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "abandoning",
+          "overhauling",
+          "reducing",
+          "postponing"
+        ],
+        "answerIndex": 1,
+        "explanation": "Banks are 'overhauling', meaning thoroughly revising, their training, which fits the shift to year-round exercises. 'Abandoning', 'postponing' and 'reducing' all contradict the description of lenders adding more frequent tests."
+      },
+      {
+        "blank": 2,
+        "category": "sentence_insertion",
+        "choices": [
+          "Early results suggest that staff retain far more of the material when it is tested on realistic cases.",
+          "The exercises were first introduced eight years ago, long before the regulators issued their fines.",
+          "Staff who fail the exercises are dismissed at once, a policy that regulators have strongly criticised.",
+          "Early results suggest that the single annual module was far more effective than the new exercises."
+        ],
+        "answerIndex": 0,
+        "explanation": "Positive early results explain why lenders 'now' use realistic cases. A claim that the single module worked better contradicts the trend, the dismissal policy is unsupported, and 'eight years ago' clashes with 'now' and with last year's fines."
+      },
+      {
+        "blank": 3,
+        "category": "vocabulary",
+        "choices": [
+          "quota",
+          "criterion",
+          "stipulation",
+          "verdict"
+        ],
+        "answerIndex": 1,
+        "explanation": "Attendance becomes a formal 'criterion' in performance reviews, meaning a standard by which staff are judged. A 'verdict' is a judgment, a 'quota' a fixed share, and a 'stipulation' a condition in a contract, none of which is measured in a review."
+      },
+      {
+        "blank": 4,
+        "category": "grammar",
+        "choices": [
+          "throughout",
+          "within",
+          "beyond",
+          "during"
+        ],
+        "answerIndex": 1,
+        "explanation": "'Within six months of taking up the role' sets a deadline, which fits 'failing which access will be suspended'. 'Beyond' and 'throughout' cannot precede 'six months of taking up', and 'during' does not combine with 'of taking up the role' to state a deadline."
+      }
+    ]
+  },
+  {
+    "id": "p6-725",
+    "documentType": "web_page",
+    "text": "Tidewell Water: Planned Maintenance Information\n\nTidewell Water carries out planned maintenance to keep your supply safe and reliable. Between 8 and 19 September, engineers will replace a 1.2-kilometre section of ageing main along Calder Road, which has [1] three bursts since 2022. [2]\n\nWhat this means for you\nHouseholds in Calder Park and Ashby Green may experience reduced pressure between 9 a.m. and 4 p.m. on weekdays. We will deliver a notice to every affected address at least five days before work begins. Customers who rely on medical equipment that needs a continuous supply should register with our Priority Services team, so that an alternative supply can be [3]. Compensation of £30 will be paid automatically [4] your supply is interrupted for more than twelve hours without prior warning. Water may appear slightly discoloured when supply is restored; running the cold tap for a few minutes will clear it.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "suffered",
+          "imposed",
+          "exerted",
+          "inflicted"
+        ],
+        "answerIndex": 0,
+        "explanation": "A pipe 'has suffered' bursts, meaning it has experienced them. 'Exerted', 'imposed' and 'inflicted' need an agent acting on something else, so they cannot describe what happened to the main."
+      },
+      {
+        "blank": 2,
+        "category": "sentence_insertion",
+        "choices": [
+          "This section was replaced last winter, ending all risk of unplanned interruptions to supply.",
+          "Customers on Calder Road will be asked to pay for this section through a surcharge on their bills.",
+          "These works will increase the risk of unplanned interruptions to supply during the winter.",
+          "Replacing this section now will reduce the risk of unplanned supply interruptions this winter."
+        ],
+        "answerIndex": 3,
+        "explanation": "The sentence about reducing the risk gives the reason for replacing a main that has burst three times. 'Was replaced last winter' clashes with the work scheduled for September, increasing the risk contradicts the purpose of maintenance, and a surcharge is not mentioned anywhere else."
+      },
+      {
+        "blank": 3,
+        "category": "vocabulary",
+        "choices": [
+          "arranged",
+          "assumed",
+          "adopted",
+          "appointed"
+        ],
+        "answerIndex": 0,
+        "explanation": "An alternative supply is 'arranged', meaning organised in advance for the customer. 'Adopted', 'appointed' and 'assumed' cannot take 'supply' as their object in this sense."
+      },
+      {
+        "blank": 4,
+        "category": "connector",
+        "choices": [
+          "in case",
+          "provided that",
+          "as though",
+          "even though"
+        ],
+        "answerIndex": 1,
+        "explanation": "'Provided that' sets the condition for compensation: supply interrupted for more than twelve hours without warning. 'Even though', 'as though' and 'in case' introduce concession, comparison or precaution, so none fits a payment triggered by a specific event."
+      }
+    ]
+  },
+  {
+    "id": "p6-726",
+    "documentType": "notice",
+    "text": "NOTICE TO TENANTS: Fairlawn Residences, Blocks A to C\n\nFollowing a structural inspection last month, Redstone Property Management will [1] the external walkways on all three blocks from 2 to 27 June. [2]\n\nTenants are requested to remove any personal items from walkways and balcony edges by 5 p.m. on 1 June. Items left in place will be stored at the tenant's expense, and the management cannot accept [3] for damage to them. [4] the work requires scaffolding, access to certain balconies will be restricted, and residents on the fourth floor will be asked to use the east stairwell. Contractors will work between 8 a.m. and 5 p.m. on weekdays only, and noisy operations will be kept to a minimum.\n\nRent for June will not be affected. Any tenant who experiences difficulty may contact the Resident Liaison Officer, Ms. Hana Petrovic, on 020 7946 0182 before 25 May.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "vocabulary",
+        "choices": [
+          "reclaim",
+          "retrieve",
+          "relocate",
+          "resurface"
+        ],
+        "answerIndex": 3,
+        "explanation": "Walkways are 'resurfaced' after a structural inspection, which explains the scaffolding that follows. 'Relocate', 'reclaim' and 'retrieve' cannot describe work done to a fixed walkway."
+      },
+      {
+        "blank": 2,
+        "category": "sentence_insertion",
+        "choices": [
+          "The programme was approved by the owners after the survey, and Calloway Roofing is the contractor.",
+          "The survey was completed by the tenants' association, which has since appointed Calloway Roofing.",
+          "The work will start in July, and the owners will review the survey before they appoint a contractor.",
+          "The survey found no defects, and Calloway Roofing has therefore been dismissed from the project."
+        ],
+        "answerIndex": 0,
+        "explanation": "The sentence about the owners' approval and the appointed contractor follows 'Following a structural inspection' and the June dates. A defect-free survey, a July start, and an appointment made by the tenants' association all contradict the management's own notice."
+      },
+      {
+        "blank": 3,
+        "category": "vocabulary",
+        "choices": [
+          "entitlement",
+          "tenancy",
+          "obligation",
+          "liability"
+        ],
+        "answerIndex": 3,
+        "explanation": "One 'accepts liability for damage', meaning legal responsibility. 'Obligation' and 'entitlement' do not combine with 'accept ... for damage', and 'tenancy' means the right to occupy a property."
+      },
+      {
+        "blank": 4,
+        "category": "connector",
+        "choices": [
+          "Provided that",
+          "Given that",
+          "Whereas",
+          "Although"
+        ],
+        "answerIndex": 1,
+        "explanation": "'Given that' presents the scaffolding as the reason for the restrictions that follow. 'Whereas', 'Although' and 'Provided that' signal contrast, concession or condition, which would misrepresent the cause."
+      }
+    ]
+  },
+  {
+    "id": "p6-727",
+    "documentType": "form",
+    "text": "Harbourline Customs Brokers Ltd\nForm CB-14: Authority to Act as Customs Representative\n\nImporter name: ______________   EORI number: ______________\nSignature: ______________   Date: ______________\n\nDeclaration\n\nBy signing this form, the importer appoints Harbourline Customs Brokers Ltd to lodge import declarations on its behalf. The importer confirms that all commercial invoices, packing lists and certificates of origin supplied to the broker are accurate and complete. [1] Where goods are classified under the wrong tariff code owing to inaccurate descriptions, any additional duty and penalty will be [2] by the importer, not by the broker. The broker will [3] copies of all documents for a period of six years, which exceeds the legal minimum in most jurisdictions. The importer must inform the broker of any change to its legal status or registered address. This authority remains in force until it is withdrawn in writing, and withdrawal takes effect only [4] fourteen days' notice has been given. Harbourline reserves the right to decline any consignment that appears to breach import restrictions.",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "sentence_insertion",
+        "choices": [
+          "The importer is entitled to recover any such costs from the broker where this proves unreliable.",
+          "The broker will rely on this information without independent checks, unless an obvious discrepancy appears.",
+          "The broker will check every item independently and accept full responsibility for any discrepancy it finds.",
+          "The broker has already submitted these documents to the authorities, who found them to be accurate."
+        ],
+        "answerIndex": 1,
+        "explanation": "The sentence about relying on the information explains why the next sentence puts liability for wrong tariff codes on the importer. Full broker responsibility and a right to recover costs contradict that allocation, and 'has already submitted' conflicts with a form that appoints the broker only now."
+      },
+      {
+        "blank": 2,
+        "category": "vocabulary",
+        "choices": [
+          "borne",
+          "lifted",
+          "carved",
+          "raised"
+        ],
+        "answerIndex": 0,
+        "explanation": "Costs are 'borne by' someone, meaning that person pays them, as in 'borne by the importer, not by the broker'. 'Raised', 'lifted' and 'carved' do not combine with 'by the importer' to express who pays."
+      },
+      {
+        "blank": 3,
+        "category": "vocabulary",
+        "choices": [
+          "ascertain",
+          "contain",
+          "sustain",
+          "retain"
+        ],
+        "answerIndex": 3,
+        "explanation": "The broker will 'retain' copies, meaning keep them, 'for a period of six years'. 'Sustain', 'contain' and 'ascertain' mean support, hold within, or establish, and do not suit the keeping of documents."
+      },
+      {
+        "blank": 4,
+        "category": "connector",
+        "choices": [
+          "until",
+          "whereas",
+          "unless",
+          "once"
+        ],
+        "answerIndex": 3,
+        "explanation": "'Only once' fourteen days' notice has been given means that withdrawal is effective after that notice. 'Unless', 'whereas' and 'until' give negation, contrast or an end point, which would reverse or blur the condition."
+      }
+    ]
+  },
+  {
+    "id": "p6-728",
+    "documentType": "email",
+    "text": "To: Tobias Lindgren\nFrom: Farah Qureshi, People Operations\nSubject: Your first week at Lumen Analytics\n\nDear Tobias,\n\nWelcome to the team. Your laptop should have arrived by now. The IT checklist requires you to enrol in multi-factor authentication before opening the client folders, and I would ask you to do so today. [1] Once that is done, you will be [2] to the Atlas project channel.\n\nYour buddy for the first month will be Imani Okoye. She works from Nairobi, so your working hours [3] only between 10:00 and 13:00 UTC. She will [4] a call for Thursday to walk you through the project handbook. Please also send a short weekly report every Friday before 16:00; Imani will review it with you. Your probation review will take place after ninety days.\n\nKind regards,\nFarah Qureshi\nPeople Operations",
+    "questions": [
+      {
+        "blank": 1,
+        "category": "sentence_insertion",
+        "choices": [
+          "The enrolment took you roughly ten minutes when you tried it during your interview last week.",
+          "Rafael Ng in IT will message you the setup link, and the process takes about ten minutes.",
+          "The client folders will be open to every new starter without any further security steps.",
+          "You have already completed that step, so there is nothing further for you to do before lunch."
+        ],
+        "answerIndex": 1,
+        "explanation": "The sentence about the setup link gives the next step and sets up 'Once that is done'. Saying the step is already completed, or that no security steps are needed, contradicts 'Please do', and a past enrolment during an interview clashes with a new starter's first week."
+      },
+      {
+        "blank": 2,
+        "category": "vocabulary",
+        "choices": [
+          "appended",
+          "attached",
+          "added",
+          "annexed"
+        ],
+        "answerIndex": 2,
+        "explanation": "A person is 'added' to a channel, meaning given membership of it. 'Annexed', 'appended' and 'attached' describe fixing things to documents or territory, not enrolling a colleague in a chat channel."
+      },
+      {
+        "blank": 3,
+        "category": "grammar",
+        "choices": [
+          "overlapping",
+          "overlaps",
+          "overlapped",
+          "overlap"
+        ],
+        "answerIndex": 3,
+        "explanation": "The plural subject 'working hours' takes the plural present form 'overlap', stating a current fact. 'Overlaps' is singular, 'overlapping' lacks an auxiliary, and 'overlapped' is past tense for an arrangement that applies now."
+      },
+      {
+        "blank": 4,
+        "category": "vocabulary",
+        "choices": [
+          "schedule",
+          "dispatch",
+          "discharge",
+          "enforce"
+        ],
+        "answerIndex": 0,
+        "explanation": "One 'schedules' a call, meaning fixes its time, here 'for Thursday'. 'Dispatch', 'discharge' and 'enforce' cannot take a call as their object in this sense."
+      }
+    ]
+  }
+]

@@ -20,10 +20,10 @@
         "blank": 2,
         "category": "sentence_insertion",
         "choices": [
-          "Participants already enrolled were therefore re-screened at their last scheduled visit.",
-          "Participants already enrolled must therefore be re-screened at their next scheduled visit.",
-          "Participants already enrolled may not be re-screened until the ethics committee approves the criteria.",
-          "Participants not yet enrolled must therefore be re-screened at their next scheduled visit."
+          "Participants already enrolled were therefore re-screened at their last scheduled visit, as the protocol required.",
+          "Participants already enrolled must therefore be re-screened at their next scheduled visit, as the protocol requires.",
+          "Participants already enrolled may not be re-screened until the ethics committee has approved the new criteria.",
+          "Participants not yet enrolled must therefore be re-screened at their next scheduled visit, as the protocol requires."
         ],
         "answerIndex": 1,
         "explanation": "Because the criteria have changed, people already in the trial must be re-screened at the next visit, which leads to the next paragraph about those who no longer qualify. 'Not yet enrolled' people have no visits, 'were ... re-screened' is the wrong tense, and the committee has already approved the criteria."
@@ -34,11 +34,11 @@
         "choices": [
           "expelled",
           "withdrawn",
-          "dismissed",
+          "extradited",
           "evicted"
         ],
         "answerIndex": 1,
-        "explanation": "In trial terminology a participant is 'withdrawn from the study'. 'Dismissed', 'expelled' and 'evicted' describe employees, pupils and tenants, not trial participants."
+        "explanation": "In trial terminology a participant is 'withdrawn from the study'. 'Expelled', 'evicted' and 'extradited' describe pupils, tenants and fugitives, not trial participants."
       },
       {
         "blank": 4,
@@ -64,9 +64,9 @@
         "category": "sentence_insertion",
         "choices": [
           "Regional inspectors say the scheme amounts to surveillance, and several have threatened strike action.",
-          "Supporters say the scheme will reduce costs, and several operators have praised it publicly.",
+          "Supporters say the scheme will reduce costs, and several operators have praised it publicly this year.",
           "Critics say the scheme amounts to surveillance, and several operators have threatened legal action.",
-          "Critics said the scheme amounted to surveillance, and several operators threatened legal action last year."
+          "Critics said the scheme amounted to surveillance, and several operators threatened legal action."
         ],
         "answerIndex": 2,
         "explanation": "The sentence follows 'has unsettled some operators' and leads into the operators' complaint about independence. 'Supporters ... praised it' contradicts the unease, the past tense does not match the new system, and 'Regional inspectors' are not the ones who pay fees."
@@ -241,12 +241,12 @@
         "category": "vocabulary",
         "choices": [
           "mitigates",
-          "magnifies",
+          "exacerbates",
           "worsens",
           "inflates"
         ],
         "answerIndex": 0,
-        "explanation": "Prefabrication 'mitigates' the risk of weather delays, meaning it reduces it. 'Inflates', 'worsens' and 'magnifies' would increase the risk, contradicting the benefit."
+        "explanation": "Prefabrication 'mitigates' the risk of weather delays, meaning it reduces it. 'Inflates', 'worsens' and 'exacerbates' would increase the risk, contradicting the benefit."
       },
       {
         "blank": 3,
@@ -285,11 +285,11 @@
         "choices": [
           "ration",
           "deploy",
-          "dispatch",
+          "accelerate",
           "optimize"
         ],
         "answerIndex": 3,
-        "explanation": "A planner builds and 'optimizes' schedules to balance competing constraints. 'Dispatch', 'deploy' and 'ration' do not take 'seasonal flight schedules' as a natural object."
+        "explanation": "A planner builds and 'optimizes' schedules to balance competing constraints. 'Accelerate', 'deploy' and 'ration' do not take 'seasonal flight schedules' as a natural object."
       },
       {
         "blank": 2,
@@ -375,12 +375,12 @@
         "category": "vocabulary",
         "choices": [
           "deferred",
-          "dismissed",
+          "disregarded",
           "archived",
           "escalated"
         ],
         "answerIndex": 3,
-        "explanation": "A report of swelling or smoke is a safety risk, so it must be 'escalated' to the safety desk 'without delay'. 'Deferred', 'dismissed' and 'archived' all contradict the urgency."
+        "explanation": "A report of swelling or smoke is a safety risk, so it must be 'escalated' to the safety desk 'without delay'. 'Deferred', 'disregarded' and 'archived' all contradict the urgency."
       }
     ]
   },
@@ -430,12 +430,12 @@
         "category": "vocabulary",
         "choices": [
           "retain",
-          "reserve",
+          "conserve",
           "consume",
           "collect"
         ],
         "answerIndex": 2,
-        "explanation": "Customers will be charged only for the water they 'consume', that is, use. 'Retain', 'collect' and 'reserve' do not describe water use that can be metered and billed."
+        "explanation": "Customers will be charged only for the water they 'consume', that is, use. 'Retain', 'collect' and 'conserve' do not describe water use that can be metered and billed."
       }
     ]
   },
@@ -449,12 +449,12 @@
         "category": "vocabulary",
         "choices": [
           "adjacent",
-          "subsequent",
+          "preliminary",
           "contingent",
           "conclusive"
         ],
         "answerIndex": 2,
-        "explanation": "'Contingent upon' is the fixed collocation meaning 'dependent on a condition'. 'Conclusive', 'adjacent' and 'subsequent' cannot be followed by 'upon' with this meaning."
+        "explanation": "'Contingent upon' is the fixed collocation meaning 'dependent on a condition'. 'Conclusive', 'adjacent' and 'preliminary' cannot be followed by 'upon' with this meaning."
       },
       {
         "blank": 2,
@@ -484,13 +484,13 @@
         "blank": 4,
         "category": "vocabulary",
         "choices": [
-          "dismantle",
+          "relinquish",
           "withdraw",
           "implement",
           "evaluate"
         ],
         "answerIndex": 2,
-        "explanation": "A tracking system that is live 'from the day registration opens' must be put into operation, so 'implement' fits. 'Dismantle' and 'withdraw' contradict the aim of demonstrating return, and 'evaluate' does not suit a system running from a fixed date."
+        "explanation": "A tracking system that is live 'from the day registration opens' must be put into operation, so 'implement' fits. 'Relinquish' and 'withdraw' contradict the aim of demonstrating return, and 'evaluate' does not suit a system running from a fixed date."
       }
     ]
   },
@@ -503,13 +503,13 @@
         "blank": 1,
         "category": "vocabulary",
         "choices": [
-          "entitlement",
+          "reimbursement",
           "assessment",
           "advancement",
           "appointment"
         ],
         "answerIndex": 2,
-        "explanation": "'Opportunities for advancement' is the standard collocation for career progression. 'Assessment', 'appointment' and 'entitlement' do not describe something a career offers as an opportunity in this context."
+        "explanation": "'Opportunities for advancement' is the standard collocation for career progression. 'Assessment', 'appointment' and 'reimbursement' do not describe something a career offers as an opportunity in this context."
       },
       {
         "blank": 2,
@@ -540,12 +540,12 @@
         "category": "vocabulary",
         "choices": [
           "shortlisted",
-          "appointed",
+          "dismissed",
           "enlisted",
           "promoted"
         ],
         "answerIndex": 0,
-        "explanation": "Applicants are 'shortlisted' on the basis of an assessment before being interviewed. 'Appointed' and 'promoted' would come after the interview, and 'enlisted' does not suit a recruitment process."
+        "explanation": "Applicants are 'shortlisted' on the basis of an assessment before being interviewed. 'Promoted' and 'enlisted' do not suit a recruitment process, and 'dismissed' would end it."
       }
     ]
   }

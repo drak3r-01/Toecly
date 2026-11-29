@@ -185,10 +185,10 @@
         "blank": 2,
         "category": "sentence_insertion",
         "choices": [
-          "Its critics say the aim is to shorten waiting times for patients with serious conditions, but the software has never been tested on patients.",
+          "Its critics say the aim is to shorten waiting times for patients with serious conditions, but it has never been tested on real patients.",
           "Its sponsors say the aim is to shorten waiting times for patients with serious conditions, but no results are available yet.",
           "Its sponsors say the aim is to reduce staffing levels in radiology departments, not to shorten waiting times for patients.",
-          "Its sponsors say the aim is to shorten waiting times for patients with serious conditions, not to reduce staffing levels at hospitals."
+          "Its sponsors say the aim is to shorten waiting times for patients with serious conditions, not to cut staffing levels at hospitals."
         ],
         "answerIndex": 3,
         "explanation": "'Early results are encouraging' and the report arriving 'six hours sooner' support an aim of faster waiting times for urgent cases. An aim of cutting staff conflicts with the prioritizing role already described, and 'no results are available yet' or 'never been tested' contradict the pilot results that follow."
@@ -212,10 +212,10 @@
           "unanswered",
           "unsolved",
           "undetected",
-          "undeclared"
+          "unaccompanied"
         ],
         "answerIndex": 2,
-        "explanation": "Errors in the data that 'go undetected for years' are not noticed, which is the clinicians' fear. Errors cannot sensibly 'go unanswered', 'unsolved' or 'undeclared' in this context, since the worry is that nobody finds them."
+        "explanation": "Errors in the data that 'go undetected for years' are not noticed, which is the clinicians' fear. Errors cannot sensibly 'go unanswered', 'unsolved' or 'unaccompanied' in this context, since the worry is that nobody finds them."
       }
     ]
   },

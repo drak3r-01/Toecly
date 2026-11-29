@@ -340,8 +340,8 @@
         "choices": [
           "The procedures are intended to keep vehicles and pedestrians apart and to make every driver individually accountable.",
           "The procedures are intended to speed up loading times and to make every driver individually accountable for deliveries.",
-          "The procedures were intended to keep vehicles and pedestrians apart, and every driver was made accountable.",
-          "The procedures will apply only to the loading area, where both of the recent accidents took place."
+          "The procedures were intended to keep vehicles and pedestrians apart, and every driver was made individually accountable.",
+          "The procedures will apply only to the loading area itself, where both of the recent accidents took place."
         ],
         "answerIndex": 0,
         "explanation": "The sentences that follow list safety rules on certificates, marked lanes and speed, so the preceding sentence gives their purpose: keeping vehicles and pedestrians apart. Speeding up loading is not a safety aim, 'only the loading area' contradicts the speed limit 'throughout the building', and the past tense clashes with procedures that 'will come into force on Monday'."
@@ -393,9 +393,9 @@
         "blank": 1,
         "category": "sentence_insertion",
         "choices": [
-          "The department reports directly to the Chief Operating Officer and has grown rapidly since the merger with Veltra Freight.",
+          "The department reports directly to the Chief Operating Officer and has grown rapidly since the Veltra Freight merger.",
           "The position reports directly to the Chief Operating Officer and plays a central role in strategic planning.",
-          "This position is open to internal and external applicants and will be filled before the end of the year.",
+          "This position is open to internal and external applicants and will be filled before the end of this year.",
           "The previous analyst reported directly to the Chief Operating Officer before leaving to join a competitor in March."
         ],
         "answerIndex": 1,

@@ -331,56 +331,56 @@
   },
   {
     "id": "p6-614",
-    "documentType": "online_chat",
-    "text": "Ines Cardoso [09:12]: Morning, Rafael. Has the consultant sent the final energy report for the Leeds warehouse?\nRafael Dunne [09:15]: It arrived last night. The headline is that rooftop solar is viable, [1] the roof would need reinforcing before any panels go on.\nInes Cardoso [09:17]: Do we have a figure for that?\nRafael Dunne [09:19]: About £85,000. [2] Even so, the payback period still comes out at just under six years.\nInes Cardoso [09:21]: That is better than I expected. What about the heat pumps?\nRafael Dunne [09:24]: The consultant recommends [3] the installation until the grid operator confirms our connection capacity.\nInes Cardoso [09:26]: [4] I will ask Naomi to chase it today, since the board meets on 12 December.\nRafael Dunne [09:27]: Please do. I will draft a short summary for the directors in the meantime.",
+    "documentType": "memo",
+    "text": "MEMORANDUM\nTo: Ines Cardoso, Operations Director\nFrom: Rafael Dunne, Facilities Manager\nDate: 28 November\nSubject: Final energy report, Leeds warehouse\n\nThe consultant sent the final energy report for the Leeds warehouse last night. The headline is that rooftop solar is viable, [1] the roof would need reinforcing before any panels go on. The reinforcement is estimated at about £85,000. [2] Even so, the payback period still comes out at just under six years.\n\nThe heat pumps are a separate matter. The consultant recommends [3] the installation until the grid operator confirms our connection capacity. [4] I have therefore asked Naomi to chase it today, since the board meets on 12 December.\n\nIn the meantime, I will draft a short summary for the directors so that they can review the findings before the meeting.\n\nRafael Dunne",
     "questions": [
       {
         "blank": 1,
         "category": "connector",
         "choices": [
-          "so that",
           "although",
-          "unless",
-          "since"
+          "since",
+          "so that",
+          "unless"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "'although' introduces the drawback that qualifies the good news: solar is viable although the roof needs work. 'since' and 'so that' give illogical reasons, and 'unless' would make viability depend on a failure of the roof."
       },
       {
         "blank": 2,
         "category": "sentence_insertion",
         "choices": [
-          "Our insurer has asked for all structural work to be finished before the winter storms arrive.",
-          "That is considerably less than the sum we had already set aside for the panels themselves.",
+          "That raises the total budget to roughly £495,000, which is well above the original estimate.",
           "The consultant thinks the reinforcement could be completed over a single weekend in spring.",
-          "That raises the total budget to roughly £495,000, which is well above the original estimate."
+          "That is considerably less than the sum we had already set aside for the panels themselves.",
+          "Our insurer has asked for all structural work to be finished before the winter storms arrive."
         ],
-        "answerIndex": 3,
-        "explanation": "'Even so, the payback period still comes out at just under six years' only makes sense after a concession about a higher cost, and 'above our original estimate' supplies it. A smaller sum, a weekend schedule or an insurer's request create no obstacle that 'Even so' could answer."
+        "answerIndex": 0,
+        "explanation": "'Even so, the payback period still comes out at just under six years' only makes sense after a concession about a higher cost, and 'well above the original estimate' supplies it. A smaller sum, a weekend schedule or an insurer's request create no obstacle that 'Even so' could answer."
       },
       {
         "blank": 3,
         "category": "grammar",
         "choices": [
-          "postponing",
           "postpone",
-          "to postpone",
-          "postponed"
+          "postponing",
+          "postponed",
+          "to postpone"
         ],
-        "answerIndex": 0,
+        "answerIndex": 1,
         "explanation": "'recommend' is followed by a gerund when it has no 'that' clause: 'recommends postponing the installation'. The infinitive, base form and past participle are not possible after it here."
       },
       {
         "blank": 4,
         "category": "sentence_insertion",
         "choices": [
-          "In that case, the real constraint is the budget, which the board has already agreed in full.",
-          "In that case, the real constraint is the planning permit, which was issued last month.",
-          "In that case, the real constraint is the grid operator's confirmation, still outstanding.",
-          "In that case, the real constraint is the roof reinforcement, which was approved last week."
+          "At this stage, the real constraint is the roof reinforcement, approved by the board last week.",
+          "At this stage, the real constraint is the grid operator's confirmation, still outstanding.",
+          "At this stage, the real constraint is the budget, which the board has already agreed in full.",
+          "At this stage, the real constraint is the planning permit, which was issued last month."
         ],
-        "answerIndex": 2,
-        "explanation": "The next line says 'I will ask Naomi to chase it today', so the previous sentence must name something still pending, and only 'the grid operator's confirmation, which is still outstanding' matches the earlier remark about waiting for that confirmation. The reinforcement, the budget and the permit are described as already settled, so there would be nothing to chase."
+        "answerIndex": 1,
+        "explanation": "The next sentence says 'asked Naomi to chase it today', so the previous sentence must name something still pending, and only 'the grid operator's confirmation, still outstanding' matches the earlier remark about waiting for that confirmation. The budget, the permit and the reinforcement are described as already settled, so there would be nothing to chase."
       }
     ]
   },
@@ -472,13 +472,13 @@
         "blank": 3,
         "category": "vocabulary",
         "choices": [
-          "shortened",
+          "diminished",
           "narrowed",
           "lowered",
           "tightened"
         ],
         "answerIndex": 3,
-        "explanation": "Rules are 'tightened' when regulators make them stricter, which matches the warning about fines. Rules are not normally 'narrowed', 'shortened' or 'lowered'."
+        "explanation": "Rules are 'tightened' when regulators make them stricter, which matches the warning about fines. Rules are not normally 'narrowed', 'diminished' or 'lowered'."
       },
       {
         "blank": 4,
