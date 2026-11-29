@@ -1,0 +1,482 @@
+[
+  {
+    "id": "p7-413",
+    "documents": [
+      {
+        "type": "memo",
+        "title": "Changes to staff parking",
+        "text": "To: All staff\nFrom: Operations\nSubject: Changes to staff parking\n\nFrom 1 September, the staff car park behind Building 2 will be reserved for visitors and for employees with a disability permit. [A] All other employees will be allocated spaces in the new lot on Dunmore Road, a seven-minute walk from the main entrance. [B] Permits for the Dunmore Road lot cost 20 euros per month, deducted from salary, and are issued on a first-come basis. [C] Because the number of spaces there is limited to 180, whereas 260 employees currently drive to work, we expect demand to exceed supply. [D] Staff who cycle or use public transport can claim a monthly allowance of 25 euros instead, and we encourage everyone who can to consider this alternative.\n\nApplications for either option must be submitted through the intranet by 15 August. Late applications will be placed on a waiting list, and those on the list will receive a space only if one becomes free."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "In which position marked [A], [B], [C] or [D] does the following sentence best belong? \"Eighty employees will therefore be left without a space unless they change how they travel.\"",
+        "category": "sentence_insertion",
+        "choices": [
+          "[A]",
+          "[B]",
+          "[C]",
+          "[D]"
+        ],
+        "answerIndex": 3,
+        "explanation": "'Eighty' is the gap between 260 drivers and 180 spaces, which is stated in the previous sentence, so the sentence belongs at [D], just before the alternative is offered."
+      },
+      {
+        "prompt": "The word \"supply\" in the memo is closest in meaning to",
+        "category": "vocabulary_in_context",
+        "choices": [
+          "delivery schedule",
+          "number available",
+          "monthly cost",
+          "level of need"
+        ],
+        "answerIndex": 1,
+        "explanation": "'Demand to exceed supply' means that more people will want a space than there are spaces available."
+      },
+      {
+        "prompt": "What is NOT stated about the Dunmore Road lot?",
+        "category": "not_true",
+        "choices": [
+          "It can be reached on foot in two minutes",
+          "Permits for it are deducted from pay",
+          "It has room for 180 vehicles",
+          "Permits are issued to the first applicants"
+        ],
+        "answerIndex": 0,
+        "explanation": "The memo says it is 'a seven-minute walk' from the main entrance. The other points are all given."
+      },
+      {
+        "prompt": "What is implied about employees who apply after 15 August?",
+        "category": "inference",
+        "choices": [
+          "They will be refused the cycling allowance",
+          "They may never be given a space",
+          "They will pay more for a permit",
+          "They will use the visitors' car park"
+        ],
+        "answerIndex": 1,
+        "explanation": "Late applicants go on a waiting list and get a space 'only if one becomes free'."
+      }
+    ]
+  },
+  {
+    "id": "p7-414",
+    "documents": [
+      {
+        "type": "article",
+        "title": "Library Opens a Seed Bank",
+        "text": "Residents of Wexford can now borrow seeds as well as books. [A] The town's main library has opened a seed bank, where gardeners may take up to ten packets of vegetable or flower seeds each season at no charge. [B] The scheme, which was funded by a 4,000-euro grant from the regional garden society, is based on a simple principle: borrowers plant the seeds, let a few plants run to seed at the end of the season, and return some of the new seeds to the library. [C] In its first fortnight, 310 packets were taken and only 12 returned, but librarian Josef Brandl says that this is as expected, since the first harvest will not be ready until late summer. [D] Beans, tomatoes and sunflowers were the most popular varieties, whereas the supply of leeks and spinach has already run low.\n\nThe library plans to hold monthly workshops on saving seed, the first of which, on 14 March, is fully booked. Mr. Brandl said the project had attracted many people who had never visited the library before."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "In which position marked [A], [B], [C] or [D] does the following sentence best belong? \"Anyone who wants more than that may join a waiting list for the following season.\"",
+        "category": "sentence_insertion",
+        "choices": [
+          "[A]",
+          "[B]",
+          "[C]",
+          "[D]"
+        ],
+        "answerIndex": 1,
+        "explanation": "'More than that' refers to the limit of ten packets, so the sentence follows the sentence that states the limit and belongs at [B]."
+      },
+      {
+        "prompt": "The phrase \"has already run low\" is closest in meaning to",
+        "category": "vocabulary_in_context",
+        "choices": [
+          "has been delayed",
+          "is almost used up",
+          "is rarely requested",
+          "has become cheaper"
+        ],
+        "answerIndex": 1,
+        "explanation": "Seeds that have 'run low' are nearly exhausted."
+      },
+      {
+        "prompt": "What is NOT stated in the article?",
+        "category": "not_true",
+        "choices": [
+          "Most of the seed packets taken have not been returned",
+          "The first workshop is already fully booked",
+          "Borrowers may take seeds without paying",
+          "The seed bank was paid for by the town council"
+        ],
+        "answerIndex": 3,
+        "explanation": "The scheme was funded by a grant from the regional garden society. The other statements are given."
+      },
+      {
+        "prompt": "Why is Mr. Brandl not worried about the low number of returns?",
+        "category": "inference",
+        "choices": [
+          "Borrowers are not obliged to return anything",
+          "The library has plenty of seeds in stock",
+          "Most borrowers have lost their packets",
+          "The plants have not yet produced new seeds"
+        ],
+        "answerIndex": 3,
+        "explanation": "He says that the 'first harvest will not be ready until late summer', so seeds cannot yet be returned."
+      }
+    ]
+  },
+  {
+    "id": "p7-415",
+    "documents": [
+      {
+        "type": "letter",
+        "title": "Rent from 1 January",
+        "text": "Dear tenant,\n\n[A] I am writing to inform you that, from 1 January, the monthly rent for your flat will increase from 840 to 882 euros. [B] This is an increase of 5 percent, which is below the 7 percent limit permitted by the city's rent regulations. [C] The increase reflects the cost of the new heating system installed last winter, as well as higher charges from the building's insurer. [D] I appreciate that no one welcomes a rent increase, and I have therefore decided not to raise the service charge, which will remain at 65 euros a month.\n\nIf you wish to discuss the matter, please contact me before 15 November, as I shall then be away until the end of the year. You are entitled to object in writing within 30 days of receiving this letter, in which case the city's housing office will review the increase.\n\nYours sincerely,\nPatricia Hale"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "In which position marked [A], [B], [C] or [D] does the following sentence best belong? \"That percentage is also lower than the rise imposed by most landlords in the area last year.\"",
+        "category": "sentence_insertion",
+        "choices": [
+          "[A]",
+          "[B]",
+          "[C]",
+          "[D]"
+        ],
+        "answerIndex": 2,
+        "explanation": "'That figure' refers to the 5 percent increase, mentioned in the sentence just before [C]."
+      },
+      {
+        "prompt": "The word \"appreciate\" in the letter is closest in meaning to",
+        "category": "vocabulary_in_context",
+        "choices": [
+          "understand",
+          "admire greatly",
+          "value highly",
+          "feel grateful"
+        ],
+        "answerIndex": 0,
+        "explanation": "'I appreciate that no one welcomes a rent increase' means 'I understand that'."
+      },
+      {
+        "prompt": "What is NOT true according to the letter?",
+        "category": "not_true",
+        "choices": [
+          "The service charge will rise with the rent",
+          "The new rent is 882 euros a month",
+          "The rise is within the limit set by the city",
+          "Tenants may object to the increase in writing"
+        ],
+        "answerIndex": 0,
+        "explanation": "The landlord says the service charge 'will remain at 65 euros a month'."
+      },
+      {
+        "prompt": "What can be inferred about the city's regulations?",
+        "category": "inference",
+        "choices": [
+          "They forbid landlords from changing service charges",
+          "They require tenants to approve any increase",
+          "They restrict how much rents can go up",
+          "They oblige landlords to install new heating"
+        ],
+        "answerIndex": 2,
+        "explanation": "A 5 percent rise is described as 'below the 7 percent limit permitted by the city's rent regulations'."
+      }
+    ]
+  },
+  {
+    "id": "p7-416",
+    "documents": [
+      {
+        "type": "notice",
+        "title": "Pool timetable from 3 March",
+        "text": "HARBOUR LEISURE CENTRE | Pool timetable from 3 March\n\n[A] Following the refurbishment of the main pool, the timetable will change as follows. The pool will open at 6:30 on weekdays, one hour earlier than at present, to serve commuters and early-morning swimmers. [B] Lane swimming will be available from 6:30 to 9:00 and from 12:00 to 14:00, while the rest of the afternoon is reserved for school groups and lessons. [C] Family sessions will run on Saturdays and Sundays from 10:00 to 12:00, when the pool will be divided into a shallow area for children and two lanes for adults. [D] The small teaching pool, which is heated to 32 degrees, will be open to the public on Wednesday and Friday evenings only, as during the rest of the week it is used for swimming lessons and for physiotherapy patients referred by local doctors.\n\nAnnual members may book lanes up to seven days ahead through the app, whereas casual visitors may reserve only on the day. Children under eight must be accompanied in the water by an adult at all times."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "In which position marked [A], [B], [C] or [D] does the following sentence best belong? \"The lifeguards will arrive at 6:00 to prepare the pool.\"",
+        "category": "sentence_insertion",
+        "choices": [
+          "[A]",
+          "[B]",
+          "[C]",
+          "[D]"
+        ],
+        "answerIndex": 1,
+        "explanation": "The sentence follows the new opening time of 6:30, which is announced just before [B]."
+      },
+      {
+        "prompt": "The word \"referred\" in the notice is closest in meaning to",
+        "category": "vocabulary_in_context",
+        "choices": [
+          "named",
+          "returned",
+          "sent",
+          "charged"
+        ],
+        "answerIndex": 2,
+        "explanation": "Patients 'referred by local doctors' are those the doctors send to the pool for treatment."
+      },
+      {
+        "prompt": "What is NOT true according to the notice?",
+        "category": "not_true",
+        "choices": [
+          "The pool will open earlier than it does now",
+          "The small teaching pool is kept warm",
+          "Members can reserve lanes a week in advance",
+          "Families can swim on weekday mornings"
+        ],
+        "answerIndex": 3,
+        "explanation": "Family sessions run on Saturdays and Sundays only. The other statements are in the notice."
+      },
+      {
+        "prompt": "What is suggested about annual members?",
+        "category": "inference",
+        "choices": [
+          "They may use the teaching pool every evening",
+          "They can plan their swims further ahead",
+          "They are exempt from the rule about children",
+          "They pay less for lessons than other swimmers"
+        ],
+        "answerIndex": 1,
+        "explanation": "Members book up to seven days ahead; casual visitors may reserve only on the day."
+      }
+    ]
+  },
+  {
+    "id": "p7-417",
+    "documents": [
+      {
+        "type": "email",
+        "title": "Interview arrangements",
+        "text": "To: Kwame Osei\nFrom: Helen Shaw, Human Resources\nSubject: Interview arrangements\n\nDear Mr. Osei,\n\nThank you for applying for the post of Production Planner. [A] We would like to invite you to an interview on Tuesday 9 December at 10:00 at our head office in Leeds. [B] The interview will last about 90 minutes and will consist of a conversation with the department head, followed by a short practical exercise using spreadsheet software. [C] Please bring a form of photo identification, together with the originals of the certificates listed in your application. [D] We shall reimburse the cost of second-class rail travel on presentation of receipts, but not the cost of taxis or hotel accommodation unless these have been agreed in advance.\n\nIf the date is not convenient, please let us know by 2 December, and we shall try to offer an alternative. We look forward to meeting you.\n\nKind regards,\nHelen Shaw"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "In which position marked [A], [B], [C] or [D] does the following sentence best belong? \"Apart from those items, you need not bring references or any other papers.\"",
+        "category": "sentence_insertion",
+        "choices": [
+          "[A]",
+          "[B]",
+          "[C]",
+          "[D]"
+        ],
+        "answerIndex": 3,
+        "explanation": "'Any other documents' follows the list of what to bring (identification and certificates), which ends just before [D]."
+      },
+      {
+        "prompt": "The word \"reimburse\" in the e-mail is closest in meaning to",
+        "category": "vocabulary_in_context",
+        "choices": [
+          "book in advance",
+          "take away",
+          "pay back",
+          "charge for"
+        ],
+        "answerIndex": 2,
+        "explanation": "To reimburse travel costs is to repay them."
+      },
+      {
+        "prompt": "What is NOT stated in the e-mail?",
+        "category": "not_true",
+        "choices": [
+          "Hotel costs are always paid by the firm",
+          "The interview will include a practical task",
+          "Candidates may ask for a different date",
+          "Rail fares will be refunded against receipts"
+        ],
+        "answerIndex": 0,
+        "explanation": "Hotel accommodation is reimbursed only if it has been agreed in advance."
+      },
+      {
+        "prompt": "What can be inferred about the post of Production Planner?",
+        "category": "inference",
+        "choices": [
+          "It requires frequent travel by train",
+          "It involves working with spreadsheets",
+          "It is based at a regional office",
+          "It has been filled by an internal candidate"
+        ],
+        "answerIndex": 1,
+        "explanation": "Candidates are tested with 'a short practical exercise using spreadsheet software', suggesting the job uses such software."
+      }
+    ]
+  },
+  {
+    "id": "p7-418",
+    "documents": [
+      {
+        "type": "web_page",
+        "title": "Island Link Ferries: summer service",
+        "text": "ISLAND LINK FERRIES | Summer service\n\nFrom 1 June to 30 September, ferries will sail between Port Alder and Carrow Island four times a day. [A] Departures from Port Alder are at 7:30, 10:30, 14:30 and 18:00, and the crossing takes 50 minutes. [B] Foot passengers may buy tickets on board, but vehicle spaces must be reserved at least 24 hours in advance, as the vessel can carry only 28 cars. [C] Fares: adults 14 euros return; children aged 5 to 15 half price; under-fives free; cars 46 euros return, driver included. [D] Sailings are subject to weather, and passengers will be notified by text message if a crossing is cancelled.\n\nIn the event of cancellation, tickets are valid for the next available sailing or may be refunded in full. Bicycles travel free of charge, although space is limited and cannot be reserved. Dogs must be kept on a lead on the outer decks and are not permitted in the passenger lounge."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "In which position marked [A], [B], [C] or [D] does the following sentence best belong? \"Once all of those spaces are taken, further bookings are placed on a waiting list.\"",
+        "category": "sentence_insertion",
+        "choices": [
+          "[A]",
+          "[B]",
+          "[C]",
+          "[D]"
+        ],
+        "answerIndex": 2,
+        "explanation": "'Those spaces' refers to the 28 car spaces named in the sentence just before [C]."
+      },
+      {
+        "prompt": "The phrase \"subject to\" in the web page is closest in meaning to",
+        "category": "vocabulary_in_context",
+        "choices": [
+          "exempt from",
+          "responsible for",
+          "dependent on",
+          "opposed to"
+        ],
+        "answerIndex": 2,
+        "explanation": "Sailings that are 'subject to weather' go ahead only if the weather allows."
+      },
+      {
+        "prompt": "What is NOT true according to the web page?",
+        "category": "not_true",
+        "choices": [
+          "Foot passengers can pay on board",
+          "Bicycle spaces can be reserved in advance",
+          "Dogs are banned from the passenger lounge",
+          "Cancelled tickets may be refunded in full"
+        ],
+        "answerIndex": 1,
+        "explanation": "The page says bicycle space 'cannot be reserved'."
+      },
+      {
+        "prompt": "How much would a driver, a second adult and a 7-year-old child pay for the return crossing with a car?",
+        "category": "detail",
+        "choices": [
+          "81 euros",
+          "74 euros",
+          "53 euros",
+          "67 euros"
+        ],
+        "answerIndex": 3,
+        "explanation": "The car fare of 46 euros includes the driver. The second adult pays 14 and the child half price, 7: 46 + 14 + 7 = 67 euros."
+      }
+    ]
+  },
+  {
+    "id": "p7-419",
+    "documents": [
+      {
+        "type": "article",
+        "title": "Short Naps Help Memory, Study Finds",
+        "text": "A study of 120 university students has found that a short nap after learning new material improves recall more than the same time spent revising. [A] Researchers at the University of Aldenmark asked two groups to memorise 60 pairs of unrelated words. [B] One group then slept for 90 minutes, while the other spent the same period re-reading the list. [C] When tested the following morning, the nappers recalled an average of 48 pairs, compared with 39 for the readers. [D] The difference was most marked among students who had slept for fewer than six hours the previous night, which suggests that the benefit may depend on how much sleep a person is otherwise getting.\n\nLead researcher Dr. Ewa Lindqvist cautioned that the findings should not be taken as advice to replace revision with naps, because the task used was artificial and the participants were all young. She added that further studies would test whether the effect lasts beyond a single day."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "In which position marked [A], [B], [C] or [D] does the following sentence best belong? \"Members of the reading group were monitored to make sure that they did not fall asleep.\"",
+        "category": "sentence_insertion",
+        "choices": [
+          "[A]",
+          "[B]",
+          "[C]",
+          "[D]"
+        ],
+        "answerIndex": 2,
+        "explanation": "'The reading group' is the group described in the sentence just before [C], which says that one group slept and the other re-read the list."
+      },
+      {
+        "prompt": "The word \"marked\" in the article is closest in meaning to",
+        "category": "vocabulary_in_context",
+        "choices": [
+          "only temporary",
+          "widely expected",
+          "noticeable",
+          "entirely incorrect"
+        ],
+        "answerIndex": 2,
+        "explanation": "A 'marked' difference is a clear and noticeable one."
+      },
+      {
+        "prompt": "What is NOT true according to the article?",
+        "category": "not_true",
+        "choices": [
+          "The participants slept for ninety minutes or revised",
+          "Dr. Lindqvist advises students to stop revising",
+          "The nappers remembered more pairs than the readers",
+          "The tested students were tested the next morning"
+        ],
+        "answerIndex": 1,
+        "explanation": "Dr. Lindqvist 'cautioned that the findings should not be taken as advice to replace revision with naps'."
+      },
+      {
+        "prompt": "What does Dr. Lindqvist imply about the study?",
+        "category": "inference",
+        "choices": [
+          "It involved too many participants to be reliable",
+          "It was designed to test older students",
+          "It showed that sleeping is better than learning",
+          "Its conditions differ from real revision"
+        ],
+        "answerIndex": 3,
+        "explanation": "She says that the task was artificial and the participants all young, so the results may not apply to real revision."
+      }
+    ]
+  },
+  {
+    "id": "p7-420",
+    "documents": [
+      {
+        "type": "advertisement",
+        "title": "The Foundry: Co-working in the old mill",
+        "text": "THE FOUNDRY | Co-working space in the old mill\n\n[A] Looking for somewhere to work other than your kitchen table? The Foundry offers desks, meeting rooms and fast internet in a converted textile mill, ten minutes from the central station. [B] A flexible desk costs 120 euros per month and may be used on any day between 8:00 and 20:00, while a dedicated desk, which is yours alone and can be left set up overnight, costs 210 euros. [C] Both include free coffee, printing of up to 100 pages a month, and two hours of meeting-room use. Additional meeting-room hours are 15 euros each for members and 25 euros for non-members. [D] New members receive their first month at half price if they sign up before 31 October, and there is no minimum contract: you may leave with one month's notice.\n\nOur community manager organises a monthly lunch where members can meet and share advice, and the building has a bicycle store and showers for those who commute by bike. Visit our website to book a free day pass."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "In which position marked [A], [B], [C] or [D] does the following sentence best belong? \"Members whose needs change can switch from one to the other at the start of any month.\"",
+        "category": "sentence_insertion",
+        "choices": [
+          "[A]",
+          "[B]",
+          "[C]",
+          "[D]"
+        ],
+        "answerIndex": 2,
+        "explanation": "'The other' refers to the two kinds of desk described just before [C]."
+      },
+      {
+        "prompt": "The word \"converted\" in the advertisement is closest in meaning to",
+        "category": "vocabulary_in_context",
+        "choices": [
+          "sold to a company",
+          "repaired after damage",
+          "decorated with colour",
+          "adapted for a new use"
+        ],
+        "answerIndex": 3,
+        "explanation": "A converted mill is a building changed from its original purpose into something else."
+      },
+      {
+        "prompt": "What is NOT true about the dedicated desk?",
+        "category": "not_true",
+        "choices": [
+          "It costs more than a flexible desk",
+          "It can be left set up overnight",
+          "It includes two hours of meeting-room use",
+          "Others can use it when its holder is away"
+        ],
+        "answerIndex": 3,
+        "explanation": "A dedicated desk is described as 'yours alone'."
+      },
+      {
+        "prompt": "How much does a member with a flexible desk pay in a month in which he uses five hours of meeting rooms?",
+        "category": "detail",
+        "choices": [
+          "195 euros",
+          "150 euros",
+          "165 euros",
+          "225 euros"
+        ],
+        "answerIndex": 2,
+        "explanation": "The desk costs 120 euros and two hours are included, so three extra hours at 15 euros (45 euros) are charged: 165 euros."
+      }
+    ]
+  }
+]
