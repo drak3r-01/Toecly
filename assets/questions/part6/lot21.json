@@ -9,9 +9,9 @@
         "category": "sentence_insertion",
         "choices": [
           "Discounted items therefore earn points on the reduced price, not on the original ticket price.",
-          "Discounted items earn double points during the first week of every seasonal sale period.",
-          "Discounted items therefore earn points on the original ticket price, whatever the member actually pays.",
-          "Discounted items bought online are credited to the member who first placed the order."
+          "Discounted items earn double points during the first week of every seasonal sale in all stores.",
+          "Discounted items therefore earn points on the original ticket price, whatever the member pays.",
+          "Discounted items bought online are credited to the member who originally placed the order."
         ],
         "answerIndex": 0,
         "explanation": "'Actually spent' means the amount paid, so points follow the reduced price. Using the original ticket price contradicts that wording, and double points or credit to another member are unrelated to 'therefore'."
@@ -65,11 +65,11 @@
         "choices": [
           "reconcile",
           "reserve",
-          "reimburse",
+          "reciprocate",
           "relegate"
         ],
         "answerIndex": 0,
-        "explanation": "To 'reconcile' time records with invoices means to make them agree. 'Reimburse', 'reserve' and 'relegate' do not combine with 'with' in this sense."
+        "explanation": "To 'reconcile' time records with invoices means to make them agree. 'Reciprocate', 'reserve' and 'relegate' do not combine with 'with' in this sense."
       },
       {
         "blank": 2,
@@ -89,11 +89,11 @@
         "choices": [
           "overriding",
           "outstanding",
-          "overbearing",
+          "overwhelming",
           "outrageous"
         ],
         "answerIndex": 1,
-        "explanation": "'Outstanding balances' means amounts still owed, which a billing dashboard would show. 'Overriding', 'outrageous' and 'overbearing' do not describe balances."
+        "explanation": "'Outstanding balances' means amounts still owed, which a billing dashboard would show. 'Overriding', 'outrageous' and 'overwhelming' do not describe balances."
       },
       {
         "blank": 4,

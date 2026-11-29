@@ -20,8 +20,8 @@
         "blank": 2,
         "category": "sentence_insertion",
         "choices": [
-          "Tenants should not stop to collect personal belongings, and should wait at their desks for instructions from the front desk.",
-          "Tenants should not stop to collect personal belongings, and should report to the assembly point once the alarm has been silenced.",
+          "Tenants should not stop to collect personal belongings, and should wait at their desks for instructions from reception.",
+          "Tenants should not stop to collect personal belongings, and should report to the assembly point once the alarm stops.",
           "Tenants should not stop to collect personal belongings, and should close doors behind them without locking them.",
           "Tenants should stop to collect personal belongings, and should lock doors behind them before leaving the floor."
         ],
@@ -174,7 +174,7 @@
         "category": "sentence_insertion",
         "choices": [
           "Your research on sustainable materials has attracted considerable attention within the committee over the past two years.",
-          "Your research on sustainable materials has attracted considerable attention within the committee, though its relevance to delegates is unclear.",
+          "Your research on sustainable materials has attracted considerable attention within the committee, though its relevance is unclear.",
           "Our symposium on sustainable materials has attracted considerable attention within the sector over the past two years.",
           "Your research on sustainable materials has attracted considerable criticism within the committee over the past two years."
         ],
@@ -186,12 +186,12 @@
         "category": "vocabulary",
         "choices": [
           "reimburse",
-          "reinstate",
+          "reallocate",
           "reclaim",
           "redeem"
         ],
         "answerIndex": 0,
-        "explanation": "The symposium will 'reimburse' the airfare, meaning repay the cost up to €800. 'Reinstate' and 'redeem' do not take an airfare as their object in this sense, and 'reclaim' would mean the professor recovers it rather than the symposium paying."
+        "explanation": "The symposium will 'reimburse' the airfare, meaning repay the cost up to €800. 'Reallocate' and 'redeem' do not take an airfare as their object in this sense, and 'reclaim' would mean the professor recovers it rather than the symposium paying."
       },
       {
         "blank": 3,
@@ -295,13 +295,13 @@
         "blank": 2,
         "category": "vocabulary",
         "choices": [
-          "comprise",
+          "complement",
           "compose",
           "complete",
           "compile"
         ],
         "answerIndex": 2,
-        "explanation": "Participants are asked to 'complete the pre-workshop questionnaire', meaning fill it in. 'Compile' and 'compose' mean assemble or write, and 'comprise' means consist of, so none of them suits a form that already exists."
+        "explanation": "Participants are asked to 'complete the pre-workshop questionnaire', meaning fill it in. 'Compile' and 'compose' mean assemble or write, and 'complement' means add to, so none of them suits a form that already exists."
       },
       {
         "blank": 3,
@@ -405,13 +405,13 @@
         "blank": 2,
         "category": "vocabulary",
         "choices": [
-          "conform",
+          "contradict",
           "confide",
           "confirm",
-          "confine"
+          "confer"
         ],
         "answerIndex": 2,
-        "explanation": "Departments must 'confirm' (verify) their outstanding commitments so that the accruals can be estimated. 'Confide' means to share secrets, 'confine' means to restrict, and 'conform' means to comply."
+        "explanation": "Departments must 'confirm' (verify) their outstanding commitments so that the accruals can be estimated. 'Confide' means to share secrets, 'confer' means to consult or bestow, and 'contradict' means to deny."
       },
       {
         "blank": 3,
@@ -504,9 +504,9 @@
         "category": "sentence_insertion",
         "choices": [
           "Two pressures are widely cited: a sharp increase in the cost of borrowing and elevated input costs.",
-          "Several pressures are widely cited, including elevated input costs, weak wage growth and the cost of borrowing.",
+          "Several pressures are widely cited, including input costs, weak wage growth and the cost of borrowing.",
           "Two pressures are widely cited: elevated input costs and a sharp increase in the cost of borrowing.",
-          "Two pressures are widely cited: weak wage growth and a sharp increase in the cost of borrowing."
+          "Two pressures are widely cited: persistently weak wage growth and a sharp increase in the cost of borrowing."
         ],
         "answerIndex": 2,
         "explanation": "'The former' must be the pressure that eases as supply chains recover (input costs) and 'the latter' the one lasting until rates fall (borrowing), so the sentence must list exactly two items in that order. Listing borrowing first reverses them, 'weak wage growth' would not ease with supply chains, and a list of three items cannot be split into former and latter."

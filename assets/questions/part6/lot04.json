@@ -76,9 +76,9 @@
         "category": "sentence_insertion",
         "choices": [
           "The result marks a striking reversal for a company that analysts had written off barely eighteen months ago.",
-          "The result falls short of expectations for a company that analysts had forecast to double sales within eighteen months.",
-          "The result marks a striking decline for a company that analysts had praised barely eighteen months ago.",
-          "The result confirms a steady upward trend for a company that analysts had consistently praised since the year 2020."
+          "The result falls short of expectations for a company that analysts had forecast to double sales within a year.",
+          "The result marks a striking decline for a company that analysts had widely praised barely eighteen months ago.",
+          "The result confirms a steady upward trend for a company that analysts had consistently praised since 2020."
         ],
         "answerIndex": 0,
         "explanation": "The next sentence begins 'The turnaround follows', so the preceding sentence must describe a swing from loss to profit, which is what 'a striking reversal' for a company analysts 'had written off' does. A 'decline', a result that 'falls short', and a 'steady upward trend' all fail to match a company that lost money a year earlier."
@@ -173,9 +173,9 @@
         "blank": 1,
         "category": "sentence_insertion",
         "choices": [
-          "The committee therefore considers that local standards are preferable to a single rule that varies by team.",
-          "The committee therefore considers that a single, unambiguous standard is unnecessary given local arrangements that vary by team.",
-          "The committee therefore considers that a single, unambiguous standard is preferable to local arrangements that vary by team.",
+          "The committee therefore considers that local standards are preferable to a single, clear rule that varies by team.",
+          "The committee therefore considers that a single standard is unnecessary given local arrangements that vary by team.",
+          "The committee therefore considers that a single, clear standard is preferable to local arrangements that vary by team.",
           "The committee has therefore concluded that arrangements that vary by team will remain in force until the next incident."
         ],
         "answerIndex": 2,
@@ -253,12 +253,12 @@
         "category": "vocabulary",
         "choices": [
           "counterfeit",
-          "countermand",
+          "counterbalance",
           "countersign",
           "counteract"
         ],
         "answerIndex": 2,
-        "explanation": "A contract that has already been signed by the university is 'countersigned' by the appointee; 'countermand' means revoke, 'counteract' means neutralize and 'counterfeit' means forge."
+        "explanation": "A contract that has already been signed by the university is 'countersigned' by the appointee; 'counterbalance' means offset, 'counteract' means neutralize and 'counterfeit' means forge."
       },
       {
         "blank": 4,

@@ -276,40 +276,40 @@
   },
   {
     "id": "p6-480",
-    "documentType": "online_chat",
-    "text": "Priya Menon [14:02]: I have been through the draft supplier agreement, and clause 12 worries me.\nCallum Rhodes [14:04]: Which part? [1]\nPriya Menon [14:05]: The provision that lets the supplier raise prices at any time without notice. [2], we would have no way of budgeting beyond the next quarter. Our current contract with Kestrel Foods fixes prices for twelve months, so this would be a considerable step backwards.\nCallum Rhodes [14:07]: Agreed. I will propose that any increase be [3] by ninety days' written notice and capped at five percent a year.\nPriya Menon [14:08]: That would be acceptable. [4] they refuse, we should escalate to the director, Ms. Ferreira, before the signing date of 20 March.\nCallum Rhodes [14:09]: Understood. I will send the amended wording to their legal team by Friday and copy you in.",
+    "documentType": "email",
+    "text": "To: Callum Rhodes, Procurement Manager\nFrom: Priya Menon, Finance Manager\nSubject: Draft supplier agreement, clause 12\nDate: 6 March\n\nDear Callum,\n\nI have been through the draft supplier agreement, and one clause worries me. [1] That provision lets the supplier raise prices at any time without notice. [2], we would have no way of budgeting beyond the next quarter. Our current contract with Kestrel Foods fixes prices for twelve months, so this would be a considerable step backwards.\n\nI therefore propose that any increase be [3] by ninety days' written notice and capped at five percent a year. These terms are reasonable and should be acceptable to the supplier. [4] they refuse, we should escalate to the director, Ms. Ferreira, before the signing date of 20 March.\n\nPlease send the amended wording to their legal team by Friday and copy me in.\n\nKind regards,\nPriya Menon",
     "questions": [
       {
         "blank": 1,
         "category": "sentence_insertion",
         "choices": [
-          "Is it the liability cap, or the provision on delivery penalties that the supplier added last week?",
-          "Is it the liability cap, or the provision on termination rights that the supplier added last week?",
-          "Is it the liability cap, or the provision on confidentiality that the supplier added last week?",
-          "Is it the liability cap, or the provision on price revisions that the supplier added last week?"
+          "The clause in question is clause 12, the provision on confidentiality that the supplier added last week.",
+          "The clause in question is clause 12, the provision on delivery penalties that the supplier added last week.",
+          "The clause in question is clause 12, the provision on price revisions that the supplier added last week.",
+          "The clause in question is clause 12, the provision on termination rights that the supplier added last week."
         ],
-        "answerIndex": 3,
-        "explanation": "Priya answers 'The provision that lets the supplier raise prices at any time', so Callum's question must offer a provision on prices as one alternative; only the question about 'price revisions' can be answered that way. Delivery penalties, termination rights and confidentiality are not what she describes."
+        "answerIndex": 2,
+        "explanation": "The next sentence says the provision 'lets the supplier raise prices at any time without notice', so the clause must be the one on 'price revisions'. Delivery penalties, termination rights and confidentiality are not what the following sentence describes."
       },
       {
         "blank": 2,
         "category": "connector",
         "choices": [
-          "Nevertheless",
-          "Consequently",
           "Alternatively",
-          "Likewise"
+          "Likewise",
+          "Nevertheless",
+          "Consequently"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "'Consequently' introduces the result of letting the supplier raise prices without notice: no way of budgeting beyond the next quarter. 'Nevertheless' and 'alternatively' contradict that logic, and 'likewise' signals similarity rather than consequence."
       },
       {
         "blank": 3,
         "category": "grammar",
         "choices": [
+          "precede",
           "precedes",
           "preceding",
-          "precede",
           "preceded"
         ],
         "answerIndex": 3,
@@ -319,9 +319,9 @@
         "blank": 4,
         "category": "connector",
         "choices": [
-          "Insofar",
-          "Albeit",
           "Whereas",
+          "Albeit",
+          "Insofar",
           "Should"
         ],
         "answerIndex": 3,
@@ -331,56 +331,56 @@
   },
   {
     "id": "p6-481",
-    "documentType": "text_message",
-    "text": "Dear Mr. Lindqvist, this is a reminder from Harlow Dental Practice that your appointment is scheduled for Tuesday 9 June at 10.15 a.m. at our Bridge Street clinic. [1] For this reason, please arrive ten minutes early so that she can read your notes and [2] your records. If you are unable to attend, we should be grateful if you would call us at least twenty-four hours in advance; [3] a fee of £30 will be charged. You may [4] your appointment online using the link below or by replying to this message with the word YES. Please bring your insurance card and a list of any medication you are currently taking, and note that free parking is available behind the clinic for the duration of your visit. We look forward to seeing you. Thank you.",
+    "documentType": "notice",
+    "text": "HARLOW DENTAL PRACTICE\nBridge Street Clinic\nAPPOINTMENT NOTICE\nPatient: Mr. Erik Lindqvist\nIssued: Friday 5 June\n\nDear Mr. Lindqvist,\n\nThis notice is a reminder that your appointment is scheduled for Tuesday 9 June at 10.15 a.m. at our Bridge Street clinic. [1] For this reason, please arrive ten minutes early so that she can read your notes and [2] your records.\n\nIf you are unable to attend, we should be grateful if you would call us at least twenty-four hours in advance; [3] a fee of £30 will be charged. You may [4] your appointment online using the patient portal or by telephoning our reception desk.\n\nPlease bring your insurance card and a list of any medication you are currently taking, and note that free parking is available behind the clinic for the duration of your visit.\n\nWe look forward to seeing you.\n\nHarlow Dental Practice",
     "questions": [
       {
         "blank": 1,
         "category": "sentence_insertion",
         "choices": [
-          "Your usual hygienist, Mr. Dunmore, is on leave, so you will see Ms. Carvalho, who is new to the practice.",
+          "Your usual hygienist, Mr. Dunmore, was on leave last month, so you saw Ms. Carvalho, who is new here.",
+          "Your usual hygienist, Mr. Dunmore, is on leave, so you will see Ms. Carvalho, who has treated you for years.",
           "Your usual hygienist, Ms. Carvalho, is on leave, so you will see Mr. Dunmore, who is new to the practice.",
-          "Your usual hygienist, Mr. Dunmore, was on leave last month, so you saw Ms. Carvalho, who is new to the practice.",
-          "Your usual hygienist, Mr. Dunmore, is on leave, so you will see Ms. Carvalho, who has treated you for years."
+          "Your usual hygienist, Mr. Dunmore, is on leave, so you will see Ms. Carvalho, who is new to the practice."
         ],
-        "answerIndex": 0,
-        "explanation": "'For this reason ... so that she can read your notes' needs a new practitioner, Ms. Carvalho, who is unfamiliar with the patient. A hygienist who has treated him for years would not need to read his notes, a male replacement conflicts with 'she', and the past-tense version describes a visit that has already taken place."
+        "answerIndex": 3,
+        "explanation": "'For this reason ... so that she can read your notes' needs a new practitioner, Ms. Carvalho, who is unfamiliar with the patient. A hygienist who 'has treated you for years' would not need to read his notes, a male replacement conflicts with 'she', and the past-tense version describes a visit that has already taken place."
       },
       {
         "blank": 2,
         "category": "grammar",
         "choices": [
-          "to update",
-          "update",
           "updating",
-          "updated"
+          "updated",
+          "to update",
+          "update"
         ],
-        "answerIndex": 1,
-        "explanation": "'Can read your notes and update your records' requires the bare infinitive after 'can', parallel to 'read'. The -ing form, the past participle and 'to update' break that parallel structure."
+        "answerIndex": 3,
+        "explanation": "'Can read your notes and update your records' requires the bare infinitive after 'can', parallel to 'read'. 'Updating', 'updated' and 'to update' break that parallel structure."
       },
       {
         "blank": 3,
         "category": "connector",
         "choices": [
-          "otherwise",
-          "consequently",
           "accordingly",
+          "consequently",
+          "otherwise",
           "moreover"
         ],
-        "answerIndex": 0,
+        "answerIndex": 2,
         "explanation": "'Otherwise a fee of £30 will be charged' states the consequence of not calling in advance. 'Consequently' and 'accordingly' would present the fee as a result of calling, and 'moreover' adds an unrelated point."
       },
       {
         "blank": 4,
         "category": "vocabulary",
         "choices": [
+          "confer",
           "confirm",
-          "confine",
           "conform",
           "confront"
         ],
-        "answerIndex": 0,
-        "explanation": "A patient may 'confirm' an appointment online using the link, which suits a reminder message. 'Conform', 'confine' and 'confront' do not take 'your appointment' as an object in a meaningful way."
+        "answerIndex": 1,
+        "explanation": "A patient may 'confirm' an appointment online using the patient portal. 'Confer' needs 'with', and 'conform' and 'confront' do not take 'your appointment' as an object in a meaningful way."
       }
     ]
   },

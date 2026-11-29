@@ -198,8 +198,8 @@
         "category": "sentence_insertion",
         "choices": [
           "Costs had already doubled before the project began, forcing the archive to postpone it until next year.",
-          "The overspend forced the archive to postpone the restoration of some 300 reels until next year.",
-          "The savings allowed the archive to restore a further 300 reels well ahead of schedule.",
+          "The overspend forced the archive to postpone the restoration of some 300 reels until early next year.",
+          "The savings allowed the archive to restore a further 300 reels well ahead of the planned schedule.",
           "The overspend was therefore welcomed by the council, which had expected the project to cost far more."
         ],
         "answerIndex": 1,
@@ -265,12 +265,12 @@
         "category": "vocabulary",
         "choices": [
           "transferred",
-          "transcribed",
+          "transplanted",
           "transposed",
           "translated"
         ],
         "answerIndex": 0,
-        "explanation": "Students with pending results will be 'transferred to the winter ceremony', that is, moved to another date. 'Transcribed', 'transposed' and 'translated' cannot take a person as object in this sense, and none of them combines with 'to the winter ceremony'."
+        "explanation": "Students with pending results will be 'transferred to the winter ceremony', that is, moved to another date. 'Transplanted', 'transposed' and 'translated' cannot take a person as object in this sense, and none of them combines with 'to the winter ceremony'."
       }
     ]
   },
@@ -307,9 +307,9 @@
         "blank": 3,
         "category": "sentence_insertion",
         "choices": [
-          "The cabin and the luggage space, by contrast, fall well short of the manufacturer's description.",
-          "The price and the standard equipment, by contrast, live up to the manufacturer's description.",
-          "The cabin and the luggage space, by contrast, both live up to the manufacturer's stated description.",
+          "The cabin and the luggage space, by contrast, fall well short of the manufacturer's stated description.",
+          "The price and the standard equipment, by contrast, both live up to the manufacturer's stated description.",
+          "The cabin and the luggage space, by contrast, both fully live up to the manufacturer's stated description.",
           "The cabin and the luggage space, by contrast, will live up to the manufacturer's description after the update."
         ],
         "answerIndex": 2,

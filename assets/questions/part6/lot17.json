@@ -75,10 +75,10 @@
         "blank": 2,
         "category": "sentence_insertion",
         "choices": [
-          "Several shipments cleared customs at the port of Santos within a day thanks to their prior stamping.",
-          "Several shipments were released at the port of Santos last quarter despite the absence of the required stamps.",
-          "Several shipments will be held at the port of Santos next quarter unless stamps are supplied.",
-          "Several shipments were held up at the port of Santos last quarter because of the missing stamps."
+          "Several shipments cleared customs at the port of Santos within a day thanks to the correct stamps.",
+          "Several shipments were released at the port of Santos last quarter despite the absence of the stamps on file.",
+          "Several shipments will be held at the port of Santos next quarter unless the stamps are supplied by then.",
+          "Several shipments were held up at the port of Santos last quarter for days because of the missing stamps."
         ],
         "answerIndex": 3,
         "explanation": "'As a result, the company incurred storage charges' needs a past event that caused delay, namely the shipments 'held ... because of missing' stamps. 'released ... despite' and 'cleared customs ... within a day' cause no delay, and 'will be held ... next quarter' is future, so 'incurred' could not follow it."
@@ -102,10 +102,10 @@
           "advanced",
           "upgraded",
           "escalated",
-          "relegated"
+          "reprimanded"
         ],
         "answerIndex": 2,
-        "explanation": "'escalate' is the usual verb for referring a problem to a higher authority, as in 'escalated to the compliance office'. 'relegated' implies demotion, and 'advanced' and 'upgraded' do not collocate with 'discrepancy' in this sense."
+        "explanation": "'escalate' is the usual verb for referring a problem to a higher authority, as in 'escalated to the compliance office'. 'Reprimanded' means scolded, and 'advanced' and 'upgraded' do not collocate with 'discrepancy' in this sense."
       }
     ]
   },

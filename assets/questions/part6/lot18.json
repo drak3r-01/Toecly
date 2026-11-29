@@ -87,10 +87,10 @@
         "blank": 3,
         "category": "sentence_insertion",
         "choices": [
-          "The six former suppliers have all agreed to reduce their prices for deliveries made after the end of March this year.",
-          "Deliveries will in future be matched to each ward's forecast weekly usage rather than to historical order volumes.",
+          "The six former suppliers have all agreed to reduce their prices for deliveries made after the end of March.",
+          "Deliveries will in future be matched to each ward's forecast weekly usage, not to historical order volumes.",
           "Several wards have already complained that the previous system delayed some urgent deliveries to theatres.",
-          "Wards that hold the largest surpluses will be asked to return them to the central store before March."
+          "Wards that hold the largest surpluses will be asked to return them to the central store before the end of March."
         ],
         "answerIndex": 1,
         "explanation": "'To support this' needs an antecedent describing the new delivery logic, and 'par-level list' and 'actual usage' echo the idea of matching deliveries to forecast usage. The other sentences (price cuts, complaints, returning surpluses) cannot be 'supported' by a par-level list."
@@ -130,9 +130,9 @@
         "blank": 2,
         "category": "sentence_insertion",
         "choices": [
-          "Profits taxed above the floor will be refunded in the parent's home country during the following full financial year.",
-          "Where a subsidiary is taxed below the floor, the difference is charged as a top-up levy in the parent's home country.",
-          "The framework therefore exempts any subsidiary whose profits are routed through a low-tax territory.",
+          "Profits taxed above the floor will be refunded in the parent's home country during the following financial year.",
+          "Where a subsidiary is taxed below the floor, the gap is collected as a top-up levy in the parent's country.",
+          "The framework therefore exempts any subsidiary whose profits are routed through a low-tax territory abroad.",
           "Revenue authorities have already collected the top-up levy from every group that exceeds the revenue threshold."
         ],
         "answerIndex": 1,
@@ -200,10 +200,10 @@
           "redirect",
           "obscure",
           "safeguard",
-          "intercept"
+          "jeopardize"
         ],
         "answerIndex": 2,
-        "explanation": "A height cap would 'safeguard' views of the cathedral spire, meaning protect them. 'Obscure' and 'intercept' describe blocking views, and 'redirect' does not combine with 'views' in this sense."
+        "explanation": "A height cap would 'safeguard' views of the cathedral spire, meaning protect them. 'Obscure' and 'jeopardize' describe harming or blocking views, and 'redirect' does not combine with 'views' in this sense."
       },
       {
         "blank": 4,
@@ -222,7 +222,7 @@
   {
     "id": "p6-655",
     "documentType": "notice",
-    "text": "NOTICE TO ALL STAFF – SECURITY INCIDENT AND TEMPORARY RESTRICTIONS\nVantor Maritime Group\n\nAt 02:40 on Tuesday, our monitoring team detected unauthorized encryption of files on two internal servers. The attackers appear to have [1] access through a supplier's compromised account. The affected systems were taken offline within twenty minutes, and an independent firm, Calder Digital Assurance, is now establishing whether any customer records were copied. [2] However, this conclusion remains provisional until the forensic review is complete. The Group has also informed the data protection authority, as the law requires within 72 hours of discovery.\n\nUntil further notice, staff must not connect personal devices to the corporate network or open attachments from unknown senders. Email will remain available through the web portal only. Staff should remain [3] when handling unexpected messages, since criminals often exploit the confusion that follows an incident. Once the intranet is restored, every employee will be asked to set a new password, [4] they have already changed theirs since 1 November.\n\nQuestions should be directed to the IT service desk, which will operate from 7 a.m. to 9 p.m. until Friday.",
+    "text": "NOTICE TO ALL STAFF – SECURITY INCIDENT AND TEMPORARY RESTRICTIONS\nVantor Maritime Group\n\nAt 02:40 on Tuesday, our monitoring team detected unauthorized encryption of files on two internal servers. The attackers appear to have [1] access through a supplier's compromised account. The affected systems were taken offline within twenty minutes, and an independent firm, Calder Digital Assurance, is now establishing whether any customer records were copied. [2] However, this conclusion remains provisional until the forensic review is complete.\n\nUntil further notice, staff must not connect personal devices to the corporate network or open attachments from unknown senders. Email will remain available through the web portal only. Staff should remain [3] when handling unexpected messages, since criminals often exploit the confusion that follows an incident. Once the intranet is restored, every employee will be asked to set a new password, [4] they have already changed theirs since 1 November.\n\nQuestions should be directed to the IT service desk, which will operate from 7 a.m. to 9 p.m. until Friday.",
     "questions": [
       {
         "blank": 1,
@@ -307,13 +307,13 @@
         "blank": 3,
         "category": "sentence_insertion",
         "choices": [
-          "The balance is usually paid within a month of delivery, which most members find entirely convenient in practice today.",
+          "The balance is normally paid within a month of delivery, which most members find perfectly convenient.",
           "The advance was raised from 50 to 60 percent following a vote at last year's annual general meeting.",
-          "Because the sale usually takes place between March and June, the balance may not reach members until late spring.",
-          "Members who deliver late in the season receive the balance before those who deliver at the start."
+          "Because the sale usually takes place between March and June, the balance may not reach members until spring.",
+          "Members who deliver late in the season receive the balance before those who deliver at the very start of it."
         ],
         "answerIndex": 2,
-        "explanation": "The following sentence refers to members who 'wish to receive the balance earlier', so the passage must have stated that the balance comes late. Only the sentence explaining the delay until 'late spring' sets this up; a one-month payment, an earlier payment for late deliveries or a change to the advance does not."
+        "explanation": "The following sentence refers to members who 'wish to receive the balance earlier', so the passage must have stated that the balance comes late. Only the sentence explaining the delay until 'spring' sets this up; a one-month payment, an earlier payment for late deliveries or a change to the advance does not."
       },
       {
         "blank": 4,
@@ -341,17 +341,17 @@
           "inspect",
           "customize",
           "forecast",
-          "reproduce"
+          "standardize"
         ],
         "answerIndex": 1,
-        "explanation": "A bag 'made to measure' with a choice of leather grain and engraving is one clients 'customize'. 'Inspect', 'reproduce' and 'forecast' do not describe choosing details with an artisan."
+        "explanation": "A bag 'made to measure' with a choice of leather grain and engraving is one clients 'customize'. 'Inspect', 'standardize' and 'forecast' do not describe choosing details with an artisan."
       },
       {
         "blank": 2,
         "category": "sentence_insertion",
         "choices": [
-          "Several clients have asked us to produce larger quantities of each design for their families.",
-          "The programme was launched last spring following a successful trial at our Milan boutique.",
+          "Several clients have asked us to produce larger quantities of each design for their families and friends.",
+          "The programme was launched last spring following a successful trial at our Milan boutique last year.",
           "Mass-produced accessories are also available, at much lower prices, on the ground floor of the boutique.",
           "Every piece is therefore made from start to finish by hand, with no part produced on an automated line."
         ],
@@ -377,10 +377,10 @@
           "relocation",
           "replacement",
           "reputation",
-          "replication"
+          "representation"
         ],
         "answerIndex": 1,
-        "explanation": "A guarantee covering repairs and 'replacement of worn components' is a standard warranty. 'Replication', 'relocation' and 'reputation' are not services a guarantee would cover."
+        "explanation": "A guarantee covering repairs and 'replacement of worn components' is a standard warranty. 'Representation', 'relocation' and 'reputation' are not services a guarantee would cover."
       }
     ]
   },
@@ -405,10 +405,10 @@
         "blank": 2,
         "category": "sentence_insertion",
         "choices": [
-          "Both rates were set last year and will be reviewed once the Senate has examined their effects in detail.",
-          "Foundation grants will therefore cost the University more to administer than any industry contract.",
-          "Government-funded projects, previously treated like industry contracts, will move to a flat rate of 25 percent.",
-          "Industry sponsors have been told that the new rate of 15 percent will also apply to all of their existing contracts."
+          "Both rates were set last year and will be reviewed once the Senate has examined their effects in full detail.",
+          "Foundation grants will therefore cost the University more to administer than any industry contract does.",
+          "Government-funded projects, previously treated like industry contracts, will move to a flat 25 percent rate.",
+          "Industry sponsors have been told that the new rate of 15 percent will also apply to all existing contracts."
         ],
         "answerIndex": 2,
         "explanation": "After describing foundation and industry rates, the passage can add the remaining category, government-funded projects, with its own rate. 'Industry ... 15 percent' contradicts the 40 percent stated, 'therefore cost more' is not a consequence of a lower overhead, and 'set last year' contradicts 'new scheme' and a revision just approved."
@@ -527,13 +527,13 @@
         "blank": 3,
         "category": "vocabulary",
         "choices": [
-          "withhold",
+          "misrepresent",
           "conceal",
           "disclose",
           "suppress"
         ],
         "answerIndex": 2,
-        "explanation": "Panel members must 'disclose' a relationship to protect the integrity of scoring. 'Conceal', 'withhold' and 'suppress' mean the opposite of what a conflict-of-interest rule requires."
+        "explanation": "Panel members must 'disclose' a relationship to protect the integrity of scoring. 'Conceal', 'misrepresent' and 'suppress' mean the opposite of what a conflict-of-interest rule requires."
       },
       {
         "blank": 4,
@@ -542,10 +542,10 @@
           "deficit",
           "discrepancy",
           "dispute",
-          "distinction"
+          "distribution"
         ],
         "answerIndex": 1,
-        "explanation": "A 'discrepancy between' two sets of dates is a mismatch that must be clarified. 'Dispute', 'deficit' and 'distinction' do not describe an inconsistency between a declared date and a specification."
+        "explanation": "A 'discrepancy between' two sets of dates is a mismatch that must be clarified. 'Dispute', 'deficit' and 'distribution' do not describe an inconsistency between a declared date and a specification."
       }
     ]
   }
