@@ -120,6 +120,7 @@ class _DeckState extends ConsumerState<_Deck> {
 
   Future<void> _restart() async {
     await ref.read(wordProgressProvider).clear();
+    if (!mounted) return;
     setState(() {
       _known = {};
       _queue = _unknownShuffled();

@@ -43,7 +43,8 @@ class DailyProgressRepository {
     final goal = this.goal;
     final days = _days();
     var day = DateTime(today.year, today.month, today.day);
-    if ((days[_dayKey(day)] ?? 0) < goal) day = day.subtract(const Duration(days: 1));
+    // Calendar arithmetic, not 24 h: the day after a daylight-saving change is 23 or 25 h long.
+    if ((days[_dayKey(day)] ?? 0) < goal) day = DateTime(day.year, day.month, day.day - 1);
     var streak = 0;
     while ((days[_dayKey(day)] ?? 0) >= goal) {
       streak++;

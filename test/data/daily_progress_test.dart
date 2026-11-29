@@ -46,4 +46,12 @@ void main() {
     expect(repository.answeredOn(DateTime(2024)), 0);
     expect(repository.answeredOn(DateTime(2024).add(const Duration(days: 404))), 1);
   });
+
+  // Only bites in a time zone with daylight saving (run with TZ=Europe/Paris).
+  test('the streak survives the spring daylight-saving change', () async {
+    final repository = DailyProgressRepository(InMemoryStore());
+    await repository.add(10, DateTime(2026, 3, 28));
+    await repository.add(10, DateTime(2026, 3, 29)); // 23 h long in Europe
+    expect(repository.streak(DateTime(2026, 3, 30, 0, 30)), 2);
+  });
 }
