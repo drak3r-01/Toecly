@@ -445,14 +445,14 @@
     "id": "p5-2872",
     "sentence": "Please ___ the project manager before making any changes.",
     "choices": [
-      "consume",
-      "construct",
-      "contest",
+      "replace",
+      "observe",
+      "entertain",
       "consult"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "To 'consult' someone is to ask for their opinion first."
+    "explanation": "'Consult someone' means 'ask for their advice'. Replace, observe and entertain do not fit with 'before making any changes'."
   },
   {
     "id": "p5-2866",

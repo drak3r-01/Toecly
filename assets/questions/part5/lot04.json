@@ -68,14 +68,14 @@
     "id": "p5-2906",
     "sentence": "Please ___ a copy of your passport to the application.",
     "choices": [
-      "attack",
-      "attain",
+      "remove",
+      "borrow",
       "attach",
-      "attend"
+      "reply"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "To 'attach' is to add or fix something to something else."
+    "explanation": "'Attach a copy to the application' means 'add it as a supporting document'. Remove, borrow and reply do not fit with 'to the application'."
   },
   {
     "id": "p5-2137",
@@ -354,14 +354,14 @@
     "id": "p5-2903",
     "sentence": "He asked for a ___ of the contract in French.",
     "choices": [
-      "transition",
-      "transaction",
-      "transmission",
+      "receipt",
+      "signature",
+      "extension",
       "translation"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "A 'translation' is a text in another language."
+    "explanation": "A 'translation' is a version in another language. A receipt, a signature and an extension are not versions of a contract in French."
   },
   {
     "id": "p5-2536",

@@ -94,14 +94,14 @@
     "id": "p5-2869",
     "sentence": "The meeting was ___ because the manager was out of town.",
     "choices": [
-      "positioned",
+      "attended",
       "postponed",
-      "possessed",
-      "posted"
+      "announced",
+      "recorded"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "To 'postpone' is to move something to a later time."
+    "explanation": "'Postponed' means 'moved to a later time', which fits the manager's absence. The other verbs do not give a reason connected to the manager being away."
   },
   {
     "id": "p5-3080",
@@ -173,13 +173,13 @@
     "sentence": "She was ___ from her duties pending the outcome of the internal investigation.",
     "choices": [
       "suspicious",
-      "suspected",
+      "promoted",
       "suspended",
-      "suspenseful"
+      "praised"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "Suspended from duties means temporarily removed. Suspected, suspicious and suspenseful do not take from duties."
+    "explanation": "'Suspended from her duties' means 'temporarily removed from work'. Suspicious describes a feeling, and promoted and praised do not fit with an investigation."
   },
   {
     "id": "p5-3081",
@@ -328,14 +328,14 @@
     "id": "p5-2855",
     "sentence": "We would be ___ if you could reply by Monday.",
     "choices": [
-      "graceful",
-      "gradual",
+      "reluctant",
+      "anxious",
       "grateful",
-      "gratifying"
+      "responsible"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "'Grateful' means thankful, used in polite requests."
+    "explanation": "'Be grateful if' is the polite request structure meaning 'would appreciate it'. Reluctant, anxious and responsible do not fit with 'if you could reply'."
   },
   {
     "id": "p5-3086",

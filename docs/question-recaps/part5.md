@@ -75,3 +75,6 @@
 - Strictly longest correct answer: 21.6% before, 15.9% after. Strictly shortest: 8.6%.
 - Reading estimate of the level mix, not a measured count: A2/B1 about 25%, B2 about 62%, C1 about 13%.
 - Every modified item was solved blind again by an independent reader.
+
+## Look-alike distractors (2026-12-01, fourth pass)
+- Rewrote the distractors of 10 older items that had visually similar spellings (p5-1733, 2727, 2760, 2766, 2855, 2869, 2872, 2903, 2906, 2972). Real word families such as expect/expected/expectation are kept, since they are normal in Part 5. Each item was solved blind again; none has a second defensible answer.

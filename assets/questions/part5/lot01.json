@@ -3,14 +3,14 @@
     "id": "p5-2760",
     "sentence": "The speaker gave a clear and ___ presentation.",
     "choices": [
-      "contrasting",
+      "crowded",
       "convincing",
-      "confining",
-      "contacting"
+      "hesitant",
+      "reluctant"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "A 'convincing' presentation persuades the audience."
+    "explanation": "'Convincing' means 'able to persuade', which matches 'clear' in praising a presentation. The other adjectives describe people or places, not a clear presentation."
   },
   {
     "id": "p5-3000",
@@ -354,14 +354,14 @@
     "id": "p5-2766",
     "sentence": "Many people ___ to work by bicycle in this city.",
     "choices": [
-      "commit",
+      "rely",
       "commute",
-      "compare",
-      "compose"
+      "object",
+      "depend"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "To 'commute' is to travel regularly between home and work."
+    "explanation": "'Commute' means 'travel regularly between home and work'. Rely, object and depend cannot be followed by 'to work by bicycle'."
   },
   {
     "id": "p5-2788",
