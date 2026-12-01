@@ -10,18 +10,6 @@
     ],
     "questions": [
       {
-        "prompt": "What is the central argument of the article?",
-        "category": "main_idea",
-        "choices": [
-          "Solid timber is always superior to modern board",
-          "Flat-pack designs are too complicated to assemble",
-          "Cheap furniture is thrown out, not repaired",
-          "Furniture makers refuse to offer any recycling"
-        ],
-        "answerIndex": 2,
-        "explanation": "The article says cheap pieces loosen when moved and are cheaper to replace than to mend."
-      },
-      {
         "prompt": "Why is a second assembly weaker than the first?",
         "category": "detail",
         "choices": [
@@ -44,18 +32,6 @@
         ],
         "answerIndex": 3,
         "explanation": "Fewer than one in ten buyers had ever used one."
-      },
-      {
-        "prompt": "What is the campaigners' proposal designed to do?",
-        "category": "inference",
-        "choices": [
-          "Ban the sale of compressed wood outright",
-          "Make repair more appealing without a ban",
-          "Force makers to cut the price of timber",
-          "Require every buyer to use take-back schemes"
-        ],
-        "answerIndex": 1,
-        "explanation": "A spare-parts requirement would shift the economics of repair 'without banning anything'."
       }
     ]
   },
@@ -69,18 +45,6 @@
       }
     ],
     "questions": [
-      {
-        "prompt": "What is Ms. Petrov's main reason for writing?",
-        "category": "purpose",
-        "choices": [
-          "To decline the position after the interview",
-          "To develop an earlier answer and ask for a date",
-          "To complain about the way the interview was run",
-          "To request a change to the salary offered"
-        ],
-        "answerIndex": 1,
-        "explanation": "She revisits her answer on team resistance and asks when a decision is expected."
-      },
       {
         "prompt": "What would she do first with a resistant team?",
         "category": "detail",
@@ -104,18 +68,6 @@
         ],
         "answerIndex": 0,
         "explanation": "Resistance 'often signals that the new design has overlooked a real need'."
-      },
-      {
-        "prompt": "Why does she mention another offer?",
-        "category": "inference",
-        "choices": [
-          "To threaten to withdraw her application now",
-          "To negotiate a higher salary right away",
-          "To explain why a quick decision would help",
-          "To compare the two employers' policies"
-        ],
-        "answerIndex": 2,
-        "explanation": "She must answer by 22 November and would be grateful for an indication of timing, without wishing to pressure."
       }
     ]
   },
@@ -129,18 +81,6 @@
       }
     ],
     "questions": [
-      {
-        "prompt": "What is the memo's main purpose?",
-        "category": "purpose",
-        "choices": [
-          "To announce the closure of the rail terminal",
-          "To report a fire at the Dunmore facility",
-          "To request approval for a new road network",
-          "To recommend merging three sites into one"
-        ],
-        "answerIndex": 3,
-        "explanation": "The director proposes closing Linwood and Carrick and expanding Dunmore."
-      },
       {
         "prompt": "Why do the three sites hold excess inventory?",
         "category": "detail",
@@ -164,78 +104,6 @@
         ],
         "answerIndex": 2,
         "explanation": "Dunmore sits beside the new rail terminal, cutting delivery time to the largest customers by about a day."
-      },
-      {
-        "prompt": "What is the purpose of the reserve at Carrick?",
-        "category": "inference",
-        "choices": [
-          "To limit the damage if Dunmore closed",
-          "To store the items that sell slowly",
-          "To serve more of the customers in the south",
-          "To replace transfers between the sites"
-        ],
-        "answerIndex": 0,
-        "explanation": "A small reserve of fast-moving items at Carrick mitigates the risk of concentrating stock at one site."
-      }
-    ]
-  },
-  {
-    "id": "p7-288",
-    "documents": [
-      {
-        "type": "advertisement",
-        "title": "Linden Hall: a residential course in manuscript conservation",
-        "text": "For six days in September, Linden Hall will host a residential course in the conservation of paper and parchment manuscripts, taught by specialists from three national libraries. The course is designed for archivists, librarians and private collectors who already handle fragile documents and wish to learn how to preserve them properly, without making the common mistakes that have damaged so many collections.\n\nParticipants work in a fully equipped laboratory, with a maximum of twelve in each group so that every person receives individual attention. The morning sessions cover the chemistry of ink and the causes of deterioration; the afternoons are devoted to practical work, including cleaning, mending tears and constructing protective enclosures. Evenings are free, though many participants choose to join the informal discussions in the library after dinner.\n\nThe fee includes accommodation in the Hall's restored east wing, all meals and materials. Travel is not included. Those who need financial help may apply for one of four bursaries, funded by a charitable trust, which cover up to half the fee. Applicants should send a brief description of the collection in their care by 15 June. Because places are limited and past courses have been oversubscribed, we advise early application, though we cannot offer refunds after 1 August."
-      }
-    ],
-    "questions": [
-      {
-        "prompt": "What is the main purpose of the advertisement?",
-        "category": "main_idea",
-        "choices": [
-          "To promote a practical course on old documents",
-          "To sell restored manuscripts to private collectors",
-          "To announce the opening of a new national library",
-          "To recruit laboratory staff for Linden Hall now"
-        ],
-        "answerIndex": 0,
-        "explanation": "The ad promotes a six-day conservation course for those who handle fragile documents."
-      },
-      {
-        "prompt": "How are the afternoons spent?",
-        "category": "detail",
-        "choices": [
-          "In long lectures about the chemistry of ink",
-          "In visits to the three national libraries",
-          "In hands-on work like cleaning and mending",
-          "In informal talks in the library"
-        ],
-        "answerIndex": 2,
-        "explanation": "Afternoons are devoted to practical work including cleaning, mending tears and building enclosures."
-      },
-      {
-        "prompt": "What can be inferred about the group size?",
-        "category": "inference",
-        "choices": [
-          "It is increased when demand is very high",
-          "It is limited so teaching can be personal",
-          "It depends on the number of bursaries",
-          "It is restricted by the size of the library hall"
-        ],
-        "answerIndex": 1,
-        "explanation": "A maximum of twelve per group ensures 'individual attention'."
-      },
-      {
-        "prompt": "Which statement is NOT true?",
-        "category": "not_true",
-        "choices": [
-          "Bursaries may cover up to half of the fee",
-          "Lodging is in a restored east wing",
-          "Refunds are no longer given after 1 August",
-          "The fee covers travel to the Hall"
-        ],
-        "answerIndex": 3,
-        "explanation": "The ad says 'Travel is not included'."
       }
     ]
   },
@@ -249,18 +117,6 @@
       }
     ],
     "questions": [
-      {
-        "prompt": "What is the reviewer's main opinion?",
-        "category": "main_idea",
-        "choices": [
-          "The sequel repeats the first book's best scenes again",
-          "The trilogy should have ended with the first novel",
-          "The sequel is a restrained, bold departure",
-          "The sequel is far too crowded with action"
-        ],
-        "answerIndex": 2,
-        "explanation": "The review praises the quiet, patient book that avoids repeating the first."
-      },
       {
         "prompt": "What is said about the ending?",
         "category": "detail",
@@ -284,18 +140,6 @@
         ],
         "answerIndex": 3,
         "explanation": "The first was 'crowded with incident' and its prose 'sometimes strained for effect'."
-      },
-      {
-        "prompt": "What weakness does the reviewer identify?",
-        "category": "inference",
-        "choices": [
-          "The conversations are too short to matter much",
-          "Minor figures are thinly drawn, the foreman too",
-          "The plot is too complicated for readers to follow",
-          "The setting is unconvincing in several places there"
-        ],
-        "answerIndex": 1,
-        "explanation": "Several secondary characters are lightly sketched, and the foreman is allowed to fade."
       }
     ]
   },
@@ -344,18 +188,6 @@
         ],
         "answerIndex": 0,
         "explanation": "A smaller scheme 'would not have provided the affordable homes' the council must deliver."
-      },
-      {
-        "prompt": "What can be inferred about appeals?",
-        "category": "inference",
-        "choices": [
-          "They are accepted if residents object",
-          "They can be made at any time at all",
-          "They must rest on a flaw in the process",
-          "They are decided by the Planning Committee"
-        ],
-        "answerIndex": 2,
-        "explanation": "An appeal on grounds of disagreement alone will not succeed, so a procedural fault is needed."
       }
     ]
   },
@@ -369,18 +201,6 @@
       }
     ],
     "questions": [
-      {
-        "prompt": "What is the patient's main criticism?",
-        "category": "main_idea",
-        "choices": [
-          "The therapist gave unclear exercise instructions",
-          "The clinic was dirty and poorly lit throughout",
-          "The treatment did not improve his injury at all",
-          "Booking failed to warn him of a cancellation"
-        ],
-        "answerIndex": 3,
-        "explanation": "The appointment had been cancelled two days earlier with no notice."
-      },
       {
         "prompt": "Why was the patient seen on that day?",
         "category": "detail",
@@ -404,18 +224,6 @@
         ],
         "answerIndex": 2,
         "explanation": "Clinical care was 5 but reception was 2."
-      },
-      {
-        "prompt": "What does the official note indicate?",
-        "category": "inference",
-        "choices": [
-          "The complaint is passed on and unanswered",
-          "The patient has received an apology already",
-          "The booking system has been replaced already",
-          "The therapist is being formally investigated now"
-        ],
-        "answerIndex": 0,
-        "explanation": "It was referred to the Reception Manager and the response is pending."
       }
     ]
   },
@@ -429,18 +237,6 @@
       }
     ],
     "questions": [
-      {
-        "prompt": "What is the article mainly about?",
-        "category": "main_idea",
-        "choices": [
-          "How machine-made subtitles affect translators",
-          "The growing number of languages on streaming sites",
-          "The invention of software that detects sarcasm",
-          "A dispute between studios and viewers over price"
-        ],
-        "answerIndex": 0,
-        "explanation": "The article discusses how automation has changed translators' pay and role."
-      },
       {
         "prompt": "What does the software find difficult?",
         "category": "detail",
@@ -464,18 +260,6 @@
         ],
         "answerIndex": 1,
         "explanation": "Correcting a confidently wrong machine is slower than starting from nothing."
-      },
-      {
-        "prompt": "What do some translators think explains viewers' complaints?",
-        "category": "inference",
-        "choices": [
-          "Studios have cut the number of languages offered",
-          "Viewers prefer subtitles in only one language",
-          "Dialogue has become simpler in most recent series",
-          "Revising drafts yields a uniform style"
-        ],
-        "answerIndex": 3,
-        "explanation": "They see it as what happens when judgment is replaced by revision."
       }
     ]
   }

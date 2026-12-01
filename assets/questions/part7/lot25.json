@@ -25,12 +25,12 @@
         "prompt": "How will the money from the loan be used?",
         "category": "detail",
         "choices": [
-          "To mend the leaking roof of one wing",
-          "To buy sculptures from the rival institution",
           "To lower the price of membership subscriptions",
+          "To buy sculptures from the rival institution",
+          "To mend the leaking roof of one wing",
           "To print posters and annual reports"
         ],
-        "answerIndex": 0,
+        "answerIndex": 2,
         "explanation": "The sum is enough to repair the roof of the east wing."
       },
       {
@@ -70,18 +70,6 @@
     ],
     "questions": [
       {
-        "prompt": "What is the main purpose of the document?",
-        "category": "purpose",
-        "choices": [
-          "To confirm the number of guests who attended",
-          "To bill a client and explain a charge",
-          "To advertise a new wine package for events",
-          "To request a deposit for a future dinner event"
-        ],
-        "answerIndex": 1,
-        "explanation": "It is a statement of account with a note explaining the surcharge."
-      },
-      {
         "prompt": "Why was the late-finish surcharge applied?",
         "category": "detail",
         "choices": [
@@ -104,18 +92,6 @@
         ],
         "answerIndex": 0,
         "explanation": "She says she will gladly consider a dispute, provided a written request arrives before the due date."
-      },
-      {
-        "prompt": "What is NOT true according to the statement?",
-        "category": "not_true",
-        "choices": [
-          "Fourteen guests asked for a vegetarian substitute",
-          "The staff worked sixty hours in total overall",
-          "The balance is higher than the total of the items",
-          "A deposit has already been paid by the client"
-        ],
-        "answerIndex": 2,
-        "explanation": "Subtotal 8,872 minus a 2,000 deposit gives the 6,872 balance, so it is lower than the items' total."
       }
     ]
   },
@@ -129,18 +105,6 @@
       }
     ],
     "questions": [
-      {
-        "prompt": "What is the main purpose of the document?",
-        "category": "main_idea",
-        "choices": [
-          "To announce the cancellation of the whole forum",
-          "To list all the speakers for the whole summit",
-          "To explain how to reach the venue by train",
-          "To present a revised timetable for one day"
-        ],
-        "answerIndex": 3,
-        "explanation": "It gives a revised program for day two and lists the changes."
-      },
       {
         "prompt": "Where will the session on pharmaceutical compliance take place?",
         "category": "detail",
@@ -164,18 +128,6 @@
         ],
         "answerIndex": 2,
         "explanation": "The keynote 'has been moved from 2:00 p.m. to the morning'."
-      },
-      {
-        "prompt": "What is true about the closing reception?",
-        "category": "not_true",
-        "choices": [
-          "It will take place on the evening of day two",
-          "It was originally meant for 5:00 p.m.",
-          "It will come before the airport shuttles leave",
-          "It has been moved to the next morning"
-        ],
-        "answerIndex": 0,
-        "explanation": "It has been moved to the following morning, so it will not be on the evening of day two."
       }
     ]
   },
@@ -284,18 +236,6 @@
         ],
         "answerIndex": 3,
         "explanation": "She cannot remove the charge herself but can refer it to the disputes team."
-      },
-      {
-        "prompt": "What will happen to the disputed amount?",
-        "category": "detail",
-        "choices": [
-          "It will be deducted from next month's plan price",
-          "It will stay on hold until a decision",
-          "It will be refunded within the next hour",
-          "It will be added to a permanent roaming block"
-        ],
-        "answerIndex": 1,
-        "explanation": "The amount will be held while the disputes team decides."
       }
     ]
   },
@@ -344,18 +284,6 @@
         ],
         "answerIndex": 0,
         "explanation": "Delivering to an isolated address 'costs far more than the stamp'."
-      },
-      {
-        "prompt": "What does the last sentence suggest about some writers?",
-        "category": "inference",
-        "choices": [
-          "They want daily collection to continue unchanged",
-          "They plan to stop writing letters altogether soon",
-          "They might accept slower delivery calmly",
-          "They think that Tuesdays are the best days for mail"
-        ],
-        "answerIndex": 2,
-        "explanation": "A few concede that a slower post might suit the form."
       }
     ]
   },
@@ -464,18 +392,6 @@
         ],
         "answerIndex": 1,
         "explanation": "Costs were absorbed rather than passed on to customers, 'many of whom operate on tight margins'."
-      },
-      {
-        "prompt": "What does the chair say about the future dividend?",
-        "category": "inference",
-        "choices": [
-          "The dividend will increase again next year",
-          "The dividend will be abolished within two years",
-          "Shareholders will vote on the dividend in Gdańsk soon",
-          "A return to the old level is hoped for, not promised"
-        ],
-        "answerIndex": 3,
-        "explanation": "She expects a return within two years but says it would be misleading to call it a promise."
       }
     ]
   },
@@ -489,18 +405,6 @@
       }
     ],
     "questions": [
-      {
-        "prompt": "What is the main purpose of the page?",
-        "category": "purpose",
-        "choices": [
-          "To announce that the land will soon be sold",
-          "To advertise fruit trees for sale to the public",
-          "To describe the orchard and seek support",
-          "To report the results of a recent disease study"
-        ],
-        "answerIndex": 2,
-        "explanation": "The page tells its history and invites volunteers and donations."
-      },
       {
         "prompt": "How is money raised for tools?",
         "category": "detail",
@@ -524,18 +428,6 @@
         ],
         "answerIndex": 3,
         "explanation": "The lease expires in 2029 and nothing has been guaranteed."
-      },
-      {
-        "prompt": "What kind of help is requested from professionals?",
-        "category": "detail",
-        "choices": [
-          "Money to buy a new building for the council",
-          "Advice on fruit growing or leases",
-          "Teachers to run a school at the orchard",
-          "Builders to repair the library roof"
-        ],
-        "answerIndex": 1,
-        "explanation": "The orchard welcomes advice from anyone with experience in fruit-growing or negotiating leases."
       }
     ]
   }

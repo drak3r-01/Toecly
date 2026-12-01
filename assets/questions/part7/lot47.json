@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "p7-439",
+    "documents": [
+      {
+        "type": "notice",
+        "title": "Holiday opening hours",
+        "text": "NOTICE TO CUSTOMERS\n\nOur office will be closed for the holidays. We will close at 5:00 p.m. on Friday 23 December. We will open again on Tuesday 3 January at 9:00 a.m. During this time, nobody will answer the telephone.\n\nIf you have an urgent problem, please send an e-mail to help@brightpath.example. We will read all messages on 3 January. We will answer the most urgent ones first.\n\nCustomers who need a copy of a bill can print it from our website. You only need your customer number. It is on the top right of every bill.\n\nOur shop in the town centre will stay open. It will close only on 25 and 26 December and on 1 January. The shop is open from 10:00 a.m. to 6:00 p.m. on all other days.\n\nWe thank all our customers for a good year. We wish you a happy holiday.\n\nThe BrightPath Team"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is the purpose of the notice?",
+        "category": "purpose",
+        "choices": [
+          "To explain how to use the telephone",
+          "To ask customers to pay their bills early",
+          "To announce that a new shop will open",
+          "To tell customers when the office is closed"
+        ],
+        "answerIndex": 3,
+        "explanation": "The notice gives the dates when the office is closed and the date it opens again."
+      },
+      {
+        "prompt": "How can a customer get a copy of a bill during the holidays?",
+        "category": "detail",
+        "choices": [
+          "By calling the office on 3 January",
+          "By printing it from the website",
+          "By asking for it at the telephone desk",
+          "By waiting for it to come by post"
+        ],
+        "answerIndex": 1,
+        "explanation": "The notice says that customers can print a bill from the website with their customer number."
+      },
+      {
+        "prompt": "What can be inferred about the shop in the town centre?",
+        "category": "inference",
+        "choices": [
+          "It can help customers while the office is closed",
+          "It stays closed for the whole holiday period",
+          "It opens only in the evening during the holiday",
+          "It is bigger than the office in the building"
+        ],
+        "answerIndex": 0,
+        "explanation": "The shop stays open on most days, so customers can go there when the office is closed."
+      }
+    ]
+  },
+  {
+    "id": "p7-440",
+    "documents": [
+      {
+        "type": "email",
+        "title": "Your hotel booking",
+        "text": "To: Maria Lopes\nFrom: Seaview Hotel\nSubject: Your hotel booking\n\nDear Ms. Lopes,\n\nThank you for your booking. We are happy to confirm your stay at the Seaview Hotel.\n\nArrival: Friday 14 June\nDeparture: Sunday 16 June\nRoom: one double room with a view of the sea\nPrice: 90 euros a night\n\nYou can arrive at any time after 2:00 p.m. If you arrive after 10:00 p.m., please tell us before. Then we will keep the front door open for you.\n\nBreakfast is not in the price. It costs 8 euros for each person. You can have it from 7:00 to 10:00 a.m. in our restaurant.\n\nYou can change your booking until Wednesday 12 June at no cost. After that day, you will pay for the first night.\n\nWe look forward to seeing you.\n\nBest wishes,\nTom Baker\nSeaview Hotel"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why did Mr. Baker write to Ms. Lopes?",
+        "category": "purpose",
+        "choices": [
+          "To ask her to pay for breakfast",
+          "To confirm a room reservation",
+          "To offer her a cheaper room",
+          "To tell her about a change of date"
+        ],
+        "answerIndex": 1,
+        "explanation": "The e-mail begins by confirming her stay and then gives the details of the booking."
+      },
+      {
+        "prompt": "What should Ms. Lopes do if she will arrive at 11:00 p.m.?",
+        "category": "inference",
+        "choices": [
+          "Have breakfast at the restaurant",
+          "Pay for the first night in advance",
+          "Ask for a room with a view",
+          "Tell the hotel before she comes"
+        ],
+        "answerIndex": 3,
+        "explanation": "Guests who arrive after 10:00 p.m. must tell the hotel before."
+      },
+      {
+        "prompt": "What is NOT included in the price of 90 euros?",
+        "category": "not_true",
+        "choices": [
+          "A room with a double bed",
+          "A view of the sea from the room",
+          "Breakfast in the restaurant",
+          "A stay of two nights in June"
+        ],
+        "answerIndex": 2,
+        "explanation": "The e-mail says that breakfast is not in the price."
+      }
+    ]
+  },
+  {
+    "id": "p7-441",
+    "documents": [
+      {
+        "type": "advertisement",
+        "title": "Summer sale at Pedal Point",
+        "text": "SUMMER SALE AT PEDAL POINT\n\nDo you want to ride to work this summer? Come to Pedal Point and find the right bicycle for you. We are on Station Road, next to the post office.\n\nThis month, all city bicycles cost 20 percent less. Our best bicycle, the Urban 300, now costs 240 euros. It has a light and a basket. It also comes with a free lock.\n\nWe also sell helmets, bags and rain jackets. Customers who buy a bicycle get 10 euros off any other item.\n\nOur workshop can repair any bicycle. A small repair takes one day, and a big repair takes up to three days. We check your bicycle for free if you bought it from us.\n\nThe shop is open from Monday to Saturday, 9:00 a.m. to 6:00 p.m. On Sundays, we are closed.\n\nVisit our website to see all our bicycles."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is the advertisement about?",
+        "category": "main_idea",
+        "choices": [
+          "A race for people who cycle to work",
+          "A shop with lower prices on bicycles",
+          "A new road near the post office",
+          "A class about how to repair a bicycle"
+        ],
+        "answerIndex": 1,
+        "explanation": "The advertisement presents a summer sale at a bicycle shop."
+      },
+      {
+        "prompt": "What do customers receive with the Urban 300?",
+        "category": "detail",
+        "choices": [
+          "A rain jacket",
+          "A free lock",
+          "A small helmet",
+          "A light bag"
+        ],
+        "answerIndex": 1,
+        "explanation": "The advertisement says that the bicycle comes with a free lock."
+      },
+      {
+        "prompt": "What can be inferred about Pedal Point?",
+        "category": "inference",
+        "choices": [
+          "It is far away from the train station",
+          "It is open every day of the whole week",
+          "It sells only bicycles for small children",
+          "It looks after the bicycles that it sells"
+        ],
+        "answerIndex": 3,
+        "explanation": "It checks a bicycle for free if it was bought there, and it has a workshop for repairs."
+      }
+    ]
+  },
+  {
+    "id": "p7-442",
+    "documents": [
+      {
+        "type": "memo",
+        "title": "New lunch hours",
+        "text": "MEMO\n\nTo: All employees\nFrom: Samira Qadir, Office Manager\nDate: 4 March\nSubject: New lunch hours\n\nFrom Monday 11 March, we will have two lunch times. This will make the cafeteria less busy.\n\nGroup A will have lunch from 12:00 to 12:45. Group B will have lunch from 12:45 to 1:30. You can find your group on the list next to the cafeteria door. Employees in the sales department are in Group A. Employees in the finance department are in Group B.\n\nThe telephones must always have someone at the desk. So please do not go to lunch at the same time as the other person in your team. If you want to change groups, please speak to me before Friday.\n\nThe cafeteria will also have a new menu. There will be a hot meal, a salad and a sandwich every day. A meal costs 6 euros. You can pay with your staff card.\n\nThank you for your help.\n\nSamira"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why are there two lunch times?",
+        "category": "detail",
+        "choices": [
+          "To save money on food in the shop",
+          "To make the cafeteria less crowded",
+          "To give the sales team more time",
+          "To help the finance team finish early"
+        ],
+        "answerIndex": 1,
+        "explanation": "The memo says that two lunch times will make the cafeteria less busy."
+      },
+      {
+        "prompt": "What should an employee do to change groups?",
+        "category": "detail",
+        "choices": [
+          "Pay six euros at the cafeteria desk",
+          "Speak to the office manager before Friday",
+          "Write to the head of the finance team",
+          "Sign the list next to the cafeteria door"
+        ],
+        "answerIndex": 1,
+        "explanation": "The memo asks employees to speak to Samira before Friday."
+      },
+      {
+        "prompt": "Why must teams not go to lunch at the same time?",
+        "category": "inference",
+        "choices": [
+          "The cafeteria would be too small",
+          "Someone has to answer the phones",
+          "The groups would have different menus",
+          "The managers would be absent"
+        ],
+        "answerIndex": 1,
+        "explanation": "The telephones must always have someone at the desk."
+      }
+    ]
+  },
+  {
+    "id": "p7-443",
+    "documents": [
+      {
+        "type": "web_page",
+        "title": "Maple Library: new services",
+        "text": "MAPLE LIBRARY | Welcome\n\nMaple Library has new services for everyone in the town. Please read about them below.\n\nLonger opening hours: The library is now open until 8:00 p.m. from Monday to Thursday. On Friday and Saturday, it closes at 5:00 p.m. It is closed on Sunday.\n\nFree internet: All members can use our computers for one hour every day. You can also use the wireless network on your own phone or laptop. Just ask for the password at the desk.\n\nBooks for children: The children's room has 500 new books. There is a story hour for young children every Saturday at 10:00 a.m.\n\nHow to join: Joining is free. You must be a resident of the town. Please bring a photo card and a bill with your address. You will get your library card at once.\n\nQuestions? Call us on 555 0182 or visit us at 12 Maple Street."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Who can join the library?",
+        "category": "detail",
+        "choices": [
+          "People who pay a yearly fee",
+          "Only children and their parents",
+          "Anyone who owns a laptop",
+          "People who live in the town"
+        ],
+        "answerIndex": 3,
+        "explanation": "Joining is free, but members must be residents of the town."
+      },
+      {
+        "prompt": "When can members use the library until 8:00 p.m.?",
+        "category": "detail",
+        "choices": [
+          "Every day of the week",
+          "On Friday and Saturday",
+          "From Monday to Thursday",
+          "Only on Sunday evening"
+        ],
+        "answerIndex": 2,
+        "explanation": "The library is open until 8:00 p.m. from Monday to Thursday."
+      },
+      {
+        "prompt": "What can be inferred about the story hour?",
+        "category": "inference",
+        "choices": [
+          "It takes place early on Sunday morning",
+          "It is planned for children before school age",
+          "It is held every evening after work",
+          "It is open only to the parents of members"
+        ],
+        "answerIndex": 1,
+        "explanation": "The page says there is a story hour for young children on Saturday at 10:00 a.m."
+      }
+    ]
+  },
+  {
+    "id": "p7-444",
+    "documents": [
+      {
+        "type": "letter",
+        "title": "Welcome to Lakeside Apartments",
+        "text": "Lakeside Apartments\n15 Harbour Road\n\n5 September\n\nDear Mr. Evans,\n\nWelcome to Lakeside Apartments! We hope that you will be happy in your new home. Here is some useful information.\n\nYour keys are ready. You can collect them from the office on Monday 9 September. The office is open from 9:00 a.m. to 4:00 p.m. Please bring your photo card and the signed contract.\n\nThe rent is 750 euros a month. Please pay it by the first day of every month. You can pay by bank transfer. Our bank details are on the contract.\n\nThere is a laundry room in the basement. It is open every day from 7:00 a.m. to 9:00 p.m. Bicycles can be left in the room behind the building. Please do not leave them in the hall.\n\nIf something breaks in your apartment, call Mr. Dunn on 555 0123. He will come to help you within two days.\n\nBest wishes,\nHelen Park\nBuilding Manager"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why did Ms. Park write to Mr. Evans?",
+        "category": "purpose",
+        "choices": [
+          "To give a new tenant some information",
+          "To ask him to pay his late rent now",
+          "To tell him about a broken window",
+          "To invite him to a party for tenants"
+        ],
+        "answerIndex": 0,
+        "explanation": "The letter welcomes a new tenant and explains keys, rent and rules."
+      },
+      {
+        "prompt": "What must Mr. Evans bring to the office on 9 September?",
+        "category": "detail",
+        "choices": [
+          "The rent for the first month in cash",
+          "The keys to his old apartment door",
+          "A photo card and the signed contract",
+          "A letter from his bank manager"
+        ],
+        "answerIndex": 2,
+        "explanation": "The letter asks him to bring a photo card and the signed contract."
+      },
+      {
+        "prompt": "What can be inferred about Mr. Dunn?",
+        "category": "inference",
+        "choices": [
+          "He gives out the keys to new tenants",
+          "He is the owner of the whole building",
+          "He looks after repairs in the building",
+          "He lives in the apartment next door"
+        ],
+        "answerIndex": 2,
+        "explanation": "Residents are told to call Mr. Dunn when something breaks, and he will come to help within two days."
+      }
+    ]
+  },
+  {
+    "id": "p7-445",
+    "documents": [
+      {
+        "type": "text_message",
+        "title": "Messages between Ken and Dana",
+        "text": "Ken [8:12]: Good morning, Dana. I am on the bus, but there is a lot of traffic.\n\nDana [8:13]: Oh no. What time will you get here?\n\nKen [8:15]: I think at 9:15, maybe later. Sorry. The meeting with Mr. Fox starts at 9:00, right?\n\nDana [8:16]: Yes, at 9:00 in Room 4. Do you want me to tell him?\n\nKen [8:18]: Yes, please. Can he start with the sales report? I have it in my bag. I can give it to you when I arrive.\n\nDana [8:19]: Better idea: send it to me by e-mail now. I will print it and take it to the room.\n\nKen [8:21]: Good idea! I am sending it now. It is a file called \"Sales_May\".\n\nDana [8:23]: Got it. I will see you in the meeting. Don't run!\n\nKen [8:24]: Thank you so much. I will bring you a coffee later."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What problem does Ken have?",
+        "category": "main_idea",
+        "choices": [
+          "He has lost his bag on the bus",
+          "He will be late for a meeting",
+          "He cannot find the meeting room",
+          "He forgot to write a report"
+        ],
+        "answerIndex": 1,
+        "explanation": "Ken is on a bus in heavy traffic and expects to arrive after the meeting starts."
+      },
+      {
+        "prompt": "What will Dana do with the report?",
+        "category": "detail",
+        "choices": [
+          "Read it to Ken on the telephone",
+          "Send it to Mr. Fox by taxi today",
+          "Print it and bring it to the meeting",
+          "Keep it until the following day"
+        ],
+        "answerIndex": 2,
+        "explanation": "Dana says that she will print the report and take it to the room."
+      },
+      {
+        "prompt": "What can be inferred about Ken's offer to bring a coffee?",
+        "category": "inference",
+        "choices": [
+          "He will arrive before nine o'clock",
+          "He is going to meet a client",
+          "He is hungry after the meeting",
+          "He wants to thank Dana for her help"
+        ],
+        "answerIndex": 3,
+        "explanation": "Ken says it after Dana agrees to help him, so it is a way to thank her."
+      }
+    ]
+  },
+  {
+    "id": "p7-446",
+    "documents": [
+      {
+        "type": "online_chat",
+        "title": "IT help desk chat",
+        "text": "Help Desk Chat\n\nEva Marsh [2:01 p.m.]: Hello. I cannot open my e-mail. The screen says my password is wrong.\n\nIT Help [2:02 p.m.]: Hello Eva. I am sorry about that. Did you change your password this week?\n\nEva Marsh [2:03 p.m.]: Yes, on Monday. The system asked me to do it.\n\nIT Help [2:04 p.m.]: I see. Sometimes the old password stays on the phone. Do you check your e-mail on your phone?\n\nEva Marsh [2:05 p.m.]: Yes, I do.\n\nIT Help [2:06 p.m.]: Then please go to the settings on your phone. Enter the new password there. After that, the problem should stop.\n\nEva Marsh [2:09 p.m.]: It works now! Thank you.\n\nIT Help [2:10 p.m.]: You are welcome. Please remember that you must change your password again in three months. We will send you a reminder."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why does Eva write to the help desk?",
+        "category": "purpose",
+        "choices": [
+          "She wants a new telephone",
+          "She cannot get into her e-mail",
+          "She lost her password last year",
+          "She needs help with a printer"
+        ],
+        "answerIndex": 1,
+        "explanation": "Eva says that she cannot open her e-mail because the password is wrong."
+      },
+      {
+        "prompt": "What caused the problem?",
+        "category": "inference",
+        "choices": [
+          "Eva wrote her name wrongly",
+          "The e-mail system was closed",
+          "The phone still had the old password",
+          "The help desk changed the password"
+        ],
+        "answerIndex": 2,
+        "explanation": "The old password stayed on her phone after she changed it."
+      },
+      {
+        "prompt": "What will the help desk do in three months?",
+        "category": "detail",
+        "choices": [
+          "Call Eva at home in the evening",
+          "Close her e-mail account at once",
+          "Give Eva a new phone for work",
+          "Remind Eva to change her password"
+        ],
+        "answerIndex": 3,
+        "explanation": "The help desk says that it will send a reminder."
+      }
+    ]
+  },
+  {
+    "id": "p7-447",
+    "documents": [
+      {
+        "type": "review",
+        "title": "Review: Brewmaster coffee machine",
+        "text": "Brewmaster Home Coffee Machine: four stars\n\nI bought this coffee machine three months ago for our small office. There are six of us, and we all drink a lot of coffee. I wanted a machine that is easy to use, and this one is.\n\nIt is simple to start. You put in water and coffee, and you press one button. The coffee is ready in two minutes. The coffee tastes very good, and the machine is quiet. It also looks nice on our kitchen table.\n\nThere are two small problems. First, the water tank is small. We must fill it every morning and again after lunch. Second, cleaning takes a long time. You must wash five different parts every week.\n\nThe price was 85 euros, which I think is fair. The company also gave us a two-year guarantee.\n\nI would buy this machine again. It is good for a small office, but it is not right for a large one."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why did the reviewer buy the machine?",
+        "category": "detail",
+        "choices": [
+          "For a large restaurant",
+          "As a gift for a friend",
+          "For use in a small office",
+          "To use at home alone"
+        ],
+        "answerIndex": 2,
+        "explanation": "The reviewer bought it for a small office with six people."
+      },
+      {
+        "prompt": "What does the reviewer dislike about the machine?",
+        "category": "detail",
+        "choices": [
+          "The price is too high for it",
+          "It is very loud in the office",
+          "The coffee is not very hot",
+          "Cleaning it takes a long time"
+        ],
+        "answerIndex": 3,
+        "explanation": "The reviewer says that cleaning takes a long time because there are five parts to wash."
+      },
+      {
+        "prompt": "What can be inferred about a large office?",
+        "category": "inference",
+        "choices": [
+          "It would like the small water tank",
+          "It would not need any coffee",
+          "It would find the machine very cheap",
+          "A bigger machine would suit it better"
+        ],
+        "answerIndex": 3,
+        "explanation": "The reviewer says that the machine is good for a small office but not for a large one, and the water tank is small."
+      }
+    ]
+  },
+  {
+    "id": "p7-448",
+    "documents": [
+      {
+        "type": "job_ad",
+        "title": "Receptionist wanted",
+        "text": "RECEPTIONIST WANTED\n\nHarper Dental Clinic is looking for a friendly receptionist. The clinic is in the centre of Westfield, near the train station.\n\nYour work will be to welcome patients and answer the telephone. You will also make appointments on the computer and give patients information about our prices. Sometimes you will help the dentists with letters.\n\nYou must speak English well. A second language, such as Spanish, is a plus but is not necessary. You must be polite and well organised. You should be able to use a computer. We will train you to use our booking program.\n\nThe job is full time. You will work from Monday to Friday, 8:30 a.m. to 5:00 p.m. You will have a one-hour lunch break. The pay is 14 euros an hour. You will have 25 days of holiday every year.\n\nTo apply, send your CV to Dr. Anita Harper at jobs@harperdental.example. The last day to apply is 20 April."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What will the receptionist do?",
+        "category": "detail",
+        "choices": [
+          "Take photographs of teeth",
+          "Clean the dentists' rooms",
+          "Make appointments for patients",
+          "Sell medicine to visitors"
+        ],
+        "answerIndex": 2,
+        "explanation": "The job includes making appointments on the computer."
+      },
+      {
+        "prompt": "What is NOT required for the job?",
+        "category": "not_true",
+        "choices": [
+          "Knowledge of a second language",
+          "Good spoken English at work",
+          "Polite manners with patients",
+          "Basic skills with a computer"
+        ],
+        "answerIndex": 0,
+        "explanation": "The advertisement says that a second language is a plus but is not necessary."
+      },
+      {
+        "prompt": "What can be inferred about the booking program?",
+        "category": "inference",
+        "choices": [
+          "New employees will learn how to use it",
+          "It is sold to patients at the clinic",
+          "It is too difficult for most dentists",
+          "It is free for all of the patients"
+        ],
+        "answerIndex": 0,
+        "explanation": "The clinic says that it will train the receptionist to use the program."
+      }
+    ]
+  },
+  {
+    "id": "p7-449",
+    "documents": [
+      {
+        "type": "schedule",
+        "title": "Bus timetable: Route 12",
+        "text": "CITY BUS SERVICE | ROUTE 12\nWestfield Station to Park Hospital\n\nMonday to Friday\nWestfield Station: 7:00, 7:30, 8:00, 8:30, then every 30 minutes until 6:00 p.m.\nMarket Square: 10 minutes after the station\nPark Hospital: 25 minutes after the station\n\nSaturday\nThe first bus leaves at 8:00 a.m. The last bus leaves at 4:00 p.m. A bus leaves every 45 minutes.\n\nSunday and public holidays\nThere is no service on Route 12. Please use Route 14, which goes to the hospital from the City Library every hour.\n\nTickets\nA single ticket costs 2 euros. A day ticket costs 5 euros. Children under 6 travel free. You can buy tickets from the driver. You can also use the city bus card.\n\nInformation\nCall 555 0140 or visit the website. All buses have space for wheelchairs."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "How often does the bus run on weekday mornings after 8:30?",
+        "category": "detail",
+        "choices": [
+          "Once every hour",
+          "Every ten minutes",
+          "Every forty minutes",
+          "Every half hour"
+        ],
+        "answerIndex": 3,
+        "explanation": "The timetable says every 30 minutes after 8:30 on Monday to Friday."
+      },
+      {
+        "prompt": "What should a traveller do on Sunday?",
+        "category": "detail",
+        "choices": [
+          "Take Route 14 from the City Library",
+          "Wait for the first bus at 8:00",
+          "Buy a ticket from the hospital",
+          "Use the wheelchair space on Route 12"
+        ],
+        "answerIndex": 0,
+        "explanation": "There is no service on Route 12 on Sunday, so travellers should use Route 14."
+      },
+      {
+        "prompt": "What can be inferred about Market Square?",
+        "category": "inference",
+        "choices": [
+          "It is closed to buses on Saturdays",
+          "It is between the station and the hospital",
+          "It is the final stop on the whole route",
+          "It is next to the City Library building"
+        ],
+        "answerIndex": 1,
+        "explanation": "The bus reaches Market Square 10 minutes and the hospital 25 minutes after the station."
+      }
+    ]
+  },
+  {
+    "id": "p7-450",
+    "documents": [
+      {
+        "type": "form",
+        "title": "Customer feedback form",
+        "text": "CITY SHOES | CUSTOMER FEEDBACK FORM\n\nName: Peter Morgan\nDate of visit: Saturday 7 October\nStore: City Shoes, Elm Street\n\nPlease tell us about your visit.\n\n1. How did you hear about our store?\nFrom a friend\n\n2. What did you buy?\nA pair of black leather shoes, size 43\n\n3. How good was our service? (1 = poor, 5 = excellent)\nStaff friendliness: 5\nSpeed of service: 3\nChoice of shoes: 4\n\n4. Comments\nThe staff were very polite and helped me find the right size. However, I waited for fifteen minutes to pay. There was only one person at the cash desk, and the line was long. The shoes are very comfortable. I will come back, but please open another cash desk on Saturdays.\n\nWould you like us to contact you? Yes\nE-mail: p.morgan@mailbox.example"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What did Mr. Morgan like about the store?",
+        "category": "detail",
+        "choices": [
+          "The friendly staff",
+          "The short lines",
+          "The low prices",
+          "The large car park"
+        ],
+        "answerIndex": 0,
+        "explanation": "He gave the highest score for staff friendliness and said that they were polite."
+      },
+      {
+        "prompt": "What does Mr. Morgan suggest?",
+        "category": "detail",
+        "choices": [
+          "Selling more kinds of shoes in the store",
+          "Closing the store earlier on Saturdays",
+          "Opening a second cash desk on Saturdays",
+          "Giving a discount to friends of staff"
+        ],
+        "answerIndex": 2,
+        "explanation": "He asks the store to open another cash desk on Saturdays."
+      },
+      {
+        "prompt": "What can be inferred about Mr. Morgan?",
+        "category": "inference",
+        "choices": [
+          "He will probably shop at the store again",
+          "He was not able to find his size",
+          "He lives far away from the store",
+          "He learned about the store online"
+        ],
+        "answerIndex": 0,
+        "explanation": "He says that he will come back, and he is happy with the shoes and the staff."
+      }
+    ]
+  },
+  {
+    "id": "p7-451",
+    "documents": [
+      {
+        "type": "email",
+        "title": "Change of delivery date",
+        "text": "To: Customer Service, Greenfield Furniture\nFrom: Laura Chen\nSubject: Change of delivery date\n\nDear Sir or Madam,\n\nI ordered a table and four chairs from your shop on 2 May. My order number is 55820. You told me that the furniture would arrive on Thursday 16 May between 9:00 a.m. and 1:00 p.m.\n\nUnfortunately, I must travel for work next week, and I will not be at home on that day. Can you deliver the furniture on Monday 20 May instead? I will be at home all day.\n\nMy apartment is on the third floor, and there is no lift. Please tell the delivery men. The table is heavy, so I think that two men are needed.\n\nPlease send me an e-mail to say if the new date is possible. You can also call me on 555 0166 after 6:00 p.m.\n\nThank you for your help.\n\nBest regards,\nLaura Chen"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why does Ms. Chen write to the shop?",
+        "category": "purpose",
+        "choices": [
+          "To ask for a much lower price",
+          "To ask for a different delivery day",
+          "To cancel her order for a table",
+          "To complain about a broken chair"
+        ],
+        "answerIndex": 1,
+        "explanation": "She asks if the furniture can come on 20 May instead of 16 May."
+      },
+      {
+        "prompt": "Why will Ms. Chen be away on 16 May?",
+        "category": "detail",
+        "choices": [
+          "She will be at the shop",
+          "She is moving to another city",
+          "She has to travel for her job",
+          "She is visiting a friend"
+        ],
+        "answerIndex": 2,
+        "explanation": "She says that she must travel for work next week."
+      },
+      {
+        "prompt": "What can be inferred about the delivery men?",
+        "category": "inference",
+        "choices": [
+          "They will have to carry it up the stairs",
+          "They will take the old furniture away",
+          "They will come on Thursday morning",
+          "They will install a new lift first"
+        ],
+        "answerIndex": 0,
+        "explanation": "The apartment is on the third floor with no lift, so they must use the stairs."
+      }
+    ]
+  },
+  {
+    "id": "p7-452",
+    "documents": [
+      {
+        "type": "notice",
+        "title": "Lift repair",
+        "text": "NOTICE TO RESIDENTS\n\nThe lift in our building will not work next week. A company is going to put in new parts. The work will start on Monday 6 November at 8:00 a.m. It will finish on Friday 10 November at 5:00 p.m.\n\nDuring this time, please use the stairs. We know that this is difficult for some people. If you cannot use the stairs, please call the building manager, Mr. Rossi, on 555 0192 before Friday 3 November. He will help you.\n\nPlease do not leave bags or boxes on the stairs. They can be dangerous. Delivery companies will bring parcels to the ground floor only. You can collect them from the manager's office.\n\nThe company will also paint the walls of the lift. There will be a small smell for a day or two. We will keep the windows in the hall open.\n\nWe are sorry for the trouble. The new lift will be quieter and safer.\n\nThe Management"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is the notice about?",
+        "category": "main_idea",
+        "choices": [
+          "Repairs to a lift and what residents must do",
+          "A new rule about leaving boxes on stairs",
+          "A meeting for all of the residents",
+          "A change of the building manager"
+        ],
+        "answerIndex": 0,
+        "explanation": "The notice explains the lift work and gives advice for the week."
+      },
+      {
+        "prompt": "What should a resident do if he cannot use the stairs?",
+        "category": "detail",
+        "choices": [
+          "Call the building manager before 3 November",
+          "Ask a delivery company for some help",
+          "Wait for the new lift until Friday",
+          "Leave a message in the entrance hall"
+        ],
+        "answerIndex": 0,
+        "explanation": "Such residents should call Mr. Rossi before Friday 3 November."
+      },
+      {
+        "prompt": "What can be inferred about the new lift?",
+        "category": "inference",
+        "choices": [
+          "It will be slower than the old one",
+          "It will be better than the old one",
+          "It will be smaller than the old one",
+          "It will have a bigger mirror inside"
+        ],
+        "answerIndex": 1,
+        "explanation": "The notice says that the new lift will be quieter and safer, so it will be better than the old one."
+      }
+    ]
+  },
+  {
+    "id": "p7-453",
+    "documents": [
+      {
+        "type": "article",
+        "title": "Local bakery opens a second shop",
+        "text": "Local Bakery Opens a Second Shop\n\nSunrise Bakery opened its second shop on Saturday. The new shop is on Queen Street, near the bus station. More than two hundred people came on the first day.\n\nThe bakery started eight years ago in the old town. The owner, Ms. Nina Alvarez, was a teacher before that. She loved to bake bread at home for her friends. Her friends told her to open a shop, and she did.\n\n\"I never thought the bakery would grow so fast,\" she said. \"We make everything fresh every morning. Our customers like that.\"\n\nThe new shop sells the same bread, cakes and sandwiches as the first one. It also has a small cafe with ten tables. Ms. Alvarez has hired six new workers for the shop.\n\nTo celebrate, the bakery gave each customer a free cup of coffee on Saturday. It will give a free cake to anyone who comes this week with a friend.\n\nThe shop is open every day from 6:30 a.m. to 7:00 p.m."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is the article mainly about?",
+        "category": "main_idea",
+        "choices": [
+          "The opening of a new bakery shop",
+          "The closing of an old school",
+          "A new bus line to the town",
+          "A cooking class for teachers"
+        ],
+        "answerIndex": 0,
+        "explanation": "The article reports that Sunrise Bakery opened a second shop."
+      },
+      {
+        "prompt": "What did Ms. Alvarez do before she opened the bakery?",
+        "category": "detail",
+        "choices": [
+          "She ran a small cafe in town",
+          "She worked at a bus station",
+          "She worked as a teacher",
+          "She sold cakes on the internet"
+        ],
+        "answerIndex": 2,
+        "explanation": "The article says that she was a teacher before."
+      },
+      {
+        "prompt": "What can be inferred about the bakery?",
+        "category": "inference",
+        "choices": [
+          "It is open only on Saturday mornings",
+          "It sells only cakes and coffee",
+          "It will close its first shop soon",
+          "It has been very successful so far"
+        ],
+        "answerIndex": 3,
+        "explanation": "It opened a second shop and hired six new workers after it grew fast."
+      }
+    ]
+  },
+  {
+    "id": "p7-454",
+    "documents": [
+      {
+        "type": "advertisement",
+        "title": "Cooking class for beginners",
+        "text": "LEARN TO COOK WITH CHEF MARCO\n\nDo you want to cook better meals at home? Join our evening classes at Tasty Corner Cooking School. The classes are for beginners. You do not need any experience.\n\nEach class lasts two hours. In every class, you will make a full meal with Chef Marco. Then you will eat it together with the other students. You will learn easy recipes for soups, pasta and fish, and also cakes.\n\nThe next course starts on Wednesday 4 September. There are six classes, and each one is on a Wednesday from 6:30 to 8:30 p.m. The price of the course is 180 euros. This price includes all food and a free apron.\n\nEach class has only eight students, so Chef Marco can help everyone. Please sign up early. Last time, all the places were taken in one week.\n\nTo book, call 555 0177 or write to info@tastycorner.example. You can pay by card on the first evening."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Who are the classes for?",
+        "category": "detail",
+        "choices": [
+          "Chefs who work in restaurants",
+          "People who are new to cooking",
+          "Children younger than ten",
+          "Owners of large restaurants"
+        ],
+        "answerIndex": 1,
+        "explanation": "The advertisement says the classes are for beginners and need no experience."
+      },
+      {
+        "prompt": "What is included in the price of the course?",
+        "category": "detail",
+        "choices": [
+          "A visit to a restaurant",
+          "All the food and an apron",
+          "A book with all the recipes",
+          "A set of pans to take home"
+        ],
+        "answerIndex": 1,
+        "explanation": "The price includes all food and a free apron."
+      },
+      {
+        "prompt": "Why should people sign up early?",
+        "category": "inference",
+        "choices": [
+          "The course will end soon",
+          "The classes are very popular",
+          "Chef Marco will leave the school",
+          "The price will be lower later"
+        ],
+        "answerIndex": 1,
+        "explanation": "Each class is small, and last time all the places were taken in one week."
+      }
+    ]
+  },
+  {
+    "id": "p7-455",
+    "documents": [
+      {
+        "type": "email",
+        "title": "Interview invitation",
+        "text": "To: Jonas Weber\nFrom: Anna Ruiz, Human Resources\nSubject: Interview for the sales assistant job\n\nDear Mr. Weber,\n\nThank you for your application for the job of sales assistant. We liked your CV. We would like to meet you.\n\nThe interview will be on Tuesday 12 March at 10:30 a.m. It will be at our head office, 40 Bridge Street, on the second floor. The interview will take about 45 minutes. You will meet me and Mr. Alan Reed, the sales manager.\n\nPlease bring a photo card. Please also bring two letters from people you worked with before. If you can, bring some examples of your work.\n\nYou can park in the car park behind the building. Please tell the receptionist your name when you arrive.\n\nIf you cannot come on this date, please write to me before Friday. Then we will find another time.\n\nWe look forward to meeting you.\n\nBest regards,\nAnna Ruiz\nHuman Resources"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is the purpose of the e-mail?",
+        "category": "purpose",
+        "choices": [
+          "To refuse a candidate's application",
+          "To ask a candidate for a new CV",
+          "To offer a candidate the new job",
+          "To invite a candidate to an interview"
+        ],
+        "answerIndex": 3,
+        "explanation": "The e-mail gives the date and place of an interview for the job."
+      },
+      {
+        "prompt": "Who will Mr. Weber meet at the interview?",
+        "category": "detail",
+        "choices": [
+          "Only the head of the whole company",
+          "The receptionist and the company owner",
+          "Two people who worked with him before",
+          "The sales manager and a colleague from HR"
+        ],
+        "answerIndex": 3,
+        "explanation": "He will meet Ms. Ruiz and Mr. Reed, the sales manager."
+      },
+      {
+        "prompt": "Why does Ms. Ruiz ask Mr. Weber to bring examples of his work?",
+        "category": "inference",
+        "choices": [
+          "To choose the room for the interview",
+          "To check the date of his last job",
+          "To see what kind of work he can do",
+          "To copy them for the other candidates"
+        ],
+        "answerIndex": 2,
+        "explanation": "Examples of his work show what he can do, which helps the company to decide if he is right for the job."
+      }
+    ]
+  },
+  {
+    "id": "p7-456",
+    "documents": [
+      {
+        "type": "memo",
+        "title": "Parking permits",
+        "text": "MEMO\n\nTo: All staff\nFrom: Facilities Department\nDate: 1 June\nSubject: New parking permits\n\nFrom 1 July, all staff must have a parking permit to use the company car park. The permit is a small card that you put in your car window.\n\nTo get a permit, fill in the form on the staff website. You need to write your name, your car number and your department. It takes about five minutes. After that, collect your permit from the Facilities Department on the ground floor. The office is open from 9:00 to 11:00 a.m. every day.\n\nThe first permit is free. A new one costs 10 euros if you lose it.\n\nWe have 120 places for 200 employees. For this reason, we ask people who live near the office to come by bus or bicycle. Staff who do so will get a free coffee voucher every month.\n\nCars without a permit will be moved after 1 July.\n\nThank you for your help."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What must employees do to get a permit?",
+        "category": "detail",
+        "choices": [
+          "Show their car to the guard at the gate",
+          "Ask their department manager",
+          "Pay ten euros at the office",
+          "Fill in a form on the staff website"
+        ],
+        "answerIndex": 3,
+        "explanation": "They must fill in the form online and then collect the permit."
+      },
+      {
+        "prompt": "Why does the company ask some people to come by bus or bicycle?",
+        "category": "detail",
+        "choices": [
+          "Permits are too expensive for staff",
+          "The car park will be closed for repairs",
+          "Cars are not allowed in the town",
+          "There are fewer places than employees"
+        ],
+        "answerIndex": 3,
+        "explanation": "There are 120 places for 200 employees."
+      },
+      {
+        "prompt": "What can be inferred about employees who leave their cars without a permit?",
+        "category": "inference",
+        "choices": [
+          "Their cars may be moved out of the car park",
+          "They will have to pay for a new card",
+          "They will lose their places for a month",
+          "They will get a free coffee voucher"
+        ],
+        "answerIndex": 0,
+        "explanation": "The memo says that cars without a permit will be moved after 1 July."
+      }
+    ]
+  },
+  {
+    "id": "p7-457",
+    "documents": [
+      {
+        "type": "web_page",
+        "title": "Returns and delivery",
+        "text": "CASA HOME STORE | Delivery and returns\n\nDelivery\nWe deliver all over the country. Delivery takes three to five working days. For orders over 50 euros, delivery is free. For smaller orders, it costs 5 euros. We will send you an e-mail when your order leaves our warehouse.\n\nIf you are not at home, the driver will leave a card. You can then choose a new day on our website.\n\nReturns\nYou can return any item in 30 days. The item must be new and in the box. Please do not write on the box.\n\nTo return an item, log in to your account. Click on \"Returns\" and print the label. Then take the parcel to any post office. We will pay for the cost of the post.\n\nWe will give you your money back within seven days. We send it to the card that you used to pay.\n\nItems that you ordered with your own name on them cannot be returned.\n\nDo you have a question? Chat with us from 9:00 a.m. to 6:00 p.m."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "When is delivery free?",
+        "category": "detail",
+        "choices": [
+          "For items that are on sale",
+          "For all orders in the town",
+          "For orders on weekdays only",
+          "When the order is over 50 euros"
+        ],
+        "answerIndex": 3,
+        "explanation": "Delivery is free for orders over 50 euros."
+      },
+      {
+        "prompt": "What should a customer do first to return an item?",
+        "category": "detail",
+        "choices": [
+          "Call the post office in town",
+          "Write a long letter to the store",
+          "Print a label from the account page",
+          "Ask the driver for a new card"
+        ],
+        "answerIndex": 2,
+        "explanation": "The customer must log in, click on Returns and print the label."
+      },
+      {
+        "prompt": "What can be inferred about an item with the customer's name on it?",
+        "category": "inference",
+        "choices": [
+          "The store cannot sell it to someone else",
+          "It is free to return at any time",
+          "It costs less than all other items",
+          "It is delivered more quickly than usual"
+        ],
+        "answerIndex": 0,
+        "explanation": "Such items cannot be returned, because they were made for one person."
+      }
+    ]
+  },
+  {
+    "id": "p7-458",
+    "documents": [
+      {
+        "type": "letter",
+        "title": "Reminder about a bill",
+        "text": "Quick Power Company\n8 Industrial Road\n\n18 October\n\nMr. Philip Hayes\n27 Orchard Lane\n\nDear Mr. Hayes,\n\nWe are writing about your electricity bill for September. The bill is for 64 euros. We have not received your payment yet. The last day to pay was 10 October.\n\nYou may have forgotten, or the payment may be on its way. If you have already paid, please ignore this letter and accept our thanks.\n\nIf you have not paid, please do so in the next ten days. You can pay by card on our website. You can also pay by bank transfer or at any post office. Please write your customer number on the payment. It is 770231.\n\nAfter 28 October, we will add a charge of 5 euros to your bill.\n\nIf you have a problem with paying, please call us on 555 0150. We can often agree on a plan to pay in smaller parts. Our office is open from Monday to Friday.\n\nYours sincerely,\nRita Novak\nCustomer Accounts"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why did Ms. Novak write the letter?",
+        "category": "purpose",
+        "choices": [
+          "To remind a customer about a bill",
+          "To raise the price of electricity",
+          "To thank a customer for paying",
+          "To ask for a new address"
+        ],
+        "answerIndex": 0,
+        "explanation": "The company has not received the payment for September."
+      },
+      {
+        "prompt": "What will happen after 28 October if Mr. Hayes has not paid?",
+        "category": "detail",
+        "choices": [
+          "He will receive a free gift",
+          "His electricity will be stopped",
+          "An extra charge will be added",
+          "The bill will be cancelled"
+        ],
+        "answerIndex": 2,
+        "explanation": "The company will add a charge of 5 euros after 28 October."
+      },
+      {
+        "prompt": "What can be inferred from the letter?",
+        "category": "inference",
+        "choices": [
+          "He lives very far from a post office",
+          "The company thinks he may have forgotten",
+          "The company is angry with him now",
+          "He is a new customer of the company"
+        ],
+        "answerIndex": 1,
+        "explanation": "The letter says he may have forgotten and gives friendly choices, including a plan to pay in parts."
+      }
+    ]
+  },
+  {
+    "id": "p7-459",
+    "documents": [
+      {
+        "type": "text_message",
+        "title": "Messages between Sofia and Mr. Li",
+        "text": "Sofia [14:02]: Hello Mr. Li. This is Sofia from Express Cars. I am your driver for tomorrow.\n\nMr. Li [14:05]: Hello Sofia. Thank you. My flight lands at 6:45 a.m.\n\nSofia [14:06]: I know. I will wait for you at the airport at 6:30. I will hold a sign with your name.\n\nMr. Li [14:08]: Where will you wait?\n\nSofia [14:09]: In the arrivals hall, near the coffee shop. My car is a white Toyota.\n\nMr. Li [14:11]: Good. I have a big bag and a small one. Is there space?\n\nSofia [14:12]: Yes, there is plenty of space. Where should I take you?\n\nMr. Li [14:14]: To the Grand Hotel on King Street, please.\n\nSofia [14:15]: No problem. It takes thirty minutes. I will check the flight in the morning. Have a good trip!\n\nMr. Li [14:16]: Thank you."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why does Sofia write to Mr. Li?",
+        "category": "purpose",
+        "choices": [
+          "To change his hotel booking today",
+          "To arrange a pick-up at the airport",
+          "To ask about the price of a flight",
+          "To sell him a new car at once"
+        ],
+        "answerIndex": 1,
+        "explanation": "She is his driver and talks about meeting him at the airport."
+      },
+      {
+        "prompt": "Where will Sofia wait for Mr. Li?",
+        "category": "detail",
+        "choices": [
+          "In front of the Grand Hotel entrance",
+          "At the check-in desk of the airline",
+          "In the arrivals hall near a coffee shop",
+          "In the car park near the road"
+        ],
+        "answerIndex": 2,
+        "explanation": "She will wait in the arrivals hall, near the coffee shop."
+      },
+      {
+        "prompt": "What will Sofia probably do tomorrow morning?",
+        "category": "inference",
+        "choices": [
+          "Look at the time of the flight",
+          "Book a new room at the hotel",
+          "Drive to the Grand Hotel first",
+          "Buy him a coffee at the airport"
+        ],
+        "answerIndex": 0,
+        "explanation": "She says that she will check the flight in the morning."
+      }
+    ]
+  },
+  {
+    "id": "p7-460",
+    "documents": [
+      {
+        "type": "email",
+        "title": "Team lunch on Friday",
+        "text": "To: Sales team\nFrom: Greg Oliver\nSubject: Team lunch on Friday\n\nHi everyone,\n\nWe had a very good month. We sold more than we planned, and the manager is very happy. To say thank you, the company will pay for a team lunch this Friday.\n\nWe will go to the Olive Garden restaurant on Main Street. It is a ten-minute walk from our office. The table is booked for 12:30. We will leave the office at 12:15, so please be ready.\n\nThe restaurant has a set menu. You can choose a pasta or a fish dish, and there is cake to follow. There are also some meals without meat. If you do not eat meat or have other special needs, please tell me by Wednesday.\n\nPlease reply to this e-mail to say if you can come. We have 14 people, and I need to give the number to the restaurant.\n\nThe afternoon will be a normal working day, so please come back to the office by 2:30 p.m.\n\nSee you on Friday!\n\nGreg"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why will the team have lunch together?",
+        "category": "detail",
+        "choices": [
+          "To celebrate good sales results",
+          "To meet the new regional manager",
+          "To say goodbye to a colleague",
+          "To plan the work for next year"
+        ],
+        "answerIndex": 0,
+        "explanation": "The team sold more than planned, and the company wants to say thank you."
+      },
+      {
+        "prompt": "What should employees tell Greg by Wednesday?",
+        "category": "detail",
+        "choices": [
+          "Which restaurant they would prefer",
+          "If they need a special kind of meal",
+          "What time they will arrive there",
+          "How they will pay for their lunch"
+        ],
+        "answerIndex": 1,
+        "explanation": "He asks those who do not eat meat or have other special needs to tell him."
+      },
+      {
+        "prompt": "What can be inferred about the lunch?",
+        "category": "inference",
+        "choices": [
+          "It is planned for the evening",
+          "It will not take the whole afternoon",
+          "It is held in the office building",
+          "It will cost each person ten euros"
+        ],
+        "answerIndex": 1,
+        "explanation": "Employees must be back at the office by 2:30 p.m."
+      }
+    ]
+  },
+  {
+    "id": "p7-461",
+    "documents": [
+      {
+        "type": "notice",
+        "title": "Fire drill on Wednesday",
+        "text": "IMPORTANT NOTICE: FIRE DRILL\n\nThere will be a fire drill in our building on Wednesday 15 May. It will start at 10:30 a.m. A fire drill is a practice. There is no real fire.\n\nWhen you hear the alarm, please stop work at once. Do not use the lifts. Walk to the nearest stairs and go down to the ground floor. Then go outside and wait in the car park in front of the building.\n\nYour floor manager will carry a yellow flag. He or she will count everyone on the floor. Please stay with your group until the manager says that you can go back in.\n\nIf you have a visitor in your office, please take him or her with you. If you cannot use the stairs, please tell your floor manager today. He will arrange for someone to help you.\n\nThe drill will take about twenty minutes. After the drill, there will be a short meeting in the cafeteria. We will talk about how it went.\n\nThank you.\nSafety Officer"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What should employees do when they hear the alarm?",
+        "category": "detail",
+        "choices": [
+          "Leave the building by the stairs",
+          "Call the safety officer at once",
+          "Take the lift to the ground floor",
+          "Wait at their desks for the manager"
+        ],
+        "answerIndex": 0,
+        "explanation": "They must stop work, avoid the lifts and walk down the stairs."
+      },
+      {
+        "prompt": "Who will count the people at the car park?",
+        "category": "detail",
+        "choices": [
+          "The floor manager",
+          "The safety officer",
+          "The receptionist",
+          "The visiting guests"
+        ],
+        "answerIndex": 0,
+        "explanation": "The floor manager carries a yellow flag and counts everyone on the floor."
+      },
+      {
+        "prompt": "What can be inferred about the drill?",
+        "category": "inference",
+        "choices": [
+          "It will last until the afternoon",
+          "It is a real fire in the building",
+          "It is a test of what people should do",
+          "It is only for the new employees"
+        ],
+        "answerIndex": 2,
+        "explanation": "It is a practice, and there will be a meeting afterwards to talk about how it went."
+      }
+    ]
+  },
+  {
+    "id": "p7-462",
+    "documents": [
+      {
+        "type": "review",
+        "title": "Review: Park View Hotel",
+        "text": "Park View Hotel: four stars out of five\n\nMy husband and I stayed at the Park View Hotel for three nights in March. We came for a short holiday. The hotel is a ten-minute walk from the old town and close to a lovely park.\n\nThe room was clean and bright. The bed was very comfortable, and we slept well. Our window looked out onto the park, which was beautiful in the morning.\n\nThe breakfast was good, with fresh bread, fruit and eggs. The coffee, however, was not very hot. The staff were friendly and helpful. When we asked for a map, they gave us one at once and showed us the best places to visit.\n\nThere were two small problems. The wireless internet was slow in our room. Also, the hotel does not have a lift, and our room was on the third floor.\n\nThe price was fair, at 85 euros a night. We would stay here again, but next time, we will ask for a room on a lower floor."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What did the reviewer like about the hotel?",
+        "category": "detail",
+        "choices": [
+          "The bed and the view of the park",
+          "The fast internet in the room",
+          "The lift to the third floor",
+          "The hot coffee at breakfast"
+        ],
+        "answerIndex": 0,
+        "explanation": "The reviewer says the bed was comfortable and the window looked out onto the park."
+      },
+      {
+        "prompt": "What was a problem with the hotel?",
+        "category": "detail",
+        "choices": [
+          "The room was dirty and noisy",
+          "The wireless internet was slow",
+          "The staff were rude and slow",
+          "The price was far too high"
+        ],
+        "answerIndex": 1,
+        "explanation": "The review says that the internet was slow in the room."
+      },
+      {
+        "prompt": "What can be inferred about the reviewer?",
+        "category": "inference",
+        "choices": [
+          "The reviewer will not go back",
+          "The reviewer came for a business trip",
+          "The reviewer did not like the staff",
+          "The reviewer found the stairs tiring"
+        ],
+        "answerIndex": 3,
+        "explanation": "The room was on the third floor with no lift, and the reviewer will ask for a lower floor next time."
+      }
+    ]
+  },
+  {
+    "id": "p7-463",
+    "documents": [
+      {
+        "type": "article",
+        "title": "New bicycle lanes for the town",
+        "text": "New Bicycle Lanes for the Town\n\nThe town of Brookfield has built new lanes for bicycles. The lanes are along Main Street and Station Road. They are about six kilometres long. The mayor, Ms. Karen Doyle, opened them on Sunday.\n\n\"Many people want to ride a bicycle to work,\" Ms. Doyle said. \"But they were afraid of the cars. Now the lanes will make it safer.\"\n\nThe work cost two million euros. The town paid half, and the government paid the other half. It took one year to finish.\n\nThe town has also put 100 new places for bicycles near the station and the market. The places have a roof, so bicycles stay dry in the rain.\n\nLocal shops say that they are happy about the new lanes. A bicycle shop on Main Street says that it has sold twice as many bicycles in the last month.\n\nNext year, the town plans to build more lanes towards the hospital."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is the article mainly about?",
+        "category": "main_idea",
+        "choices": [
+          "A bicycle race between two towns",
+          "A new train station in town",
+          "New lanes that make cycling safer",
+          "The cost of buying a new bicycle"
+        ],
+        "answerIndex": 2,
+        "explanation": "The article describes the new bicycle lanes and why the town built them."
+      },
+      {
+        "prompt": "Who paid for the work?",
+        "category": "detail",
+        "choices": [
+          "The mayor and her friends",
+          "The makers of the bicycles",
+          "The town and the government",
+          "The shops on Main Street"
+        ],
+        "answerIndex": 2,
+        "explanation": "The town paid half and the government paid the other half."
+      },
+      {
+        "prompt": "What can be inferred about bicycle shops in Brookfield?",
+        "category": "inference",
+        "choices": [
+          "They paid for half of the lanes",
+          "They plan to close down next year",
+          "They are probably selling more bicycles",
+          "They are all on Station Road only"
+        ],
+        "answerIndex": 2,
+        "explanation": "One shop has sold twice as many bicycles in the last month."
+      }
+    ]
+  },
+  {
+    "id": "p7-464",
+    "documents": [
+      {
+        "type": "form",
+        "title": "Order confirmation",
+        "text": "FRESH BOX FOOD DELIVERY | ORDER CONFIRMATION\n\nCustomer: Hannah Becker\nOrder number: 90817\nOrder date: 3 March\nDelivery date: Thursday 7 March, between 5:00 and 7:00 p.m.\nAddress: 14 Cedar Court, Apartment 6\n\nItem / Quantity / Price\nVegetable box (large) / 1 / 24.00 euros\nFresh eggs (box of 12) / 2 / 7.00 euros\nWhole bread / 1 / 3.00 euros\nDelivery / free for the first order\n\nTotal: 34.00 euros\nPaid by card: Yes\n\nNotes from the customer: Please leave the box with my neighbour in Apartment 5 if I am not at home.\n\nThank you for your order! You can change your delivery date until 5 March at 6:00 p.m. To do so, log in to your account. If you want to stop the service, you must tell us seven days before the next delivery.\n\nQuestions? Call 555 0199 or write to hello@freshbox.example."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What did Ms. Becker ask the company to do?",
+        "category": "detail",
+        "choices": [
+          "Deliver the box on a Saturday",
+          "Leave the box with a neighbour",
+          "Send the bill to her neighbour",
+          "Add a bottle of milk to the box"
+        ],
+        "answerIndex": 1,
+        "explanation": "Her note asks the company to leave the box in Apartment 5 if she is not at home."
+      },
+      {
+        "prompt": "Until when can Ms. Becker change the delivery date?",
+        "category": "detail",
+        "choices": [
+          "8 March at noon",
+          "3 March at 5:00 p.m.",
+          "7 March at 5:00 p.m.",
+          "5 March at 6:00 p.m."
+        ],
+        "answerIndex": 3,
+        "explanation": "She can change the date until 5 March at 6:00 p.m."
+      },
+      {
+        "prompt": "What can be inferred about the delivery?",
+        "category": "inference",
+        "choices": [
+          "It costs five euros for each order",
+          "It was free as it was her first order",
+          "It is always free of charge for all",
+          "It was charged to her neighbour's card"
+        ],
+        "answerIndex": 1,
+        "explanation": "The form says that delivery is free for the first order."
+      }
+    ]
+  },
+  {
+    "id": "p7-465",
+    "documents": [
+      {
+        "type": "online_chat",
+        "title": "Customer service chat",
+        "text": "Customer Service Chat\n\nPaul Reid [11:20]: Hello. I ordered a blue shirt, size M, last week. But I got a size L.\n\nAgent [11:21]: Hello Paul. I am sorry about the mistake. Can you give me your order number?\n\nPaul Reid [11:22]: Yes. It is 48213.\n\nAgent [11:23]: Thank you. I can see the order. You are right. We sent the wrong size. Do you want a size M or your money back?\n\nPaul Reid [11:24]: I want a size M, please. I need it for a party on Saturday.\n\nAgent [11:25]: I understand. If we send it today, it will arrive on Friday. Is that all right?\n\nPaul Reid [11:26]: Yes, that is fine. Do I have to send back the first shirt?\n\nAgent [11:27]: Yes, please. You will get a label by e-mail in a few minutes. We pay for the post.\n\nPaul Reid [11:28]: Great, thank you for your help.\n\nAgent [11:29]: You are welcome, Paul. Have a nice party!"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is Mr. Reid's problem?",
+        "category": "main_idea",
+        "choices": [
+          "His shirt has arrived in the wrong colour",
+          "The shirt costs too much for him",
+          "The shirt he received is the wrong size",
+          "His order has not arrived on time yet"
+        ],
+        "answerIndex": 2,
+        "explanation": "He ordered size M but received size L."
+      },
+      {
+        "prompt": "What does Mr. Reid decide to do?",
+        "category": "detail",
+        "choices": [
+          "Get a shirt in the correct size",
+          "Take his money back instead",
+          "Keep the shirt in the large size",
+          "Cancel the party on Saturday"
+        ],
+        "answerIndex": 0,
+        "explanation": "He asks for a size M shirt."
+      },
+      {
+        "prompt": "Why is the delivery date important to Mr. Reid?",
+        "category": "inference",
+        "choices": [
+          "He is travelling on Friday",
+          "He will pay the post on Friday",
+          "He wants to wear it on Saturday",
+          "He needs a large shirt for work"
+        ],
+        "answerIndex": 2,
+        "explanation": "He needs the shirt for a party on Saturday, and the new shirt will arrive on Friday."
+      }
+    ]
+  },
+  {
+    "id": "p7-466",
+    "documents": [
+      {
+        "type": "job_ad",
+        "title": "Delivery driver wanted",
+        "text": "DELIVERY DRIVER WANTED\n\nFastway Express is a growing delivery company. We bring parcels to homes and offices in the city. We are looking for a new driver to join our team.\n\nYou will drive a small van and deliver 40 to 50 parcels a day. You will start at our warehouse at 7:00 a.m. You will usually finish at about 3:00 p.m. You will not work on weekends.\n\nYou must have a driving licence. You must be able to lift boxes of up to 15 kilos. It is also helpful if you know the city well. We will give you a map and a phone with a program that shows you the best way.\n\nWe offer a good salary of 2,000 euros a month. After six months, you will receive a bonus. You will also get a uniform and free parking at the warehouse.\n\nIf you would like to apply, please come to our warehouse at 20 Dock Road any weekday between 8:00 a.m. and 4:00 p.m. Bring your driving licence."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What can be inferred about the job?",
+        "category": "inference",
+        "choices": [
+          "The driver will start work at midday",
+          "The driver will work on Saturday mornings",
+          "The driver finishes before the evening",
+          "The driver will pay for the parking space"
+        ],
+        "answerIndex": 2,
+        "explanation": "The driver usually finishes at about 3:00 p.m. and does not work on weekends, so the evenings are free."
+      },
+      {
+        "prompt": "What is NOT required of the driver?",
+        "category": "not_true",
+        "choices": [
+          "A valid driving licence",
+          "Knowing the city perfectly",
+          "The ability to lift boxes",
+          "Starting work at 7:00 a.m."
+        ],
+        "answerIndex": 1,
+        "explanation": "Knowing the city is only helpful, and the company gives a map and phone."
+      },
+      {
+        "prompt": "How can a person apply?",
+        "category": "detail",
+        "choices": [
+          "By going to the warehouse with a licence",
+          "By e-mailing a photograph of himself",
+          "By calling the warehouse on Saturday",
+          "By sending a letter to the mayor"
+        ],
+        "answerIndex": 0,
+        "explanation": "Applicants should go to the warehouse and bring their driving licence."
+      }
+    ]
+  },
+  {
+    "id": "p7-467",
+    "documents": [
+      {
+        "type": "email",
+        "title": "Training session reminder",
+        "text": "To: All new employees\nFrom: Chloe Duval, Training Coordinator\nSubject: Reminder: training on Thursday\n\nDear colleagues,\n\nThis is a reminder about the safety training on Thursday 9 May. The training will take place in Room 2 on the first floor. It starts at 9:30 a.m. and finishes at 12:00.\n\nDuring the training, you will learn how to lift heavy things safely. You will also learn what to do if somebody is hurt. At the end, there is a short test with ten questions. Do not worry. Most people pass it easily.\n\nPlease arrive ten minutes early so that you can sign the list. You do not need to bring anything. The company will give you a drink and a snack in the break at 11:00.\n\nIf you have a problem and cannot come, please tell me by Wednesday at noon. I will put you in another session on 23 May.\n\nEveryone must finish this training in the first month of work. It is a rule of the company.\n\nBest regards,\nChloe"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Who is the e-mail for?",
+        "category": "detail",
+        "choices": [
+          "People who have just started work",
+          "Managers of the whole company",
+          "People who left the firm last year",
+          "Visitors from other companies"
+        ],
+        "answerIndex": 0,
+        "explanation": "It is sent to all new employees."
+      },
+      {
+        "prompt": "What should an employee do if he cannot come on 9 May?",
+        "category": "detail",
+        "choices": [
+          "Tell Ms. Duval before Wednesday noon",
+          "Send a friend to the test instead",
+          "Come to the session on Friday morning",
+          "Write to the safety officer"
+        ],
+        "answerIndex": 0,
+        "explanation": "He should tell her by Wednesday at noon and will be put in another session."
+      },
+      {
+        "prompt": "What can be inferred about the training?",
+        "category": "inference",
+        "choices": [
+          "It is only for the first floor",
+          "It is open to anyone who wants it",
+          "It is required for every new employee",
+          "It lasts for the whole working day"
+        ],
+        "answerIndex": 2,
+        "explanation": "The e-mail says that everyone must finish the training in the first month, as a rule."
+      }
+    ]
+  },
+  {
+    "id": "p7-468",
+    "documents": [
+      {
+        "type": "advertisement",
+        "title": "Easy Move: moving company",
+        "text": "MOVING SOON? CALL EASY MOVE!\n\nEasy Move is a moving company with ten years of experience. We help families and offices to move to a new place. We move your things safely, on time and at a fair price.\n\nWhat do we offer?\n- Packing boxes and tape, free of charge\n- Strong workers who carry the furniture\n- Large vans for small and big moves\n- Safe storage for your things, if you need it\n\nHow much does it cost? A move for a small apartment costs from 200 euros. A move for a house costs from 400 euros. We give you the exact price before you decide. There are no hidden costs.\n\nThis month only, customers who book online get 15 percent off. Just write \"SPRING\" in the booking form.\n\nWe are open every day, including Sunday. You can also call us at 555 0111 to speak to a friendly adviser. Ask for a free price quote.\n\nMove with Easy Move, and relax!"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is the purpose of the advertisement?",
+        "category": "purpose",
+        "choices": [
+          "To explain how to pack a box",
+          "To sell furniture for a new house",
+          "To hire workers for a company",
+          "To attract people who plan to move"
+        ],
+        "answerIndex": 3,
+        "explanation": "The advertisement presents a moving company and its services."
+      },
+      {
+        "prompt": "How can customers get 15 percent off?",
+        "category": "detail",
+        "choices": [
+          "By booking online this month",
+          "By paying in cash at the office",
+          "By calling the company on Sunday",
+          "By moving to a large house"
+        ],
+        "answerIndex": 0,
+        "explanation": "The offer is for customers who book online this month and write the word SPRING."
+      },
+      {
+        "prompt": "What can be inferred about the cost?",
+        "category": "inference",
+        "choices": [
+          "The cost is always the same for all",
+          "The boxes are an extra cost to pay",
+          "The company charges more on Sunday",
+          "The company says the price before the move"
+        ],
+        "answerIndex": 3,
+        "explanation": "The company gives the exact price before customers decide, and it says there are no hidden costs."
+      }
+    ]
+  },
+  {
+    "id": "p7-469",
+    "documents": [
+      {
+        "type": "notice",
+        "title": "Staff meeting about the new schedule",
+        "text": "NOTICE FOR ALL STAFF\n\nThere will be a staff meeting about next year's work schedule. The meeting will be on Thursday 14 November at 4:00 p.m. It will be in the training room on the third floor. It will last about one hour.\n\nMr. Grant, the general manager, will speak first. He will explain the new working hours. From January, the office will open at 8:00 a.m. instead of 9:00 a.m. It will close at 4:00 p.m. instead of 5:00 p.m. The lunch break will stay the same.\n\nAfter that, there will be time for your questions. If you have a question, you can write it on a card. The cards are at the reception desk. Please put your card in the box before Wednesday evening. Mr. Grant will answer as many questions as possible.\n\nEveryone must come. If you cannot come, please tell your team leader. You will get a copy of the new schedule by e-mail after the meeting.\n\nThank you.\nHuman Resources"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What will the meeting be about?",
+        "category": "main_idea",
+        "choices": [
+          "A plan to build a new office",
+          "A change in working hours",
+          "A holiday for all employees",
+          "A new lunch menu for the staff"
+        ],
+        "answerIndex": 1,
+        "explanation": "The notice says that Mr. Grant will explain the new working hours."
+      },
+      {
+        "prompt": "What should employees do if they have a question?",
+        "category": "detail",
+        "choices": [
+          "Telephone the training room before Thursday",
+          "Ask a question at the meeting without a card",
+          "Send an e-mail to the general manager",
+          "Put a written card in the box before Wednesday evening"
+        ],
+        "answerIndex": 3,
+        "explanation": "Questions can be written on a card and put in the box before Wednesday evening."
+      },
+      {
+        "prompt": "What can be inferred about employees who miss the meeting?",
+        "category": "inference",
+        "choices": [
+          "They will still receive the information",
+          "They will lose their jobs at the company",
+          "They must come to work on Saturday",
+          "They must pay for a copy of the schedule"
+        ],
+        "answerIndex": 0,
+        "explanation": "People who cannot come will get a copy of the schedule by e-mail."
+      }
+    ]
+  },
+  {
+    "id": "p7-470",
+    "documents": [
+      {
+        "type": "email",
+        "title": "Question about my invoice",
+        "text": "To: Accounts, Blue Sky Printing\nFrom: Jim Carter\nSubject: Question about my invoice\n\nDear Sir or Madam,\n\nI am writing about invoice number 7714, dated 3 August. I ordered 500 leaflets for my shop. The price on the invoice is 120 euros.\n\nI think there is a mistake. On your website, the price for 500 leaflets was 95 euros. The extra 25 euros is for delivery. But your website said that delivery is free for orders over 80 euros. Also, I collected the leaflets myself from your shop, so there was no delivery.\n\nCould you please check this? If I am right, please send me a new invoice with the correct price. I have not paid the first one yet.\n\nI would like to pay as soon as possible, because I want to keep a good relationship with your company. I am happy to give you more information if you need it.\n\nThank you for your help.\n\nBest regards,\nJim Carter\nCarter's Bakery"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why did Mr. Carter write the e-mail?",
+        "category": "purpose",
+        "choices": [
+          "To order more leaflets for his shop",
+          "To ask about a charge on his bill",
+          "To thank the company for fast delivery",
+          "To complain about the paper of the leaflets"
+        ],
+        "answerIndex": 1,
+        "explanation": "He thinks that the invoice has a mistake and asks the company to check it."
+      },
+      {
+        "prompt": "How much is the extra charge that he does not agree with?",
+        "category": "detail",
+        "choices": [
+          "80 euros",
+          "25 euros",
+          "95 euros",
+          "120 euros"
+        ],
+        "answerIndex": 1,
+        "explanation": "The invoice is for 120 euros, but the website price was 95 euros, so the extra charge is 25 euros."
+      },
+      {
+        "prompt": "What can be inferred about Mr. Carter?",
+        "category": "inference",
+        "choices": [
+          "He lives far from the shop",
+          "He has not yet paid the bill",
+          "He owns a printing company",
+          "He asked for the leaflets to be sent"
+        ],
+        "answerIndex": 1,
+        "explanation": "He says that he has not paid the first invoice yet."
+      }
+    ]
+  },
+  {
+    "id": "p7-471",
+    "documents": [
+      {
+        "type": "advertisement",
+        "title": "Green Garden Centre: spring offers",
+        "text": "SPRING OFFERS AT GREEN GARDEN CENTRE\n\nSpring is here! It is time to make your garden beautiful. Come to Green Garden Centre on Highway 9, next to the big supermarket.\n\nThis week, all flowers are half price. We have red, yellow and white flowers in many sizes. We also have fresh vegetable plants, such as tomatoes and peppers. They are only 2 euros each.\n\nDo you need new tools? Buy any garden tool and get a free pair of gloves. We sell spades, forks and watering cans for all budgets.\n\nOur garden advisers are here every day to help you. Do you have a question about your plants? Bring a photo to the information desk. We are glad to give you advice for free.\n\nOn Saturday, there will be a free workshop for children. They can plant a flower and take it home. It starts at 11:00 a.m.\n\nThe centre is open every day from 8:00 a.m. to 7:00 p.m."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is on sale this week?",
+        "category": "detail",
+        "choices": [
+          "The garden furniture",
+          "All of the garden tools",
+          "The vegetable plants only",
+          "All of the flowers on sale"
+        ],
+        "answerIndex": 3,
+        "explanation": "The advertisement says all flowers are half price."
+      },
+      {
+        "prompt": "What will children do at the Saturday workshop?",
+        "category": "detail",
+        "choices": [
+          "Take photographs of plants",
+          "Buy tools at a lower price",
+          "Meet a garden adviser",
+          "Plant a flower to take home"
+        ],
+        "answerIndex": 3,
+        "explanation": "They can plant a flower and take it home."
+      },
+      {
+        "prompt": "What can be inferred about the garden centre?",
+        "category": "inference",
+        "choices": [
+          "It sells only vegetable plants and seeds",
+          "It is closed on Saturdays and Sundays",
+          "It wants to attract families as well as gardeners",
+          "It is far away from the supermarket"
+        ],
+        "answerIndex": 2,
+        "explanation": "It offers a workshop for children and advice for everyone."
+      }
+    ]
+  },
+  {
+    "id": "p7-472",
+    "documents": [
+      {
+        "type": "memo",
+        "title": "Welcome to the new intern",
+        "text": "MEMO\n\nTo: Marketing team\nFrom: Olivia Grant, Marketing Manager\nDate: 3 June\nSubject: Our new intern\n\nI am happy to tell you that we have a new intern. Her name is Rachel Kim. She is a student at City University, and she will work with us for three months. She will start on Monday 10 June.\n\nRachel will help us with our social media. She is very good at taking photographs, and she has already written for a university magazine. She will work with Daniel on the company blog. She will also help me to prepare the autumn campaign.\n\nOn her first day, Daniel will meet her at the reception desk at 9:00 a.m. He will show her around the building and introduce her to everyone. Please be kind and answer her questions. This is her first job.\n\nHer desk is next to the window, near the printer. The IT department will give her a laptop on Monday morning.\n\nWe will have a small lunch to welcome her on Tuesday at 12:30.\n\nOlivia"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is the purpose of the memo?",
+        "category": "purpose",
+        "choices": [
+          "To ask staff to write for the blog",
+          "To invite staff to a university talk",
+          "To announce a move to a new office",
+          "To introduce a new intern to the team"
+        ],
+        "answerIndex": 3,
+        "explanation": "The memo explains that a student will join the team and gives information about her work."
+      },
+      {
+        "prompt": "Who will meet Rachel on her first day?",
+        "category": "detail",
+        "choices": [
+          "Daniel from the marketing team",
+          "Olivia, the marketing manager",
+          "A person from the IT department",
+          "The manager of the university"
+        ],
+        "answerIndex": 0,
+        "explanation": "Daniel will meet her at the reception desk at 9:00 a.m."
+      },
+      {
+        "prompt": "What can be inferred about Rachel?",
+        "category": "inference",
+        "choices": [
+          "She has little experience of office work",
+          "She works for the IT department now",
+          "She has worked in marketing for years",
+          "She will stay with the company for a year"
+        ],
+        "answerIndex": 0,
+        "explanation": "The memo says that this is her first job and that she is still a student."
+      }
+    ]
+  },
+  {
+    "id": "p7-473",
+    "documents": [
+      {
+        "type": "web_page",
+        "title": "Sunny Tours: day trips",
+        "text": "SUNNY TOURS | Day trips from the city\n\nDo you want to see the coast? Join one of our day trips. All our trips start at the main station at 8:30 a.m. and finish at about 6:00 p.m.\n\nTrip 1: Old Castle. Visit a castle from the twelfth century and walk in the beautiful gardens. Lunch is included. Price: 45 euros.\n\nTrip 2: Blue Bay. Spend the day on one of the best beaches in the region. You can swim or relax. Lunch is not included, but there are many cafes. Price: 30 euros.\n\nTrip 3: Wine Hills. See the farms and taste local food and wine. This trip is for adults only. Price: 60 euros.\n\nChildren under 12 pay half price on Trips 1 and 2. You can book online or call our office. If you cancel at least two days before the trip, we give you all your money back.\n\nWear comfortable shoes. Do not forget your sun hat!"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Which trip includes lunch in the price?",
+        "category": "detail",
+        "choices": [
+          "All three of the trips",
+          "The trip to Blue Bay",
+          "The trip to the Wine Hills",
+          "The trip to the Old Castle"
+        ],
+        "answerIndex": 3,
+        "explanation": "Only the Old Castle trip says that lunch is included."
+      },
+      {
+        "prompt": "What is true about the Wine Hills trip?",
+        "category": "detail",
+        "choices": [
+          "It starts at a different time",
+          "It costs less than the others",
+          "Only adults can go on it",
+          "Children get half price"
+        ],
+        "answerIndex": 2,
+        "explanation": "The trip is for adults only."
+      },
+      {
+        "prompt": "What can be inferred about Blue Bay?",
+        "category": "inference",
+        "choices": [
+          "It is closed to visitors at lunch time",
+          "It is the most expensive of the trips",
+          "Visitors can buy lunch there",
+          "It is near the castle in the hills"
+        ],
+        "answerIndex": 2,
+        "explanation": "Lunch is not included but there are many cafes."
+      }
+    ]
+  },
+  {
+    "id": "p7-474",
+    "documents": [
+      {
+        "type": "letter",
+        "title": "Thank you to a customer",
+        "text": "Harbour View Restaurant\n22 Dock Street\n\n12 December\n\nDear Mrs. Fischer,\n\nThank you for choosing our restaurant for your company's party last Saturday. We were happy to welcome you and your thirty guests.\n\nWe hope that everyone enjoyed the evening. Our chef was proud to cook for such a nice group. We also hope that the music was not too loud. If you have any comments, please tell us. We always try to improve.\n\nPlease find your bill with this letter. The total is 1,350 euros. This is the price that we agreed on. It includes the food, the drinks and the music. You can pay by bank transfer within fourteen days.\n\nBecause you are a new customer, we would like to give you a special gift. The enclosed card gives you a free dessert for two people. You can use it any day of the week until the end of March.\n\nWe hope to see you again soon.\n\nWarm regards,\nLuca Bianchi\nManager"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why did Mr. Bianchi write the letter?",
+        "category": "purpose",
+        "choices": [
+          "To ask for a new booking",
+          "To thank a customer and send a bill",
+          "To change the price of a party",
+          "To say that the restaurant is closed"
+        ],
+        "answerIndex": 1,
+        "explanation": "He thanks Mrs. Fischer for the party and sends the bill with the letter."
+      },
+      {
+        "prompt": "What will Mrs. Fischer receive as a gift?",
+        "category": "detail",
+        "choices": [
+          "A discount on her next bill",
+          "A bottle of wine for her table",
+          "A free dessert for two people",
+          "A free dinner for her company"
+        ],
+        "answerIndex": 2,
+        "explanation": "The card gives a free dessert for two people."
+      },
+      {
+        "prompt": "What can be inferred about the party?",
+        "category": "inference",
+        "choices": [
+          "It was an event for her company",
+          "It was held at the manager's home",
+          "It was a birthday party for a child",
+          "It was planned for ten people only"
+        ],
+        "answerIndex": 0,
+        "explanation": "Mrs. Fischer chose the restaurant for her company's party."
+      }
+    ]
+  },
+  {
+    "id": "p7-475",
+    "documents": [
+      {
+        "type": "text_message",
+        "title": "Messages between Tina and Raj",
+        "text": "Tina [16:40]: Hi Raj, are you still at the office?\n\nRaj [16:41]: Yes, I am working on the report for tomorrow. Why?\n\nTina [16:42]: The printer on our floor is broken. I need to print the contract for the 5:30 meeting.\n\nRaj [16:43]: Oh no. Try the printer on the second floor. It is next to the kitchen.\n\nTina [16:45]: I am here now. It says it has no paper.\n\nRaj [16:46]: The paper is in the cupboard under the stairs. I think there are some boxes on the left.\n\nTina [16:49]: I found them! Thank you. It is working now.\n\nRaj [16:50]: Good. How many pages is the contract?\n\nTina [16:51]: Twelve pages, and I need four copies.\n\nRaj [16:52]: That will take a few minutes. Do you want me to bring the copies to the meeting room?\n\nTina [16:53]: No, thanks. I will do it myself. See you tomorrow!"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What problem does Tina have?",
+        "category": "main_idea",
+        "choices": [
+          "She cannot use the printer on her floor",
+          "She has lost a contract for the meeting",
+          "She is late for an important meeting",
+          "She cannot find the kitchen on her floor"
+        ],
+        "answerIndex": 0,
+        "explanation": "The printer on her floor is broken, so she goes to look for another one."
+      },
+      {
+        "prompt": "Where did Tina find paper?",
+        "category": "detail",
+        "choices": [
+          "In the kitchen on the first floor",
+          "On Raj's desk on her floor",
+          "In a cupboard under the stairs",
+          "In the meeting room upstairs"
+        ],
+        "answerIndex": 2,
+        "explanation": "Raj says that the paper is in the cupboard under the stairs, and Tina finds it there."
+      },
+      {
+        "prompt": "What can be inferred about Raj?",
+        "category": "inference",
+        "choices": [
+          "He is leaving the office very early",
+          "He has no work to do at all",
+          "He is angry with Tina for the noise",
+          "He is willing to help his colleague"
+        ],
+        "answerIndex": 3,
+        "explanation": "He gives directions and offers to bring the copies to the meeting room."
+      }
+    ]
+  },
+  {
+    "id": "p7-476",
+    "documents": [
+      {
+        "type": "online_chat",
+        "title": "Chat with the gym reception",
+        "text": "Chat with FitZone Reception\n\nAnna Cole [18:05]: Hello. I want to join your gym. Can you tell me about the prices?\n\nReception [18:06]: Hello Anna! Thank you for asking. We have two choices. A monthly membership costs 40 euros. A yearly membership costs 400 euros.\n\nAnna Cole [18:07]: Which one is better?\n\nReception [18:08]: The yearly one is cheaper. You save 80 euros. But the monthly one is easier if you are not sure that you will come often.\n\nAnna Cole [18:09]: I see. Is there a free trial?\n\nReception [18:10]: Yes. You can come for one free day. You only need to bring a photo card.\n\nAnna Cole [18:11]: Great. Can I come tomorrow morning?\n\nReception [18:12]: Of course. We open at 6:00 a.m. The best time is 9:00, because there are fewer people.\n\nAnna Cole [18:13]: Perfect. I will come at 9:00. Thank you."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why does Anna write to the gym?",
+        "category": "purpose",
+        "choices": [
+          "To cancel her yearly membership",
+          "To change the day of her free trial",
+          "To get information before she joins",
+          "To complain about a high price"
+        ],
+        "answerIndex": 2,
+        "explanation": "She says that she wants to join and asks about the prices."
+      },
+      {
+        "prompt": "What does Anna need to bring tomorrow?",
+        "category": "detail",
+        "choices": [
+          "A sports bag from the gym",
+          "A payment of 40 euros today",
+          "A letter from her doctor",
+          "A photo card as identification"
+        ],
+        "answerIndex": 3,
+        "explanation": "The free trial requires a photo card."
+      },
+      {
+        "prompt": "Why might a person choose the monthly membership?",
+        "category": "inference",
+        "choices": [
+          "They are not sure they will use the gym often",
+          "It costs less in total over a year",
+          "It includes one free day each week",
+          "It is open earlier in the morning"
+        ],
+        "answerIndex": 0,
+        "explanation": "The receptionist says that it is easier if a person is not sure they will come often."
+      }
+    ]
+  },
+  {
+    "id": "p7-477",
+    "documents": [
+      {
+        "type": "review",
+        "title": "Review: Quick Print shop",
+        "text": "Quick Print Shop: five stars\n\nI needed to print 50 copies of a report for a meeting, and I was in a hurry. A colleague told me about Quick Print, so I went there on my way to work.\n\nThe shop is small but clean, and it is open from 7:00 a.m. The man at the desk was very friendly. I showed him my file on a USB key, and he put it on the computer. Then he asked me about the paper and the cover. I chose a blue cover with a plastic front.\n\nThe work took only twenty minutes. The copies looked very good. The price was 35 euros, which is lower than in other shops near my office.\n\nThere is one small problem. The shop does not accept cards, so I had to find a cash machine. It is across the street.\n\nI will go back to this shop. I have already told two friends about it. It is perfect if you need fast and cheap work."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why did the reviewer go to Quick Print?",
+        "category": "detail",
+        "choices": [
+          "To find a cash machine",
+          "To meet a colleague at work",
+          "To buy a USB key for work",
+          "To print copies of a report"
+        ],
+        "answerIndex": 3,
+        "explanation": "The reviewer needed 50 copies of a report for a meeting."
+      },
+      {
+        "prompt": "What is the one problem with the shop?",
+        "category": "detail",
+        "choices": [
+          "It is not very clean",
+          "It is open late in the evening",
+          "It is too far from her office",
+          "It does not take cards"
+        ],
+        "answerIndex": 3,
+        "explanation": "The shop does not accept cards, so the reviewer had to find a cash machine."
+      },
+      {
+        "prompt": "What can be inferred about the reviewer?",
+        "category": "inference",
+        "choices": [
+          "The reviewer prefers other shops",
+          "The reviewer will use the shop again",
+          "The reviewer works in the shop",
+          "The reviewer paid with a card"
+        ],
+        "answerIndex": 1,
+        "explanation": "The reviewer says that the shop is perfect for fast and cheap work and will go back."
+      }
+    ]
+  },
+  {
+    "id": "p7-478",
+    "documents": [
+      {
+        "type": "form",
+        "title": "Booking form for a meeting room",
+        "text": "RIVERSIDE BUSINESS CENTRE | MEETING ROOM BOOKING FORM\n\nName: Elena Petrova\nCompany: Petrova Design\nTelephone: 555 0148\nDate of meeting: Wednesday 22 May\nTime: 2:00 p.m. to 5:00 p.m.\nNumber of people: 8\n\nRoom: Room B (up to 10 people)\n\nEquipment needed:\n[x] Projector\n[x] Whiteboard\n[ ] Video call system\n\nFood and drinks:\n[x] Coffee and tea at 3:30 p.m.\n[ ] Sandwiches\n\nSpecial requests: One of our guests uses a wheelchair. Please make sure that the room is on the ground floor.\n\nPrice: 25 euros an hour for Room B. Equipment and drinks cost extra. Please pay at the reception desk on the day of the meeting.\n\nBooking confirmed by: M. Silva, 15 May"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is the form used for?",
+        "category": "purpose",
+        "choices": [
+          "Reporting a problem with a room",
+          "Ordering food for a party",
+          "Joining a business centre",
+          "Reserving a room for a meeting"
+        ],
+        "answerIndex": 3,
+        "explanation": "It is a booking form for a meeting room."
+      },
+      {
+        "prompt": "What did Ms. Petrova NOT ask for?",
+        "category": "not_true",
+        "choices": [
+          "Coffee and tea at 3:30",
+          "A projector for slides",
+          "A whiteboard for notes",
+          "A video call system"
+        ],
+        "answerIndex": 3,
+        "explanation": "The box for the video call system is not marked."
+      },
+      {
+        "prompt": "What can be inferred about Room B?",
+        "category": "inference",
+        "choices": [
+          "It costs less for a large group",
+          "It is too small for her group",
+          "It is big enough for her group",
+          "It has no space for a table"
+        ],
+        "answerIndex": 2,
+        "explanation": "Room B holds up to 10 people and her group has 8 people."
+      }
+    ]
+  }
+]

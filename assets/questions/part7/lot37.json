@@ -38,7 +38,7 @@
           "property",
           "advantage",
           "obligation",
-          "qualification"
+          "condition"
         ],
         "answerIndex": 1,
         "explanation": "'A third European language is an asset' means it is an advantage, not a requirement."
@@ -126,7 +126,7 @@
         "choices": [
           "reduced",
           "slowed",
-          "shifted",
+          "moved",
           "blocked"
         ],
         "answerIndex": 2,
@@ -232,8 +232,8 @@
         "choices": [
           "a formal complaint",
           "a show of goodwill",
-          "a change of policy",
-          "a requested payment"
+          "a requested payment",
+          "a change of date"
         ],
         "answerIndex": 1,
         "explanation": "Waiving the equipment hire on the next booking is a friendly offer made to keep the client's goodwill."
@@ -265,7 +265,7 @@
           "[D]"
         ],
         "answerIndex": 2,
-        "explanation": "The sentence follows the report that the air conditioning failed and precedes the engineer's visit, so it belongs at [C]."
+        "explanation": "The sentence continues the report that the air conditioning failed and leads to the engineer's visit, so it follows the sentence about the air conditioning."
       },
       {
         "prompt": "What is the main purpose of the second document?",
@@ -309,7 +309,7 @@
         "choices": [
           "lengthy",
           "polite",
-          "anonymous",
+          "private",
           "frank"
         ],
         "answerIndex": 3,
@@ -353,7 +353,7 @@
         "prompt": "What is NOT true about Mr. Marchetti's request?",
         "category": "not_true",
         "choices": [
-          "It was approved by his manager",
+          "It was approved by his manager in February",
           "It asks for days when attendance is compulsory",
           "It was submitted well before the start date",
           "It includes a claim towards the cost of equipment"
@@ -377,25 +377,25 @@
         "prompt": "The word \"compulsory\" in the memo is closest in meaning to",
         "category": "vocabulary_in_context",
         "choices": [
-          "optional",
           "required",
+          "voluntary",
           "preferred",
           "occasional"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Compulsory office days are days on which attendance is required of everyone."
       },
       {
-        "prompt": "By which date must Mr. Marchetti submit his receipts?",
+        "prompt": "Within how many days of his first remote day must Mr. Marchetti submit his receipts?",
         "category": "detail",
         "choices": [
-          "10 April",
-          "9 May",
-          "10 May",
-          "12 March"
+          "Within 60 days",
+          "Within 14 days",
+          "Within five days",
+          "Within six months"
         ],
-        "answerIndex": 2,
-        "explanation": "Receipts are due within 60 days of the first approved remote day, 11 March; 11 March plus 60 days is 10 May (20 days remain in March, 30 in April, 10 in May)."
+        "answerIndex": 0,
+        "explanation": "The memo says receipts must be submitted within 60 days of the first approved remote day. Five working days is the notice for requests and six months is the length of service required."
       }
     ]
   },
@@ -430,12 +430,12 @@
         "prompt": "Why is Ms. Laurent unlikely to obtain the refund she requests?",
         "category": "inference",
         "choices": [
-          "Students are not entitled to cancel a plan",
           "The 14-day period for refunds had already expired",
+          "Students are not entitled to cancel a plan",
           "Her doctor's note was not attached to the message",
           "The refund is available only for monthly plans"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "She joined on 5 January and wrote on 22 January, after the 14-day window, and after that 'no refund is given'."
       },
       {
@@ -454,12 +454,12 @@
         "prompt": "What is the main purpose of the e-mail?",
         "category": "purpose",
         "choices": [
-          "To complain about the gym's equipment",
           "To request a refund after an injury",
+          "To complain about the gym's equipment",
           "To ask for a student discount",
           "To report a mistake in a payment"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "She wants to cancel and be refunded for the months she cannot use because of her injury."
       },
       {

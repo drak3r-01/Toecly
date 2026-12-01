@@ -19,19 +19,7 @@
           "[D]"
         ],
         "answerIndex": 3,
-        "explanation": "'Eighty' is the gap between 260 drivers and 180 spaces, which is stated in the previous sentence, so the sentence belongs at [D], just before the alternative is offered."
-      },
-      {
-        "prompt": "The word \"supply\" in the memo is closest in meaning to",
-        "category": "vocabulary_in_context",
-        "choices": [
-          "delivery schedule",
-          "number available",
-          "monthly cost",
-          "level of need"
-        ],
-        "answerIndex": 1,
-        "explanation": "'Demand to exceed supply' means that more people will want a space than there are spaces available."
+        "explanation": "'Eighty' is the gap between 260 drivers and 180 spaces, stated in the sentence just before, and the sentence leads into the alternative offered to cyclists and public-transport users."
       },
       {
         "prompt": "What is NOT stated about the Dunmore Road lot?",
@@ -79,19 +67,7 @@
           "[D]"
         ],
         "answerIndex": 1,
-        "explanation": "'More than that' refers to the limit of ten packets, so the sentence follows the sentence that states the limit and belongs at [B]."
-      },
-      {
-        "prompt": "The phrase \"has already run low\" is closest in meaning to",
-        "category": "vocabulary_in_context",
-        "choices": [
-          "has been delayed",
-          "is almost used up",
-          "is rarely requested",
-          "has become cheaper"
-        ],
-        "answerIndex": 1,
-        "explanation": "Seeds that have 'run low' are nearly exhausted."
+        "explanation": "'More than that' refers to the limit of ten packets, so the sentence comes right after the sentence that states this limit and before the description of the scheme's funding."
       },
       {
         "prompt": "What is NOT stated in the article?",
@@ -139,19 +115,7 @@
           "[D]"
         ],
         "answerIndex": 2,
-        "explanation": "'That figure' refers to the 5 percent increase, mentioned in the sentence just before [C]."
-      },
-      {
-        "prompt": "The word \"appreciate\" in the letter is closest in meaning to",
-        "category": "vocabulary_in_context",
-        "choices": [
-          "understand",
-          "admire greatly",
-          "value highly",
-          "feel grateful"
-        ],
-        "answerIndex": 0,
-        "explanation": "'I appreciate that no one welcomes a rent increase' means 'I understand that'."
+        "explanation": "'That percentage' refers to the 5 percent increase, so the sentence follows the one that states the increase and comes before the explanation of its cause."
       },
       {
         "prompt": "What is NOT true according to the letter?",
@@ -199,19 +163,7 @@
           "[D]"
         ],
         "answerIndex": 1,
-        "explanation": "The sentence follows the new opening time of 6:30, which is announced just before [B]."
-      },
-      {
-        "prompt": "The word \"referred\" in the notice is closest in meaning to",
-        "category": "vocabulary_in_context",
-        "choices": [
-          "named",
-          "returned",
-          "sent",
-          "charged"
-        ],
-        "answerIndex": 2,
-        "explanation": "Patients 'referred by local doctors' are those the doctors send to the pool for treatment."
+        "explanation": "The lifeguards' arrival at 6:00 explains the new opening time, so the sentence follows the announcement that the pool opens at 6:30 and comes before the description of lane swimming."
       },
       {
         "prompt": "What is NOT true according to the notice?",
@@ -220,7 +172,7 @@
           "The pool will open earlier than it does now",
           "The small teaching pool is kept warm",
           "Members can reserve lanes a week in advance",
-          "Families can swim on weekday mornings"
+          "Family sessions take place on weekdays"
         ],
         "answerIndex": 3,
         "explanation": "Family sessions run on Saturdays and Sundays only. The other statements are in the notice."
@@ -259,19 +211,7 @@
           "[D]"
         ],
         "answerIndex": 3,
-        "explanation": "'Any other documents' follows the list of what to bring (identification and certificates), which ends just before [D]."
-      },
-      {
-        "prompt": "The word \"reimburse\" in the e-mail is closest in meaning to",
-        "category": "vocabulary_in_context",
-        "choices": [
-          "book in advance",
-          "take away",
-          "pay back",
-          "charge for"
-        ],
-        "answerIndex": 2,
-        "explanation": "To reimburse travel costs is to repay them."
+        "explanation": "'Apart from those items' refers to the list of what to bring (photo identification and original certificates), so the sentence follows that list and comes before the information about travel costs."
       },
       {
         "prompt": "What is NOT stated in the e-mail?",
@@ -319,7 +259,7 @@
           "[D]"
         ],
         "answerIndex": 2,
-        "explanation": "'Those spaces' refers to the 28 car spaces named in the sentence just before [C]."
+        "explanation": "'Those spaces' refers to the 28 car spaces named in the sentence about reserving vehicle spaces, so the sentence follows it and comes before the fares."
       },
       {
         "prompt": "The phrase \"subject to\" in the web page is closest in meaning to",
@@ -346,16 +286,16 @@
         "explanation": "The page says bicycle space 'cannot be reserved'."
       },
       {
-        "prompt": "How much would a driver, a second adult and a 7-year-old child pay for the return crossing with a car?",
-        "category": "detail",
+        "prompt": "What can be inferred about a driver who arrives at the port without a reservation?",
+        "category": "inference",
         "choices": [
-          "81 euros",
-          "74 euros",
-          "53 euros",
-          "67 euros"
+          "He may not be able to take his car aboard",
+          "He must pay more than the usual fare",
+          "He will be put on the 14:30 sailing",
+          "He will be refunded in full at the port"
         ],
-        "answerIndex": 3,
-        "explanation": "The car fare of 46 euros includes the driver. The second adult pays 14 and the child half price, 7: 46 + 14 + 7 = 67 euros."
+        "answerIndex": 0,
+        "explanation": "Vehicle spaces must be reserved at least 24 hours in advance and only 28 cars fit, so a driver without a booking cannot count on a space. The page mentions no extra fare, and refunds apply only to cancelled sailings."
       }
     ]
   },
@@ -379,19 +319,7 @@
           "[D]"
         ],
         "answerIndex": 2,
-        "explanation": "'The reading group' is the group described in the sentence just before [C], which says that one group slept and the other re-read the list."
-      },
-      {
-        "prompt": "The word \"marked\" in the article is closest in meaning to",
-        "category": "vocabulary_in_context",
-        "choices": [
-          "only temporary",
-          "widely expected",
-          "noticeable",
-          "entirely incorrect"
-        ],
-        "answerIndex": 2,
-        "explanation": "A 'marked' difference is a clear and noticeable one."
+        "explanation": "'The reading group' is the group described in the sentence about one group sleeping while the other re-read the list, and the sentence comes before the results of the test the next morning."
       },
       {
         "prompt": "What is NOT true according to the article?",
@@ -439,19 +367,7 @@
           "[D]"
         ],
         "answerIndex": 2,
-        "explanation": "'The other' refers to the two kinds of desk described just before [C]."
-      },
-      {
-        "prompt": "The word \"converted\" in the advertisement is closest in meaning to",
-        "category": "vocabulary_in_context",
-        "choices": [
-          "sold to a company",
-          "repaired after damage",
-          "decorated with colour",
-          "adapted for a new use"
-        ],
-        "answerIndex": 3,
-        "explanation": "A converted mill is a building changed from its original purpose into something else."
+        "explanation": "'The other' refers to the two kinds of desk, flexible and dedicated, so the sentence follows the sentence that describes both and comes before the list of what both include."
       },
       {
         "prompt": "What is NOT true about the dedicated desk?",
@@ -466,16 +382,16 @@
         "explanation": "A dedicated desk is described as 'yours alone'."
       },
       {
-        "prompt": "How much does a member with a flexible desk pay in a month in which he uses five hours of meeting rooms?",
-        "category": "detail",
+        "prompt": "What is implied about a person who signs up in November?",
+        "category": "inference",
         "choices": [
-          "195 euros",
-          "150 euros",
-          "165 euros",
-          "225 euros"
+          "She will pay the full price for her first month",
+          "She will have to give two months' notice",
+          "She will not be allowed to hire a meeting room",
+          "She will have to sign a long contract"
         ],
-        "answerIndex": 2,
-        "explanation": "The desk costs 120 euros and two hours are included, so three extra hours at 15 euros (45 euros) are charged: 165 euros."
+        "answerIndex": 0,
+        "explanation": "The half-price first month is offered only to those who sign up before 31 October, so a later member pays the full price. There is no minimum contract, notice is one month, and members may hire meeting rooms."
       }
     ]
   }

@@ -10,18 +10,6 @@
     ],
     "questions": [
       {
-        "prompt": "What is the main idea of the article?",
-        "category": "main_idea",
-        "choices": [
-          "The city's lanes have been judged a failure by neighbors",
-          "Most residents have returned to driving their cars",
-          "Cycling growth has stalled, partly by council choices",
-          "Cyclists are mostly blamed for the recent collisions"
-        ],
-        "answerIndex": 2,
-        "explanation": "The article lists causes of the stall, including safety and maintenance."
-      },
-      {
         "prompt": "According to the article, where do the lanes become unsafe?",
         "category": "detail",
         "choices": [
@@ -44,18 +32,6 @@
         ],
         "answerIndex": 3,
         "explanation": "People give up because 'the route got a little worse every month'."
-      },
-      {
-        "prompt": "What can be inferred about the council's promise?",
-        "category": "inference",
-        "choices": [
-          "It has been rejected by transport planners",
-          "No funding plan has been announced for it",
-          "It will be paid for by a fifth of the budget",
-          "It replaces the earlier maintenance cuts"
-        ],
-        "answerIndex": 1,
-        "explanation": "The council 'has not said how it will be paid for'."
       }
     ]
   },
@@ -73,13 +49,13 @@
         "prompt": "What is the main purpose of the email?",
         "category": "purpose",
         "choices": [
-          "To announce the closure of the bakery",
-          "To seek explanations before renewing",
-          "To complain about a leaking roof only",
-          "To propose a lower rent for the premises"
+          "To announce that the Fund is closing",
+          "To explain a change in grant conditions",
+          "To ask researchers for new applications",
+          "To thank researchers for their reports"
         ],
         "answerIndex": 1,
-        "explanation": "The email explains new reporting conditions for grants."
+        "explanation": "The email explains new reporting conditions that will apply to grants from the autumn round."
       },
       {
         "prompt": "What will replace the yearly narrative summary?",
@@ -104,18 +80,6 @@
         ],
         "answerIndex": 0,
         "explanation": "The purpose is to identify difficulties earlier and offer help before a project falls behind."
-      },
-      {
-        "prompt": "What can be inferred about current grants?",
-        "category": "inference",
-        "choices": [
-          "They will be cancelled in the autumn",
-          "They must adopt the new rules at once",
-          "They keep their existing reporting terms",
-          "They will receive no money for six months"
-        ],
-        "answerIndex": 2,
-        "explanation": "For existing grants 'the old conditions will continue until the award expires'."
       }
     ]
   },
@@ -193,12 +157,12 @@
         "prompt": "What problem do the colleagues discuss?",
         "category": "main_idea",
         "choices": [
-          "A serious flaw endangers the release",
           "A client has cancelled a major contract",
+          "A serious flaw endangers the release",
           "A testing tool has failed during an audit",
           "A feature has been removed from the product"
         ],
-        "answerIndex": 0,
+        "answerIndex": 1,
         "explanation": "The audit found a high-rated vulnerability before Friday's release."
       },
       {
@@ -224,18 +188,6 @@
         ],
         "answerIndex": 1,
         "explanation": "Priya prefers to tell the clients today 'rather than let them find out on Friday'."
-      },
-      {
-        "prompt": "Why does Mr. Ferreira want to contact Marcus?",
-        "category": "inference",
-        "choices": [
-          "To ask for a larger budget now",
-          "To choose a new release date soon",
-          "To replace the audit firm",
-          "To see if a retest saves time"
-        ],
-        "answerIndex": 3,
-        "explanation": "He wants the audit firm to retest on Monday 'to save a day'."
       }
     ]
   },
@@ -253,13 +205,13 @@
         "prompt": "What is the main purpose of the letter?",
         "category": "purpose",
         "choices": [
-          "To decline an invitation to speak",
-          "To request a refund of a conference fee",
-          "To accept an invitation, with changes",
-          "To report a failure in flood forecasts"
+          "To announce a new warranty policy",
+          "To invite a customer to an event",
+          "To reply to a request for a refund",
+          "To ask a customer to pay delivery costs"
         ],
         "answerIndex": 2,
-        "explanation": "The writer explains that an inspection will determine whether a refund or replacement follows."
+        "explanation": "The writer answers Mr. Thackeray's request and explains that an inspection will decide whether a refund or a replacement follows."
       },
       {
         "prompt": "What does the service record show?",
@@ -313,12 +265,12 @@
         "prompt": "What is the article mainly about?",
         "category": "main_idea",
         "choices": [
-          "The rise of venture investors in software",
-          "Founders who prefer independence to growth",
-          "A decline in profits among small firms",
-          "The difficulty of hiring for new companies"
+          "A local currency and the debate about it",
+          "The closing of a town's largest employer",
+          "A new national tax on small shops",
+          "The rise of online shopping in coastal towns"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "The article describes how the local currency works and the debate on its value."
       },
       {
@@ -404,18 +356,6 @@
         ],
         "answerIndex": 2,
         "explanation": "Desks will remain in their present locations."
-      },
-      {
-        "prompt": "What does Mr. Santangelo acknowledge?",
-        "category": "inference",
-        "choices": [
-          "Some may regret losing local ties",
-          "Several customers will be unhappy",
-          "The new units will cost more to run",
-          "Seniority is not a fair method"
-        ],
-        "answerIndex": 0,
-        "explanation": "He is aware that some value working with colleagues in their own city and that the structure will separate groups."
       }
     ]
   }

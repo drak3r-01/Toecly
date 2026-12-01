@@ -10,18 +10,6 @@
     ],
     "questions": [
       {
-        "prompt": "What is the central point of the article?",
-        "category": "main_idea",
-        "choices": [
-          "Offices should ban printing in all departments",
-          "Computers have failed to improve office work",
-          "Paper endures because it suits some careful tasks",
-          "Staff print documents out of plain ignorance"
-        ],
-        "answerIndex": 2,
-        "explanation": "The article shows paper use is tied to careful tasks, and suggests managing it rather than banning it."
-      },
-      {
         "prompt": "Why do the accountants print spreadsheets?",
         "category": "detail",
         "choices": [
@@ -44,18 +32,6 @@
         ],
         "answerIndex": 3,
         "explanation": "Paper use fell by a third with no rise in complaints and no restriction on spending."
-      },
-      {
-        "prompt": "What do the authors think about bans on paper?",
-        "category": "inference",
-        "choices": [
-          "They always succeed when applied in large firms",
-          "They often fail by ignoring working methods",
-          "They are popular with most employees",
-          "They reduce overheads far more than budgets"
-        ],
-        "answerIndex": 1,
-        "explanation": "Bans treat a working method as a bad habit."
       }
     ]
   },
@@ -104,18 +80,6 @@
         ],
         "answerIndex": 0,
         "explanation": "She is fluent in French and has visited the Lyon office; it supports her suitability."
-      },
-      {
-        "prompt": "What does she say about the experience requirement?",
-        "category": "inference",
-        "choices": [
-          "She meets it exactly after six years",
-          "She believes the requirement should be removed",
-          "She falls one year short but cites breadth",
-          "She exceeds it by one year of work"
-        ],
-        "answerIndex": 2,
-        "explanation": "The post requires seven years and she has six, but she says her breadth compensates."
       }
     ]
   },
@@ -164,18 +128,6 @@
         ],
         "answerIndex": 2,
         "explanation": "Tax regulations oblige the company to keep them for seven years."
-      },
-      {
-        "prompt": "What happens to old technical logs?",
-        "category": "detail",
-        "choices": [
-          "They are made anonymous after a year",
-          "They are deleted after thirty days",
-          "They are sent to the user",
-          "They are kept for seven years"
-        ],
-        "answerIndex": 0,
-        "explanation": "After twelve months they are anonymized so they cannot be linked to you."
       }
     ]
   },
@@ -189,18 +141,6 @@
       }
     ],
     "questions": [
-      {
-        "prompt": "What is the editor's main reaction to the chapter?",
-        "category": "main_idea",
-        "choices": [
-          "She finds it strong but queries one point",
-          "She wants it rewritten from the beginning",
-          "She thinks it should be left out of the book",
-          "She finds the argument still unclear"
-        ],
-        "answerIndex": 0,
-        "explanation": "She praises it and flags one contradiction and a footnote."
-      },
       {
         "prompt": "What is the inconsistency on page 212?",
         "category": "detail",
@@ -217,25 +157,13 @@
         "prompt": "What does the author's reply imply?",
         "category": "inference",
         "choices": [
-          "He disagrees with the editor's reading of it",
           "He meant the board, not each director",
+          "He disagrees with the editor's reading of it",
           "He intends to remove the paragraph entirely",
           "He has not read his own chapter closely"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "He meant 'the board could not have foreseen it, not the directors individually'."
-      },
-      {
-        "prompt": "What is agreed about the footnote?",
-        "category": "detail",
-        "choices": [
-          "It will be deleted before the proof stage",
-          "It will stay on the same page as before",
-          "It will be written again by the editor",
-          "It will be moved to the back notes"
-        ],
-        "answerIndex": 3,
-        "explanation": "The author prefers keeping it in the notes at the back, and the editor says that works."
       }
     ]
   },
@@ -344,18 +272,6 @@
         ],
         "answerIndex": 0,
         "explanation": "Employees needing to adjust hours for family or medical reasons may apply for an exemption."
-      },
-      {
-        "prompt": "What does Ms. Raghavan acknowledge?",
-        "category": "inference",
-        "choices": [
-          "The survey of managers was not reliable",
-          "The proposal will save the company money",
-          "Long commutes may make the change harder",
-          "Managers will resist the change strongly"
-        ],
-        "answerIndex": 2,
-        "explanation": "She notes that those commuting from far away may find the change inconvenient."
       }
     ]
   },
@@ -404,18 +320,6 @@
         ],
         "answerIndex": 2,
         "explanation": "The effect is hypnotic 'though it may test the patience of those who expect a plot'."
-      },
-      {
-        "prompt": "What fault is found in the edition?",
-        "category": "detail",
-        "choices": [
-          "It lacks a map, despite its geographic focus",
-          "It omits most of the second half of the novel",
-          "It has too many illustrations of the pass",
-          "It prints the foreword twice by mistake"
-        ],
-        "answerIndex": 0,
-        "explanation": "The edition lacks a map, a serious omission in a novel so concerned with geography."
       }
     ]
   },
@@ -429,18 +333,6 @@
       }
     ],
     "questions": [
-      {
-        "prompt": "What is the advertisement mainly trying to convey?",
-        "category": "main_idea",
-        "choices": [
-          "That the home tries to feel like a real household",
-          "That the home offers continuous medical treatment",
-          "That the home is the cheapest in the area",
-          "That the home has strict visiting rules"
-        ],
-        "answerIndex": 0,
-        "explanation": "It stresses single rooms, own furniture, gardens and flexible visits."
-      },
       {
         "prompt": "What is true about visiting?",
         "category": "detail",
@@ -464,18 +356,6 @@
         ],
         "answerIndex": 1,
         "explanation": "They are not a nursing home and cannot care for those needing continuous medical attention."
-      },
-      {
-        "prompt": "Why does the home invite unannounced visits?",
-        "category": "inference",
-        "choices": [
-          "It plans to hold an open day next month",
-          "It needs more staff to help serve lunch",
-          "It wishes to avoid charging booking fees",
-          "It wants families to see an ordinary day"
-        ],
-        "answerIndex": 3,
-        "explanation": "They would rather you saw them 'on an ordinary day'."
       }
     ]
   },

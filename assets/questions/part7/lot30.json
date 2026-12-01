@@ -25,12 +25,12 @@
         "prompt": "What did the surveys discover about guests?",
         "category": "detail",
         "choices": [
-          "Most spent little time at the works",
-          "Most were over thirty years old",
           "Most returned during the daytime",
+          "Most were over thirty years old",
+          "Most spent little time at the works",
           "Most complained about the ticket price"
         ],
-        "answerIndex": 0,
+        "answerIndex": 2,
         "explanation": "Most guests spent barely twenty minutes in the galleries."
       },
       {
@@ -49,12 +49,12 @@
         "prompt": "What limitation of the new format is mentioned?",
         "category": "inference",
         "choices": [
-          "It cannot be used for loans of art",
           "Smaller museums may find it too costly",
+          "It cannot be used for loans of art",
           "It requires a live band each night",
           "It drives away the younger visitors"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "It is more expensive per head and may be affordable only to larger museums."
       }
     ]
@@ -97,145 +97,13 @@
         "prompt": "Why does he want the director involved in the renewal?",
         "category": "inference",
         "choices": [
-          "His successor lacks experience with renewals",
-          "The client has already cancelled the contract",
           "The director negotiates all contracts personally",
+          "The client has already cancelled the contract",
+          "His successor lacks experience with renewals",
           "Chloe Barrow will be on holiday in September"
         ],
-        "answerIndex": 0,
+        "answerIndex": 2,
         "explanation": "Chloe 'has not yet handled a renewal' and the client is considering a competitor."
-      },
-      {
-        "prompt": "What is suggested about Mr. Ibrahim?",
-        "category": "inference",
-        "choices": [
-          "He plans to cancel the account immediately",
-          "He dislikes attending trade fairs",
-          "He wants one contact who replies fast",
-          "He rarely contacts the company"
-        ],
-        "answerIndex": 2,
-        "explanation": "He expects quick replies and is impatient when passed between people."
-      }
-    ]
-  },
-  {
-    "id": "p7-315",
-    "documents": [
-      {
-        "type": "notice",
-        "title": "Notice of a public consultation on the Riverside development",
-        "text": "CITY OF BELLMOOR — NOTICE OF PUBLIC CONSULTATION\nProposed redevelopment of the Riverside depot site\n\nThe Planning Department invites residents and business owners to comment on a proposal to redevelop the former Riverside bus depot. The applicant, Halcyon Properties, proposes a mixed-use scheme comprising 210 apartments, a supermarket, a small public square and a bicycle hub, with an underground car park of 180 spaces.\n\nThe consultation runs from 3 March to 28 March. Documents, including drawings, traffic assessments and a study of the effect on light to neighboring houses, are available at the Planning Office, at the Central Library and on the city's website. Printed copies can be provided on request, though a small charge applies for the traffic assessment, which exceeds four hundred pages.\n\nComments should be submitted in writing, by post or electronically, and must include the sender's name and address, as anonymous submissions cannot be considered. Comments that concern matters outside the Council's planning powers, such as the effect of the scheme on property values, will be recorded but cannot influence the decision.\n\nTwo public meetings will be held, on 11 March at the Riverside Community Hall and on 19 March at the Central Library, both beginning at 7 p.m. The Planning Committee is expected to decide on the application in June."
-      }
-    ],
-    "questions": [
-      {
-        "prompt": "What is the main purpose of the notice?",
-        "category": "main_idea",
-        "choices": [
-          "To announce the approval of a development",
-          "To advertise apartments for sale",
-          "To report a traffic study's results",
-          "To invite views on a proposed scheme"
-        ],
-        "answerIndex": 3,
-        "explanation": "The Planning Department invites comments on the redevelopment proposal."
-      },
-      {
-        "prompt": "Why might someone pay a charge for documents?",
-        "category": "detail",
-        "choices": [
-          "The library keeps no printed copies",
-          "The traffic assessment is very long",
-          "Drawings must be ordered from Halcyon",
-          "The website is closed to residents"
-        ],
-        "answerIndex": 1,
-        "explanation": "A small charge applies for the traffic assessment, which exceeds four hundred pages."
-      },
-      {
-        "prompt": "What can be inferred about a comment on property values?",
-        "category": "inference",
-        "choices": [
-          "It will be rejected immediately",
-          "It will be sent to Halcyon Properties",
-          "It is noted, but cannot sway the result",
-          "It will decide the application"
-        ],
-        "answerIndex": 2,
-        "explanation": "Such comments 'will be recorded but cannot influence the decision'."
-      },
-      {
-        "prompt": "Which statement is NOT supported by the notice?",
-        "category": "not_true",
-        "choices": [
-          "Comments may be sent without a name",
-          "The scheme includes a public square",
-          "Two public meetings are planned",
-          "The decision is expected in June"
-        ],
-        "answerIndex": 0,
-        "explanation": "Anonymous submissions cannot be considered."
-      }
-    ]
-  },
-  {
-    "id": "p7-316",
-    "documents": [
-      {
-        "type": "job_ad",
-        "title": "Clinical Data Manager, Northgate Biomedical",
-        "text": "Northgate Biomedical, an independent research organization conducting clinical trials for new treatments in cardiology, seeks a Clinical Data Manager to join its growing operations team. You will be responsible for the quality and integrity of the data generated by our trials, from the design of collection forms to the final database lock.\n\nThe post demands rigor, but also diplomacy. You will work closely with doctors at participating hospitals, many of whom regard data entry as an interruption of patient care, and you will need to persuade them that accurate records are essential to the trial's success. You will also liaise with statisticians, who depend on the cleanliness of your work, and with regulators, who may ask to inspect it.\n\nCandidates should hold a degree in life sciences or a related field and have at least four years' experience of clinical trials, ideally with knowledge of the electronic systems used to capture trial data. Candidates with experience of the regulations governing trials in more than one country will be at an advantage. Because the role involves occasional travel to hospitals, a full driving license is desirable.\n\nWe offer a competitive salary, generous leave and the chance to contribute to work that matters. To apply, send your CV and a short statement explaining how you would handle a physician who persistently submits late records."
-      }
-    ],
-    "questions": [
-      {
-        "prompt": "What is the main challenge of the job?",
-        "category": "main_idea",
-        "choices": [
-          "Keeping data strict and winning doctors over",
-          "Designing new treatments for heart disease",
-          "Managing a large team of statisticians",
-          "Traveling to hospitals in many countries"
-        ],
-        "answerIndex": 0,
-        "explanation": "The post demands rigor but also diplomacy with doctors."
-      },
-      {
-        "prompt": "Why will the manager need diplomacy with hospital doctors?",
-        "category": "detail",
-        "choices": [
-          "They are all employed directly by Northgate",
-          "They dislike electronic systems entirely",
-          "They see data entry as a patient distraction",
-          "They are openly hostile to regulators"
-        ],
-        "answerIndex": 2,
-        "explanation": "Many regard data entry as an interruption of patient care."
-      },
-      {
-        "prompt": "What does the application statement reveal about the role?",
-        "category": "inference",
-        "choices": [
-          "Physicians never submit their records",
-          "Late records from doctors recur often",
-          "The firm seeks to dismiss careless doctors",
-          "Statisticians review each applicant's statement"
-        ],
-        "answerIndex": 1,
-        "explanation": "Applicants are asked how they would handle a physician who persistently submits late records."
-      },
-      {
-        "prompt": "Which qualification is described as a possible advantage?",
-        "category": "detail",
-        "choices": [
-          "A degree in cardiology or nursing",
-          "Experience of managing a hospital",
-          "A background in applied statistics",
-          "Knowledge of rules in several nations"
-        ],
-        "answerIndex": 3,
-        "explanation": "Experience of regulations in more than one country 'will be at an advantage'."
       }
     ]
   },
@@ -253,13 +121,13 @@
         "prompt": "What is the article mainly about?",
         "category": "main_idea",
         "choices": [
-          "The rise of venture investors in software",
-          "A decline in profits among small firms",
-          "Founders who prefer independence to growth",
-          "The difficulty of hiring for new companies"
+          "A keeper's memories and the effect of automation",
+          "The opening of a new lighthouse museum",
+          "A new law about boats in bad weather",
+          "How climate researchers measure the sea"
         ],
-        "answerIndex": 2,
-        "explanation": "It describes Holm's last winter and what automation changed."
+        "answerIndex": 0,
+        "explanation": "The article describes Holm's last winter and what automation changed."
       },
       {
         "prompt": "How has Holm's log been useful?",

@@ -26,7 +26,7 @@ Check the mix by reading the bank, then write the estimate in the recap (`docs/q
 
 - **Part 5, grammar (about 50%)**: tenses, passive, modals, conditionals, gerund vs infinitive, prepositions, relative pronouns, connectors, word forms (noun, adjective, adverb), comparatives, quantifiers, reflexive and object pronouns.
 - **Part 5, vocabulary (about 50%)**: words a professional meets often in the business areas above, and collocations (`make a decision`, `place an order`, `fill out a form`).
-- **Part 6 and 7**: follow the part README and the TOEIC formats. Never use text messages or chats in Parts 6 and 7.
+- **Part 6 and 7**: follow the part README and the TOEIC formats. Text messages and online chats are real Part 7 formats and are allowed there (single document, 2 to 4 questions). Never use them in Part 6.
 
 ## 3. Choices
 
@@ -73,3 +73,5 @@ Check the mix by reading the bank, then write the estimate in the recap (`docs/q
 ## 9. Recent state (2026-12-01)
 
 Part 5 was evaluated against this guide, then rebalanced: 249 easy A1/A2 items were replaced by B2 items (a few C1). The bank has 510 items (285 grammar, 225 vocabulary). Reading estimate, not a measured count: A2/B1 about 25%, B2 about 62%, C1 about 13%. Answers are A 128, B 127, C 129, D 126. No explanation names a position. The next pass should check the mix with an independent audit before adding more items. Do the same level check on Parts 6 and 7 and the word cards.
+
+Part 7 got the same pass (2026-12-01): 181 sets, 618 questions, details in `docs/question-recaps/part7.md`.

@@ -10,27 +10,15 @@
     ],
     "questions": [
       {
-        "prompt": "What is the main finding of the survey?",
-        "category": "main_idea",
-        "choices": [
-          "Meetings are valued more than solo work",
-          "Managers dislike meetings more than staff",
-          "Meetings take much time and often waste it",
-          "Short meetings are always the least useful"
-        ],
-        "answerIndex": 2,
-        "explanation": "Workers spent nearly twelve hours weekly and many called it wasted."
-      },
-      {
         "prompt": "Which meetings were least productive?",
         "category": "detail",
         "choices": [
-          "The largest, with many participants",
-          "The longest ones held in the afternoon",
           "Those held without a manager present",
+          "The longest ones held in the afternoon",
+          "The largest, with many participants",
           "Those scheduled in the largest rooms"
         ],
-        "answerIndex": 0,
+        "answerIndex": 2,
         "explanation": "Meetings of more than eight people, where most spoke for under two minutes."
       },
       {
@@ -44,18 +32,6 @@
         ],
         "answerIndex": 3,
         "explanation": "Managers leave with a decision; others leave with a list of tasks."
-      },
-      {
-        "prompt": "What risk do the authors mention about new rules?",
-        "category": "inference",
-        "choices": [
-          "Meetings will become much longer than before",
-          "Talk may shift into email that is hard to track",
-          "Managers will resign in protest at the rules",
-          "Agendas will be ignored by most attendees"
-        ],
-        "answerIndex": 1,
-        "explanation": "Such rules can push discussion into email, where it is harder to follow."
       }
     ]
   },
@@ -69,18 +45,6 @@
       }
     ],
     "questions": [
-      {
-        "prompt": "What is the main purpose of the email?",
-        "category": "purpose",
-        "choices": [
-          "To invite donors to give a larger sum",
-          "To plan a visit and seek input on issues",
-          "To report that the laboratory is complete",
-          "To cancel the visit of the donor Trust"
-        ],
-        "answerIndex": 1,
-        "explanation": "She outlines the visit and lists three unresolved points."
-      },
       {
         "prompt": "Why will the visitors see the pediatric ward first?",
         "category": "detail",
@@ -104,18 +68,6 @@
         ],
         "answerIndex": 0,
         "explanation": "She suggests presenting it as nearly complete and being honest about the timetable."
-      },
-      {
-        "prompt": "What condition does she attach to the families' involvement?",
-        "category": "inference",
-        "choices": [
-          "They must be paid for their time",
-          "They must have donated to the clinic",
-          "They must be free to refuse",
-          "They must speak with Dr. Haddad"
-        ],
-        "answerIndex": 2,
-        "explanation": "It must be wholly voluntary."
       }
     ]
   },
@@ -176,66 +128,6 @@
         ],
         "answerIndex": 0,
         "explanation": "Regular contractors can obtain passes valid for six months."
-      }
-    ]
-  },
-  {
-    "id": "p7-354",
-    "documents": [
-      {
-        "type": "job_ad",
-        "title": "Head of Partnerships, Tidewell Foundation",
-        "text": "The Tidewell Foundation, a charity that funds coastal conservation projects in eleven countries, is seeking a Head of Partnerships to lead our relationships with corporate donors, governments and local community organizations.\n\nThe post is new, created in response to a decision by the trustees to broaden our funding base, which until now has depended heavily on two long-standing donors. You will develop a strategy for attracting new partners, negotiate agreements and ensure that each partnership delivers what was promised to both sides. You will report to the Executive Director and manage a team of four.\n\nWe are looking for someone with at least ten years of experience in fundraising or business development, preferably within the non-profit sector, and a record of securing multi-year agreements of significant value. The successful candidate will be an excellent listener as well as a persuasive speaker, since many of our partners are small organizations whose priorities may differ greatly from those of corporate sponsors. Fluency in Spanish or French is a strong advantage.\n\nThe role is based at our office in Plymouth and requires about three weeks of international travel per year. We offer a salary commensurate with experience, together with generous holidays and a pension scheme. To apply, please send a letter that describes a partnership you built and what made it last, together with your CV, by 14 September."
-      }
-    ],
-    "questions": [
-      {
-        "prompt": "Why was the post created?",
-        "category": "detail",
-        "choices": [
-          "To cut reliance on a few major donors",
-          "To replace the current Executive Director",
-          "To open a new office in southern Spain",
-          "To manage the foundation's pension scheme"
-        ],
-        "answerIndex": 0,
-        "explanation": "The trustees wanted to broaden the funding base from two long-standing donors."
-      },
-      {
-        "prompt": "What quality is stressed besides persuasion?",
-        "category": "inference",
-        "choices": [
-          "Knowledge of marine biology and ecology",
-          "A willingness to relocate every few years",
-          "Skill in listening to different partners",
-          "Experience of running a very large charity"
-        ],
-        "answerIndex": 2,
-        "explanation": "Many partners are small organizations whose priorities differ from corporate sponsors."
-      },
-      {
-        "prompt": "What does the application letter require?",
-        "category": "detail",
-        "choices": [
-          "A plan to raise a million dollars",
-          "An account of a partnership that lasted",
-          "A list of conservation projects abroad",
-          "A reference from one of the trustees"
-        ],
-        "answerIndex": 1,
-        "explanation": "Applicants describe a partnership they built and what made it last."
-      },
-      {
-        "prompt": "Which statement about the job is NOT true?",
-        "category": "not_true",
-        "choices": [
-          "It reports directly to the Executive Director",
-          "It manages a team of four colleagues",
-          "It is based at the Plymouth office",
-          "It needs living abroad for most of the year"
-        ],
-        "answerIndex": 3,
-        "explanation": "The role requires about three weeks of international travel per year."
       }
     ]
   },
@@ -464,18 +356,6 @@
         ],
         "answerIndex": 1,
         "explanation": "Open channels with spill banks absorb more water; damage claims fell by two thirds."
-      },
-      {
-        "prompt": "What attitude change does the last paragraph report?",
-        "category": "inference",
-        "choices": [
-          "Residents now oppose every river project",
-          "Cities now prefer pipes to open rivers",
-          "Planners now ignore all the old maps",
-          "Skeptics now see rivers as assets"
-        ],
-        "answerIndex": 3,
-        "explanation": "Several once-skeptical authorities treat the buried river as infrastructure."
       }
     ]
   }

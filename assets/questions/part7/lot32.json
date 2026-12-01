@@ -166,7 +166,7 @@
         "explanation": "Items more than thirty days overdue are treated as lost and the replacement cost charged."
       },
       {
-        "prompt": "Which statement is true?",
+        "prompt": "What is NOT true according to the notice?",
         "category": "not_true",
         "choices": [
           "Telephone renewals will continue for all items",
@@ -217,13 +217,13 @@
         "prompt": "What does the ad imply about the retail experience requirement?",
         "category": "inference",
         "choices": [
+          "Candidates from other sectors can be considered",
           "Only retail veterans are ever considered",
-          "The firm will train good candidates in retail",
-          "The company prefers analysts with no curiosity",
+          "Candidates need ten years in retail stores",
           "Retail knowledge matters more than clarity"
         ],
-        "answerIndex": 1,
-        "explanation": "Experience in retail is helpful but not essential; curiosity and clarity matter more."
+        "answerIndex": 0,
+        "explanation": "The ad says that experience in retail is helpful but not essential and that curiosity and clarity matter more, so candidates from other sectors can be considered."
       },
       {
         "prompt": "What must applicants include?",
@@ -250,40 +250,16 @@
     ],
     "questions": [
       {
-        "prompt": "What are the two people trying to arrange?",
-        "category": "main_idea",
-        "choices": [
-          "A change in the monthly rent paid",
-          "The sale of the apartment to a buyer",
-          "Entry for a boiler repair while she works",
-          "A visit from a letting agent next week"
-        ],
-        "answerIndex": 2,
-        "explanation": "The engineer needs entry on Thursday when Ms. Ito works."
-      },
-      {
         "prompt": "Why can't the engineer come on Friday?",
         "category": "detail",
         "choices": [
-          "He is booked on another job all day",
           "He does not work on Fridays at all",
+          "He is booked on another job all day",
           "The valve will not arrive until later",
           "Mr. Farrow will be away that day"
         ],
-        "answerIndex": 0,
+        "answerIndex": 1,
         "explanation": "He is booked on another job all day Friday."
-      },
-      {
-        "prompt": "What does Mr. Farrow require before the neighbor enters?",
-        "category": "detail",
-        "choices": [
-          "A payment from the neighbor herself",
-          "A visit by his own letting agent",
-          "A signed contract with the engineer",
-          "Written consent from the tenant"
-        ],
-        "answerIndex": 3,
-        "explanation": "He wants Ms. Ito to confirm in writing that the neighbor may enter."
       },
       {
         "prompt": "What does Mr. Farrow's last remark suggest?",
@@ -314,11 +290,11 @@
         "category": "main_idea",
         "choices": [
           "A school has just been opened for the language",
-          "A fading language nears a critical point",
+          "The government has banned the old language",
           "A university has discovered a new language",
-          "The government has banned the old language"
+          "A fading language nears a critical point"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "It describes the decline and the local attempts to revive the language."
       },
       {
@@ -404,18 +380,6 @@
         ],
         "answerIndex": 2,
         "explanation": "Extra scribing of 150 to 300 dollars will be added if the alcoves are not square."
-      },
-      {
-        "prompt": "Why can't the firm give a fixed finish date?",
-        "category": "detail",
-        "choices": [
-          "The wood must settle in the room first",
-          "The firm is still waiting for the deposit",
-          "The tax rate may change before the work",
-          "The installers may be unavailable that week"
-        ],
-        "answerIndex": 0,
-        "explanation": "The timber must settle in the room for three days before final fitting."
       }
     ]
   },
@@ -464,18 +428,6 @@
         ],
         "answerIndex": 1,
         "explanation": "She wants the offer seen as an acknowledgement, not a bribe."
-      },
-      {
-        "prompt": "What will Ms. Ashby do next?",
-        "category": "inference",
-        "choices": [
-          "Telephone the couple to discuss the refund",
-          "Cancel the voucher that was offered",
-          "Visit the Algarve hotel in person",
-          "Pass on the hotel's written explanation"
-        ],
-        "answerIndex": 3,
-        "explanation": "She has asked the hotel for a written explanation, which she will forward."
       }
     ]
   }
