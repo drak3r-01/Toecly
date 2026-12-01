@@ -554,6 +554,24 @@ abstract class AppLocalizations {
   /// **'Unanswered questions: {count}'**
   String examUnanswered(int count);
 
+  /// No description provided for @examFlag.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark for review'**
+  String get examFlag;
+
+  /// No description provided for @examUnflag.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove the mark'**
+  String get examUnflag;
+
+  /// No description provided for @examFlagged.
+  ///
+  /// In en, this message translates to:
+  /// **'Marked for review: {count}'**
+  String examFlagged(int count);
+
   /// No description provided for @examResumeTitle.
   ///
   /// In en, this message translates to:

@@ -39,9 +39,9 @@ Official style: usually one of the four blanks asks to insert a full sentence.
 Shared rules: [docs/QUESTION_FORMAT.md](../../../docs/QUESTION_FORMAT.md).
 Validate with `dart run tool/validate_questions.dart`.
 
-## Generation guidelines (C1 level, no bias)
+## Generation guidelines (realistic TOEIC level mix, no bias)
 
-Target: **C1**, the real TOEIC level. Formal, professional texts (e-mails, notices, articles, reports, internal policies). Never use a B1 connector as the answer (`so`, `but`, `or`, `because`). Use instead *however*, *nevertheless*, *whereas*, *in the event of*, *as a result*, *provided that*.
+Target: a realistic TOEIC mix, **A2 to C1, mostly B1 and B2**; at most about 15% C1. Plain, professional, professional texts (e-mails, notices, articles, reports, internal policies). Never use a B1 connector as the answer (`so`, `but`, `or`, `because`). Use instead *however*, *nevertheless*, *whereas*, *in the event of*, *as a result*, *provided that*.
 
 **Text structure**: 135 to 190 words (never under 120), 4 blanks. At least one blank must be a sentence insertion. Spread the others across vocabulary, grammar, and connector or word form.
 

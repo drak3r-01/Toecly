@@ -42,6 +42,27 @@ void main() {
     expect(session.answerFor(session.current.question), 0);
   });
 
+  test('a question can be marked for review, until the exam is submitted', () {
+    final session = build();
+    final first = session.current.question;
+    session.toggleFlag();
+    expect(session.isFlagged(first), isTrue);
+    expect(session.flagged, {first.id});
+    session.toggleFlag();
+    expect(session.isFlagged(first), isFalse);
+
+    session.toggleFlag();
+    session.submit();
+    session.next();
+    session.toggleFlag();
+    expect(session.flagged, {first.id});
+  });
+
+  test('restore puts the marks back and ignores unknown ids', () {
+    final session = build()..restore(answers: {}, currentIndex: 0, flagged: {'a', 'ghost'});
+    expect(session.flagged, {'a'});
+  });
+
   test('counts answered, unanswered and correct answers per part', () {
     final session = build();
     session.select(0); // a: right

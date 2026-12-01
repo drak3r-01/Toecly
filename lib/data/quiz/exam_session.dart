@@ -28,6 +28,7 @@ class ExamSession {
   final List<ExamEntry> entries;
 
   final Map<String, int> _answers = {};
+  final Set<String> _flagged = {};
   int _current = 0;
   bool _submitted = false;
 
@@ -38,6 +39,17 @@ class ExamSession {
   ExamEntry get current => entries[_current];
 
   int? answerFor(Question question) => _answers[question.id];
+
+  /// Ids of the questions marked "to review" by the user.
+  Set<String> get flagged => Set.unmodifiable(_flagged);
+  bool isFlagged(Question question) => _flagged.contains(question.id);
+
+  /// Marks (or unmarks) the current question. Locked after [submit].
+  void toggleFlag() {
+    if (_submitted) return;
+    final id = current.question.id;
+    if (!_flagged.remove(id)) _flagged.add(id);
+  }
 
   /// Choices already picked, by question id.
   Map<String, int> get answers => Map.unmodifiable(_answers);
@@ -55,7 +67,11 @@ class ExamSession {
   }
 
   /// Puts back answers and position saved by [ExamSnapshot]; unknown question ids are ignored.
-  void restore({required Map<String, int> answers, required int currentIndex}) {
+  void restore({
+    required Map<String, int> answers,
+    required int currentIndex,
+    Set<String> flagged = const {},
+  }) {
     final choiceCounts = {for (final e in entries) e.question.id: e.question.choices.length};
     for (final entry in answers.entries) {
       final count = choiceCounts[entry.key];
@@ -63,6 +79,7 @@ class ExamSession {
         _answers[entry.key] = entry.value;
       }
     }
+    _flagged.addAll(flagged.intersection(choiceCounts.keys.toSet()));
     goTo(currentIndex);
   }
 

@@ -280,16 +280,16 @@
         "explanation": "Kitchen assistants (11.40) and servers (11.80) are below 12.20 and will be raised to it; senior servers (12.60) are unaffected and team leaders get 3 percent."
       },
       {
-        "prompt": "How much more will Harbour Dining Group pay each week for its servers and kitchen assistants combined?",
+        "prompt": "When will the staff be told about the pay changes?",
         "category": "detail",
         "choices": [
-          "760 euros",
-          "1,520 euros",
-          "400 euros",
-          "360 euros"
+          "On 10 March",
+          "On 1 April",
+          "On 15 March",
+          "On 31 March"
         ],
         "answerIndex": 0,
-        "explanation": "Kitchen assistants: 18 x (12.20 - 11.40) x 25 = 360 euros. Servers: 40 x (12.20 - 11.80) x 25 = 400 euros. Total: 760 euros."
+        "explanation": "The memo says managers must wait for the formal announcement on 10 March; 1 April is when the new rates start."
       },
       {
         "prompt": "The word \"eroded\" in the article is closest in meaning to",
@@ -338,16 +338,16 @@
     ],
     "questions": [
       {
-        "prompt": "How much would the Coles pay at signing if they move in on 15 January?",
+        "prompt": "What does the owner require for the earlier move-in on 15 January?",
         "category": "detail",
         "choices": [
-          "3,540 euros",
-          "4,160 euros",
-          "2,300 euros",
-          "4,810 euros"
+          "A larger deposit than usual",
+          "Payment for half of January",
+          "A signed pet agreement",
+          "A guarantor for the lease"
         ],
         "answerIndex": 1,
-        "explanation": "Deposit: 2 x 1,150 = 2,300. First month: 1,150 + 90 = 1,240. Half of January: 575 + 45 = 620. Total: 2,300 + 1,240 + 620 = 4,160 euros."
+        "explanation": "Ms. Pike's message says the owner agrees provided the Coles pay the half-month of rent and service charge for the second half of January."
       },
       {
         "prompt": "Why has the owner refused to allow the dog?",

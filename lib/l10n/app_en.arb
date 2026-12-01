@@ -154,6 +154,16 @@
       }
     }
   },
+  "examFlag": "Mark for review",
+  "examUnflag": "Remove the mark",
+  "examFlagged": "Marked for review: {count}",
+  "@examFlagged": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "examResumeTitle": "Exam in progress",
   "examResumeBody": "You left an exam before submitting it. The clock kept running.",
   "examResume": "Resume",

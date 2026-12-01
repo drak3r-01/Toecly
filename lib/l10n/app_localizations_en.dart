@@ -258,6 +258,17 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String get examFlag => 'Mark for review';
+
+  @override
+  String get examUnflag => 'Remove the mark';
+
+  @override
+  String examFlagged(int count) {
+    return 'Marked for review: $count';
+  }
+
+  @override
   String get examResumeTitle => 'Exam in progress';
 
   @override

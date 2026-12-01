@@ -20,16 +20,16 @@
     ],
     "questions": [
       {
-        "prompt": "How much will Fernhill Secondary School pay in total?",
+        "prompt": "How much does a guided tour cost for a school group?",
         "category": "detail",
         "choices": [
-          "340.20 euros",
-          "373.00 euros",
-          "335.70 euros",
-          "295.20 euros"
+          "45 euros for the group",
+          "3 euros per student",
+          "12 euros per adult",
+          "8 euros per student"
         ],
         "answerIndex": 0,
-        "explanation": "38 students x 8 = 304. Five adults, of whom three enter free (one per ten students), so two pay 12 = 24. Admission: 328, less 10 percent (booking more than 30 days ahead: 20 February to 25 March) = 295.20. Add the 45-euro tour, which is not discounted: 340.20."
+        "explanation": "The article says a guided tour can be added for a flat fee of 45 euros per group. The other amounts are the workshop, adult admission and student admission."
       },
       {
         "prompt": "Why does the school qualify for the early-booking reduction?",

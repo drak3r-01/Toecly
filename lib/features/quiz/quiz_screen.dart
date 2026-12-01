@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -15,6 +16,7 @@ import '../../data/quiz/quiz_request.dart';
 import '../../data/storage/session_record.dart';
 import '../../data/quiz/quiz_session.dart';
 import '../../data/quiz/quiz_snapshot.dart';
+import '../../core/format_clock.dart';
 import '../../core/widgets/count_up.dart';
 import '../../core/widgets/empty_illustration.dart';
 import '../../core/widgets/skeleton.dart';
@@ -117,6 +119,8 @@ class QuizSessionScreen extends ConsumerWidget {
                       .read(quizProgressProvider)
                       .save(QuizSnapshot.capture(session, location: location)),
                   leaveLabel: leaveLabel,
+                  // A marked question joins the missed ones, so Review brings it back.
+                  onFlag: (question) => ref.read(missedQuestionsProvider).markMissed(question.id),
                   onAnswered: (exercise, question, isCorrect) => ref
                       .read(answerRecorderProvider)
                       .recordAnswer(
@@ -151,6 +155,7 @@ class QuizView extends StatefulWidget {
     this.onProgress,
     this.onDiscard,
     this.leaveLabel,
+    this.onFlag,
     this.onAnswered,
     this.onFinished,
   });
@@ -170,6 +175,9 @@ class QuizView extends StatefulWidget {
   /// Label of the summary's button; defaults to "Back to practice".
   final String? leaveLabel;
 
+  /// Called when the user marks a question to redo. Unmarking only clears the mark on screen.
+  final void Function(Question question)? onFlag;
+
   /// Called right after each answer, so nothing is lost if the user quits midway.
   final void Function(Exercise exercise, Question question, bool isCorrect)? onAnswered;
 
@@ -183,6 +191,31 @@ class QuizView extends StatefulWidget {
 class _QuizViewState extends State<QuizView> {
   late final QuizSession _session = widget.initial ?? QuizSession(widget.exercises);
   final Stopwatch _stopwatch = Stopwatch()..start();
+  final Set<String> _flagged = {};
+  // Only the chrono listens to it: the session page is not rebuilt every second.
+  final ValueNotifier<Duration> _elapsed = ValueNotifier(Duration.zero);
+  late final Timer _timer;
+
+  @override
+  void initState() {
+    super.initState();
+    _timer = Timer.periodic(const Duration(seconds: 1), (_) => _elapsed.value = _stopwatch.elapsed);
+  }
+
+  @override
+  void dispose() {
+    _timer.cancel();
+    _elapsed.dispose();
+    super.dispose();
+  }
+
+  void _toggleFlag() {
+    final question = _session.question;
+    final flagged = _flagged.add(question.id);
+    if (!flagged) _flagged.remove(question.id);
+    setState(() {});
+    if (flagged) widget.onFlag?.call(question);
+  }
 
   void _select(int index) {
     final session = _session;
@@ -257,7 +290,22 @@ class _QuizViewState extends State<QuizView> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(l10n.quizQuestionCounter(session.answeredCount + 1, total)),
+                Row(
+                  children: [
+                    Expanded(
+                      child: Text(l10n.quizQuestionCounter(session.answeredCount + 1, total)),
+                    ),
+                    const Icon(Icons.timer_outlined, size: 18),
+                    const SizedBox(width: 4),
+                    ValueListenableBuilder(
+                      valueListenable: _elapsed,
+                      builder: (context, elapsed, _) => Text(
+                        formatClock(elapsed),
+                        style: const TextStyle(fontFeatures: [FontFeature.tabularFigures()]),
+                      ),
+                    ),
+                  ],
+                ),
                 const SizedBox(height: 6),
                 AnimatedProgressBar(value: session.answeredCount / total, height: 8),
               ],
@@ -277,12 +325,25 @@ class _QuizViewState extends State<QuizView> {
           ),
           Padding(
             padding: const EdgeInsets.all(16),
-            child: SizedBox(
-              width: double.infinity,
-              child: FilledButton(
-                onPressed: session.isCurrentAnswered ? _advance : null,
-                child: Text(session.isLastQuestion ? l10n.quizFinish : l10n.quizNext),
-              ),
+            child: Row(
+              children: [
+                IconButton(
+                  icon: Icon(
+                    _flagged.contains(session.question.id) ? Icons.flag : Icons.flag_outlined,
+                  ),
+                  tooltip: _flagged.contains(session.question.id)
+                      ? l10n.examUnflag
+                      : l10n.examFlag,
+                  onPressed: _toggleFlag,
+                ),
+                const SizedBox(width: 8),
+                Expanded(
+                  child: FilledButton(
+                    onPressed: session.isCurrentAnswered ? _advance : null,
+                    child: Text(session.isLastQuestion ? l10n.quizFinish : l10n.quizNext),
+                  ),
+                ),
+              ],
             ),
           ),
         ],

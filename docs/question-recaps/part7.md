@@ -1,7 +1,7 @@
 # Recap: corrections and level for Part 7 (Reading Comprehension)
 
 ## Target level
-- B2+ to C1, the real TOEIC level. No simple texts and no questions answered by a single keyword.
+- Realistic TOEIC mix, A2 to C1 (mostly B1/B2). Calculations stay simple: one operation at most. No questions answered by a single keyword. On 2026-12-01, 19 heavy-arithmetic questions were replaced by lookup questions.
 - Texts must be longer and denser than before: single document about 150 to 250 words, multiple documents about 300 to 400 words in total.
 
 ## Problems in the previous corpus
