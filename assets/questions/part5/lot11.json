@@ -1,522 +1,522 @@
 [
   {
-    "id": "p5-1278",
-    "sentence": "The regulator has the power to ___ any firm that persistently breaches the disclosure rules.",
+    "id": "p5-2738",
+    "sentence": "The ___ will be held in the conference room at noon.",
     "choices": [
-      "sanction",
-      "blame",
-      "condemn",
-      "sentence"
+      "luncheon",
+      "lantern",
+      "ladder",
+      "landing"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "Sanction here means to impose a penalty on. Condemn expresses disapproval without any power, blame assigns fault, and sentence is used for a person in court."
+    "explanation": "A 'luncheon' is a formal lunch event."
   },
   {
-    "id": "p5-1738",
-    "sentence": "The carrier will ___ the cargo to the nearest hub if the primary route is blocked.",
+    "id": "p5-2777",
+    "sentence": "Our team is ___ for handling customer complaints.",
     "choices": [
-      "retract",
-      "retrofit",
-      "reroute",
-      "reimburse"
+      "responded",
+      "responsibly",
+      "responsible",
+      "responsibility"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "Reroute means send by another path. Retrofit, retract and reimburse do not take cargo to a hub."
+    "explanation": "'Responsible for' means in charge of."
   },
   {
-    "id": "p5-2246",
-    "sentence": "The cost of the upgrade is ___ compared with the savings it is projected to deliver.",
+    "id": "p5-2930",
+    "sentence": "I'm not sure ___ the meeting is today or tomorrow.",
     "choices": [
-      "negligibly",
-      "negligent",
-      "negligible",
-      "neglected"
+      "that",
+      "what",
+      "whether",
+      "which"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'Negligible' means too small to matter. 'Negligent' describes careless people, 'neglected' means left uncared for, and 'negligibly' is an adverb that cannot follow 'is'."
+    "explanation": "'Whether ... or ...' presents two options."
   },
   {
-    "id": "p5-2003",
-    "sentence": "The software's ___ with legacy operating systems remains a concern for the IT department.",
+    "id": "p5-2759",
+    "sentence": "We're sorry, but the item you ordered is out of ___.",
     "choices": [
-      "compatibilities",
-      "compatibility",
-      "compatible",
-      "compatibly"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "A noun is needed after 'software's', and a singular noun agrees with 'remains'. 'Compatible' is an adjective, 'compatibly' an adverb, and 'compatibilities' is plural."
-  },
-  {
-    "id": "p5-2165",
-    "sentence": "The firm's new products, ___ rival goods in both quality and price, now dominate the market.",
-    "choices": [
-      "outperformed",
-      "outperforming",
-      "to outperform",
-      "outperform"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "A present participle gives an active, simultaneous action with the subject 'products'. 'Outperformed' is passive, 'to outperform' expresses purpose, and 'outperform' is finite with no subject."
-  },
-  {
-    "id": "p5-2541",
-    "sentence": "The group is on the verge of ___ insolvency after losing its two largest clients.",
-    "choices": [
-      "to declare",
-      "declare",
-      "declaring",
-      "declared"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "A preposition such as 'of' must be followed by a gerund, so 'declaring' is required. 'Declare' is a bare infinitive, 'to declare' is a full infinitive, and 'declared' is a past participle, none of which can follow 'of'."
-  },
-  {
-    "id": "p5-2410",
-    "sentence": "New security controls will prevent staff ___ confidential files to personal devices.",
-    "choices": [
-      "to copy",
-      "from copying",
-      "of copying",
-      "copy"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'Prevent someone from' takes a gerund. 'To copy' is the wrong infinitive after 'prevent', 'copy' is a bare infinitive that cannot follow it, and 'of copying' uses the wrong preposition."
-  },
-  {
-    "id": "p5-1761",
-    "sentence": "The campaign aims to ___ brand awareness among consumers aged eighteen to twenty-five.",
-    "choices": [
-      "harmonize",
-      "hamper",
-      "heighten",
-      "hasten"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "Heighten awareness means raise it. Hasten, harmonize and hamper do not take awareness."
-  },
-  {
-    "id": "p5-1697",
-    "sentence": "The CFO warned that the firm would struggle to ___ its mounting debt if interest rates kept climbing.",
-    "choices": [
-      "serve",
-      "service",
-      "furnish",
-      "assist"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "To service debt means to keep up interest and repayments. Serve, furnish and assist do not collocate with debt."
-  },
-  {
-    "id": "p5-2385",
-    "sentence": "The two partners returned to their ___ offices once the joint presentation had ended.",
-    "choices": [
-      "respective",
-      "respectful",
-      "respectably",
-      "respecting"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Respective' means belonging to each person separately. 'Respectful' means showing respect, 'respectably' is an adverb, and 'respecting' cannot modify 'offices'."
-  },
-  {
-    "id": "p5-2340",
-    "sentence": "If it ___ been for the arbitration clause, the dispute would have ended up in open court.",
-    "choices": [
-      "would not",
-      "were not",
-      "was not",
-      "had not"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "If it had not been for is the standard past unreal condition meaning without. Was not, were not and would not cannot be followed by been in this conditional clause."
-  },
-  {
-    "id": "p5-2209",
-    "sentence": "The board delayed the announcement ___ protecting the confidentiality of the negotiations.",
-    "choices": [
-      "in the face of",
-      "in the wake of",
-      "in the event of",
-      "in the interest of"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'In the interest of' is followed by a gerund and means for the purpose of. 'In the face of' means despite, 'in the wake of' means following, and 'in the event of' introduces a possible situation."
-  },
-  {
-    "id": "p5-673",
-    "sentence": "Mr. Tanaka was asked to ___ the department's budget before presenting it to the board.",
-    "choices": [
-      "scrutinise",
-      "contemplate",
-      "accommodate",
-      "resemble"
+      "stock",
+      "state",
+      "stage",
+      "step"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Scrutinise' means examine closely. 'Resemble' and 'accommodate' do not take a budget as an object in this sense, and 'contemplate' means consider thoughtfully, not check details."
+    "explanation": "'Out of stock' means not available in the store."
   },
   {
-    "id": "p5-2264",
-    "sentence": "You may choose ___ of the two payment schedules suits your cash flow better.",
+    "id": "p5-1357",
+    "sentence": "A key objective is to ___ the firm's reliance on imported components.",
     "choices": [
-      "wherever",
-      "whenever",
-      "whoever",
-      "whichever"
+      "lighten",
+      "lesson",
+      "loosen",
+      "lessen"
     ],
     "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "Whichever of the two means any one that suits you, so it links the choice to the schedules. Whoever refers to a person, whenever to time, and wherever to place."
+    "category": "vocabulary",
+    "explanation": "'Lessen reliance' means reduce. 'Lesson' is a noun, 'loosen' means slacken, and 'lighten' means make less heavy."
   },
   {
-    "id": "p5-1670",
-    "sentence": "By next March, we ___ all legacy servers and moved the data to the cloud.",
+    "id": "p5-2692",
+    "sentence": "The hotel offers free ___ to the airport.",
     "choices": [
-      "have decommissioned",
-      "would have decommissioned",
-      "will have decommissioned",
-      "will decommission"
+      "education",
+      "decoration",
+      "transportation",
+      "imagination"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "'Transportation' (a shuttle service) fits a hotel offering airport transfers."
+  },
+  {
+    "id": "p5-2979",
+    "sentence": "We hired a consultant to ___ our marketing strategy.",
+    "choices": [
+      "impose",
+      "impress",
+      "improve",
+      "impact"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "To 'improve' a strategy is to make it better."
+  },
+  {
+    "id": "p5-2831",
+    "sentence": "She was ___ by her colleagues for her excellent work.",
+    "choices": [
+      "praising",
+      "praise",
+      "praised",
+      "to praise"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'By next March' with a completed action needs the future perfect. The others are simple or past forms."
+    "explanation": "A passive is needed: 'was praised'."
   },
   {
-    "id": "p5-1783",
-    "sentence": "Buyers should conduct due ___ before committing to a large commercial acquisition.",
+    "id": "p5-2701",
+    "sentence": "The conference ___ was held in a large hotel downtown.",
     "choices": [
-      "diligence",
-      "diffusion",
-      "dilemma",
-      "dignity"
+      "vision",
+      "verdict",
+      "vacancy",
+      "venue"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "A 'venue' is the place where an event happens."
+  },
+  {
+    "id": "p5-716",
+    "sentence": "The accounting software automatically ___ any entries that do not match the bank statement.",
+    "choices": [
+      "flaps",
+      "flows",
+      "foils",
+      "flags"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "'Flags' means marks for attention. 'Foils' means thwarts, and 'flows' and 'flaps' do not take entries as objects."
+  },
+  {
+    "id": "p5-2871",
+    "sentence": "The ___ of the contract are described on page two.",
+    "choices": [
+      "terms",
+      "terrors",
+      "tenses",
+      "tools"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "Due diligence is the fixed phrase for pre-deal investigation. The others do not follow due."
+    "explanation": "'Terms' are the conditions of an agreement."
   },
   {
-    "id": "p5-2292",
-    "sentence": "The CEO spoke as though the merger ___ been approved, although the regulator had not yet ruled.",
+    "id": "p5-2623",
+    "sentence": "The company ___ its profits since the new CEO arrived.",
     "choices": [
-      "would already",
-      "has already",
-      "was already",
-      "had already"
+      "increased",
+      "is increasing",
+      "will increase",
+      "has increased"
     ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "As though + past perfect describes an unreal or untrue past situation, with had already + been. Has already been is a present perfect not suited to a past report, and would already been and was already been are ungrammatical."
+    "explanation": "'Since' with a starting point calls for the present perfect: 'has increased'."
   },
   {
-    "id": "p5-2168",
-    "sentence": "Only in the final quarter ___ the division return to profitability after two years of losses.",
+    "id": "p5-2013",
+    "sentence": "The hospital installed a backup generator so that essential services continue during any power ___.",
     "choices": [
-      "did",
-      "was",
-      "had",
-      "has"
+      "outlay",
+      "outbreak",
+      "outcry",
+      "outage"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "A power outage is a period without electricity. An outbreak is a sudden occurrence of disease, an outcry is a public protest, and an outlay is a sum spent, so none of them is a loss of power."
+  },
+  {
+    "id": "p5-2883",
+    "sentence": "Customers are asked to ___ their comments on the form.",
+    "choices": [
+      "wrap",
+      "weigh",
+      "wipe",
+      "write"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "We 'write' comments on a form."
+  },
+  {
+    "id": "p5-2492",
+    "sentence": "Staff with five years' service are ___ to an additional week of paid leave.",
+    "choices": [
+      "permitted",
+      "eligible",
+      "qualified",
+      "entitled"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'Entitled to' means having a right to something. 'Eligible' takes 'for' before a noun, 'qualified' takes 'for' or an infinitive, and 'permitted' takes an infinitive or a direct object, so none can precede 'to an additional week'."
+  },
+  {
+    "id": "p5-2624",
+    "sentence": "He is interested ___ the sales manager position.",
+    "choices": [
+      "at",
+      "in",
+      "for",
+      "on"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'Interested in' is the fixed phrase."
+  },
+  {
+    "id": "p5-2620",
+    "sentence": "She asked me ___ I had finished the invoice.",
+    "choices": [
+      "what",
+      "if",
+      "which",
+      "whose"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'If' introduces an indirect yes/no question. The other words need a noun or a different structure."
+  },
+  {
+    "id": "p5-1830",
+    "sentence": "The contractor was found ___ for the structural defects discovered shortly after handover.",
+    "choices": [
+      "liably",
+      "liability",
+      "liabilities",
+      "liable"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'Found liable for' is a fixed adjective phrase meaning legally responsible. 'Liability' and 'liabilities' are nouns; 'liably' is not a standard adverb here."
+  },
+  {
+    "id": "p5-2416",
+    "sentence": "The travel agent emailed a detailed ___ listing every flight, hotel booking and airport transfer for the trip.",
+    "choices": [
+      "itinerary",
+      "prospectus",
+      "manifest",
+      "agenda"
     ],
     "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Only in the final quarter' triggers inversion: 'did the division return' uses the bare infinitive. 'Had', 'was' and 'has' cannot take 'return' as the following verb."
-  },
-  {
-    "id": "p5-1435",
-    "sentence": "Several of the proposals, ___ the most ambitious, were rejected outright by the board.",
-    "choices": [
-      "included",
-      "includes",
-      "to include",
-      "including"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'Including' is a preposition-like participle. The others do not fit."
-  },
-  {
-    "id": "p5-2518",
-    "sentence": "The warehouse manager must ___ stocks of fast-selling items before the holiday rush begins.",
-    "choices": [
-      "recharge",
-      "recuperate",
-      "replenish",
-      "refuel"
-    ],
-    "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "'Replenish' means to fill up supplies again. 'Refuel' applies to vehicles, 'recuperate' means to recover from illness, and 'recharge' applies to batteries or energy, so none applies to stocks of goods."
+    "explanation": "An 'itinerary' is the planned route and schedule of a journey. An 'agenda' lists items for a meeting, a 'manifest' lists cargo or passengers, and a 'prospectus' is a document describing a school or investment, not a personal travel plan."
   },
   {
-    "id": "p5-2240",
-    "sentence": "Her responsibilities include budget oversight, staff training, and ___ with external auditors.",
+    "id": "p5-2602",
+    "sentence": "Ms. Lee has worked for this company ___ 2015.",
     "choices": [
-      "liaises",
-      "liaised",
-      "liaison",
-      "to liaise"
+      "for",
+      "during",
+      "since",
+      "from"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "The list consists of noun phrases, so the final item must also be a noun. To liaise, liaised and liaises are verb forms that break the parallel structure."
+    "explanation": "'Since' is used with a starting point in time (2015) and the present perfect. 'For' needs a length of time; 'during' and 'from' do not fit the present perfect here."
   },
   {
-    "id": "p5-2283",
-    "sentence": "The board rejected the takeover bid ___ the offer significantly undervalued the company's long-term assets.",
+    "id": "p5-2888",
+    "sentence": "The firm is ___ to hire two more people.",
     "choices": [
-      "in order that",
-      "on the grounds that",
-      "provided that",
-      "even if"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "On the grounds that introduces the reason for a decision already taken. Provided that and even if set conditions, and in order that expresses purpose, so none gives the stated reason."
-  },
-  {
-    "id": "p5-2007",
-    "sentence": "The contractor will deliver a ___ facility, ready for operation as soon as the client takes possession.",
-    "choices": [
-      "keystone",
-      "turnkey",
-      "staple",
-      "landmark"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "A turnkey facility is delivered complete and ready to use. Keystone, staple and landmark mean a central element, a basic item and a notable building, so none states readiness for operation on handover."
-  },
-  {
-    "id": "p5-2242",
-    "sentence": "The merger will not only cut overheads but also ___ the firm's reach in emerging markets.",
-    "choices": [
-      "extending",
-      "extend",
-      "to extend",
-      "extends"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "The correlative pair requires parallel forms, and cut follows will, so extend is needed. Extending and to extend break the parallelism, and extends is not an infinitive after will."
-  },
-  {
-    "id": "p5-1849",
-    "sentence": "Few if ___ of the applicants met the minimum experience requirement for the senior position.",
-    "choices": [
-      "some",
-      "all",
-      "ever",
-      "any"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'Few if any' is the fixed expression. 'Ever' is an adverb, and 'some' and 'all' do not fit the idiom."
-  },
-  {
-    "id": "p5-720",
-    "sentence": "The company's performance was ___ by a prolonged strike at its main assembly plant.",
-    "choices": [
-      "harnessed",
-      "hammered out",
-      "hampered",
-      "hatched"
+      "playing",
+      "placing",
+      "planning",
+      "pleasing"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "'Hampered' means hindered. 'Hammered out' is for agreements, 'harnessed' means controlled for use, and 'hatched' means devised or emerged."
+    "explanation": "'Planning to' means intending to."
   },
   {
-    "id": "p5-2204",
-    "sentence": "Remarkably ___ of the applicants had any experience in the sector, so the post remained vacant.",
+    "id": "p5-2207",
+    "sentence": "Back up all the files every night ___ the server fails during the migration.",
     "choices": [
-      "a few",
-      "a little",
-      "few",
-      "little"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'Few' has a negative sense that suits 'remarkably' and the vacant post. 'A few' is positive and does not combine with 'any', and 'little' and 'a little' are used with uncountable nouns."
-  },
-  {
-    "id": "p5-1876",
-    "sentence": "The audit uncovered a material ___ in the inventory records that had gone unnoticed for years.",
-    "choices": [
-      "disbursement",
-      "discrepancy",
-      "discount",
-      "discretion"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "A 'discrepancy' is a mismatch between records. 'Discretion' is judgement, 'discount' is a price reduction, and 'disbursement' is a payment out."
-  },
-  {
-    "id": "p5-1698",
-    "sentence": "Management hopes that cost savings will ___ the heavy initial investment within three years.",
-    "choices": [
-      "repulse",
-      "recall",
-      "retrace",
-      "recoup"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "Recoup means to earn back money spent. Recall, retrace and repulse have unrelated meanings (remember, follow back, drive away)."
-  },
-  {
-    "id": "p5-1636",
-    "sentence": "Not only ___ the quarterly target, but it also secured two new long-term contracts.",
-    "choices": [
-      "the team did exceed",
-      "the team exceeded",
-      "did the team exceed",
-      "exceeded the team"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "After 'Not only' at the start, the auxiliary comes before the subject. The other orders are not inverted."
-  },
-  {
-    "id": "p5-1277",
-    "sentence": "The manager's remarks were ___ as a veiled criticism of the previous leadership.",
-    "choices": [
-      "implied",
-      "presumed",
-      "inferred",
-      "construed"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "Construed means interpreted in a particular way. Inferred describes what a listener concludes rather than how remarks are read, implied describes what a speaker suggests, and presumed needs 'to be' rather than 'as'."
-  },
-  {
-    "id": "p5-1603",
-    "sentence": "The factory has two shifts; ___, the distribution centre operates around the clock.",
-    "choices": [
-      "whereas",
-      "in case",
       "so that",
+      "in case",
+      "if only",
+      "unless"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "In case introduces a precaution against something that might happen. If only expresses a wish, unless would make the backup depend on the failure not happening, and so that expresses purpose, which a failure cannot be."
+  },
+  {
+    "id": "p5-2533",
+    "sentence": "While your vehicle is being repaired, the garage will provide a ___ car free of charge.",
+    "choices": [
+      "civil",
+      "courtesy",
+      "gracious",
+      "polite"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "A courtesy car is a free vehicle lent to a customer. Polite, civil and gracious are adjectives describing manners and cannot describe a car in this way."
+  },
+  {
+    "id": "p5-2747",
+    "sentence": "The ___ of the road will cause traffic delays this week.",
+    "choices": [
+      "repute",
+      "repair",
+      "reward",
+      "relief"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "'Repair' of a road causes delays."
+  },
+  {
+    "id": "p5-2636",
+    "sentence": "I ___ lunch when the client called.",
+    "choices": [
+      "have",
+      "was having",
+      "had had",
+      "am having"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "The past continuous describes the action in progress when another action (the call) happened."
+  },
+  {
+    "id": "p5-2804",
+    "sentence": "The meeting ___ for two hours when the power went out.",
+    "choices": [
+      "has been going",
+      "is going",
+      "will go",
+      "had been going"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "The past perfect continuous shows an action in progress before the power cut."
+  },
+  {
+    "id": "p5-2749",
+    "sentence": "The ___ is responsible for ordering office supplies.",
+    "choices": [
+      "assignment",
+      "assistant",
+      "assumption",
+      "assembly"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "An 'assistant' is a person; the other nouns are not people."
+  },
+  {
+    "id": "p5-2654",
+    "sentence": "Can you tell me ___ the nearest printer is?",
+    "choices": [
+      "what",
+      "who",
+      "where",
+      "how"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Where' introduces an indirect question about a place."
+  },
+  {
+    "id": "p5-2681",
+    "sentence": "She ___ the office at 6 p.m. every day.",
+    "choices": [
+      "leaves",
+      "leave",
+      "is leave",
+      "leaving"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "A habit in the present simple with 'she' needs 's': 'leaves'."
+  },
+  {
+    "id": "p5-2920",
+    "sentence": "They have lived here ___ ten years.",
+    "choices": [
+      "at",
+      "in",
+      "for",
+      "by"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'For' is used with a length of time."
+  },
+  {
+    "id": "p5-2845",
+    "sentence": "My manager made me ___ the report again.",
+    "choices": [
+      "to redo",
+      "redoing",
+      "redone",
+      "redo"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "After 'made me', use the base form."
+  },
+  {
+    "id": "p5-2710",
+    "sentence": "The shipment will ___ at the port on Wednesday.",
+    "choices": [
+      "arrange",
+      "argue",
+      "apply",
+      "arrive"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "A shipment 'arrives' at a place. 'Arrange' and 'argue' need different objects; 'approach' needs a direct object."
+  },
+  {
+    "id": "p5-2719",
+    "sentence": "The new employees will receive ___ on how to use the software.",
+    "choices": [
+      "trading",
+      "training",
+      "treating",
+      "tracing"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "'Training' is teaching someone job skills."
+  },
+  {
+    "id": "p5-2768",
+    "sentence": "This ___ is valid for one year from the date of purchase.",
+    "choices": [
+      "warranted",
+      "warning",
+      "warranty",
+      "warrior"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "A 'warranty' is a guarantee that covers repairs."
+  },
+  {
+    "id": "p5-2928",
+    "sentence": "Check the figures ___ you send the report.",
+    "choices": [
+      "before",
+      "during",
+      "since",
       "unless"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'Whereas' marks contrast between the two sites. The others do not."
+    "explanation": "'Before' is followed by a clause here."
   },
   {
-    "id": "p5-2146",
-    "sentence": "Refrigerated trucks are essential for transporting ___ goods such as dairy products and fresh fish.",
+    "id": "p5-1333",
+    "sentence": "Provided ___ the subsidy is renewed, the plant will remain open for at least another decade.",
     "choices": [
-      "combustible",
-      "perishable",
-      "volatile",
-      "fragile"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "Perishable goods spoil quickly if not kept cold. Combustible, fragile and volatile describe goods that burn, break or evaporate, so none explains the need for refrigeration."
-  },
-  {
-    "id": "p5-1242",
-    "sentence": "To qualify for the grant, applicants must show that the project is ___ viable.",
-    "choices": [
-      "commercially",
-      "commercialise",
-      "commercial",
-      "commerce"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "An adverb modifies 'viable'. The others are an adjective, a noun and a verb."
-  },
-  {
-    "id": "p5-2268",
-    "sentence": "Of the two risks, the ___ is the more easily covered by standard insurance.",
-    "choices": [
-      "least",
-      "less",
-      "lesser",
-      "lessened"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "Lesser is the adjective used for the smaller of two. Least is for three or more, less is a comparative adverb or determiner, and lessened is a past participle."
-  },
-  {
-    "id": "p5-2465",
-    "sentence": "Had the board ___ the early warning signs, the losses would have been far smaller.",
-    "choices": [
-      "heeds",
-      "heeding",
-      "heed",
-      "heeded"
+      "if so",
+      "when",
+      "as",
+      "that"
     ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "Inverted 'Had' replaces 'if ... had' in a third conditional and requires a past participle. 'Heed' and 'heeds' are present forms, and 'heeding' is a participle that cannot follow 'Had' without 'been'."
+    "explanation": "'Provided that' is the fixed conditional connector. The others do not form it."
   },
   {
-    "id": "p5-2511",
-    "sentence": "The chief executive will deliver the ___ address at the opening of the annual sales conference.",
+    "id": "p5-2949",
+    "sentence": "You ___ park here; it's reserved for visitors.",
     "choices": [
-      "hallmark",
-      "keynote",
-      "milestone",
-      "cornerstone"
+      "needn't",
+      "mustn't",
+      "don't have",
+      "may be"
     ],
     "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "A 'keynote' address is the main opening speech setting the theme of an event. A 'cornerstone' is a foundation, a 'milestone' is a significant stage, and a 'hallmark' is a distinguishing feature, so none is used as an address."
+    "category": "grammar",
+    "explanation": "'Mustn't' expresses prohibition."
   },
   {
-    "id": "p5-2154",
-    "sentence": "All suppliers must ___ by the code of conduct set out in schedule four of the framework agreement.",
+    "id": "p5-2854",
+    "sentence": "The ___ will take place at the Grand Hotel on Friday.",
     "choices": [
-      "conform",
-      "abide",
-      "adhere",
-      "obey"
+      "confidence",
+      "conflict",
+      "conference",
+      "consent"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "Abide by means to accept and follow a rule. Obey takes a direct object, adhere takes 'to', and conform takes 'to' or 'with', so none can be followed directly by 'by' in this sentence."
+    "explanation": "A 'conference' is a large meeting, usually held in a hotel or hall."
   },
   {
-    "id": "p5-2498",
-    "sentence": "All new starters attend a half-day ___ covering health and safety procedures and company policy.",
+    "id": "p5-704",
+    "sentence": "The product launch was ___ until the final safety tests could be completed.",
     "choices": [
-      "initiation",
-      "indoctrination",
-      "inauguration",
-      "induction"
+      "prolonged",
+      "extended",
+      "adjourned",
+      "deferred"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "An 'induction' is an introductory training for new employees. An 'inauguration' is a formal opening ceremony, 'initiation' implies a rite of entry, and 'indoctrination' means forcing beliefs on someone."
+    "explanation": "Deferred means put off until a later time. Adjourned is used for meetings or hearings, while prolonged and extended mean made longer, not moved to a later date."
   },
   {
-    "id": "p5-1202",
-    "sentence": "Were the regulator to withdraw the licence, the firm ___ forced to cease all trading immediately.",
+    "id": "p5-2648",
+    "sentence": "Our office is ___ the corner of Main Street and Fifth Avenue.",
     "choices": [
-      "is being",
-      "will have been",
-      "would be",
-      "would have"
+      "in",
+      "to",
+      "for",
+      "on"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "category": "grammar",
-    "explanation": "Hypothetical 'Were... to' pairs with 'would + be'. 'will have been' is future perfect, 'would have' lacks a participle, and 'is being' is progressive present."
+    "explanation": "'On the corner of' is the fixed expression."
   }
 ]

@@ -1,16 +1,55 @@
 [
   {
-    "id": "p5-2082",
-    "sentence": "The new office is ___ to the metro station, so staff can walk to work in minutes.",
+    "id": "p5-2857",
+    "sentence": "The company is ___ a number of new staff this quarter.",
     "choices": [
-      "adhesive",
-      "adjacent",
-      "apparent",
-      "adept"
+      "rescuing",
+      "rewinding",
+      "requiring",
+      "recruiting"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "To 'recruit' staff is to find and hire them."
+  },
+  {
+    "id": "p5-2288",
+    "sentence": "The branch now employs only ___ employees as it did a decade ago.",
+    "choices": [
+      "half more",
+      "half again",
+      "half as many",
+      "half as much"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "Half as many as is used with countable nouns. Half as much is for uncountables, half more lacks as, and half again does not form a comparison with as."
+  },
+  {
+    "id": "p5-2835",
+    "sentence": "The assistant ___ answers the phone is called Tom.",
+    "choices": [
+      "which",
+      "whom",
+      "what",
+      "who"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'Who' refers to a person as the subject."
+  },
+  {
+    "id": "p5-2890",
+    "sentence": "Visitors can ___ a map at the information desk.",
+    "choices": [
+      "pick out",
+      "pick up",
+      "pick on",
+      "pick at"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "Adjacent to means right next to something. Adhesive means sticky, apparent means obvious, and adept means skilful, so none of them can describe a building's position relative to a station."
+    "explanation": "'Pick up' means to collect something."
   },
   {
     "id": "p5-2455",
@@ -26,497 +65,458 @@
     "explanation": "To 'go viral' means to spread rapidly online. 'Epidemic' and 'pandemic' are nouns, and 'contagious' describes diseases or emotions, so none is used with go in this idiom."
   },
   {
-    "id": "p5-2076",
-    "sentence": "Little ___ the board realise that the audit would expose the irregularities so quickly.",
+    "id": "p5-2810",
+    "sentence": "The train ___ already left when we arrived at the station.",
     "choices": [
       "had",
-      "was",
-      "did",
-      "has"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'Little' in initial position takes inversion with 'did' plus the bare verb 'realise'. 'Had', 'was' and 'has' cannot be followed by a bare infinitive."
-  },
-  {
-    "id": "p5-1648",
-    "sentence": "___ with the original estimate, the final cost was nearly forty percent higher.",
-    "choices": [
-      "Compare",
-      "Having compared",
-      "Compared",
-      "To compare"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "A past participle with passive sense: the cost was compared. The other forms have a different meaning or subject."
-  },
-  {
-    "id": "p5-2261",
-    "sentence": "It is no use ___ the client to accept terms that the regulator is certain to reject.",
-    "choices": [
-      "expect",
-      "expecting",
-      "to expect",
-      "to have expected"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "It is no use is followed by a gerund. To expect, expect and to have expected are not possible after that fixed phrase."
-  },
-  {
-    "id": "p5-2436",
-    "sentence": "Teaching experience provides many ___ skills, such as presenting and managing groups, that employers in other sectors value.",
-    "choices": [
-      "transferable",
-      "adjustable",
-      "detachable",
-      "exchangeable"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "Transferable skills are abilities that can be applied in different jobs. Exchangeable describes goods that can be swapped, adjustable describes things that can be altered, and detachable describes parts that can be removed, so none collocates with skills."
-  },
-  {
-    "id": "p5-2083",
-    "sentence": "Disputes of this kind are best settled ___, without involving lawyers or the courts.",
-    "choices": [
-      "ardently",
-      "ambiguously",
-      "amicably",
-      "adamantly"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "Amicably means in a friendly way that avoids conflict. Ambiguously means unclearly, adamantly means with firm refusal, and ardently means passionately, so none of them describes a peaceful settlement."
-  },
-  {
-    "id": "p5-1903",
-    "sentence": "To prevent scope ___, every change request must be approved in writing by the steering committee.",
-    "choices": [
-      "crawl",
-      "crest",
-      "creep",
-      "crop"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "'Scope creep' is the gradual uncontrolled growth of project scope. 'Crawl', 'crest' and 'crop' do not form the term."
-  },
-  {
-    "id": "p5-2069",
-    "sentence": "The distributor holds a large ___ of spare parts in case of sudden demand from repair shops.",
-    "choices": [
-      "stockpile",
-      "backlog",
-      "quota",
-      "deficiency"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "A stockpile is a large store of goods kept in reserve. A deficiency is a shortage, a backlog is unfinished work, and a quota is an assigned limit, so none of them is a store that is held."
-  },
-  {
-    "id": "p5-2536",
-    "sentence": "The news from the Asian subsidiaries ___ far from encouraging for the board.",
-    "choices": [
-      "are",
-      "were",
-      "have been",
-      "was"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'News' is an uncountable noun with a singular verb, and the past reference fits 'was'. 'Were', 'have been' and 'are' are plural forms."
-  },
-  {
-    "id": "p5-2245",
-    "sentence": "The two founders rarely agreed, yet they respected ___ judgement on financial matters.",
-    "choices": [
-      "each other's",
-      "each other",
-      "one another",
-      "themselves"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "A possessive is needed before 'judgement': 'each other's'. 'Each other' and 'one another' lack the possessive ending, and 'themselves' is a reflexive pronoun."
-  },
-  {
-    "id": "p5-2269",
-    "sentence": "It is essential that every candidate ___ the confidentiality agreement before the first interview takes place.",
-    "choices": [
-      "having signed",
-      "have signed",
-      "signing",
-      "to have signed"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "After essential that, the mandative subjunctive uses the base form, here have + past participle. To have signed, having signed and signing are non-finite and cannot be the verb of the that-clause."
-  },
-  {
-    "id": "p5-2124",
-    "sentence": "Seldom if ever ___ a negotiation of this complexity been concluded in so short a time.",
-    "choices": [
-      "was",
       "has",
-      "does",
-      "is"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'Seldom' triggers inversion, and 'has ... been concluded' is the present perfect passive. 'Is', 'does' and 'was' cannot precede 'been concluded'."
-  },
-  {
-    "id": "p5-2364",
-    "sentence": "There is very ___ prospect of an agreement before the deadline.",
-    "choices": [
-      "few",
-      "little",
-      "a few",
-      "a little"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'Very little' is used with an uncountable noun and is negative. 'Few' and 'a few' need plural nouns, and 'a little' cannot follow 'very'."
-  },
-  {
-    "id": "p5-1638",
-    "sentence": "Only by renegotiating the lease ___ been able to remain profitable.",
-    "choices": [
-      "did the firm",
-      "the firm has",
-      "does the firm",
-      "has the firm"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "After 'Only by' the auxiliary precedes the subject. The firm needs 'has' with 'been', so 'does' and 'did' fail and 'the firm has' is not inverted."
-  },
-  {
-    "id": "p5-1413",
-    "sentence": "It was the quality of the service, not the price, ___ persuaded the client to renew.",
-    "choices": [
-      "who",
-      "that",
-      "how",
-      "what"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "A cleft sentence uses 'that'. 'what' and 'how' do not fit, and 'who' is for people."
-  },
-  {
-    "id": "p5-2435",
-    "sentence": "The supplier agreed to a ___ discount on all orders above five hundred units.",
-    "choices": [
-      "size",
-      "volume",
-      "weight",
-      "mass"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "A volume discount is a price reduction for ordering large quantities. Weight, size and mass do not form this expression."
-  },
-  {
-    "id": "p5-1882",
-    "sentence": "Regulators ordered the merged entity to ___ several regional branches to preserve competition in local markets.",
-    "choices": [
-      "deprive",
-      "divest",
-      "relegate",
-      "dispose"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "Divest means to sell off or give up an asset. Dispose needs 'of', deprive needs a person and 'of', and relegate means demote to a lower position."
-  },
-  {
-    "id": "p5-2158",
-    "sentence": "The buyer sought to ___ the contract on the grounds that the seller had misrepresented the facts.",
-    "choices": [
-      "repeal",
-      "refute",
-      "retract",
-      "rescind"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "Rescind means to cancel a contract so that the parties return to their earlier position. Repeal applies to laws, retract to a statement or offer, and refute to an argument, so none takes 'the contract' with this meaning."
-  },
-  {
-    "id": "p5-1427",
-    "sentence": "The contract expressly forbids the supplier ___ subcontracting any part of the work.",
-    "choices": [
-      "of",
-      "to",
-      "against",
-      "from"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'Forbid from + gerund' is the pattern here. 'to' and 'of' do not fit, and 'against' is used after 'warn'."
-  },
-  {
-    "id": "p5-1238",
-    "sentence": "Profit margins have been ___ eroded by rising energy costs over the past year.",
-    "choices": [
-      "steadily",
-      "steady",
-      "steadiness",
-      "steadied"
+      "was",
+      "did"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "An adverb modifies 'eroded'. The others are an adjective, a participle and a noun."
+    "explanation": "The past perfect 'had left' shows it happened before we arrived."
   },
   {
-    "id": "p5-1252",
-    "sentence": "The retailer's decision to close three stores was ___ by weak holiday sales.",
+    "id": "p5-1834",
+    "sentence": "Under the new rules, directors are held personally ___ for misstatements in the published accounts.",
     "choices": [
-      "instigated",
-      "aggravated",
-      "precipitated",
-      "incited"
+      "accountable",
+      "accountably",
+      "accounting",
+      "accountant"
     ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "Precipitated means triggered or brought about suddenly. Instigated and incited need a person or group as the agent, and aggravated means made an existing problem worse, not prompted a decision."
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'Held accountable for' is the fixed adjective phrase. 'Accounting' is a noun or participle, 'accountably' is an adverb, and 'accountant' is a person."
   },
   {
-    "id": "p5-1217",
-    "sentence": "The ministry plans to ___ the tariff on imported steel until domestic production recovers.",
+    "id": "p5-2660",
+    "sentence": "We will let you know ___ the order ships.",
     "choices": [
-      "succumb",
-      "suspend",
-      "surmount",
-      "suppress"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "'Suspend a tariff' means temporarily stop applying it. 'Suppress' means crush or hide, 'succumb' is intransitive, and 'surmount' means overcome."
-  },
-  {
-    "id": "p5-1448",
-    "sentence": "The inspector's report is likely to ___ widespread criticism of the firm's safety record.",
-    "choices": [
-      "proclaim",
-      "prevent",
-      "provide",
-      "provoke"
+      "while",
+      "during",
+      "than",
+      "when"
     ],
     "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "'Provoke criticism' means cause it. 'Provide' means supply, 'prevent' means stop, and 'proclaim' means announce publicly."
-  },
-  {
-    "id": "p5-2182",
-    "sentence": "Sales rose by an ___ high margin, surprising even the most optimistic analysts.",
-    "choices": [
-      "expectedly",
-      "unexpected",
-      "unexpectedly",
-      "unexpectedness"
-    ],
-    "answerIndex": 2,
     "category": "grammar",
-    "explanation": "An adverb modifies the adjective 'high'. 'Unexpected' is an adjective, 'unexpectedness' a noun, and 'expectedly' has the opposite meaning."
+    "explanation": "'When' introduces the time clause. In time clauses, the present tense is used for the future."
   },
   {
-    "id": "p5-2058",
-    "sentence": "Few of the shareholders attended the meeting, and ___ those who did voted against the resolution.",
+    "id": "p5-2904",
+    "sentence": "The ___ at the front desk will help you check in.",
     "choices": [
-      "almost of",
-      "most of",
-      "the most",
-      "most"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'Most of' + a determiner and noun means the majority. 'Almost of' is incorrect, 'most' alone cannot precede 'those', and 'the most' is a superlative."
-  },
-  {
-    "id": "p5-2341",
-    "sentence": "The compliance officer is directly answerable ___ the audit committee for any failure to report breaches.",
-    "choices": [
-      "for",
-      "over",
-      "to",
-      "with"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "One is 'answerable to' a person or body 'for' something. 'For' is already used later in the sentence, and 'with' and 'over' do not follow 'answerable' in this sense."
-  },
-  {
-    "id": "p5-2080",
-    "sentence": "The team chose to ___ the riskiest tasks, so problems surface while there is still time to react.",
-    "choices": [
-      "front-load",
-      "decentralise",
-      "back-load",
-      "offload"
+      "clerk",
+      "clock",
+      "close",
+      "club"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "Front-load means to put the most demanding work at the start. Back-load means the opposite, decentralise means to spread authority, and offload means to hand off, so none brings risky tasks forward."
+    "explanation": "A 'clerk' is an office or hotel worker."
   },
   {
-    "id": "p5-2061",
-    "sentence": "All attendees must ___ to the event's code of conduct, which prohibits recording any session.",
-    "choices": [
-      "obey",
-      "adhere",
-      "comply",
-      "abide"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "To adhere to rules is to follow them, and the verb takes 'to'. Comply takes 'with', abide takes 'by', and obey takes no preposition, so none of them can be followed by 'to'."
-  },
-  {
-    "id": "p5-2508",
-    "sentence": "The ___ of surplus staff to other departments avoided any compulsory redundancies.",
-    "choices": [
-      "redeployable",
-      "redeploy",
-      "redeployed",
-      "redeployment"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "After 'The' a noun is required, and 'redeployment' names the act of moving staff to new roles. 'Redeploy' is a verb, 'redeployed' a participle, and 'redeployable' an adjective."
-  },
-  {
-    "id": "p5-2170",
-    "sentence": "The board approved the plan, ___ the reservations expressed by two of its non-executive members.",
+    "id": "p5-1334",
+    "sentence": "The firm would have collapsed ___ the emergency loan from its largest creditor.",
     "choices": [
       "unless",
-      "despite",
-      "whereas",
-      "although"
+      "without",
+      "although",
+      "despite"
     ],
     "answerIndex": 1,
     "category": "grammar",
-    "explanation": "'Despite' is a preposition followed by a noun phrase. 'Whereas', 'unless' and 'although' introduce clauses."
+    "explanation": "'Without' + noun expresses a negative condition in a past hypothetical. 'although' and 'despite' contrast, and 'unless' needs a clause."
   },
   {
-    "id": "p5-1706",
-    "sentence": "Investors demanded greater ___ regarding how executive bonuses are calculated and approved.",
+    "id": "p5-2642",
+    "sentence": "Thank you for ___ us your price list.",
     "choices": [
-      "sincerity",
-      "publicity",
-      "transparency",
-      "legitimacy"
+      "send",
+      "to send",
+      "sent",
+      "sending"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "After the preposition 'for', use the -ing form: 'sending'."
+  },
+  {
+    "id": "p5-2988",
+    "sentence": "We offer a ___ of services to small companies.",
+    "choices": [
+      "range",
+      "rank",
+      "rage",
+      "rate"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "'A range of' means a variety of."
+  },
+  {
+    "id": "p5-2686",
+    "sentence": "There is ___ milk left in the staff kitchen.",
+    "choices": [
+      "no",
+      "none",
+      "not",
+      "nothing"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'No' before an uncountable noun means 'not any'. 'None' and 'nothing' cannot be followed directly by a noun."
+  },
+  {
+    "id": "p5-2764",
+    "sentence": "The company encourages employees to ___ new ideas.",
+    "choices": [
+      "suppose",
+      "surprise",
+      "suspend",
+      "suggest"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "To 'suggest' ideas is to propose them."
+  },
+  {
+    "id": "p5-2885",
+    "sentence": "It is ___ to confirm your reservation 24 hours before your arrival.",
+    "choices": [
+      "advantage",
+      "advisable",
+      "advertise",
+      "adviser"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "'Advisable' means a good idea."
+  },
+  {
+    "id": "p5-2706",
+    "sentence": "Mr. Kim was ___ to regional manager last year.",
+    "choices": [
+      "promised",
+      "promoting",
+      "proposed",
+      "promoted"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "To be 'promoted' means to move up to a higher position."
+  },
+  {
+    "id": "p5-2817",
+    "sentence": "The package will be delivered ___ five working days.",
+    "choices": [
+      "between",
+      "among",
+      "within",
+      "upon"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Within' means not later than the end of a period."
+  },
+  {
+    "id": "p5-1220",
+    "sentence": "The CEO's remarks were widely ___ as an attempt to reassure shareholders ahead of the vote.",
+    "choices": [
+      "deciphered",
+      "diagnosed",
+      "interpreted",
+      "defined"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "Transparency means openness about how decisions are made. Publicity is attention from the public, sincerity means honest feeling, and legitimacy means lawful standing, none of which means being open about a calculation."
+    "explanation": "Interpreted as means understood in a particular way. Defined as is used for terms, deciphered as for codes or handwriting, and diagnosed as for illnesses or faults, not for remarks."
   },
   {
-    "id": "p5-2516",
-    "sentence": "If the CEO had not resigned last spring, the company ___ in such a precarious position now.",
+    "id": "p5-2840",
+    "sentence": "We don't have ___ time to finish today.",
     "choices": [
-      "had not been",
-      "will not be",
-      "would not have been",
-      "would not be"
+      "much",
+      "many",
+      "few",
+      "a few"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "category": "grammar",
-    "explanation": "A mixed conditional combines a past condition with a present result, and 'now' marks the present. 'Had not been' is a past perfect that does not fit the main clause, 'will not be' is a real future, and 'would not have been' refers to the past."
+    "explanation": "'Time' is uncountable, so 'much' is used in negatives."
   },
   {
-    "id": "p5-2529",
-    "sentence": "The package includes a ___ allowance for candidates who must move to another city for the post.",
+    "id": "p5-2610",
+    "sentence": "If it rains tomorrow, the picnic ___ cancelled.",
     "choices": [
-      "relocation",
-      "migration",
-      "displacement",
-      "evacuation"
+      "would be",
+      "will be",
+      "was",
+      "has been"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "In a first conditional, the main clause uses 'will' + base form: 'will be cancelled'."
+  },
+  {
+    "id": "p5-2728",
+    "sentence": "Please ___ the file to this email before sending it.",
+    "choices": [
+      "attach",
+      "attack",
+      "attend",
+      "attempt"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "A relocation allowance helps an employee pay to move home for work. Migration, evacuation and displacement describe large-scale or forced movement and do not form this expression."
+    "explanation": "To 'attach' a file to an email is to add it."
   },
   {
-    "id": "p5-986",
-    "sentence": "The manager would have approved the leave request had she ___ of the family emergency.",
+    "id": "p5-2887",
+    "sentence": "Our regional ___ is in charge of five stores.",
     "choices": [
-      "known",
-      "knew",
-      "know",
-      "been known"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "Third conditional: 'had + past participle'. The others do not complete the inverted conditional."
-  },
-  {
-    "id": "p5-1850",
-    "sentence": "Only a ___ of shareholders attended the meeting, so the quorum was not reached.",
-    "choices": [
-      "handful",
-      "lot",
-      "amount",
-      "multitude"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'A handful of' means a very small number, matching 'only' and the missing quorum. 'Lot' and 'multitude' suggest large numbers, and 'amount' is used with uncountable nouns."
-  },
-  {
-    "id": "p5-2379",
-    "sentence": "The second-quarter results were markedly inferior ___ those of the first quarter.",
-    "choices": [
-      "from",
-      "against",
-      "than",
-      "to"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "Inferior takes to, not than, for comparison. From and against are not used with inferior."
-  },
-  {
-    "id": "p5-2327",
-    "sentence": "The company reported ___ quarterly losses for the first time since its flotation in 2009.",
-    "choices": [
-      "successively",
-      "successful",
-      "successor",
-      "successive"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'Successive' means following one another in a row. 'Successful' means achieving a goal, 'successor' is a noun for someone who follows, and 'successively' is an adverb."
-  },
-  {
-    "id": "p5-2156",
-    "sentence": "Investors may ___ their bonds without penalty only after the five-year term has ended.",
-    "choices": [
-      "redeem",
-      "refund",
-      "reimburse",
-      "rescind"
+      "manager",
+      "manner",
+      "manual",
+      "marker"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "To redeem a bond is to exchange it for cash at maturity. Refund and reimburse mean to pay money back to someone else, and rescind means to cancel an agreement, so none of them is done by the bondholder."
+    "explanation": "A 'regional manager' oversees stores in an area."
   },
   {
-    "id": "p5-2185",
-    "sentence": "The refund policy applies ___ the size of the order or the method of payment.",
+    "id": "p5-2272",
+    "sentence": "The inspector stopped ___ the pressure gauge so that he could record an accurate reading.",
     "choices": [
-      "in consideration of",
-      "in lieu of",
-      "by reason of",
-      "irrespective of"
+      "check",
+      "to check",
+      "to checking",
+      "checking"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "Stop + to-infinitive means pause in order to do something, which matches the purpose clause. Checking would mean he ceased the activity, and to checking and check are ungrammatical after stop."
+  },
+  {
+    "id": "p5-2767",
+    "sentence": "The manager ___ the meeting at 4:00 p.m.",
+    "choices": [
+      "ended",
+      "entered",
+      "enjoyed",
+      "enclosed"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "A manager 'ends' a meeting."
+  },
+  {
+    "id": "p5-2743",
+    "sentence": "The shop assistant helped me ___ a gift for my boss.",
+    "choices": [
+      "choose",
+      "chase",
+      "change",
+      "charge"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "To 'choose' means to select. The other verbs do not fit this structure."
+  },
+  {
+    "id": "p5-2834",
+    "sentence": "Both candidates are ___ qualified for the job.",
+    "choices": [
+      "well",
+      "good",
+      "better",
+      "best"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'Well qualified' uses the adverb 'well' with the participle."
+  },
+  {
+    "id": "p5-1827",
+    "sentence": "The new engine is remarkably ___ with fuel, cutting consumption by nearly a fifth.",
+    "choices": [
+      "economy",
+      "economic",
+      "economical",
+      "economically"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Economical' means careful with resources and takes 'with fuel'. 'Economic' concerns the economy; 'economy' is a noun; 'economically' is an adverb and cannot follow 'is remarkably' to describe the engine."
+  },
+  {
+    "id": "p5-2287",
+    "sentence": "The merger collapsed at the last minute, ___ more than two thousand employees without a job.",
+    "choices": [
+      "being left",
+      "to leave",
+      "left",
+      "leaving"
     ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'Irrespective of' means regardless of. 'By reason of' means because of, 'in consideration of' means in exchange for, and 'in lieu of' means instead of."
+    "explanation": "A present participle clause expresses the result of the main action. To leave and left do not form a result clause, and being left would need a person subject."
+  },
+  {
+    "id": "p5-2613",
+    "sentence": "Our delivery is ___ reliable than theirs.",
+    "choices": [
+      "more",
+      "most",
+      "much",
+      "very"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "With a long adjective, the comparative is formed with 'more' + adjective + 'than'."
+  },
+  {
+    "id": "p5-2914",
+    "sentence": "Our manager ___ in New York for a conference this week.",
+    "choices": [
+      "are",
+      "be",
+      "have",
+      "is"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "A singular subject with the present continuous requires 'is'."
+  },
+  {
+    "id": "p5-2662",
+    "sentence": "The company is famous ___ its excellent customer service.",
+    "choices": [
+      "of",
+      "with",
+      "for",
+      "by"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Famous for' is the usual phrase."
+  },
+  {
+    "id": "p5-2896",
+    "sentence": "Customers can ___ their orders online.",
+    "choices": [
+      "place",
+      "plant",
+      "plead",
+      "please"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "We 'place' an order."
+  },
+  {
+    "id": "p5-2551",
+    "sentence": "Managers staggered the lunch breaks ___ leave the customer service line unattended at any time.",
+    "choices": [
+      "in order that",
+      "lest",
+      "so as not to",
+      "so as to"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'So as not to' plus a bare infinitive expresses a negative purpose. 'So as to' reverses the meaning, and 'in order that' and 'lest' need a clause with its own subject."
+  },
+  {
+    "id": "p5-2829",
+    "sentence": "The manager insisted ___ checking every invoice.",
+    "choices": [
+      "to",
+      "on",
+      "at",
+      "for"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'Insist on' is followed by an -ing form."
+  },
+  {
+    "id": "p5-2741",
+    "sentence": "We have a lot of ___ for next month's convention.",
+    "choices": [
+      "predictions",
+      "precautions",
+      "preferences",
+      "preparations"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "'Preparations' means getting ready for an event."
+  },
+  {
+    "id": "p5-2713",
+    "sentence": "The seminar will ___ at ten o'clock sharp.",
+    "choices": [
+      "become",
+      "believe",
+      "begin",
+      "belong"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "'Begin' means to start. The other verbs do not mean this."
+  },
+  {
+    "id": "p5-2633",
+    "sentence": "The laptop ___ I bought last week is already broken.",
+    "choices": [
+      "which",
+      "who",
+      "where",
+      "what"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'Which' refers to a thing. 'Who' is for people, 'where' for places."
+  },
+  {
+    "id": "p5-1275",
+    "sentence": "The new director has pledged to ___ a culture of accountability throughout the organisation.",
+    "choices": [
+      "forgo",
+      "forfeit",
+      "foresee",
+      "foster"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "'Foster a culture' means encourage it. 'Foresee' means predict, 'forfeit' means lose through penalty, and 'forgo' means do without."
+  },
+  {
+    "id": "p5-2756",
+    "sentence": "The new tablet is ___ and easy to carry.",
+    "choices": [
+      "lifetime",
+      "lightweight",
+      "likewise",
+      "limited"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "'Lightweight' describes something that does not weigh much."
+  },
+  {
+    "id": "p5-2641",
+    "sentence": "We are looking forward to ___ you at the conference.",
+    "choices": [
+      "meet",
+      "met",
+      "meeting",
+      "be meeting"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "After 'look forward to', the verb takes the -ing form."
   }
 ]

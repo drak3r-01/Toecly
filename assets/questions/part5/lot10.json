@@ -1,522 +1,522 @@
 [
   {
-    "id": "p5-2544",
-    "sentence": "The ward is chronically ___, so management has launched an urgent drive to hire more nurses.",
+    "id": "p5-2806",
+    "sentence": "We ___ our goals so far this year.",
     "choices": [
-      "underused",
-      "underpaid",
-      "understaffed",
-      "overstaffed"
+      "met",
+      "have met",
+      "will meet",
+      "meeting"
     ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "Understaffed means having too few employees. Overstaffed is the opposite and would not prompt hiring, while underpaid and underused describe pay and resources rather than staff numbers."
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'So far this year' requires the present perfect."
   },
   {
-    "id": "p5-2446",
-    "sentence": "Calls about billing are automatically ___ to the accounts team, which is open until six.",
+    "id": "p5-2644",
+    "sentence": "Our department needs ___ more staff this winter.",
     "choices": [
-      "retained",
-      "reduced",
-      "reimbursed",
-      "redirected"
+      "a",
+      "each",
+      "every",
+      "some"
     ],
     "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "Redirected means sent to a different destination. Retained means kept, reduced means made smaller, and reimbursed means repaid, so none describes passing a call to another team."
+    "category": "grammar",
+    "explanation": "'Some' goes with plural countable nouns. 'A', 'each' and 'every' require a singular noun."
   },
   {
-    "id": "p5-1259",
-    "sentence": "The consultant billed the client for ___ expenses incurred during the on-site assessment.",
+    "id": "p5-2974",
+    "sentence": "The shop offers a free ___ service for large items.",
     "choices": [
-      "sporadic",
-      "incidental",
-      "marginal",
-      "casual"
+      "deliberate",
+      "delivery",
+      "delicate",
+      "delay"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "Incidental means minor and secondary to the main work. Casual describes informal attitudes or work, marginal is an economics term, and sporadic means happening at irregular intervals, so none fits expenses billed to a client."
+    "explanation": "'Delivery service' is a common phrase."
   },
   {
-    "id": "p5-1635",
-    "sentence": "The contract will be terminated, ___ the supplier fail to remedy the breach within fourteen days.",
+    "id": "p5-2897",
+    "sentence": "The sales ___ is leaving the company next month.",
     "choices": [
-      "should",
-      "would",
-      "might",
-      "whereas"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Should' at the start of an inverted conditional replaces 'if'. 'whereas' contrasts, and 'would' and 'might' do not make this inversion."
-  },
-  {
-    "id": "p5-1279",
-    "sentence": "The pay rise was ___ on the union accepting a revised schedule of working hours.",
-    "choices": [
-      "consistent",
-      "conducive",
-      "contingent",
-      "consequent"
+      "moment",
+      "monument",
+      "manager",
+      "memory"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "'Contingent on' means dependent on. 'Consequent' needs 'upon' or 'to', 'conducive' needs 'to', and 'consistent' needs 'with'."
+    "explanation": "A 'manager' is a person who works in a company."
   },
   {
-    "id": "p5-2438",
-    "sentence": "The sudden departures left the finance team ___ understaffed during the year-end close.",
+    "id": "p5-2475",
+    "sentence": "The shareholders' ___ to approve the takeover forced the board to withdraw its offer.",
     "choices": [
-      "severity",
-      "severe",
-      "severely",
-      "severed"
+      "refused",
+      "refuse",
+      "refusal",
+      "refuses"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "An adverb is needed to modify 'understaffed', so 'severely' is correct. 'Severe' is an adjective, 'severity' is a noun, and 'severed' is the participle of 'sever', meaning cut off."
+    "explanation": "After a possessive a noun is needed, and 'refusal' is the noun for declining. 'Refuse' as a noun means rubbish, while 'refused' and 'refuses' are verb forms that cannot follow a possessive."
   },
   {
-    "id": "p5-2277",
-    "sentence": "The consultant to ___ the report was originally addressed has since left the firm.",
+    "id": "p5-2619",
+    "sentence": "Neither of the two candidates ___ the required experience.",
     "choices": [
-      "whom",
-      "which",
+      "have",
+      "has",
+      "are",
+      "were"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'Neither of' takes a singular verb: 'has'."
+  },
+  {
+    "id": "p5-2982",
+    "sentence": "She is ___ for ordering all the office supplies.",
+    "choices": [
+      "reasonable",
+      "regular",
+      "reliable",
+      "responsible"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "'Responsible for' means in charge of."
+  },
+  {
+    "id": "p5-2547",
+    "sentence": "The supplier offered a five percent discount ___ a guaranteed two-year order volume.",
+    "choices": [
+      "in exchange for",
+      "in the face of",
+      "in lieu of",
+      "on behalf of"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'In exchange for' means in return for something given. 'In lieu of' means instead of, 'on behalf of' means representing, and 'in the face of' means despite, so none shows a trade of discount for commitment."
+  },
+  {
+    "id": "p5-2607",
+    "sentence": "The conference room is large enough for ___ fifty people.",
+    "choices": [
+      "about",
+      "between",
+      "among",
+      "across"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'About' means 'approximately' before a number. The other words do not express an estimate."
+  },
+  {
+    "id": "p5-2848",
+    "sentence": "Where ___ you go on your last business trip?",
+    "choices": [
+      "do",
+      "did",
+      "have",
+      "are"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "A past question uses 'did' + base form."
+  },
+  {
+    "id": "p5-2754",
+    "sentence": "A tour guide will ___ the group around the factory.",
+    "choices": [
+      "show",
+      "shoot",
+      "shrink",
+      "shout"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "'Show a group around' means to guide visitors."
+  },
+  {
+    "id": "p5-1263",
+    "sentence": "The firm hopes to ___ a deal with the union before the current contract lapses.",
+    "choices": [
+      "hit",
+      "knock",
+      "hammer",
+      "strike"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "Strike a deal means to reach an agreement. Hit and knock are physical actions with no such collocation, and hammer needs 'out' to mean negotiate."
+  },
+  {
+    "id": "p5-2894",
+    "sentence": "Our ___ team answers questions about orders and payments.",
+    "choices": [
+      "customer sales",
+      "customs service",
+      "customer service",
+      "costume"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "'Customer service' helps clients."
+  },
+  {
+    "id": "p5-2803",
+    "sentence": "Neither the manager nor the employees ___ the new rule.",
+    "choices": [
+      "like",
+      "likes",
+      "is liking",
+      "has liked"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "With 'nor', the verb agrees with the nearer subject, 'employees', so the plural verb is used."
+  },
+  {
+    "id": "p5-2875",
+    "sentence": "The new mobile phone ___ next month.",
+    "choices": [
+      "will release",
+      "released",
+      "are released",
+      "will be released"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "A passive is needed for the product: 'will be released'."
+  },
+  {
+    "id": "p5-2970",
+    "sentence": "I need to ___ an appointment with the dentist.",
+    "choices": [
+      "do",
+      "hold",
+      "make",
+      "bring"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "We 'make an appointment'."
+  },
+  {
+    "id": "p5-2918",
+    "sentence": "She speaks English ___ than her colleagues do.",
+    "choices": [
+      "most fluent",
+      "more fluently",
+      "fluently",
+      "fluency"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "A comparative adverb is needed."
+  },
+  {
+    "id": "p5-2919",
+    "sentence": "We should hurry; the shop closes ___ ten minutes.",
+    "choices": [
+      "in",
+      "at",
+      "on",
+      "for"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'In ten minutes' means ten minutes from now."
+  },
+  {
+    "id": "p5-1604",
+    "sentence": "The airline warned of delays ___ the disruption to its computer systems.",
+    "choices": [
+      "as to",
+      "apart",
+      "owing to",
+      "rather than"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Owing to' gives the cause. The others are not suitable."
+  },
+  {
+    "id": "p5-2717",
+    "sentence": "The travel agent will ___ the flight and the hotel.",
+    "choices": [
+      "bake",
+      "bend",
+      "bury",
+      "book"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "We 'book' flights and hotels, meaning we reserve them."
+  },
+  {
+    "id": "p5-2956",
+    "sentence": "They are ___ strike this week.",
+    "choices": [
+      "in",
+      "at",
+      "by",
+      "on"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'On strike' is a fixed phrase."
+  },
+  {
+    "id": "p5-2901",
+    "sentence": "Employees may ___ a day off for personal reasons.",
+    "choices": [
+      "require",
+      "request",
+      "reflect",
+      "reclaim"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "To 'request' a day off is to ask for it."
+  },
+  {
+    "id": "p5-2016",
+    "sentence": "Production will ___ next month once the new robotic arms are fully operational.",
+    "choices": [
+      "wind down",
+      "ramp up",
+      "tail off",
+      "hold up"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "To ramp up is to increase gradually in scale. Wind down and tail off mean to decrease, and hold up means to endure or delay, so none of them describes growth once new machines are running."
+  },
+  {
+    "id": "p5-1602",
+    "sentence": "The product launch was a success; ___, the campaign cost twice what had been budgeted.",
+    "choices": [
+      "therefore",
+      "however",
+      "hence",
+      "moreover"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'However' marks contrast. 'therefore' and 'hence' give result, and 'moreover' adds."
+  },
+  {
+    "id": "p5-2796",
+    "sentence": "He forgot ___ the door, so the office was open all night.",
+    "choices": [
+      "locking",
+      "lock",
+      "to lock",
+      "locked"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Forget to + verb' means not to do something that you should do."
+  },
+  {
+    "id": "p5-1608",
+    "sentence": "A growing proportion of the firm's revenue ___ from overseas subscriptions.",
+    "choices": [
+      "have come",
+      "comes",
+      "are coming",
+      "come"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'A proportion of the revenue' takes a singular verb. The others are plural."
+  },
+  {
+    "id": "p5-2618",
+    "sentence": "I would like to know ___ the train leaves.",
+    "choices": [
+      "what",
+      "when",
       "who",
       "whose"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "category": "grammar",
-    "explanation": "A preposition must be followed by whom when the noun is a person. Who is the subject or informal object form, whose shows possession, and which refers to things."
+    "explanation": "'When' introduces a question about time. 'What', 'who' and 'whose' do not fit the sense."
   },
   {
-    "id": "p5-2291",
-    "sentence": "The firm will need ___ three months to complete the audit of its overseas subsidiaries.",
+    "id": "p5-2954",
+    "sentence": "The store is open ___ Saturdays.",
     "choices": [
-      "one another",
-      "another",
-      "other",
-      "others"
+      "on",
+      "in",
+      "at",
+      "for"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'On Saturdays' means every Saturday."
+  },
+  {
+    "id": "p5-2809",
+    "sentence": "The CEO ___ to Tokyo tomorrow morning.",
+    "choices": [
+      "flew",
+      "is flying",
+      "has flown",
+      "was flying"
     ],
     "answerIndex": 1,
     "category": "grammar",
-    "explanation": "'Another' can precede a plural number with the meaning 'a further'. 'Other' needs 'the' here, 'others' is a pronoun, and 'one another' is a reciprocal pronoun."
+    "explanation": "The present continuous can express a planned future action."
   },
   {
-    "id": "p5-1453",
-    "sentence": "The firm relies heavily on ___ labour during the peak season, which runs from October to December.",
+    "id": "p5-2425",
+    "sentence": "An agent will ___ with you within twenty-four hours to confirm that the problem has been fixed.",
     "choices": [
-      "seasonal",
-      "cyclical",
-      "annual",
-      "recurrent"
+      "follow on",
+      "follow up",
+      "follow around",
+      "follow out"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "Seasonal labour is hired only for a particular time of year. Cyclical describes economic or repeating patterns, annual means once a year, and recurrent means happening repeatedly, none of which describes temporary peak-season workers."
+    "explanation": "Follow up with someone means to contact them again to check progress. Follow on, follow out and follow around are not used with 'with you' to mean contacting someone again."
   },
   {
-    "id": "p5-2523",
-    "sentence": "The brand paid a popular ___ to feature its trainers in videos watched by her two million followers.",
+    "id": "p5-2622",
+    "sentence": "Our clients appreciate ___ service.",
     "choices": [
-      "reporter",
-      "critic",
-      "commentator",
-      "influencer"
+      "fastly",
+      "fast",
+      "faster than",
+      "fasting"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "An adjective is needed before the noun 'service': 'fast service'. 'Fastly' is not a word."
+  },
+  {
+    "id": "p5-2961",
+    "sentence": "Please ___ the form in black ink.",
+    "choices": [
+      "compete",
+      "complete",
+      "compare",
+      "complain"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "To 'complete' a form is to fill it in."
+  },
+  {
+    "id": "p5-2702",
+    "sentence": "She sent her ___ to the personnel department.",
+    "choices": [
+      "resource",
+      "résumé",
+      "reserve",
+      "resident"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "A 'résumé' lists a person's work history, sent when applying for a job."
+  },
+  {
+    "id": "p5-2422",
+    "sentence": "The airline offered ___ of two hundred euros to passengers whose flight was cancelled at short notice.",
+    "choices": [
+      "recognition",
+      "gratitude",
+      "remuneration",
+      "compensation"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "An influencer is a social media figure who promotes products to followers. A commentator, critic and reporter comment on or report events and would not be paid to promote trainers to followers."
+    "explanation": "Compensation is money paid to make up for a loss or inconvenience. Remuneration is pay for work, gratitude is a feeling of thanks, and recognition is acknowledgement, so none describes payment for a cancelled flight."
   },
   {
-    "id": "p5-613",
-    "sentence": "Anyone ___ to attend the workshop should register with the HR office before Friday.",
+    "id": "p5-2837",
+    "sentence": "This is the ___ project we have ever run.",
     "choices": [
-      "to wish",
-      "wishes",
-      "wishing",
-      "wished"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "A present participle reduces an active relative clause ('who wishes to attend'). 'wished' is passive, 'wishes' adds a second finite verb, and 'to wish' does not fit."
-  },
-  {
-    "id": "p5-1679",
-    "sentence": "He ___ the meeting; I saw him board a flight to Singapore an hour before it began.",
-    "choices": [
-      "can't have attended",
-      "should have attended",
-      "needn't have attended",
-      "must have attended"
+      "largest",
+      "larger",
+      "large",
+      "more large"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'Can't have' expresses a logical impossibility. The others express certainty, a missed duty or lack of need."
+    "explanation": "After 'the ... ever', a superlative is needed."
   },
   {
-    "id": "p5-2390",
-    "sentence": "The study was carried out ___ the national institute of statistics, which supplied the raw data.",
+    "id": "p5-1358",
+    "sentence": "The regulator has ___ the firm's request for an extension of the filing deadline.",
     "choices": [
-      "in competition with",
-      "in opposition to",
-      "in conjunction with",
-      "in contrast with"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'In conjunction with' means together with. 'In contrast with' compares differences, 'in opposition to' means against, and 'in competition with' means rivalling."
-  },
-  {
-    "id": "p5-2001",
-    "sentence": "The vendor built a ___ solution tailored to the client's workflows rather than selling an off-the-shelf package.",
-    "choices": [
-      "peculiar",
-      "bespoke",
-      "generic",
-      "customary"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "Bespoke means made specially for a particular customer. Generic means standard, customary means usual, and peculiar means strange, so none matches a solution tailored rather than off-the-shelf."
-  },
-  {
-    "id": "p5-2328",
-    "sentence": "We will support you in ___ you decide to do about the supplier's revised offer.",
-    "choices": [
-      "whoever",
-      "whatever",
-      "however",
-      "whichever"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'Whatever' stands alone as the object of 'do'. 'Whichever' needs a noun or 'of', 'whoever' refers to people, and 'however' means in whatever way."
-  },
-  {
-    "id": "p5-1253",
-    "sentence": "Funding is ___ on the project meeting its environmental milestones by the end of June.",
-    "choices": [
-      "committed",
-      "obligated",
-      "restricted",
-      "conditional"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "Conditional on means dependent on something happening. Obligated and committed need 'to', and restricted needs 'to' or 'by' and means limited."
-  },
-  {
-    "id": "p5-1248",
-    "sentence": "The new director is known for her ___ attention to detail in contract negotiations.",
-    "choices": [
-      "monotonous",
-      "modest",
-      "momentous",
-      "meticulous"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "'Meticulous' means extremely careful. 'Monotonous' means repetitive, 'momentous' means significant, and 'modest' means humble."
-  },
-  {
-    "id": "p5-1285",
-    "sentence": "The firm's reluctance to ___ its pricing model prompted several loyal clients to switch suppliers.",
-    "choices": [
-      "rebuke",
-      "revise",
-      "revoke",
-      "retrieve"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "'Revise a model' means change it. 'Revoke' means cancel, 'rebuke' means scold, and 'retrieve' means recover."
-  },
-  {
-    "id": "p5-2545",
-    "sentence": "By the time our delegation reached Osaka, the rival firm ___ signed the exclusive distribution agreement.",
-    "choices": [
-      "has already",
-      "would already",
-      "was already",
-      "had already"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "A past event completed before another past event ('reached') takes the past perfect. 'Has already' is a present perfect, 'would already' lacks 'have', and 'was already' cannot combine with a bare participle in this active sense."
-  },
-  {
-    "id": "p5-712",
-    "sentence": "The ceremony will ___ the achievements of employees who have served the company for twenty years.",
-    "choices": [
-      "eulogise",
-      "commemorate",
-      "thank",
-      "congratulate"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "To commemorate achievements is to mark and honour them. Congratulate and thank take people as objects, and eulogise means to give a speech praising someone, usually who has died."
-  },
-  {
-    "id": "p5-2331",
-    "sentence": "___ the generous subsidy, the project would never have got off the ground.",
-    "choices": [
-      "Has it not been for",
-      "Was it not for",
-      "Would it not be for",
-      "Had it not been for"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "Had it not been for is the inverted third conditional meaning if it had not been for. Has it not been, was it not and would it not be do not match the past perfect meaning with would have."
-  },
-  {
-    "id": "p5-2310",
-    "sentence": "Reforms were introduced to strengthen the ___ of directors to the shareholders who elect them.",
-    "choices": [
-      "accountability",
-      "accounting",
-      "accountant",
-      "accountable"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "A noun is needed after 'the' and before 'of': 'accountability' means being answerable for one's actions. 'Accountable' is an adjective, 'accountant' is a person, and 'accounting' is a gerund or noun for bookkeeping."
-  },
-  {
-    "id": "p5-1308",
-    "sentence": "Strong sales in Asia helped to ___ the weakness in the European market.",
-    "choices": [
-      "offset",
-      "offend",
-      "offload",
-      "outset"
+      "rejected",
+      "relayed",
+      "rebuked",
+      "rectified"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Offset a weakness' means counterbalance it. 'Outset' is a noun, 'offend' means insult, and 'offload' means unload."
+    "explanation": "'Rejected a request' means refused it. 'Rebuked' means criticised, 'rectified' means corrected, and 'relayed' means passed on."
   },
   {
-    "id": "p5-1690",
-    "sentence": "We were made ___ our security passes at the reception desk before entering the building.",
-    "choices": [
-      "shown",
-      "to show",
-      "show",
-      "showing"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "The passive of 'make someone do' takes 'to' plus infinitive. The others are not used in this pattern."
-  },
-  {
-    "id": "p5-2543",
-    "sentence": "The room rate includes ___ breakfast and unlimited access to the fitness centre and spa.",
-    "choices": [
-      "gratuitous",
-      "indiscriminate",
-      "courteous",
-      "complimentary"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "'Complimentary' means provided free of charge. 'Gratuitous' means unnecessary, 'courteous' means polite, and 'indiscriminate' means done without careful selection, so none describes a free meal."
-  },
-  {
-    "id": "p5-2323",
-    "sentence": "It was not until the regulator intervened that the firm ___ the faulty products.",
-    "choices": [
-      "recalled",
-      "had recalled",
-      "has recalled",
-      "would recall"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "In It was not until ... that, the second clause takes the simple past because both events are narrated in sequence. Had recalled and would recall shift the time frame, and has recalled needs a link to the present."
-  },
-  {
-    "id": "p5-2300",
-    "sentence": "A ___ analysis of the three tenders showed that the cheapest was also the least reliable.",
-    "choices": [
-      "comparing",
-      "comparative",
-      "comparatively",
-      "comparable"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'Comparative' describes an analysis that sets things side by side. 'Comparable' means similar in quality, 'comparatively' is an adverb that cannot modify a noun, and 'comparing' does not work as a modifier here."
-  },
-  {
-    "id": "p5-1835",
-    "sentence": "The new regulations apply ___ to companies with more than two hundred and fifty employees.",
-    "choices": [
-      "exclusively",
-      "exclusive",
-      "exclusion",
-      "exclusivity"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "An adverb modifies the verb 'apply': 'exclusively'. 'Exclusive' is an adjective; 'exclusion' and 'exclusivity' are nouns."
-  },
-  {
-    "id": "p5-1631",
-    "sentence": "If only the committee ___ more carefully before approving the acquisition last year.",
-    "choices": [
-      "were deliberating",
-      "had deliberated",
-      "has deliberated",
-      "would deliberate"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'If only' with a past regret needs the past perfect. The others refer to present or future."
-  },
-  {
-    "id": "p5-1271",
-    "sentence": "So thorough ___ the investigation that not a single transaction escaped the auditors' attention.",
-    "choices": [
-      "did",
-      "had",
-      "were",
-      "was"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'So + adjective' at the start requires inversion with 'be': 'was the investigation'. 'did' and 'had' do not fit the adjective, and 'were' is plural."
-  },
-  {
-    "id": "p5-1344",
-    "sentence": "The bank has ___ tighter lending criteria in response to rising default rates.",
-    "choices": [
-      "assumed",
-      "espoused",
-      "adopted",
-      "ratified"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "To adopt criteria is to start using them. Assumed means taken for granted or taken on, as with a role, espoused applies to beliefs or causes, and ratified means formally approved by a higher authority."
-  },
-  {
-    "id": "p5-2270",
-    "sentence": "The board will not approve the budget unless the forecasts ___ upwards to reflect the new tariffs.",
-    "choices": [
-      "will be revised",
-      "would be revised",
-      "are not revised",
-      "are revised"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "Unless already carries the sense if not, so its verb is affirmative and in the present for future reference. Are not revised doubles the negative, and will be revised and would be revised do not follow unless here."
-  },
-  {
-    "id": "p5-2394",
-    "sentence": "Access to the archive is granted ___ users will not copy or publish any material without permission.",
-    "choices": [
-      "on the understanding that",
-      "in spite of",
-      "for fear that",
-      "in view of"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "On the understanding that introduces a condition accepted by both sides. In view of and in spite of are followed by noun phrases, and for fear that expresses worry about a possible outcome."
-  },
-  {
-    "id": "p5-1611",
-    "sentence": "Employees may work remotely ___ they remain available during core hours and attend mandatory meetings.",
-    "choices": [
-      "as though",
-      "even though",
-      "provided that",
-      "notwithstanding that"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'Provided that' introduces a condition. 'notwithstanding that' and 'even though' are concessive, and 'as though' introduces a comparison."
-  },
-  {
-    "id": "p5-2285",
-    "sentence": "The board awarded her a special bonus ___ her role in closing the Asian acquisition.",
-    "choices": [
-      "in the absence of",
-      "in default of",
-      "in recognition of",
-      "in contravention of"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'In recognition of' gives the reason for a reward. 'In contravention of' means breaking a rule, 'in default of' means failing to provide, and 'in the absence of' means without."
-  },
-  {
-    "id": "p5-2110",
-    "sentence": "Had the board consulted shareholders earlier, last spring's takeover ___ less bitterly contested.",
-    "choices": [
-      "would have had",
-      "would have been",
-      "had been",
-      "would surely be"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "An inverted third conditional needs 'would have' plus a past participle in the result clause. 'Would surely be' is present or future, 'had been' is a past perfect that cannot follow a conditional, and 'would have had' cannot take a participle."
-  },
-  {
-    "id": "p5-1327",
-    "sentence": "Several features of the contract are ___ negotiation, including the payment schedule.",
-    "choices": [
-      "open to",
-      "under to",
-      "out of",
-      "up to"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Open to negotiation' is the fixed phrase. The others are not."
-  },
-  {
-    "id": "p5-2535",
-    "sentence": "Retraining grants will be offered to ___ long-term unemployed in the region.",
-    "choices": [
-      "an",
-      "such",
-      "the",
-      "a"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'The' combines with an adjective to refer to a whole group of people ('the unemployed'). 'A' and 'an' cannot be used with plural group reference, and 'such' makes no sense before the adjective."
-  },
-  {
-    "id": "p5-2332",
-    "sentence": "Few, ___ any, of the complaints were resolved within the deadline stated in the service agreement.",
+    "id": "p5-2627",
+    "sentence": "Please reply to this email ___ you are available on Thursday.",
     "choices": [
       "unless",
-      "whether",
-      "if",
-      "when"
+      "during",
+      "whereas",
+      "if"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "category": "grammar",
-    "explanation": "Few, if any is a fixed elliptical phrase. When, unless and whether cannot form the same elliptical meaning."
+    "explanation": "'If' introduces a condition. 'Unless' would reverse the meaning and the other words do not fit."
   },
   {
-    "id": "p5-2274",
-    "sentence": "Several branches have had difficulty ___ qualified staff since the new technology hub opened nearby.",
+    "id": "p5-1681",
+    "sentence": "The new regulations ___ to take effect from the first of January, according to the ministry.",
     "choices": [
-      "to retaining",
-      "to retain",
-      "retaining",
-      "retain"
+      "are expecting",
+      "are expected",
+      "have expected",
+      "expect"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "category": "grammar",
-    "explanation": "Have difficulty is followed by a gerund. To retain, to retaining and retain use the wrong verb form after difficulty."
+    "explanation": "A passive reporting verb is used with a thing subject. The active forms need a person subject."
+  },
+  {
+    "id": "p5-2652",
+    "sentence": "The company ___ twenty new products last year.",
+    "choices": [
+      "launched",
+      "launches",
+      "will launch",
+      "is launching"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'Last year' calls for the simple past: 'launched'."
+  },
+  {
+    "id": "p5-2843",
+    "sentence": "I haven't received ___ message from him.",
+    "choices": [
+      "some",
+      "any",
+      "a few",
+      "none"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'Any' is used in negative sentences."
   }
 ]

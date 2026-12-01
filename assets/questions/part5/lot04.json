@@ -1,5 +1,122 @@
 [
   {
+    "id": "p5-2631",
+    "sentence": "The package ___ delivered by courier this morning.",
+    "choices": [
+      "were",
+      "is being",
+      "have been",
+      "was"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "A singular passive in the past: 'was delivered'. 'Were' and 'have been' do not agree with 'package'."
+  },
+  {
+    "id": "p5-2832",
+    "sentence": "The offices ___ cleaned every evening.",
+    "choices": [
+      "is",
+      "does",
+      "has",
+      "are"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "A plural subject needs 'are' for a passive."
+  },
+  {
+    "id": "p5-2761",
+    "sentence": "We use a ___ to keep track of employees' working hours.",
+    "choices": [
+      "timeline",
+      "timeframe",
+      "timeout",
+      "timesheet"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "A 'timesheet' records hours worked."
+  },
+  {
+    "id": "p5-1378",
+    "sentence": "The firm has taken ___ steps to prevent a repeat of the data breach.",
+    "choices": [
+      "rustic",
+      "robust",
+      "rugged",
+      "ruthless"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "'Robust steps' means strong measures. The others do not collocate."
+  },
+  {
+    "id": "p5-2663",
+    "sentence": "Please contact us ___ you have any questions.",
+    "choices": [
+      "so",
+      "than",
+      "unless",
+      "if"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'If' introduces a condition: 'if you have any questions'."
+  },
+  {
+    "id": "p5-2906",
+    "sentence": "Please ___ a copy of your passport to the application.",
+    "choices": [
+      "attack",
+      "attain",
+      "attach",
+      "attend"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "To 'attach' is to add or fix something to something else."
+  },
+  {
+    "id": "p5-2137",
+    "sentence": "The clause under ___ the penalty is calculated has been challenged in court.",
+    "choices": [
+      "whom",
+      "that",
+      "which",
+      "whose"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "A preposition plus relative pronoun for a thing requires 'which'. 'That' cannot follow a preposition, 'whom' refers to people, and 'whose' expresses possession."
+  },
+  {
+    "id": "p5-2927",
+    "sentence": "I will wait here ___ you come back.",
+    "choices": [
+      "by",
+      "until",
+      "during",
+      "since"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'Until' gives the time up to which something continues."
+  },
+  {
+    "id": "p5-2708",
+    "sentence": "The company hired ten new ___ this summer.",
+    "choices": [
+      "entrepreneurs",
+      "entrances",
+      "employees",
+      "elements"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "'Employees' are people who work for a company."
+  },
+  {
     "id": "p5-1330",
     "sentence": "Production was halted ___ safety inspections that revealed several structural defects.",
     "choices": [
@@ -13,510 +130,393 @@
     "explanation": "'Owing to' gives the cause. The others are incomplete or contrastive."
   },
   {
-    "id": "p5-1274",
-    "sentence": "The scheme was designed to ___ small enterprises against sudden fluctuations in raw-material prices.",
+    "id": "p5-2203",
+    "sentence": "The campaign's ___ use of social media doubled the brand's reach within a month.",
     "choices": [
-      "insist",
-      "insulate",
-      "insinuate",
-      "inscribe"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "'Insulate against' means protect from. 'Insinuate' means hint, 'insist' needs 'on', and 'inscribe' means write on."
-  },
-  {
-    "id": "p5-2004",
-    "sentence": "The vendor kept ___, hoping the client would drop its demand for compensation.",
-    "choices": [
-      "idling",
-      "stalling",
-      "loitering",
-      "lingering"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "Stalling means deliberately delaying to gain time. Idling means doing nothing useful, loitering means waiting around in a place, and lingering means staying longer, none of which suggests a deliberate tactic."
-  },
-  {
-    "id": "p5-2387",
-    "sentence": "___ a minor clerical error, the audit found no irregularities in the accounts.",
-    "choices": [
-      "Later than",
-      "More than",
-      "Rather than",
-      "Other than"
+      "imaginably",
+      "imagined",
+      "imaginary",
+      "imaginative"
     ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'Other than' means except for. 'Rather than' means instead of, 'later than' compares time, and 'more than' compares quantity."
+    "explanation": "'Imaginative' means showing creativity. 'Imaginary' means not real, 'imagined' means only thought of, and 'imaginably' is an adverb that cannot modify 'use'."
   },
   {
-    "id": "p5-2377",
-    "sentence": "I wish the project manager ___ stop changing the specifications every other week.",
+    "id": "p5-2926",
+    "sentence": "___ you finish the report, please send it to me.",
     "choices": [
-      "would",
-      "had",
-      "will",
-      "did"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "Wish + would expresses annoyance at someone else's repeated behaviour and a desire for change. Will cannot follow wish, did would need the main verb in a different form, and had cannot be followed by a bare infinitive."
-  },
-  {
-    "id": "p5-2055",
-    "sentence": "Three investment banks agreed to ___ the share issue, guaranteeing the proceeds to the company.",
-    "choices": [
-      "allocate",
-      "restructure",
-      "oversee",
-      "underwrite"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "Underwrite means to guarantee to buy any unsold securities, so the issuer is sure of the proceeds. Restructure means to reorganise, allocate means to distribute, and oversee means to supervise, so none involves guaranteeing proceeds."
-  },
-  {
-    "id": "p5-1650",
-    "sentence": "The firm acquired three startups, two of ___ specialize in cybersecurity.",
-    "choices": [
-      "which",
-      "them",
-      "those",
-      "whom"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Two of which' is a non-defining relative. 'them' and 'those' would create a comma splice and 'whom' is for people."
-  },
-  {
-    "id": "p5-2190",
-    "sentence": "Paying the facilitation fee would ___ the Bribery Act and expose the directors to personal liability.",
-    "choices": [
-      "countermand",
-      "contest",
-      "contravene",
-      "conserve"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "Contravene means to break a law or rule. Countermand means to cancel an order, contest means to dispute, and conserve means to protect, so none describes what an illegal payment does to a statute."
-  },
-  {
-    "id": "p5-1830",
-    "sentence": "The contractor was found ___ for the structural defects discovered shortly after handover.",
-    "choices": [
-      "liably",
-      "liability",
-      "liabilities",
-      "liable"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'Found liable for' is a fixed adjective phrase meaning legally responsible. 'Liability' and 'liabilities' are nouns; 'liably' is not a standard adverb here."
-  },
-  {
-    "id": "p5-1276",
-    "sentence": "The consortium's bid was ___ on the assumption that fuel prices would remain stable.",
-    "choices": [
-      "promoted",
-      "pursued",
-      "propelled",
-      "premised"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "'Premised on' means based on. 'Promoted' means advanced, 'propelled' means driven forward, and 'pursued' means chased."
-  },
-  {
-    "id": "p5-1743",
-    "sentence": "A delay at the port could ___ the entire delivery schedule for the quarter.",
-    "choices": [
-      "derail",
-      "decree",
-      "deflate",
-      "deride"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "Derail the schedule means ruin it. Deride, decree and deflate do not collocate with schedule."
-  },
-  {
-    "id": "p5-1649",
-    "sentence": "The report, ___ in haste, contained numerous factual errors that embarrassed the entire department.",
-    "choices": [
-      "writing",
-      "written",
-      "wrote",
-      "having written"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "A past participle gives a passive reduced clause. 'writing' and 'having written' are active, and 'wrote' cannot start a reduced clause."
-  },
-  {
-    "id": "p5-1794",
-    "sentence": "The security team ___ the vulnerability within hours of its public disclosure.",
-    "choices": [
-      "mended",
-      "patched",
-      "bandaged",
-      "stitched"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "Patched means fixed a software flaw by applying an update. Mended, stitched and bandaged describe physical repairs to cloth, objects or wounds, not a security vulnerability."
-  },
-  {
-    "id": "p5-2393",
-    "sentence": "If Ms Reyes were less averse to risk, she ___ the Singapore opportunity when it arose last year.",
-    "choices": [
-      "had taken",
-      "will take",
-      "would have taken",
-      "would take"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "A mixed conditional with a present condition and a past result needs would have + past participle. Would take and will take cannot refer to last year, and had taken is not a hypothetical main-clause form."
-  },
-  {
-    "id": "p5-2351",
-    "sentence": "Faced with such unfavourable terms, I would rather ___ the contract than sign it as it stands.",
-    "choices": [
-      "walking away from",
-      "walk away from",
-      "walked away from",
-      "to walk away from"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "Would rather is followed by the bare infinitive, which matches the parallel sign after than. To walk away from, walking away from and walked away from do not fit that pattern."
-  },
-  {
-    "id": "p5-2236",
-    "sentence": "The CEO deeply regrets ___ the early retirement scheme, which cost the firm many of its best engineers.",
-    "choices": [
-      "introduce",
-      "to introduce",
-      "introducing",
-      "introduced"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "Regret + gerund expresses sorrow about a past action, while regret to is limited to delivering bad news. Introduce and introduced cannot follow regret in this way."
-  },
-  {
-    "id": "p5-2022",
-    "sentence": "Failure to complete the transaction by the deadline means the buyer will ___ its deposit.",
-    "choices": [
-      "refund",
-      "forfeit",
-      "redeem",
-      "reimburse"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "Forfeit means to lose something as a penalty for failing to meet an obligation. Redeem means to buy back or pay off, and refund and reimburse mean to repay, which a defaulting buyer does not do with its own deposit."
-  },
-  {
-    "id": "p5-1655",
-    "sentence": "The firewall prevents unauthorized users ___ the confidential database from outside the network.",
-    "choices": [
-      "from having entered",
-      "from entering",
-      "of entering",
-      "to enter"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'Prevent someone from doing' is the pattern. 'to enter' and 'of entering' are not used, and 'from having entered' changes the sense."
-  },
-  {
-    "id": "p5-1766",
-    "sentence": "The discount was meant to ___ hesitant shoppers into trying the new product.",
-    "choices": [
-      "induce",
-      "urge",
-      "entice",
-      "convince"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "Entice means to attract by offering something pleasing. Convince takes 'to' or 'that', urge takes 'to', and induce takes 'to' rather than 'into trying'."
-  },
-  {
-    "id": "p5-2263",
-    "sentence": "The restructuring has squandered ___ little trust still remained between the two departments.",
-    "choices": [
-      "what",
-      "which",
-      "that",
-      "as"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "What little means the little that, a fixed noun-clause pattern. That and which need an antecedent or cannot follow the verb in this way, and as lacks the quantifier such."
-  },
-  {
-    "id": "p5-1681",
-    "sentence": "The new regulations ___ to take effect from the first of January, according to the ministry.",
-    "choices": [
-      "are expecting",
-      "are expected",
-      "have expected",
-      "expect"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "A passive reporting verb is used with a thing subject. The active forms need a person subject."
-  },
-  {
-    "id": "p5-2537",
-    "sentence": "Supposing the tender ___ rejected by the regulator, what contingency plan do we have in place?",
-    "choices": [
-      "will be",
-      "had",
-      "were",
-      "would be"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'Supposing' with a hypothetical past form uses the subjunctive 'were' with the participle. 'Would be' and 'will be' put modals in the supposition clause, and 'had' needs 'been' to form a passive."
-  },
-  {
-    "id": "p5-2164",
-    "sentence": "I would rather the committee ___ the proposal before the vote than leave it until afterwards.",
-    "choices": [
-      "reviewed",
-      "reviews",
-      "to review",
-      "would review"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Would rather' + new subject takes the past simple to refer to a preference about the present or future. 'Reviews', 'would review' and 'to review' do not fit this pattern."
-  },
-  {
-    "id": "p5-1304",
-    "sentence": "The tender document ___ that bidders must provide references from three previous clients.",
-    "choices": [
-      "enforces",
-      "stipulates",
-      "compels",
-      "obliges"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "Stipulates means lays down as a condition, and it is followed by a that-clause. Obliges and compels need a person plus an infinitive, and enforces cannot introduce a that-clause."
-  },
-  {
-    "id": "p5-2433",
-    "sentence": "The call centre struggles with high staff ___, losing roughly a third of its agents every year.",
-    "choices": [
-      "upkeep",
-      "turnover",
-      "overhead",
-      "output"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "Staff 'turnover' is the rate at which employees leave and are replaced. 'Output' is the amount produced, 'overhead' is running cost, and 'upkeep' is maintenance, so none refers to people leaving."
-  },
-  {
-    "id": "p5-2041",
-    "sentence": "Being stocked by the famous department store gave the little-known label real ___ with fashion buyers.",
-    "choices": [
-      "cadence",
-      "cachet",
-      "calibre",
-      "caveat"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "Cachet is prestige or status that makes something desirable. A caveat is a warning, cadence is a rhythm, and calibre is a level of quality that would not be 'given' by a stockist and does not take 'with buyers'."
-  },
-  {
-    "id": "p5-2440",
-    "sentence": "___ sales having risen sharply, the company still posted a loss for the quarter.",
-    "choices": [
+      "Unless",
+      "Once",
       "Although",
-      "Despite",
-      "Owing to",
       "Whereas"
     ],
     "answerIndex": 1,
     "category": "grammar",
-    "explanation": "'Despite' is a preposition that can be followed by a noun with a participle phrase. 'Although' and 'whereas' need a finite clause, and 'owing to' gives a cause that contradicts the contrast with 'still posted a loss'."
+    "explanation": "'Once' means 'as soon as'."
   },
   {
-    "id": "p5-2157",
-    "sentence": "Shareholders who cannot attend may vote by ___, authorising another person to cast their ballot.",
+    "id": "p5-2657",
+    "sentence": "I have worked here ___ five years.",
     "choices": [
-      "rote",
-      "decree",
-      "proxy",
-      "default"
+      "since",
+      "during",
+      "from",
+      "for"
     ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "To vote by proxy is to let another person vote on your behalf. Rote means mechanical repetition, default means failure to act, and decree means an official order, so none involves authorising someone to cast a ballot."
-  },
-  {
-    "id": "p5-2392",
-    "sentence": "Early investors stand ___ a considerable sum if the acquisition falls through next month.",
-    "choices": [
-      "losing",
-      "to lose",
-      "for losing",
-      "to losing"
-    ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "category": "grammar",
-    "explanation": "Stand to + base verb means be likely to experience something. Losing, to losing and for losing cannot follow stand in this fixed pattern."
+    "explanation": "'For' is used with a length of time (five years)."
   },
   {
-    "id": "p5-2255",
-    "sentence": "At three o'clock tomorrow the negotiators ___ in the boardroom, so please do not disturb them.",
+    "id": "p5-2781",
+    "sentence": "The new schedule is ___ from the old one.",
     "choices": [
-      "will have met",
-      "will be meeting",
-      "have been meeting",
-      "met"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "The future continuous describes an action in progress at a specific future moment. Will have met presents the meeting as finished, have been meeting is present perfect, and met is past."
-  },
-  {
-    "id": "p5-2521",
-    "sentence": "The chair decided to ___ the meeting until Monday because several key participants were still stuck in transit.",
-    "choices": [
-      "adjourn",
-      "conclude",
-      "abolish",
-      "dismiss"
+      "different",
+      "differ",
+      "difference",
+      "differently"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "Adjourn means to break off a meeting to resume at a later time. Dismiss cannot take 'until Monday', conclude means to end for good, and abolish means to do away with an institution."
+    "explanation": "'Different from' is the pattern with an adjective."
   },
   {
-    "id": "p5-2257",
-    "sentence": "The board is reluctant to dispense ___ the usual consultation process in an emergency.",
+    "id": "p5-2884",
+    "sentence": "The new store will ___ on the first of May.",
     "choices": [
-      "to",
-      "from",
-      "with",
-      "against"
+      "oppose",
+      "open",
+      "order",
+      "owe"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "A store 'opens' on a date."
+  },
+  {
+    "id": "p5-2774",
+    "sentence": "We need to ___ the room before the guests arrive.",
+    "choices": [
+      "prevent",
+      "prepare",
+      "predict",
+      "pretend"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "To 'prepare' a room is to get it ready."
+  },
+  {
+    "id": "p5-2799",
+    "sentence": "The manager, together with his assistants, ___ attending the conference.",
+    "choices": [
+      "are",
+      "were",
+      "is",
+      "have been"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'Dispense with' means do without. 'Dispense from', 'dispense to' and 'dispense against' do not mean this."
+    "explanation": "The subject is 'The manager' (singular); 'together with' does not make it plural."
   },
   {
-    "id": "p5-1718",
-    "sentence": "The company was ordered to pay punitive ___ for deliberately misleading consumers.",
+    "id": "p5-2995",
+    "sentence": "We ___ received the payment, so please check your account.",
     "choices": [
-      "dilemmas",
-      "dividends",
-      "deeds",
-      "damages"
+      "did just",
+      "have just",
+      "are just",
+      "will just"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'Have just received' expresses a very recent action."
+  },
+  {
+    "id": "p5-2802",
+    "sentence": "Please make sure that all windows ___ closed before leaving.",
+    "choices": [
+      "is",
+      "being",
+      "been",
+      "are"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'Windows' is plural, so 'are'."
+  },
+  {
+    "id": "p5-1355",
+    "sentence": "The analyst described the company's strategy as ___ given the current market volatility.",
+    "choices": [
+      "prodigious",
+      "prudent",
+      "prudish",
+      "pretentious"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "'Prudent' means wise and careful. 'Prudish' means easily shocked, 'pretentious' means showy, and 'prodigious' means enormous."
+  },
+  {
+    "id": "p5-2723",
+    "sentence": "The ___ for the position closes on March 15.",
+    "choices": [
+      "application",
+      "appreciation",
+      "approximation",
+      "apology"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "An 'application' period closes on a date."
+  },
+  {
+    "id": "p5-2929",
+    "sentence": "Please wait ___ I check the schedule.",
+    "choices": [
+      "while",
+      "during",
+      "for",
+      "since"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'While' introduces a clause."
+  },
+  {
+    "id": "p5-2699",
+    "sentence": "The warehouse is ___ of finished products.",
+    "choices": [
+      "tall",
+      "full",
+      "wide",
+      "heavy"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "'Full of' is the correct collocation."
+  },
+  {
+    "id": "p5-2858",
+    "sentence": "Please ___ the attached document and let me know your comments.",
+    "choices": [
+      "revive",
+      "rinse",
+      "review",
+      "rebuild"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "To 'review' a document is to read it carefully and judge it."
+  },
+  {
+    "id": "p5-2893",
+    "sentence": "The ___ of the building is around ten million dollars.",
+    "choices": [
+      "valley",
+      "vision",
+      "vein",
+      "value"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "Punitive damages are awarded to punish. Dividends, dilemmas and diplomas cannot be punitive."
+    "explanation": "The 'value' of a building is how much it is worth."
   },
   {
-    "id": "p5-1739",
-    "sentence": "To save costs, the firm decided to ___ its warehousing operations to a third-party provider.",
+    "id": "p5-2637",
+    "sentence": "By next June, we ___ the new office.",
     "choices": [
-      "outsource",
-      "outweigh",
-      "outmanoeuvre",
-      "outlast"
+      "opened",
+      "are opening",
+      "have opened",
+      "will have opened"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'By next June' points to a completed action in the future: future perfect."
+  },
+  {
+    "id": "p5-2632",
+    "sentence": "Ms. Brown is the person ___ is in charge of recruitment.",
+    "choices": [
+      "who",
+      "which",
+      "whose",
+      "whom"
     ],
     "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'Who' is the relative pronoun for a person that acts as the subject of the clause."
+  },
+  {
+    "id": "p5-2903",
+    "sentence": "He asked for a ___ of the contract in French.",
+    "choices": [
+      "transition",
+      "transaction",
+      "transmission",
+      "translation"
+    ],
+    "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "Outsource to means contract out. Outweigh, outlast and outmanoeuvre cannot take to a provider."
+    "explanation": "A 'translation' is a text in another language."
   },
   {
-    "id": "p5-1025",
-    "sentence": "It is vital that each applicant ___ a valid work permit.",
+    "id": "p5-2536",
+    "sentence": "The news from the Asian subsidiaries ___ far from encouraging for the board.",
     "choices": [
-      "hold",
-      "held",
-      "holds",
-      "holding"
+      "are",
+      "were",
+      "have been",
+      "was"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'It is vital that' takes the subjunctive: the base form. The others are indicative or non-finite."
+    "explanation": "'News' is an uncountable noun with a singular verb, and the past reference fits 'was'. 'Were', 'have been' and 'are' are plural forms."
   },
   {
-    "id": "p5-2329",
-    "sentence": "The agreement allows ___ party to terminate it on thirty days' written notice.",
+    "id": "p5-2772",
+    "sentence": "Please ___ me if you cannot attend the workshop.",
     "choices": [
-      "both",
-      "several",
-      "either",
-      "all"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'Either' takes a singular noun and means one or the other. 'Both', 'all' and 'several' need plural nouns."
-  },
-  {
-    "id": "p5-1369",
-    "sentence": "The company ___ a record profit despite the challenging trading environment.",
-    "choices": [
-      "posted",
-      "pegged",
-      "pasted",
-      "placed"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "'Posted a profit' means reported it. The others do not collocate."
-  },
-  {
-    "id": "p5-631",
-    "sentence": "The firm has yet ___ a formal response to the regulator's request for information.",
-    "choices": [
-      "issuing",
-      "to issue",
-      "issued",
-      "to issuing"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'Have yet to + infinitive' means 'has not done so far'. The -ing and past forms are not allowed after 'yet' in this pattern."
-  },
-  {
-    "id": "p5-2312",
-    "sentence": "Sales in the eastern region were ___ stronger than analysts had anticipated at the start of the year.",
-    "choices": [
-      "exceptionally",
-      "considerably",
-      "fairly",
-      "highly"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "Considerably can modify a comparative adjective. Exceptionally, highly and fairly modify base adjectives, not comparatives."
-  },
-  {
-    "id": "p5-2184",
-    "sentence": "The board gave the chief executive a clear ___ to negotiate the sale but not to sign it.",
-    "choices": [
-      "proviso",
-      "mandate",
-      "decree",
-      "pretext"
+      "nominate",
+      "notify",
+      "neglect",
+      "navigate"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "A mandate is formal authority to act on another's behalf. A decree is an official order, a proviso is a condition, and a pretext is a false reason, so none is something a board grants to authorise negotiation."
+    "explanation": "To 'notify' is to inform someone."
+  },
+  {
+    "id": "p5-2917",
+    "sentence": "The company is ___ than it was last year.",
+    "choices": [
+      "most profitable",
+      "profitably",
+      "profit",
+      "more profitable"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "A comparative adjective is needed before 'than'."
+  },
+  {
+    "id": "p5-2947",
+    "sentence": "The customer complained ___ the poor service.",
+    "choices": [
+      "about",
+      "for",
+      "of",
+      "at"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'Complain about' is the correct phrase."
+  },
+  {
+    "id": "p5-2820",
+    "sentence": "Employees who are ___ vacation should set an automatic reply.",
+    "choices": [
+      "in",
+      "at",
+      "by",
+      "on"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'On vacation' is the fixed phrase."
+  },
+  {
+    "id": "p5-2683",
+    "sentence": "The meeting will be held ___ room 204.",
+    "choices": [
+      "on",
+      "to",
+      "by",
+      "in"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'In' is used with rooms and enclosed spaces."
+  },
+  {
+    "id": "p5-2990",
+    "sentence": "We were ___ to find that the shop had moved.",
+    "choices": [
+      "surprising",
+      "surprised",
+      "surprise",
+      "surprisingly"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "The participle adjective 'surprised' describes feeling."
+  },
+  {
+    "id": "p5-2715",
+    "sentence": "Our office is ___ near the subway station.",
+    "choices": [
+      "convenience",
+      "conveniently",
+      "convenient",
+      "conveniences"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "The adverb 'conveniently' modifies the adjective 'near'."
+  },
+  {
+    "id": "p5-2695",
+    "sentence": "Our customers are ___ with the new design.",
+    "choices": [
+      "satisfied",
+      "satisfy",
+      "satisfying",
+      "satisfaction"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "'Satisfied with' means pleased with. 'Satisfying' describes a thing, not a person's feeling."
+  },
+  {
+    "id": "p5-2769",
+    "sentence": "Mr. Park gave a short ___ at the beginning of the conference.",
+    "choices": [
+      "speech",
+      "speed",
+      "spell",
+      "spill"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "A 'speech' is a talk given to an audience."
+  },
+  {
+    "id": "p5-2750",
+    "sentence": "Passengers must show their ___ at the gate.",
+    "choices": [
+      "boarding passes",
+      "bonuses",
+      "branches",
+      "bridges"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "A 'boarding pass' is needed to get on a plane."
+  },
+  {
+    "id": "p5-2407",
+    "sentence": "The organisers expect around four hundred ___ at this year's industry trade fair in Rotterdam.",
+    "choices": [
+      "spectators",
+      "attendants",
+      "audiences",
+      "attendees"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "'Attendees' are the people who go to an event. 'Attendants' are staff who serve or assist, 'spectators' watch sport or shows, and 'audiences' cannot be counted with a number in this way."
   }
 ]

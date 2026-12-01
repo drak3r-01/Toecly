@@ -1,522 +1,522 @@
 [
   {
-    "id": "p5-2416",
-    "sentence": "The travel agent emailed a detailed ___ listing every flight, hotel booking and airport transfer for the trip.",
+    "id": "p5-2625",
+    "sentence": "We have ___ time left, so let's hurry.",
     "choices": [
-      "itinerary",
-      "prospectus",
-      "manifest",
-      "agenda"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "An 'itinerary' is the planned route and schedule of a journey. An 'agenda' lists items for a meeting, a 'manifest' lists cargo or passengers, and a 'prospectus' is a document describing a school or investment, not a personal travel plan."
-  },
-  {
-    "id": "p5-1619",
-    "sentence": "___ the shipment is delayed beyond Friday, the vendor must refund the full delivery surcharge.",
-    "choices": [
-      "In the sense that",
-      "On the grounds that",
-      "In the event that",
-      "With the result that"
+      "few",
+      "many",
+      "little",
+      "several"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'In the event that' introduces a possible future condition. The others give a reason, a qualification or a result."
+    "explanation": "'Time' is uncountable, so 'little' is correct. 'Few', 'many' and 'several' go with plural countable nouns."
   },
   {
-    "id": "p5-746",
-    "sentence": "Talks between the unions and management ___ for eight hours without agreement.",
+    "id": "p5-2429",
+    "sentence": "The data breach ___ avoided if the IT team had applied the security patch in time.",
     "choices": [
-      "dragged on",
-      "carried through",
-      "held up",
-      "went by"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "'Dragged on' means continued tediously. 'Held up' means delayed, 'carried through' means completed, and 'went by' is used for time passing."
-  },
-  {
-    "id": "p5-2293",
-    "sentence": "Three plants were closed within a year, ___ contributed to the sharp decline in local employment.",
-    "choices": [
-      "all of which",
-      "all that",
-      "all of them",
-      "altogether"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "All of which is a relative phrase that refers back to the plants and starts a new clause. All of them would create a comma splice, all that is not used after a comma, and altogether is an adverb with no subject function."
-  },
-  {
-    "id": "p5-1371",
-    "sentence": "The company's accounts were ___ with the regulator in compliance with statutory deadlines.",
-    "choices": [
-      "filed",
-      "archived",
-      "tabled",
-      "reported"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "Filed with means formally submitted to an authority. Archived means stored away, reported takes 'to', and tabled is used for presenting at a meeting, none of which pairs with 'with the regulator'."
-  },
-  {
-    "id": "p5-1600",
-    "sentence": "The board has asked that the report ___ before the extraordinary general meeting.",
-    "choices": [
-      "be circulated",
-      "is circulated",
-      "was circulated",
-      "circulates"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Asked that' takes the subjunctive passive 'be circulated'. The others are indicative."
-  },
-  {
-    "id": "p5-1616",
-    "sentence": "Managers reviewed the invoices twice ___ avoid any discrepancy at the annual audit.",
-    "choices": [
-      "such as to",
-      "so as to",
-      "so that",
-      "in order that"
+      "would be",
+      "could have been",
+      "could be",
+      "could have"
     ],
     "answerIndex": 1,
     "category": "grammar",
-    "explanation": "'So as to' plus a bare infinitive expresses purpose. 'in order that' and 'so that' need a full clause, and 'such as to' expresses result."
+    "explanation": "A past unreal condition with a passive needs 'could have been' plus the participle. 'Could have' lacks 'been' and so cannot precede 'avoided' passively, while 'would be' and 'could be' refer to the present or future."
   },
   {
-    "id": "p5-2492",
-    "sentence": "Staff with five years' service are ___ to an additional week of paid leave.",
+    "id": "p5-2955",
+    "sentence": "The package was sent ___ mistake to another address.",
     "choices": [
-      "permitted",
-      "eligible",
-      "qualified",
-      "entitled"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'Entitled to' means having a right to something. 'Eligible' takes 'for' before a noun, 'qualified' takes 'for' or an infinitive, and 'permitted' takes an infinitive or a direct object, so none can precede 'to an additional week'."
-  },
-  {
-    "id": "p5-2071",
-    "sentence": "Nowhere in the contract ___ any provision allowing early termination without penalty.",
-    "choices": [
-      "does there",
-      "is there",
-      "there is",
-      "has there"
+      "with",
+      "by",
+      "in",
+      "on"
     ],
     "answerIndex": 1,
     "category": "grammar",
-    "explanation": "'Nowhere' at the start requires inversion: 'is there' for existence. 'There is' keeps normal word order, 'does there' needs a bare verb, and 'has there' needs a participle."
+    "explanation": "'By mistake' is a fixed phrase."
   },
   {
-    "id": "p5-2428",
-    "sentence": "The supermarket's ___ scheme rewards regular shoppers with points that can be exchanged for discounts.",
+    "id": "p5-2984",
+    "sentence": "The ___ of the new store attracted many customers.",
     "choices": [
-      "devotion",
-      "faithful",
-      "loyalty",
-      "allegiance"
+      "opinion",
+      "option",
+      "opposite",
+      "opening"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "A loyalty scheme rewards repeat customers. Faithful is an adjective, and allegiance and devotion describe commitment to a person or cause, but neither forms this expression."
+    "explanation": "An 'opening' is the start of business for a store."
   },
   {
-    "id": "p5-2247",
-    "sentence": "The firm is restructuring its debt ___ listing on the exchange next year.",
+    "id": "p5-2603",
+    "sentence": "Our new store will open ___ Monday morning.",
     "choices": [
-      "on behalf of",
-      "in contravention of",
-      "with the exception of",
-      "with a view to"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'With a view to' means with the intention of, and is followed by a gerund. 'With the exception of' means excluding, 'in contravention of' means breaking, and 'on behalf of' means representing."
-  },
-  {
-    "id": "p5-1624",
-    "sentence": "The bank restructured its debt with a view ___ its credit rating before the bond issue.",
-    "choices": [
-      "for improving",
-      "to improving",
-      "of improving",
-      "to improve"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'With a view to' takes a gerund. 'to improve' is an infinitive and 'of' and 'for' are not used with this phrase."
-  },
-  {
-    "id": "p5-1683",
-    "sentence": "Several executives are alleged ___ confidential data to a competitor before the merger was announced.",
-    "choices": [
-      "to be leaked",
-      "to have leaked",
-      "to have been leaked",
-      "to be leaking"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "An earlier event needs the perfect infinitive. 'to leak' is simultaneous, 'to be leaked' is passive and 'having leaked' is not used with 'alleged'."
-  },
-  {
-    "id": "p5-2295",
-    "sentence": "Not until the final invoice had been settled ___ the architectural drawings released.",
-    "choices": [
-      "were",
-      "would",
-      "did",
-      "was"
+      "on",
+      "at",
+      "in",
+      "by"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "After a fronted negative expression, the passive auxiliary inverts and agrees with the plural drawings. Was is singular, and did and would cannot be followed by the participle released."
+    "explanation": "Use 'on' with days of the week. 'At' is for clock times and 'in' for months or years."
   },
   {
-    "id": "p5-2211",
-    "sentence": "Only by renegotiating the lease ___ the Leeds branch last year.",
+    "id": "p5-2677",
+    "sentence": "I look ___ to hearing from you soon.",
     "choices": [
-      "saved the firm",
-      "the firm saved",
-      "could the firm save",
-      "the firm could save"
+      "ahead",
+      "front",
+      "forward",
+      "after"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "Only by renegotiating requires inversion of auxiliary and subject. The word orders the firm could save and the firm saved keep normal order, and saved the firm lacks an auxiliary and a subject."
+    "explanation": "'Look forward to' is a fixed expression for expecting something with pleasure."
   },
   {
-    "id": "p5-2085",
-    "sentence": "The more rigorously the controls are applied, ___ the opportunities for fraud become.",
+    "id": "p5-2891",
+    "sentence": "Do you have a ___ for me to sign?",
     "choices": [
-      "fewer",
-      "less",
-      "the fewer",
-      "the fewest"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'The more ..., the fewer' is the comparative correlative. 'Fewer' lacks the article, 'the fewest' is a superlative, and 'less' does not agree with a countable noun."
-  },
-  {
-    "id": "p5-2407",
-    "sentence": "The organisers expect around four hundred ___ at this year's industry trade fair in Rotterdam.",
-    "choices": [
-      "spectators",
-      "attendants",
-      "audiences",
-      "attendees"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "'Attendees' are the people who go to an event. 'Attendants' are staff who serve or assist, 'spectators' watch sport or shows, and 'audiences' cannot be counted with a number in this way."
-  },
-  {
-    "id": "p5-2415",
-    "sentence": "The chef will ___ each plate with fresh herbs just before it leaves the kitchen.",
-    "choices": [
-      "carve",
-      "simmer",
-      "garnish",
-      "marinate"
+      "pan",
+      "pin",
+      "pen",
+      "pit"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "To 'garnish' is to decorate a dish with a small addition. 'Marinate' means to soak in a sauce beforehand, 'simmer' means to cook gently in liquid, and 'carve' means to cut meat, so none describes a final decorative touch."
+    "explanation": "We sign with a 'pen'."
   },
   {
-    "id": "p5-1358",
-    "sentence": "The regulator has ___ the firm's request for an extension of the filing deadline.",
+    "id": "p5-2869",
+    "sentence": "The meeting was ___ because the manager was out of town.",
     "choices": [
-      "rejected",
-      "relayed",
-      "rebuked",
-      "rectified"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "'Rejected a request' means refused it. 'Rebuked' means criticised, 'rectified' means corrected, and 'relayed' means passed on."
-  },
-  {
-    "id": "p5-2286",
-    "sentence": "Unless ___ otherwise in the contract, all prices quoted by the supplier exclude value-added tax.",
-    "choices": [
-      "state",
-      "to state",
-      "stating",
-      "stated"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "Unless stated is a reduced passive clause meaning unless it is stated. Stating, state and to state cannot form a reduced passive here."
-  },
-  {
-    "id": "p5-2137",
-    "sentence": "The clause under ___ the penalty is calculated has been challenged in court.",
-    "choices": [
-      "whom",
-      "that",
-      "which",
-      "whose"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "A preposition plus relative pronoun for a thing requires 'which'. 'That' cannot follow a preposition, 'whom' refers to people, and 'whose' expresses possession."
-  },
-  {
-    "id": "p5-2370",
-    "sentence": "Sales fell sharply last quarter, and ___ did operating profits across all divisions.",
-    "choices": [
-      "also",
-      "nor",
-      "neither",
-      "so"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'So' plus an auxiliary adds a parallel positive statement. 'Nor' and 'neither' add negative statements, and 'also' does not trigger inversion."
-  },
-  {
-    "id": "p5-1865",
-    "sentence": "The company holds the exclusive licence ___ a long-standing agreement with the patent owner.",
-    "choices": [
-      "in advance of",
-      "in spite of",
-      "by virtue of",
-      "in lieu of"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'By virtue of' means because of the power or authority of. 'In lieu of' means instead of, 'in advance of' means before, and 'in spite of' means despite."
-  },
-  {
-    "id": "p5-1744",
-    "sentence": "Strict ___ requirements mean every component must be linked to its original source and batch.",
-    "choices": [
-      "portability",
-      "reliability",
-      "traceability",
-      "durability"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "Traceability is the ability to follow a component back to its source and batch. Reliability, durability and portability name other quality attributes and do not involve linking items to their origin."
-  },
-  {
-    "id": "p5-2495",
-    "sentence": "Nothing could dissuade the chairman ___ the takeover once the due diligence was complete.",
-    "choices": [
-      "from pursuing",
-      "to pursue",
-      "of pursuing",
-      "pursuing"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Dissuade someone from' is followed by a gerund. 'To pursue' reverses the sense by treating 'dissuade' like 'persuade', 'pursuing' omits the required 'from', and 'of pursuing' uses the wrong preposition."
-  },
-  {
-    "id": "p5-2369",
-    "sentence": "The two reports proved ___, so the board commissioned an independent review.",
-    "choices": [
-      "inconclusive",
-      "conclusive",
-      "concluding",
-      "conclusion"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Inconclusive' means failing to settle the matter, which explains why a further review was needed. 'Conclusive' would make a review unnecessary, 'conclusion' is a noun, and 'concluding' does not fit after 'proved'."
-  },
-  {
-    "id": "p5-1639",
-    "sentence": "It was only when the auditors reviewed the ledger ___ the discrepancy came to light.",
-    "choices": [
-      "which",
-      "when",
-      "then",
-      "that"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "A cleft sentence 'It was only when ... that' needs 'that'. 'when' repeats the time word, 'which' and 'then' do not fit."
-  },
-  {
-    "id": "p5-2515",
-    "sentence": "Not wanting to alarm investors, ___ postponed the announcement until the audit had concluded.",
-    "choices": [
-      "the audit",
-      "the news",
-      "the rumour",
-      "the chairman"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "A participle clause must share its subject with the main clause, and only a person can want something. 'The news', 'the rumour' and 'the audit' cannot 'not want to alarm' anyone, so each would create a dangling participle."
-  },
-  {
-    "id": "p5-2147",
-    "sentence": "The firm decided to ___ the outstanding balance against the supplier's counterclaim rather than pay cash.",
-    "choices": [
-      "set back",
-      "set up",
-      "set off",
-      "set down"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "Set off means to cancel one debt against another so that no cash changes hands. Set up, set back and set down do not combine with 'against' to mean offsetting a balance."
-  },
-  {
-    "id": "p5-2271",
-    "sentence": "The quoted rate is ___ all taxes and handling charges, so nothing further will be added.",
-    "choices": [
-      "conducive to",
-      "contrary to",
-      "exclusive of",
-      "inclusive of"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'Inclusive of' means including, which matches 'nothing further will be added'. 'Exclusive of' means not including, 'conducive to' means helping to bring about, and 'contrary to' means opposed to."
-  },
-  {
-    "id": "p5-1220",
-    "sentence": "The CEO's remarks were widely ___ as an attempt to reassure shareholders ahead of the vote.",
-    "choices": [
-      "deciphered",
-      "diagnosed",
-      "interpreted",
-      "defined"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "Interpreted as means understood in a particular way. Defined as is used for terms, deciphered as for codes or handwriting, and diagnosed as for illnesses or faults, not for remarks."
-  },
-  {
-    "id": "p5-693",
-    "sentence": "The proposal has been ___ by several senior managers as unrealistic given current market conditions.",
-    "choices": [
-      "denied",
-      "refused",
-      "disproved",
-      "dismissed"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "Dismissed as means rejected as unworthy of consideration. Refused and denied cannot be followed by 'as unrealistic', and disproved is used for a theory shown to be false."
-  },
-  {
-    "id": "p5-2464",
-    "sentence": "A discretionary ___ of ten percent is added to the bill for parties of six or more.",
-    "choices": [
-      "rebate",
-      "gratuity",
-      "bonus",
-      "commission"
+      "positioned",
+      "postponed",
+      "possessed",
+      "posted"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "A gratuity is a tip given for service. A bonus is extra pay for employees, a commission is a fee on a sale, and a rebate is a partial refund, so none is a service payment added to a bill."
+    "explanation": "To 'postpone' is to move something to a later time."
   },
   {
-    "id": "p5-2525",
-    "sentence": "Before ordering the new scanners, check that they are ___ with our existing document-management software.",
+    "id": "p5-2916",
+    "sentence": "When I arrived, the meeting ___ already begun.",
     "choices": [
-      "suitable",
-      "compatible",
-      "appropriate",
-      "adequate"
+      "has",
+      "had",
+      "was",
+      "have"
     ],
     "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "Compatible with means able to work together without problems. Suitable, adequate and appropriate take 'for' or 'to' rather than 'with', so none can be followed by 'with our software'."
-  },
-  {
-    "id": "p5-1864",
-    "sentence": "The tenant offered a cash deposit ___ a bank guarantee, which the landlord accepted.",
-    "choices": [
-      "in spite of",
-      "in line with",
-      "in view of",
-      "in lieu of"
-    ],
-    "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'In lieu of' means instead of. 'In view of' means considering, 'in line with' means consistent with, and 'in spite of' means despite."
+    "explanation": "The past perfect 'had begun' shows an earlier action."
   },
   {
-    "id": "p5-2248",
-    "sentence": "___ managed a team before, she found it difficult to delegate tasks in her first month.",
+    "id": "p5-2420",
+    "sentence": "Because of a clash with the quarterly results, we must ___ the training workshop for early next month.",
     "choices": [
-      "Never having",
-      "Never to have",
-      "Never have",
-      "Never had"
+      "reschedule",
+      "relocate",
+      "rehearse",
+      "reconfigure"
     ],
     "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "Never having + past participle is a perfect participle clause giving the reason. Never to have, never had and never have cannot open a participle clause in this way."
-  },
-  {
-    "id": "p5-1900",
-    "sentence": "The insurer declined the claim for non-___ of a material fact when the policy was taken out.",
-    "choices": [
-      "discretion",
-      "discipline",
-      "disclosure",
-      "disclaimer"
-    ],
-    "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "'Non-disclosure' means failing to reveal. 'Disclaimer' is a denial of liability, 'discipline' is control, and 'discretion' is judgement."
+    "explanation": "Reschedule means to change the time of an event. Relocate changes the place, rehearse means to practise, and reconfigure means to rearrange the setup of something, none of which moves an event to a later date."
   },
   {
-    "id": "p5-1378",
-    "sentence": "The firm has taken ___ steps to prevent a repeat of the data breach.",
+    "id": "p5-2849",
+    "sentence": "Who ___ the contract last week?",
     "choices": [
-      "rustic",
-      "robust",
-      "rugged",
-      "ruthless"
+      "signs",
+      "has signed",
+      "signing",
+      "signed"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "A past time marker 'last week' needs the simple past."
+  },
+  {
+    "id": "p5-2401",
+    "sentence": "The campaign generated a sharp rise in website ___, though few visitors went on to buy anything.",
+    "choices": [
+      "circulation",
+      "traffic",
+      "transport",
+      "transit"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "'Robust steps' means strong measures. The others do not collocate."
+    "explanation": "Website traffic is the number of visitors to a site. Transport, circulation and transit refer to movement of goods, blood or vehicles, and are not used for web visitors."
   },
   {
-    "id": "p5-2024",
-    "sentence": "The influencer's post gave the unknown brand instant ___ among teenage shoppers.",
-    "choices": [
-      "inertia",
-      "leverage",
-      "friction",
-      "traction"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "To gain traction is to start being accepted and popular. Friction means conflict, inertia means resistance to movement, and leverage means bargaining power, so none of them describes sudden popularity."
-  },
-  {
-    "id": "p5-1656",
-    "sentence": "Management has decided against ___ additional staff until the second-quarter results are published.",
+    "id": "p5-2793",
+    "sentence": "We decided ___ a new supplier.",
     "choices": [
       "hiring",
       "hire",
       "to hire",
-      "having hired"
+      "hired"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Decide' is followed by 'to + verb'."
+  },
+  {
+    "id": "p5-1733",
+    "sentence": "She was ___ from her duties pending the outcome of the internal investigation.",
+    "choices": [
+      "suspicious",
+      "suspected",
+      "suspended",
+      "suspenseful"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "Suspended from duties means temporarily removed. Suspected, suspicious and suspenseful do not take from duties."
+  },
+  {
+    "id": "p5-2963",
+    "sentence": "The ___ of our new office is near the harbor.",
+    "choices": [
+      "locker",
+      "lecture",
+      "league",
+      "location"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "The 'location' is the place."
+  },
+  {
+    "id": "p5-2082",
+    "sentence": "The new office is ___ to the metro station, so staff can walk to work in minutes.",
+    "choices": [
+      "adhesive",
+      "adjacent",
+      "apparent",
+      "adept"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "Adjacent to means right next to something. Adhesive means sticky, apparent means obvious, and adept means skilful, so none of them can describe a building's position relative to a station."
+  },
+  {
+    "id": "p5-2725",
+    "sentence": "Staff who work overtime receive extra ___.",
+    "choices": [
+      "pace",
+      "pay",
+      "pad",
+      "pen"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "'Extra pay' is money for additional hours worked."
+  },
+  {
+    "id": "p5-2992",
+    "sentence": "Mr. Kato speaks Spanish ___ than Mr. Lee.",
+    "choices": [
+      "best",
+      "better",
+      "well",
+      "good"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'Better' is the comparative of 'well'."
+  },
+  {
+    "id": "p5-2932",
+    "sentence": "The colleague ___ I share an office is very kind.",
+    "choices": [
+      "who",
+      "whose",
+      "with whom",
+      "which"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'With whom' is a formal way to say 'the colleague I share an office with'."
+  },
+  {
+    "id": "p5-1673",
+    "sentence": "The team ___ on the prototype for six months when the funding was suddenly withdrawn.",
+    "choices": [
+      "has been working",
+      "will have been working",
+      "had been working",
+      "have been working"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "A past perfect continuous shows a duration before a past event. The others use present or future tenses."
+  },
+  {
+    "id": "p5-2731",
+    "sentence": "The ___ was held in the main hall of the hotel.",
+    "choices": [
+      "banquet",
+      "bandage",
+      "bargain",
+      "barrel"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "A 'banquet' is a formal dinner for many guests."
+  },
+  {
+    "id": "p5-2935",
+    "sentence": "We need someone ___ can speak Japanese.",
+    "choices": [
+      "whom",
+      "who",
+      "whose",
+      "which"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'Who' is the relative pronoun for a person as the subject."
+  },
+  {
+    "id": "p5-1442",
+    "sentence": "The study, ___ over a period of five years, tracked the career progress of five thousand graduates.",
+    "choices": [
+      "conduct",
+      "to conduct",
+      "conducted",
+      "conducting"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "A past participle reduces a passive relative clause. The others do not fit."
+  },
+  {
+    "id": "p5-2365",
+    "sentence": "A number of shareholders ___ expressed concern over the proposed cut to the annual dividend.",
+    "choices": [
+      "has",
+      "is",
+      "have",
+      "being"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "A number of is followed by a plural verb because it means several. Has and is are singular, and being is not a finite verb."
+  },
+  {
+    "id": "p5-2876",
+    "sentence": "The bank ___ to lend us the money.",
+    "choices": [
+      "agreeing",
+      "agreeable",
+      "agreement",
+      "agreed"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "'Agreed to lend' is the correct form."
+  },
+  {
+    "id": "p5-2855",
+    "sentence": "We would be ___ if you could reply by Monday.",
+    "choices": [
+      "graceful",
+      "gradual",
+      "grateful",
+      "grateful for"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "'Grateful' means thankful, used in polite requests."
+  },
+  {
+    "id": "p5-2977",
+    "sentence": "The customer asked to speak with a ___.",
+    "choices": [
+      "supervision",
+      "supply",
+      "supper",
+      "supervisor"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "A 'supervisor' is a person in charge of staff."
+  },
+  {
+    "id": "p5-2487",
+    "sentence": "The board will not release the figures until the external audit ___ its review.",
+    "choices": [
+      "will finish",
+      "finished",
+      "would finish",
+      "has finished"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "After 'until' in a future context, the present perfect shows the review is complete beforehand. 'Will finish' and 'would finish' put a future modal in the time clause, and 'finished' is a past form that clashes with 'will not release'."
+  },
+  {
+    "id": "p5-2730",
+    "sentence": "The company ___ its employees with health insurance.",
+    "choices": [
+      "prevents",
+      "protests",
+      "provides",
+      "pretends"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "'Provides ... with' means gives something needed."
+  },
+  {
+    "id": "p5-2966",
+    "sentence": "The product is ___ in three colors.",
+    "choices": [
+      "avoidable",
+      "able",
+      "aware",
+      "available"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "'Available' means that you can get it."
+  },
+  {
+    "id": "p5-2815",
+    "sentence": "It was ___ a long meeting that we all felt tired.",
+    "choices": [
+      "so",
+      "too",
+      "such",
+      "very much"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Such a + adjective + noun + that' shows a result."
+  },
+  {
+    "id": "p5-2755",
+    "sentence": "Our ___ is to provide the best service in the industry.",
+    "choices": [
+      "gate",
+      "grain",
+      "goal",
+      "grade"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "A 'goal' is an aim."
+  },
+  {
+    "id": "p5-2905",
+    "sentence": "Ms. Davis is the ___ of the human resources department.",
+    "choices": [
+      "hand",
+      "heap",
+      "heel",
+      "head"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "The 'head' is the person who leads a department."
+  },
+  {
+    "id": "p5-2908",
+    "sentence": "The seminar was so ___ that many people left early.",
+    "choices": [
+      "bored",
+      "boring",
+      "bore",
+      "boredom"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'Boring' describes the seminar; 'bored' would describe the people's feeling."
+  },
+  {
+    "id": "p5-2853",
+    "sentence": "We need to ___ a solution to this problem quickly.",
+    "choices": [
+      "feed",
+      "fill",
+      "fold",
+      "find"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "'Find a solution' is the natural collocation."
+  },
+  {
+    "id": "p5-2693",
+    "sentence": "Can I make a ___ for two people at 7 p.m.?",
+    "choices": [
+      "revision",
+      "resolution",
+      "reduction",
+      "reservation"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "We 'make a reservation' at a restaurant or hotel. The other nouns do not collocate with 'make' in this sense."
+  },
+  {
+    "id": "p5-2959",
+    "sentence": "We discussed the matter ___ length.",
+    "choices": [
+      "in",
+      "at",
+      "by",
+      "on"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'At length' means for a long time."
+  },
+  {
+    "id": "p5-2986",
+    "sentence": "He has been ___ for the position for three weeks.",
+    "choices": [
+      "interviewing",
+      "interviewer",
+      "interviewed",
+      "interview"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "The passive 'has been interviewed' is needed."
+  },
+  {
+    "id": "p5-2813",
+    "sentence": "It was such a ___ presentation that everyone applauded.",
+    "choices": [
+      "well",
+      "better",
+      "good",
+      "best"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "An adjective is needed before the noun 'presentation'."
+  },
+  {
+    "id": "p5-2936",
+    "sentence": "He asked ___ the meeting would start.",
+    "choices": [
+      "when",
+      "whose",
+      "to",
+      "than"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'Decide against' takes a gerund. The others use an infinitive or a perfect gerund that changes the meaning."
+    "explanation": "'When' introduces an indirect question."
   }
 ]

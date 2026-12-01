@@ -31,11 +31,11 @@ verb tense, meaning of a word.
 Shared rules: [docs/QUESTION_FORMAT.md](../../../docs/QUESTION_FORMAT.md).
 Validate with `dart run tool/validate_questions.dart`.
 
-## Generation guidelines (C1 level, no bias)
+## Generation guidelines (realistic TOEIC level)
 
-Target: **C1**, the real TOEIC level. No B1 or B2 basics (e.g. `their`/`them`, common prepositions, simple passive).
+Target: the **real TOEIC level**, a mix of A2 to C1 with mostly **B1 and B2**. Roughly 25% easy (A2/B1), 55% medium (B2), at most 20% harder (C1). Candidates must never feel the question is a trick or a vocabulary quiz.
 
-**What to test**: subjunctive after verbs of request, inversion, participles and reduced clauses, complex connectors (*notwithstanding*, *provided that*, *in lieu of*, *given that*), word forms (noun / adjective / adverb derivation), business collocations, fixed phrasal verbs and prepositions.
+**What to test**: everyday workplace grammar (tenses, prepositions, word forms, conjunctions, pronouns, relative clauses, comparatives, passive, gerund/infinitive) and common business vocabulary (office, travel, meetings, purchasing, recruitment, customer service, marketing). Avoid niche idioms, legal or financial jargon and sentence structures that need a second reading (inversion, stacked clauses, formal subjunctive).
 
 **Choices**:
 1. Four choices, exactly one correct, and no other choice defensible in the sentence. Re-read each item looking for a second choice that works.
@@ -44,10 +44,10 @@ Target: **C1**, the real TOEIC level. No B1 or B2 basics (e.g. `their`/`them`, c
 4. **No length bias**: choice lengths look natural and vary. Never pad or trim choices to make them equal, and never engineer ties to hide the answer. Across the bank the correct answer should be strictly the longest in at most about a quarter of items and strictly the shortest in at most about a quarter, so at least half sit in between.
 5. **Balanced position**: across a lot, the correct answer falls about 25% on each of A, B, C, D.
 6. **Plausible distractors**: wrong choices are real words of the same field of meaning that fail through collocation, preposition or exact meaning. No look-alike spellings (temper/tender/tamper/taper), no shared-prefix sets, no nonsense words.
-7. **Common vocabulary**: answers are words a professional meets often (travel, meetings, purchasing, recruitment, customer service, catering, marketing, as well as finance). No Latin or legal jargon (ab initio, pari passu) and no rare words (bulwark, severalty). Keep contracts, insurance and law to a small share of the bank.
+7. **Common vocabulary**: answers are words a professional meets often (office, travel, meetings, purchasing, recruitment, customer service, marketing). No Latin or legal jargon and no rare words. Keep contracts, insurance, law and finance to a small share of the bank.
 8. **Grammar / vocabulary mix**: keep the bank close to 50% grammar and 50% vocabulary, as on the real test.
 
-**Sentence**: 10 to 18 words, realistic business context, one blank `___`.
+**Sentence**: 8 to 16 words, short and natural, realistic workplace context, one blank `___`.
 
 **Explanation** (English): state the rule or meaning tested and why each of the three other choices fails.
 
