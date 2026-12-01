@@ -473,12 +473,12 @@
         "category": "vocabulary",
         "choices": [
           "repair",
-          "refund",
-          "repeat",
+          "pay",
+          "rebuild",
           "rent"
         ],
         "answerIndex": 0,
-        "explanation": "The writer asks the supplier to 'repair' the defects at its own expense. 'Refund', 'repeat' and 'rent' do not take 'defects' as an object in this sense."
+        "explanation": "The writer asks the supplier to 'repair' the defects at its own expense. 'Pay', 'rebuild' and 'rent' do not take 'defects' as an object in this sense."
       },
       {
         "blank": 4,

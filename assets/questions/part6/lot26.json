@@ -102,10 +102,10 @@
           "training",
           "meeting",
           "holiday",
-          "shopping"
+          "cooking"
         ],
         "answerIndex": 0,
-        "explanation": "A short 'training' course on software, led by a trainer, is the natural phrase. 'Meeting', 'holiday' and 'shopping' do not combine with 'course' in this sense."
+        "explanation": "A short 'training' course on software, led by a trainer, is the natural phrase. 'Meeting', 'holiday' and 'cooking' do not combine with 'course' in this sense."
       }
     ]
   },
@@ -156,11 +156,11 @@
         "choices": [
           "pay",
           "give",
-          "keep",
+          "borrow",
           "cost"
         ],
         "answerIndex": 1,
-        "explanation": "One 'gives' a gift to someone. 'Pay', 'keep' and 'cost' do not take 'a small gift to every child'."
+        "explanation": "One 'gives' a gift to someone. 'Pay', 'borrow' and 'cost' do not take 'a small gift to every child'."
       }
     ]
   },
@@ -230,11 +230,11 @@
         "choices": [
           "stay",
           "buy",
-          "wait",
+          "follow",
           "hold"
         ],
         "answerIndex": 0,
-        "explanation": "'Stay fit' means remain in good physical condition. 'Buy', 'wait' and 'hold' do not combine with 'fit' in this way."
+        "explanation": "'Stay fit' means remain in good physical condition. 'Buy', 'follow' and 'hold' do not combine with 'fit' in this way."
       },
       {
         "blank": 2,
@@ -320,12 +320,12 @@
         "category": "vocabulary",
         "choices": [
           "report",
-          "repeat",
+          "resolve",
           "reply",
           "rest"
         ],
         "answerIndex": 0,
-        "explanation": "The cleaners will 'report' problems to the manager. 'Repeat', 'reply' and 'rest' do not take 'any problems to me'."
+        "explanation": "The cleaners will 'report' problems to the manager. 'Resolve', 'reply' and 'rest' do not take 'any problems to me'."
       }
     ]
   },
@@ -541,11 +541,11 @@
         "choices": [
           "send",
           "do",
-          "take",
+          "attach",
           "hold"
         ],
         "answerIndex": 0,
-        "explanation": "One 'sends' a request on a website. 'Do', 'take' and 'hold' do not combine with 'a request' in this sense."
+        "explanation": "One 'sends' a request on a website. 'Do', 'attach' and 'hold' do not combine with 'a request' in this sense."
       }
     ]
   },
@@ -558,13 +558,13 @@
         "blank": 1,
         "category": "vocabulary",
         "choices": [
-          "collect",
+          "keep",
           "borrow",
           "deliver",
-          "receive"
+          "pick"
         ],
         "answerIndex": 2,
-        "explanation": "The store promised to 'deliver' the sofa on a date. 'Collect', 'borrow' and 'receive' do not describe what the seller does."
+        "explanation": "The store promised to 'deliver' the sofa on a date. 'Keep', 'borrow' and 'pick' do not describe what the seller does with an order."
       },
       {
         "blank": 2,

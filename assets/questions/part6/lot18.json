@@ -155,12 +155,12 @@
         "category": "vocabulary",
         "choices": [
           "reinstate",
-          "relinquish",
+          "retire",
           "repeat",
           "reorganize"
         ],
         "answerIndex": 3,
-        "explanation": "Firms near the threshold should 'reorganize' their transfer-pricing arrangements before the deadline. 'Reinstate', 'relinquish' and 'repeat' do not fit 'arrangements' in this context."
+        "explanation": "Firms near the threshold should 'reorganize' their transfer-pricing arrangements before the deadline. 'Reinstate', 'retire' and 'repeat' do not fit 'arrangements' in this context."
       }
     ]
   },
@@ -527,13 +527,13 @@
         "blank": 3,
         "category": "vocabulary",
         "choices": [
-          "conceal",
           "hide",
+          "ignore",
           "declare",
           "forget"
         ],
         "answerIndex": 2,
-        "explanation": "Panel members must 'declare' any relationship with a bidder before scoring. 'Conceal', 'hide' and 'forget' would defeat the purpose of the rule."
+        "explanation": "Panel members must 'declare' any relationship with a bidder before scoring. 'Hide', 'ignore' and 'forget' would defeat the purpose of the rule."
       },
       {
         "blank": 4,

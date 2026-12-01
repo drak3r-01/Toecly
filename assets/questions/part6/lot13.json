@@ -131,12 +131,12 @@
         "category": "vocabulary",
         "choices": [
           "lose",
-          "cancel",
+          "sell",
           "secure",
-          "forget"
+          "abandon"
         ],
         "answerIndex": 2,
-        "explanation": "Team members must 'secure' their places, meaning reserve them, by 30 April. 'Lose', 'cancel' and 'forget' go against the request."
+        "explanation": "Team members must 'secure' their places, meaning reserve them, by 30 April. 'Lose', 'sell' and 'abandon' go against the request."
       },
       {
         "blank": 3,

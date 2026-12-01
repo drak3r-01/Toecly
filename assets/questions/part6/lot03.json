@@ -197,13 +197,13 @@
         "blank": 3,
         "category": "vocabulary",
         "choices": [
-          "settled",
+          "resolved",
           "created",
           "solved",
           "ended"
         ],
         "answerIndex": 1,
-        "explanation": "Unrealistically low offers have 'created' contractual disputes, meaning led to them. 'Settled', 'solved' and 'ended' would mean the disputes were resolved, which contradicts the need for a written justification."
+        "explanation": "Unrealistically low offers have 'created' contractual disputes, meaning led to them. 'Resolved', 'solved' and 'ended' would mean the disputes were settled, which contradicts the need for a written justification."
       },
       {
         "blank": 4,
@@ -310,10 +310,10 @@
           "accepted",
           "printed",
           "shared",
-          "repeated"
+          "copied"
         ],
         "answerIndex": 0,
-        "explanation": "Late claims 'will not be accepted' means they will be refused. 'Printed', 'shared' and 'repeated' do not describe what happens to a claim after the deadline."
+        "explanation": "Late claims 'will not be accepted' means they will be refused. 'Printed', 'shared' and 'copied' do not describe what happens to a claim after the deadline."
       },
       {
         "blank": 4,

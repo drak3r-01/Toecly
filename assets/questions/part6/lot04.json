@@ -539,13 +539,13 @@
         "blank": 4,
         "category": "vocabulary",
         "choices": [
-          "translated",
+          "sorted",
           "repaired",
           "printed",
           "considered"
         ],
         "answerIndex": 3,
-        "explanation": "Late submissions 'will not be considered' means they will not be looked at. 'Translated', 'repaired' and 'printed' do not fit a deadline rule."
+        "explanation": "Late submissions 'will not be considered' means they will not be looked at. 'Sorted', 'repaired' and 'printed' do not fit a deadline rule."
       }
     ]
   }

@@ -240,13 +240,13 @@
         "blank": 2,
         "category": "vocabulary",
         "choices": [
-          "until",
+          "around",
           "during",
           "since",
           "by"
         ],
         "answerIndex": 3,
-        "explanation": "'By 16 May' sets a deadline. 'Until', 'during' and 'since' do not express a deadline for registering."
+        "explanation": "'By 16 May' sets a deadline. 'Around', 'during' and 'since' do not express a deadline for registering."
       },
       {
         "blank": 3,
