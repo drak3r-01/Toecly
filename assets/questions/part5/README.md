@@ -28,7 +28,7 @@ Official style: test grammar (tenses, prepositions, connectors, word forms) and
 business vocabulary. Common test types: word form, preposition, conjunction, pronoun,
 verb tense, meaning of a word.
 
-Shared rules: [docs/QUESTION_FORMAT.md](../../../docs/QUESTION_FORMAT.md).
+Shared rules: [docs/QUESTION_FORMAT.md](../../../docs/QUESTION_FORMAT.md). Writing and correction rules for all parts: [docs/question-writing-guide.md](../../../docs/question-writing-guide.md).
 Validate with `dart run tool/validate_questions.dart`.
 
 ## Generation guidelines (realistic TOEIC level)
@@ -47,7 +47,7 @@ Target: the **real TOEIC level**, a mix of A2 to C1 with mostly **B1 and B2**. R
 7. **Common vocabulary**: answers are words a professional meets often (office, travel, meetings, purchasing, recruitment, customer service, marketing). No Latin or legal jargon and no rare words. Keep contracts, insurance, law and finance to a small share of the bank.
 8. **Grammar / vocabulary mix**: keep the bank close to 50% grammar and 50% vocabulary, as on the real test.
 
-**Sentence**: 8 to 16 words, short and natural, realistic workplace context, one blank `___`.
+**Sentence**: 6 to 18 words, short and natural, realistic workplace context, one blank `___`.
 
 **Explanation** (English): state the rule or meaning tested and why each of the three other choices fails.
 

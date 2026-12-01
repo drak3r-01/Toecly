@@ -51,3 +51,9 @@
 - 396 new short questions were written (ids p5-2600 and above): common grammar (tenses, prepositions, word forms, conjunctions, relative clauses, gerund/infinitive) and everyday office, travel and customer-service vocabulary.
 - Bank is now 511 questions (286 grammar, 225 vocabulary); the correct answer is spread evenly over the four positions. Explanations never refer to option positions.
 - Next free id: p5-3000.
+
+## Evaluation against the writing guide (2026-12-01)
+- Read all items: level mostly B1/B2 and close to the real TOEIC mix, but a rough estimate puts about 35 to 40% at A2/B1 (target 25%) and 10 to 15% at C1 (target at most 20%). Next pass: add B2 and C1 items.
+- Removed p5-2634 (double key: `almost` and `just` both fit). Rewrote distractors of p5-1330 (`in view` to `in favour`) and p5-2855 (`grateful for` to `gratifying`).
+- Checks: 510 items, answer positions A 116, B 131, C 134, D 129; strictly longest 15%, strictly shortest 9%; no explanation names a position.
+- Rules now live in [docs/question-writing-guide.md](../question-writing-guide.md). Sentence length is 6 to 18 words, as the bank uses.
