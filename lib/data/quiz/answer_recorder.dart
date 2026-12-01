@@ -63,12 +63,14 @@ class AnswerRecorder {
 
   /// Saves a whole mock exam at once: one write per store instead of one per answer.
   /// [answers] maps a question id to the picked choice; a missing id means left blank
-  /// (kept for review, not counted in the stats).
+  /// (kept for review, not counted in the stats). [flagged] questions are kept for review
+  /// even when right.
   Future<void> recordExam({
     required Iterable<({Exercise exercise, Question question})> entries,
     required Map<String, int> answers,
     required int correctAnswers,
     required Duration duration,
+    Set<String> flagged = const {},
   }) async {
     final answered = <({ToeicPart part, bool isCorrect, QuestionCategory? category})>[];
     final missedIds = <String>[];
@@ -86,7 +88,7 @@ class AnswerRecorder {
           category: entry.question.category,
         ));
       }
-      if (!isCorrect) missedIds.add(entry.question.id);
+      if (!isCorrect || flagged.contains(entry.question.id)) missedIds.add(entry.question.id);
     }
     await stats.recordAnswers(answered);
     await daily?.add(answered.length, _now());

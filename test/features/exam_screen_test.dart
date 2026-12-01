@@ -190,6 +190,26 @@ void main() {
     expect(find.text('Second sentence ___.'), findsOneWidget);
   });
 
+  testWidgets('a question can be marked for review: shown in the grid and when submitting', (
+    tester,
+  ) async {
+    await _pumpExam(tester);
+    await tester.tap(find.byTooltip('Mark for review'));
+    await _settle(tester);
+    expect(find.byTooltip('Remove the mark'), findsOneWidget);
+
+    await tester.tap(find.byIcon(Icons.grid_view));
+    await _settle(tester);
+    expect(find.textContaining('1 \u2691'), findsOneWidget);
+    await tester.tap(find.text('2'));
+    await _settle(tester);
+    expect(find.byTooltip('Mark for review'), findsOneWidget); // question 2 is not marked
+
+    await tester.tap(find.widgetWithText(FilledButton, 'Submit'));
+    await _settle(tester);
+    expect(find.textContaining('Marked for review: 1'), findsOneWidget);
+  });
+
   testWidgets('submitting asks for confirmation, then shows the correction', (tester) async {
     Duration? used;
     await _pumpExam(tester, onSubmitted: (_, d) => used = d);

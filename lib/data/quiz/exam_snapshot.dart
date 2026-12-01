@@ -12,6 +12,7 @@ class ExamSnapshot {
     required this.currentIndex,
     required this.endsAt,
     required this.totalSeconds,
+    this.flagged = const {},
   });
 
   final List<String> exerciseIds;
@@ -25,6 +26,9 @@ class ExamSnapshot {
   final DateTime endsAt;
   final int totalSeconds;
 
+  /// Ids of the questions marked for review.
+  final Set<String> flagged;
+
   factory ExamSnapshot.capture(
     ExamSession session, {
     required DateTime endsAt,
@@ -36,6 +40,7 @@ class ExamSnapshot {
     currentIndex: session.currentIndex,
     endsAt: endsAt,
     totalSeconds: total.inSeconds,
+    flagged: session.flagged,
   );
 
   Map<String, dynamic> toJson() => {
@@ -45,6 +50,7 @@ class ExamSnapshot {
     'currentIndex': currentIndex,
     'endsAt': endsAt.toIso8601String(),
     'totalSeconds': totalSeconds,
+    'flagged': flagged.toList(),
   };
 
   /// Throws when the data is not shaped like a snapshot.
@@ -58,6 +64,8 @@ class ExamSnapshot {
     currentIndex: json['currentIndex'] as int,
     endsAt: DateTime.parse(json['endsAt'] as String),
     totalSeconds: json['totalSeconds'] as int,
+    // Absent in snapshots saved before the marks existed.
+    flagged: {...?(json['flagged'] as List?)?.cast<String>()},
   );
 
   /// Rebuilds the drawn exercises from the current [bank] (see [restoreExercises]).

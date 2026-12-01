@@ -258,6 +258,17 @@ class AppLocalizationsFr extends AppLocalizations {
   }
 
   @override
+  String get examFlag => 'Marquer pour revoir';
+
+  @override
+  String get examUnflag => 'Retirer la marque';
+
+  @override
+  String examFlagged(int count) {
+    return 'Questions marquées : $count';
+  }
+
+  @override
   String get examResumeTitle => 'Examen en cours';
 
   @override

@@ -72,6 +72,13 @@ void main() {
     expect(session.isCorrect(session.entries.first), isTrue);
   });
 
+  test('marks survive JSON, and old snapshots without marks still load', () {
+    final json = capture().toJson();
+    expect(ExamSnapshot.fromJson({...json, 'flagged': ['p5-a']}).flagged, {'p5-a'});
+    json.remove('flagged');
+    expect(ExamSnapshot.fromJson(json).flagged, isEmpty);
+  });
+
   test('a bank that changed cannot reproduce the exam', () {
     final snapshot = capture();
     expect(snapshot.restore([bank.first]), isNull); // an exercise is gone

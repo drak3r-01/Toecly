@@ -154,6 +154,16 @@
       }
     }
   },
+  "examFlag": "Marquer pour revoir",
+  "examUnflag": "Retirer la marque",
+  "examFlagged": "Questions marquées : {count}",
+  "@examFlagged": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "examResumeTitle": "Examen en cours",
   "examResumeBody": "Tu as quitté un examen avant de le rendre. Le temps a continué de s'écouler.",
   "examResume": "Reprendre",
