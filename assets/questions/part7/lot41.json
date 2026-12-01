@@ -309,11 +309,11 @@
         "choices": [
           "If more than five employees resign within one month",
           "If targets are missed by 5 percent in one month",
-          "If targets are missed twice by over 5 percent",
+          "If two months in a row miss targets by over 5 percent",
           "If revenue falls in each of six consecutive months"
         ],
         "answerIndex": 2,
-        "explanation": "The memo says the pilot will be paused if targets are 'missed by more than 5 percent in two consecutive months'."
+        "explanation": "The memo says the pilot will be paused if targets are 'missed by more than 5 percent in two consecutive months'. One month is not enough, and the other conditions are not in the memo."
       }
     ]
   },

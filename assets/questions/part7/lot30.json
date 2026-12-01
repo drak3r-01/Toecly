@@ -97,12 +97,12 @@
         "prompt": "Why does he want the director involved in the renewal?",
         "category": "inference",
         "choices": [
-          "His successor lacks experience with renewals",
-          "The client has already cancelled the contract",
           "The director negotiates all contracts personally",
+          "The client has already cancelled the contract",
+          "His successor lacks experience with renewals",
           "Chloe Barrow will be on holiday in September"
         ],
-        "answerIndex": 0,
+        "answerIndex": 2,
         "explanation": "Chloe 'has not yet handled a renewal' and the client is considering a competitor."
       }
     ]
@@ -121,13 +121,13 @@
         "prompt": "What is the article mainly about?",
         "category": "main_idea",
         "choices": [
-          "The rise of venture investors in software",
-          "A decline in profits among small firms",
-          "Founders who prefer independence to growth",
-          "The difficulty of hiring for new companies"
+          "A keeper's memories and the effect of automation",
+          "The opening of a new lighthouse museum",
+          "A new law about boats in bad weather",
+          "How climate researchers measure the sea"
         ],
-        "answerIndex": 2,
-        "explanation": "It describes Holm's last winter and what automation changed."
+        "answerIndex": 0,
+        "explanation": "The article describes Holm's last winter and what automation changed."
       },
       {
         "prompt": "How has Holm's log been useful?",

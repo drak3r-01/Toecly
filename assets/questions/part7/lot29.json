@@ -49,13 +49,13 @@
         "prompt": "What is the main purpose of the email?",
         "category": "purpose",
         "choices": [
-          "To announce the closure of the bakery",
-          "To seek explanations before renewing",
-          "To complain about a leaking roof only",
-          "To propose a lower rent for the premises"
+          "To ask a manager to choose a solution",
+          "To report that the line has been repaired",
+          "To ask for a job in another department",
+          "To thank the manager for a new budget"
         ],
-        "answerIndex": 1,
-        "explanation": "He asks her to decide between slowing the line and replacing the unit."
+        "answerIndex": 0,
+        "explanation": "He asks the plant director to decide between slowing the line and replacing the unit."
       },
       {
         "prompt": "What did the manufacturer's engineer conclude?",
@@ -181,12 +181,12 @@
         "prompt": "Why was the offer withdrawn?",
         "category": "detail",
         "choices": [
-          "A client postponed the post's project",
           "Mr. Osei failed a final qualification test",
+          "A client postponed the post's project",
           "Another candidate accepted a higher salary",
           "The firm decided to hire a junior instead"
         ],
-        "answerIndex": 0,
+        "answerIndex": 1,
         "explanation": "The Brightwell development postponed its fit-out for at least eighteen months."
       },
       {
