@@ -1,13 +1,23 @@
 # Recap: corrections and level for Part 6 (Text Completion)
 
-## Current state (2026-11-28)
-- **231 exercises, 924 questions** in `lot01.json` to `lot25.json` (plus the two sample files). Lots 18 to 21 are the first vocabulary length-bias round and lots 22 to 25 the second (see below).
+## Current state (2026-12-01)
+- **245 exercises, 980 questions** in `lot01.json` to `lot26.json` (plus the two sample files). Before the 2026-12-01 pass the bank had 229 exercises and 916 questions (an earlier version of this recap said 231 and 924, which was wrong). Four texts in the older lots are 125 to 134 words long (never under 120); all new texts are 135 words or more. Lots 18 to 21 are the first vocabulary length-bias round and lots 22 to 25 the second (see below).
 - Earlier state: 165 exercises, 660 questions in `lot01.json` to `lot17.json`. The 125 exercises of the previous bank (500 questions, 436 in the numbered lots plus 64 in the old legacy lot) were all rewritten, and 40 new exercises (`p6-601` to `p6-648`) were added. Ids of rewritten exercises are unchanged.
 - Texts: 135 to 190 words (average 147), several paragraphs, figures, dates and names to cross-check. Nothing under 120 words.
 - Explanations: every explanation quotes the word or sentence that decides the answer. None mentions the position of a choice, because choices are shuffled at draw time.
 - Answer positions are exactly balanced: 25% each at A, B, C and D.
 - Every exercise has at least one sentence insertion (about 1.1 per text on average). Insertion choices stay within 25% of each other in length and the answer is never the only longest or only shortest one. Word and phrase choices differ by at most one word in length.
 - All 660 answers were solved blind (no key) by separate reviewers. 659 matched the key. Weak alternatives they pointed out were fixed in the 13 most doubtful blanks.
+
+## Level correction pass (2026-12-01)
+A Haiku evaluation (`eval-part6/verdict-2026-12-01.md`) found the mechanics clean but the level too high: C1 about 25 to 30%, A2/B1 about 10%, plus one strong and six moderate double keys and 30 vocabulary answers tied for shortest.
+- **Double keys**: p6-431#4 (Upon/Pending), 273#4, 309#4, 413#2, 471#4, 504#4 and 724#3 got new distractors. Weak cases p6-203#2 and p6-451#2 had one distractor made clearly wrong. Ids and answer positions are unchanged.
+- **Vocabulary ties**: the 30 vocabulary answers tied for the shortest choice were fixed by replacing distractors. Eleven look-alike sets (consign/convene/confront, restrain/restrict/resolve, compiled/comprised/composed, moderate/mandate/mediate...) were replaced at the same time. Vocabulary answers tied for the shortest choice: 0. Strictly shortest: 27 of 278 (10%).
+- **Level**: about 75 blanks with C1 words or connectors (`inasmuch as`, `irrespective of whether`, `commensurate`, `countersign`, `accrue`, `substantiated`, `acquaint`, `contend`, `failing which`, `In the event that` ...) were rewritten with common business words (`sign`, `carry`, `supported`, `provide`, `argue`, `otherwise`, `since`, `depend on`...). Answer positions were kept, explanations rewritten.
+- **New A2/B1 texts**: 16 exercises `p6-731` to `p6-746` (`lot26.json`), 64 questions, plain office topics (parking, welcome letter, library, hotel booking, gym, recycling, job ad, meeting change, bakery, software update, delivery delay, bike rental, supplies, training day, restaurant review, open day). Each has one sentence insertion (length ratio at most 1.15, never strictly the longest or shortest answer by design), 135 to 150 words. Answer positions are exactly balanced over the bank: 245 each.
+- Blind solve of the 89 exercises touched by the pass (every blank, no key) is reported in the pull request.
+- **Level estimate (reading estimate, not a measured count)**: A2/B1 about 20%, B2 about 60%, C1 about 18 to 20%. An independent Haiku re-evaluation of the same ids is the next step.
+- Not changed: the explanations that say "former/latter" (p6-470, 471, 493, 494) (they point to the text, not to a choice position).
 
 ## Vocabulary length bias (audit of 2026-11-28)
 - The audit found the correct answer was the shortest choice in 54% of 136 vocabulary questions (77 of 136 counting ties).
@@ -43,4 +53,4 @@
 8. `dart run tool/validate_questions.dart` must stay green.
 
 ## Next free ids
-New exercises continue at `p6-731` and `lot26.json` (ids `p6-2xx` to `p6-5xx`, `p6-601` to `p6-728` are used).
+New exercises continue at `p6-747` and `lot27.json` (ids `p6-2xx` to `p6-5xx`, `p6-601` to `p6-728`, `p6-731` to `p6-746` are used).

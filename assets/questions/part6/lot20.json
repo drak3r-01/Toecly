@@ -99,13 +99,13 @@
         "blank": 4,
         "category": "vocabulary",
         "choices": [
-          "rectified",
+          "corrected",
           "retained",
           "rejected",
           "rewarded"
         ],
         "answerIndex": 0,
-        "explanation": "Discrepancies are reported so that they can be 'rectified', that is, corrected, before the close. 'Rejected', 'rewarded' and 'retained' make no sense for errors in balances."
+        "explanation": "Discrepancies are reported so that they can be 'corrected' before the close. 'Retained', 'rejected' and 'rewarded' do not describe fixing an error."
       }
     ]
   },
@@ -157,10 +157,10 @@
           "retired",
           "promoted",
           "dismissed",
-          "redeployed"
+          "assigned"
         ],
         "answerIndex": 3,
-        "explanation": "Staff moved temporarily 'to the west wing' are 'redeployed'. 'Dismissed', 'promoted' and 'retired' would not be followed by a move to another wing."
+        "explanation": "Staff are 'assigned' to another wing temporarily. 'Retired' and 'dismissed' would be permanent, and 'promoted' does not fit 'to the west wing' or the shift concern."
       }
     ]
   },
@@ -174,12 +174,12 @@
         "category": "vocabulary",
         "choices": [
           "publicize",
-          "internationalize",
-          "commercialize",
-          "monopolize"
+          "cancel",
+          "license",
+          "invent"
         ],
         "answerIndex": 2,
-        "explanation": "Companies that take a patent to market 'commercialize' it. 'Publicize', 'monopolize' and 'internationalize' describe different aims and do not match the licensing purpose."
+        "explanation": "The office offers 'Licensing our patented technologies', so companies wish to 'license' them. 'Publicize', 'cancel' and 'invent' do not describe what a company does with an existing patent."
       },
       {
         "blank": 2,
@@ -527,25 +527,25 @@
         "blank": 3,
         "category": "vocabulary",
         "choices": [
-          "undermine",
-          "underwrite",
-          "underline",
-          "undertake"
+          "refuse",
+          "finance",
+          "claim",
+          "measure"
         ],
         "answerIndex": 1,
-        "explanation": "A funder 'underwrites' part of a project's cost, meaning it guarantees that share. 'Undermine' and 'underline' do not take 'cost' as an object in this sense, and 'undertake' means to take on a task."
+        "explanation": "The Foundation will not normally 'finance' more than half of a project's cost. 'Refuse', 'claim' and 'measure' do not take 'half of a project's total cost' as an object."
       },
       {
         "blank": 4,
         "category": "connector",
         "choices": [
           "whereas",
-          "failing which",
+          "otherwise",
           "thereby",
           "provided that"
         ],
         "answerIndex": 1,
-        "explanation": "'Failing which' means 'if the report is not attached' and leads to the refusal. 'Whereas' contrasts, 'provided that' sets a condition for the consequence, and 'thereby' expresses a result that does not fit."
+        "explanation": "'Otherwise' means 'if the report is not attached', so the application will not be considered. 'Provided that' reverses the logic, 'whereas' contrasts and 'thereby' shows a result."
       }
     ]
   }

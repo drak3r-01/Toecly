@@ -155,12 +155,12 @@
         "category": "vocabulary",
         "choices": [
           "keep",
+          "get",
           "stay",
-          "hold",
           "leave"
         ],
         "answerIndex": 0,
-        "explanation": "'Keep you informed' is the fixed collocation meaning to supply regular news. 'Stay', 'leave' and 'hold' cannot be followed by 'you informed' in this sense."
+        "explanation": "'Keep you informed' is the fixed expression. 'Get', 'stay' and 'leave' cannot be followed by 'you informed'."
       }
     ]
   },
@@ -241,12 +241,12 @@
         "category": "vocabulary",
         "choices": [
           "compensated",
-          "compromised",
-          "complimented",
-          "complemented"
+          "thanked",
+          "trained",
+          "excused"
         ],
         "answerIndex": 0,
-        "explanation": "Invigilators are 'compensated for their time at the standard hourly rate', meaning they are paid; 'compromised', 'complimented' and 'complemented' do not describe payment."
+        "explanation": "Staff are 'compensated for their time' at an hourly rate, meaning paid. 'Thanked', 'trained' and 'excused' do not fit a stated hourly rate."
       },
       {
         "blank": 3,
@@ -405,13 +405,13 @@
         "blank": 2,
         "category": "vocabulary",
         "choices": [
-          "resolve",
-          "restrict",
-          "restrain",
+          "harm",
+          "ignore",
+          "delay",
           "restore"
         ],
         "answerIndex": 3,
-        "explanation": "The measure is intended to 'restore' public confidence, meaning to rebuild it. 'Restrain' and 'restrict' mean to hold back, and 'resolve' does not take 'confidence' as an object."
+        "explanation": "The measure is intended to 'restore' public confidence, meaning rebuild it. 'Harm', 'ignore' and 'delay' go against the aim of the measure."
       },
       {
         "blank": 3,
@@ -472,13 +472,13 @@
         "blank": 3,
         "category": "vocabulary",
         "choices": [
-          "rectify",
-          "rationalize",
+          "repair",
           "refund",
-          "reciprocate"
+          "repeat",
+          "rent"
         ],
         "answerIndex": 0,
-        "explanation": "To 'rectify these defects' means to put them right at the contractor's cost. 'Reciprocate' and 'rationalize' do not take defects as an object, and 'refund' is used for money, not faults."
+        "explanation": "The writer asks the supplier to 'repair' the defects at its own expense. 'Refund', 'repeat' and 'rent' do not take 'defects' as an object in this sense."
       },
       {
         "blank": 4,
@@ -516,12 +516,12 @@
         "category": "vocabulary",
         "choices": [
           "recover",
-          "retain",
-          "recount",
+          "hide",
+          "ignore",
           "record"
         ],
         "answerIndex": 3,
-        "explanation": "A supervisor must 'record' the delay in the site diary, in line with the later reference to each delay being 'recorded'. 'Recount' means narrate, 'retain' means keep and 'recover' means regain, none of which describes writing an entry."
+        "explanation": "The supervisor must 'record' the delay in the site diary. 'Recover', 'hide' and 'ignore' do not fit 'in the site diary, together with the reason'."
       },
       {
         "blank": 3,

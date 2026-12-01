@@ -46,11 +46,11 @@
         "choices": [
           "unable",
           "disabled",
-          "unavailable",
-          "incapable"
+          "incapable",
+          "prevented"
         ],
         "answerIndex": 0,
-        "explanation": "'Unable to attend' is the fixed expression for a person who cannot come. 'Unavailable' does not take an infinitive, 'incapable' needs 'of' plus a gerund, and 'disabled' describes a physical condition."
+        "explanation": "'Unable to attend' is the fixed expression for a person who cannot come. 'Incapable' needs 'of' plus a gerund, 'prevented' needs 'from', and 'disabled' describes a physical condition."
       }
     ]
   },
@@ -332,19 +332,19 @@
   {
     "id": "p6-401",
     "documentType": "memo",
-    "text": "To: Regional Finance Controllers\nFrom: Beatrix Lindqvist, Group Compliance\nSubject: Revised delegation of authority\n\nFollowing the external audit, the executive committee has approved a revised delegation of authority that takes effect on 1 July. Under the new framework, any commitment exceeding €50,000 must be countersigned by a second authorized [1] holding at least the rank of director, irrespective of the budget line to which it is charged. [2] Controllers who have until now approved such items unilaterally should therefore review every pending purchase order before the deadline.\n\nThe reforms are not intended to slow routine operations. [3], transactions below the threshold will continue to be processed under the existing workflow, provided that supporting documentation is attached. Orders approved before 1 July but not yet paid will remain valid until 30 September, after which they must be resubmitted. Should a controller fail to [4] with the procedure, the matter will be referred to the audit committee. A list of designated signatories is available on the intranet.",
+    "text": "To: Regional Finance Controllers\nFrom: Beatrix Lindqvist, Group Compliance\nSubject: Revised delegation of authority\n\nFollowing the external audit, the executive committee has approved a revised delegation of authority that takes effect on 1 July. Under the new framework, any commitment exceeding €50,000 must be approved by a second authorized [1] holding at least the rank of director, regardless of the budget line to which it is charged. [2] Controllers who have until now approved such items unilaterally should therefore review every pending purchase order before the deadline.\n\nThe reforms are not intended to slow routine operations. [3], transactions below the threshold will continue to be processed under the existing workflow, provided that supporting documentation is attached. Orders approved before 1 July but not yet paid will remain valid until 30 September, after which they must be resubmitted. Should a controller fail to [4] with the procedure, the matter will be referred to the audit committee. A list of designated signatories is available on the intranet.",
     "questions": [
       {
         "blank": 1,
-        "category": "vocabulary",
+        "category": "grammar",
         "choices": [
-          "signing",
-          "signatories",
-          "signatory",
-          "signature"
+          "employer",
+          "employment",
+          "employee",
+          "employed"
         ],
         "answerIndex": 2,
-        "explanation": "A person who 'holds at least the rank of director' must be named, and 'signatory' is the singular noun for an authorized person who signs; 'signature' and 'signing' are not people, and 'signatories' is plural and clashes with 'a second authorized'."
+        "explanation": "A noun for a person is needed after 'authorized': 'employee'. 'Employer' is the company itself, 'employment' is the state of having a job, and 'employed' is an adjective."
       },
       {
         "blank": 2,
@@ -393,13 +393,13 @@
         "blank": 1,
         "category": "vocabulary",
         "choices": [
-          "foreign",
-          "incidental",
-          "integral",
-          "ancillary"
+          "optional",
+          "harmful",
+          "essential",
+          "unrelated"
         ],
         "answerIndex": 2,
-        "explanation": "The commission presents the measure as central to its climate targets, and 'integral to' means essential to. 'Incidental', 'ancillary' and 'foreign' all describe something secondary or unrelated, which contradicts a measure expected to cut emissions by almost a third."
+        "explanation": "The commission would describe the measure as 'essential to meeting its climate targets'. 'Optional', 'harmful' and 'unrelated' contradict the idea that it will cut emissions."
       },
       {
         "blank": 2,
@@ -449,12 +449,12 @@
         "category": "vocabulary",
         "choices": [
           "relevant",
-          "respectable",
-          "contingent",
+          "responsible",
+          "dependent",
           "consistent"
         ],
         "answerIndex": 2,
-        "explanation": "'Contingent upon' is the fixed collocation meaning dependent on a condition, as in 'is contingent upon the satisfactory completion of an ethical review'. 'Respectable', 'consistent' and 'relevant' cannot be followed by 'upon' in this sense."
+        "explanation": "'Dependent upon' means the award is paid only if a condition is met. 'Relevant', 'responsible' and 'consistent' do not combine with 'upon' in this meaning."
       },
       {
         "blank": 2,

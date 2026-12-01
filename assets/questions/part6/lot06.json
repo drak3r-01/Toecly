@@ -154,13 +154,13 @@
         "blank": 4,
         "category": "vocabulary",
         "choices": [
-          "draw on",
           "draw back",
           "draw out",
+          "draw down",
           "draw up"
         ],
         "answerIndex": 3,
-        "explanation": "Team leaders will 'draw up' a rota, meaning prepare it in writing; 'draw on' means make use of, 'draw out' means prolong, and 'draw back' means retreat."
+        "explanation": "To 'draw up' a rota means to prepare it in writing. 'Draw back', 'draw out' and 'draw down' have other meanings and do not take 'a rota'."
       }
     ]
   },
@@ -185,13 +185,13 @@
         "blank": 2,
         "category": "vocabulary",
         "choices": [
-          "retain",
           "relocate",
+          "reclaim",
           "return",
-          "reclaim"
+          "repay"
         ],
         "answerIndex": 2,
-        "explanation": "Owners are told to stop using the kettle and 'return' it to the retailer. 'Retain' means keep, 'relocate' means move to another place, and 'reclaim' means take back for oneself, none of which suits sending a recalled product back."
+        "explanation": "Owners are asked to 'return' the product to the retailer. 'Relocate', 'reclaim' and 'repay' do not combine with 'to the retailer from which it was bought'."
       },
       {
         "blank": 3,
@@ -228,13 +228,13 @@
         "blank": 1,
         "category": "vocabulary",
         "choices": [
-          "dedicate",
           "depict",
-          "dictate",
+          "dedicate",
+          "influence",
           "indicate"
         ],
         "answerIndex": 2,
-        "explanation": "Early decisions can 'dictate' a company's liabilities, meaning they largely determine them for years to come. 'Indicate' means to point to, 'depict' means to portray, and 'dedicate' means to devote, so none of them expresses that causal control."
+        "explanation": "Early decisions can 'influence' a company's liabilities for years. 'Depict', 'dedicate' and 'indicate' do not take 'liabilities' with this meaning."
       },
       {
         "blank": 2,
@@ -307,13 +307,13 @@
         "blank": 3,
         "category": "vocabulary",
         "choices": [
-          "assure",
-          "notify",
           "reassure",
-          "oblige"
+          "notify",
+          "oblige",
+          "join"
         ],
         "answerIndex": 1,
-        "explanation": "Delegates with special diets should 'notify' (inform) the organizers in advance. 'Assure' and 'reassure' would mean giving the organizers a guarantee or comfort, and 'oblige' does not take this meaning."
+        "explanation": "Delegates with dietary requirements should 'notify' the organizers, meaning inform them. 'Reassure' and 'oblige' do not fit the meaning, and 'join' does not take 'the organizers in advance'."
       },
       {
         "blank": 4,
@@ -405,13 +405,13 @@
         "blank": 2,
         "category": "vocabulary",
         "choices": [
-          "accrete",
-          "accuse",
-          "accede",
-          "accrue"
+          "cancel",
+          "refuse",
+          "ask",
+          "carry"
         ],
         "answerIndex": 3,
-        "explanation": "Overdue amounts 'accrue interest', meaning interest builds up on them. 'Accrete' means grow by accumulation of matter, 'accede' means agree and 'accuse' means blame, so none takes 'interest' as an object."
+        "explanation": "Late amounts 'carry interest', meaning interest is added to them. 'Cancel', 'refuse' and 'ask' do not take 'interest' in this sense."
       },
       {
         "blank": 3,
@@ -472,13 +472,13 @@
         "blank": 3,
         "category": "connector",
         "choices": [
-          "In the hope that",
-          "On the grounds that",
-          "In the event that",
-          "On condition that"
+          "Although",
+          "Unless",
+          "If",
+          "While"
         ],
         "answerIndex": 2,
-        "explanation": "'In the event that a member is unable to attend' introduces a possible situation and the action to take. 'On the grounds that' would give a reason, 'on condition that' would state a requirement, and 'in the hope that' expresses a wish, none of which suits an inability to attend."
+        "explanation": "'If a member is unable to attend' sets the condition for sending apologies. 'Unless' reverses the logic, and 'although' and 'while' express contrast."
       },
       {
         "blank": 4,
@@ -539,13 +539,13 @@
         "blank": 4,
         "category": "vocabulary",
         "choices": [
-          "counterproductive",
-          "counteractive",
-          "counterbalanced",
-          "counterintuitive"
+          "ineffective",
+          "profitable",
+          "popular",
+          "useful"
         ],
         "answerIndex": 0,
-        "explanation": "A scheme that inflates 'the very costs it is meant to reduce' defeats its own purpose, which is 'counterproductive'. 'Counterintuitive' describes something surprising, 'counterbalanced' means offset, and 'counteractive' means working against another thing."
+        "explanation": "A strategy that inflates the costs it is meant to reduce 'may prove ineffective'. 'Profitable', 'popular' and 'useful' are positive and contradict 'thereby inflating the very costs'."
       }
     ]
   }

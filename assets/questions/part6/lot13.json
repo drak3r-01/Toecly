@@ -21,12 +21,12 @@
         "category": "vocabulary",
         "choices": [
           "monitor",
-          "moderate",
-          "mandate",
-          "mediate"
+          "allow",
+          "reward",
+          "delay"
         ],
         "answerIndex": 0,
-        "explanation": "Supervisors 'monitor compliance', meaning they check it regularly, and then record breaches. 'Mandate' means to order, 'mediate' means to settle a dispute and 'moderate' means to reduce, none of which supervisors do to compliance."
+        "explanation": "Supervisors 'monitor' compliance, meaning check it, and record breaches. 'Allow', 'reward' and 'delay' do not fit recording breaches."
       },
       {
         "blank": 3,
@@ -130,13 +130,13 @@
         "blank": 2,
         "category": "vocabulary",
         "choices": [
-          "assure",
-          "reassure",
+          "lose",
+          "cancel",
           "secure",
-          "insure"
+          "forget"
         ],
         "answerIndex": 2,
-        "explanation": "One 'secures' a place, meaning obtains it. 'Assure' and 'reassure' take a person as object, and 'insure' relates to insurance."
+        "explanation": "Team members must 'secure' their places, meaning reserve them, by 30 April. 'Lose', 'cancel' and 'forget' go against the request."
       },
       {
         "blank": 3,
@@ -186,12 +186,12 @@
         "category": "vocabulary",
         "choices": [
           "convenience",
-          "accessibility",
-          "availability",
-          "suitability"
+          "arrival",
+          "payment",
+          "request"
         ],
         "answerIndex": 0,
-        "explanation": "'At your earliest convenience' is the fixed formula for asking when it suits the other party. 'Availability', 'suitability' and 'accessibility' do not combine with 'earliest' in this expression."
+        "explanation": "'At your earliest convenience' is the fixed polite expression. 'Arrival', 'payment' and 'request' do not follow 'earliest' in this phrase."
       },
       {
         "blank": 3,

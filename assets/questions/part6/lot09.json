@@ -44,13 +44,13 @@
         "blank": 4,
         "category": "vocabulary",
         "choices": [
-          "contest",
-          "convince",
-          "contend",
-          "contain"
+          "deny",
+          "wonder",
+          "argue",
+          "refuse"
         ],
         "answerIndex": 2,
-        "explanation": "Ministers 'contend that' the guarantee is necessary, meaning they argue so. 'Contest' would mean they dispute it, which reverses their position, while 'contain' and 'convince' do not fit before a that-clause."
+        "explanation": "Ministers 'argue that' the guarantee is necessary, meaning they state it as their position. 'Deny' and 'wonder' go against the rest of the sentence, and 'refuse' cannot be followed by 'that'."
       }
     ]
   },
@@ -362,13 +362,13 @@
         "blank": 3,
         "category": "vocabulary",
         "choices": [
-          "unwary",
-          "unwieldy",
+          "unusual",
+          "unlikely",
           "unwise",
           "unwilling"
         ],
         "answerIndex": 2,
-        "explanation": "Choosing on price alone would be 'unwise', meaning not sensible, as the following 'since' clause explains. 'Unwary', 'unwilling' and 'unwieldy' do not fit the meaning."
+        "explanation": "Choosing on price alone would be 'unwise' because the course prepares staff for senior roles. 'Unusual', 'unlikely' and 'unwilling' do not give a judgment that the reason supports."
       },
       {
         "blank": 4,
@@ -377,10 +377,10 @@
           "nevertheless",
           "incidentally",
           "similarly",
-          "consequently"
+          "likewise"
         ],
         "answerIndex": 0,
-        "explanation": "The memo recommends the more expensive provider despite the limited budget, so a contrast marker is needed: 'nevertheless'. 'Consequently' would make the recommendation a result of the limited budget, 'similarly' a parallel, and 'incidentally' an aside."
+        "explanation": "The memo recommends the more expensive provider despite the limited budget, so a contrast marker is needed: 'nevertheless'. 'Similarly' and 'likewise' add a parallel, and 'incidentally' introduces an aside."
       }
     ]
   },
@@ -393,13 +393,13 @@
         "blank": 1,
         "category": "vocabulary",
         "choices": [
-          "accumulated",
+          "disappeared",
           "accelerated",
-          "accommodated",
-          "accentuated"
+          "stabilized",
+          "improved"
         ],
         "answerIndex": 1,
-        "explanation": "A trend that 'has accelerated since 2022' has speeded up, as 'more than forty routes withdrawn in a single year' shows. 'Accumulated' means built up gradually, and 'accentuated' and 'accommodated' require an object, which is missing here."
+        "explanation": "The trend 'has accelerated' since 2022, since more than forty routes were withdrawn in one year. 'Disappeared', 'stabilized' and 'improved' do not fit the growing number of withdrawals."
       },
       {
         "blank": 2,
@@ -417,13 +417,13 @@
         "blank": 3,
         "category": "vocabulary",
         "choices": [
-          "hardly",
+          "never",
           "heavily",
           "highly",
           "closely"
         ],
         "answerIndex": 2,
-        "explanation": "'Highly controversial' is the fixed collocation. 'Hardly controversial' would contradict the opponents' objection that follows the colon, and 'heavily' and 'closely' do not combine with 'controversial'."
+        "explanation": "'Highly controversial' is the collocation: opponents argue against the subsidies. 'Never', 'heavily' and 'closely' do not combine with 'controversial' here."
       },
       {
         "blank": 4,

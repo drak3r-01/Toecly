@@ -76,12 +76,12 @@
         "category": "vocabulary",
         "choices": [
           "contact",
-          "consign",
-          "convene",
+          "inspect",
+          "rent",
           "confront"
         ],
         "answerIndex": 0,
-        "explanation": "Residents are invited to 'contact' the building office. 'Confront', 'convene' and 'consign' do not make sense with 'the building office' as their object."
+        "explanation": "Residents are invited to 'contact' the building office. 'Inspect', 'rent' and 'confront' do not describe asking an office for help."
       },
       {
         "blank": 3,
@@ -154,13 +154,13 @@
         "blank": 4,
         "category": "vocabulary",
         "choices": [
-          "refuse",
+          "retain",
           "refund",
           "reclaim",
-          "retain"
+          "keep"
         ],
         "answerIndex": 1,
-        "explanation": "The council will 'refund' the fee, meaning repay it, which is a gesture of goodwill. 'Retain', 'refuse' and 'reclaim' would work against the applicant and so contradict 'a gesture of goodwill'."
+        "explanation": "As a gesture of goodwill the firm will 'refund' the fee, meaning give it back. 'Retain', 'reclaim' and 'keep' all mean the firm holds on to it, which is not a gesture."
       }
     ]
   },
@@ -484,13 +484,13 @@
         "blank": 4,
         "category": "connector",
         "choices": [
-          "whereas",
-          "albeit",
-          "inasmuch as",
-          "unless"
+          "unless",
+          "although",
+          "since",
+          "until"
         ],
         "answerIndex": 2,
-        "explanation": "'Inasmuch as the technical requirements are considerably simpler' gives the reason for proposing a panel discussion. 'Whereas' would set up a contrast, 'albeit' introduces a concession without a full clause, and 'unless' states an exception that makes no sense here."
+        "explanation": "'Since the technical requirements are considerably simpler' gives the reason for the panel format. 'Although' would contradict it, and 'unless' and 'until' set conditions that do not fit."
       }
     ]
   },
@@ -528,12 +528,12 @@
         "category": "connector",
         "choices": [
           "likewise",
-          "even so",
+          "however",
           "in addition",
           "hence"
         ],
         "answerIndex": 1,
-        "explanation": "A good result on price is followed by a weaker score on the programme, so the concessive 'even so' fits. 'Hence' would make the lower score a result of the price, 'likewise' implies a parallel, and 'in addition' would add the negative point as if it were a further positive."
+        "explanation": "The bid was good on price but weaker on the works programme, so a contrast is needed: 'however'. 'Likewise' and 'in addition' add similar points and 'hence' marks a result."
       },
       {
         "blank": 4,

@@ -118,13 +118,13 @@
         "blank": 1,
         "category": "vocabulary",
         "choices": [
+          "during",
           "regarding",
           "following",
-          "pending",
           "barring"
         ],
         "answerIndex": 3,
-        "explanation": "'Barring adverse weather' means 'unless the weather is bad', which fits an estimate of fourteen weeks. 'Regarding' would only introduce a topic, 'pending' means 'until a decision is reached' and 'following' would imply the bad weather had already occurred."
+        "explanation": "'Barring adverse weather' means unless the weather is bad. 'During', 'regarding' and 'following' do not give this condition."
       },
       {
         "blank": 2,
@@ -310,10 +310,10 @@
           "permitted",
           "qualified",
           "entitled",
-          "eligible"
+          "forced"
         ],
         "answerIndex": 2,
-        "explanation": "'Entitled to a refund' is the fixed collocation with 'to'. 'Eligible' takes 'for', and 'qualified' and 'permitted' do not take 'to a refund' in this sense."
+        "explanation": "One is 'entitled to a refund', meaning has the right to it. 'Permitted', 'qualified' and 'forced' do not combine with 'to a refund'."
       },
       {
         "blank": 4,
@@ -417,13 +417,13 @@
         "blank": 3,
         "category": "vocabulary",
         "choices": [
-          "traceability",
-          "reliability",
-          "visibility",
-          "accountability"
+          "tracking",
+          "quality",
+          "safety",
+          "delivery"
         ],
         "answerIndex": 0,
-        "explanation": "Printed batch numbers allow a consignment to be tracked in a recall, which is 'traceability'. 'Accountability' concerns responsibility, 'visibility' concerns what can be seen, and 'reliability' concerns dependability, so none relates to recalls."
+        "explanation": "Batch numbers enable 'tracking' of affected cartons in a recall. 'Quality', 'safety' and 'delivery' are not enabled by a number printed on each carton."
       },
       {
         "blank": 4,

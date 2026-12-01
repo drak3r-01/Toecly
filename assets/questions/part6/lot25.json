@@ -47,10 +47,10 @@
           "diverted",
           "deferred",
           "deducted",
-          "disbursed"
+          "authorized"
         ],
         "answerIndex": 3,
-        "explanation": "A payment is 'disbursed', meaning paid out, once the warning has been recorded. 'Deducted' and 'diverted' describe taking money away or redirecting it, and 'deferred' would mean postponed, none of which is the final release of funds."
+        "explanation": "A payment is 'authorized' before it is made. 'Diverted', 'deferred' and 'deducted' do not describe the approval that must follow the recorded warning."
       }
     ]
   },
@@ -174,12 +174,12 @@
         "category": "vocabulary",
         "choices": [
           "abandoning",
-          "overhauling",
+          "improving",
           "reducing",
           "postponing"
         ],
         "answerIndex": 1,
-        "explanation": "Banks are 'overhauling', meaning thoroughly revising, their training, which fits the shift to year-round exercises. 'Abandoning', 'postponing' and 'reducing' all contradict the description of lenders adding more frequent tests."
+        "explanation": "After large fines banks are 'improving' their training. 'Abandoning', 'reducing' and 'postponing' would be unlikely reactions to penalties for compliance failures."
       },
       {
         "blank": 2,
@@ -199,11 +199,11 @@
         "choices": [
           "quota",
           "criterion",
-          "stipulation",
-          "verdict"
+          "verdict",
+          "penalty"
         ],
         "answerIndex": 1,
-        "explanation": "Attendance becomes a formal 'criterion' in performance reviews, meaning a standard by which staff are judged. A 'verdict' is a judgment, a 'quota' a fixed share, and a 'stipulation' a condition in a contract, none of which is measured in a review."
+        "explanation": "Attendance becomes a formal 'criterion' in performance reviews, meaning a standard by which staff are judged. A 'verdict' is a judgment, a 'quota' a fixed share and a 'penalty' a punishment, none of which is measured in a review."
       },
       {
         "blank": 4,
@@ -283,13 +283,13 @@
         "blank": 1,
         "category": "vocabulary",
         "choices": [
-          "reclaim",
+          "rent",
           "retrieve",
           "relocate",
-          "resurface"
+          "repair"
         ],
         "answerIndex": 3,
-        "explanation": "Walkways are 'resurfaced' after a structural inspection, which explains the scaffolding that follows. 'Relocate', 'reclaim' and 'retrieve' cannot describe work done to a fixed walkway."
+        "explanation": "After a structural inspection the owner will 'repair' the walkways. 'Rent', 'retrieve' and 'relocate' do not fit 'external walkways' undergoing works."
       },
       {
         "blank": 2,

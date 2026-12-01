@@ -197,25 +197,25 @@
         "blank": 3,
         "category": "connector",
         "choices": [
-          "On account of",
-          "In spite of",
-          "In the event that",
-          "In view of"
+          "Unless",
+          "Although",
+          "If",
+          "Whereas"
         ],
         "answerIndex": 2,
-        "explanation": "'In the event that a request is declined' introduces a conditional clause containing its own verb. 'In spite of', 'in view of' and 'on account of' are prepositional phrases that must be followed by a noun phrase, not a clause."
+        "explanation": "'If a request is declined' sets the condition for the written explanation. 'Unless' reverses the logic, and 'although' and 'whereas' express contrast."
       },
       {
         "blank": 4,
         "category": "vocabulary",
         "choices": [
           "held",
-          "left",
+          "put",
           "taken",
           "treated"
         ],
         "answerIndex": 0,
-        "explanation": "Employees are 'held to' the same standards, the collocation meaning required to meet them. 'Left to', 'taken to' and 'treated to' do not express accountability for performance standards."
+        "explanation": "Employees are 'held to the same standards', meaning they must meet them. 'Put', 'taken' and 'treated' do not combine with 'to the same performance standards'."
       }
     ]
   },
@@ -406,12 +406,12 @@
         "category": "vocabulary",
         "choices": [
           "combined",
-          "compiled",
-          "comprised",
-          "composed"
+          "repaid",
+          "printed",
+          "upgraded"
         ],
         "answerIndex": 0,
-        "explanation": "A discount 'cannot be combined with any other offer', meaning used together with it. 'Compiled', 'composed' and 'comprised' do not take 'with' in this sense."
+        "explanation": "An offer 'cannot be combined with' another one. 'Repaid', 'printed' and 'upgraded' do not fit 'with any other offer'."
       },
       {
         "blank": 3,
@@ -539,13 +539,13 @@
         "blank": 4,
         "category": "connector",
         "choices": [
-          "Nevertheless",
+          "Alternatively",
           "Instead",
           "Furthermore",
           "Otherwise"
         ],
         "answerIndex": 2,
-        "explanation": "The sentence adds a further commitment to the promise of full cooperation, so 'Furthermore' fits. 'Otherwise' and 'instead' imply an alternative, and 'nevertheless' implies a contrast that is absent."
+        "explanation": "The sentence adds a further commitment to the promise of full cooperation, so 'Furthermore' fits. 'Alternatively', 'instead' and 'otherwise' all introduce another option or a consequence of failure, which is absent."
       }
     ]
   }
