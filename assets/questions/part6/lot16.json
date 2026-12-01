@@ -240,13 +240,13 @@
         "blank": 2,
         "category": "vocabulary",
         "choices": [
-          "at",
+          "around",
           "during",
           "since",
           "by"
         ],
         "answerIndex": 3,
-        "explanation": "'Must register ... by 16 May' sets a deadline. 'During' and 'since' do not express a deadline, and 'at 16 May' is not idiomatic."
+        "explanation": "'By 16 May' sets a deadline. 'Around', 'during' and 'since' do not express a deadline for registering."
       },
       {
         "blank": 3,
@@ -432,10 +432,10 @@
           "required",
           "invited",
           "compelled",
-          "obliged"
+          "forced"
         ],
         "answerIndex": 1,
-        "explanation": "'whereas' sets freelancers against section editors, for whom attendance is 'mandatory'; only 'invited' expresses a free choice. 'obliged', 'required' and 'compelled' all imply a duty and would repeat the idea of the editors' obligation instead of contrasting with it."
+        "explanation": "Mandatory attendance is for editors, whereas freelancers are only 'invited' to reserve a place. 'Required', 'compelled' and 'forced' repeat the obligation that 'whereas' contrasts with."
       }
     ]
   },

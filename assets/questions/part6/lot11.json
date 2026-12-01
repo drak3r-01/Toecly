@@ -21,12 +21,12 @@
         "category": "sentence_insertion",
         "choices": [
           "Tenants should not stop to collect personal belongings, and should wait at their desks for instructions from reception.",
-          "Tenants should not stop to collect personal belongings, and should report to the assembly point once the alarm stops.",
+          "Tenants should not stop to collect personal belongings, and should use the lifts to reach the ground floor quickly.",
           "Tenants should not stop to collect personal belongings, and should close doors behind them without locking them.",
           "Tenants should stop to collect personal belongings, and should lock doors behind them before leaving the floor."
         ],
         "answerIndex": 2,
-        "explanation": "The previous sentence orders everyone to 'proceed immediately to the nearest exit', so only an instruction that keeps people moving fits: no stopping for belongings and closing doors without locking them. Stopping to collect items, waiting at desks for instructions, or reporting to the assembly point only once the alarm is silenced all contradict 'immediately'."
+        "explanation": "The previous sentence orders everyone to 'proceed immediately to the nearest exit', so only an instruction that keeps people moving fits: no stopping for belongings and closing doors without locking them. Stopping to collect items, waiting at desks, or using the lifts all contradict 'immediately' or the next sentence about stairwells."
       },
       {
         "blank": 3,
@@ -45,12 +45,12 @@
         "category": "vocabulary",
         "choices": [
           "given",
-          "held",
           "taken",
+          "put",
           "made"
         ],
         "answerIndex": 3,
-        "explanation": "'Arrangements can be made' is the standard collocation; 'arrangements' are not 'taken', 'given' or 'held'."
+        "explanation": "Arrangements are 'made', and the fixed expression is 'make arrangements'. 'Given', 'taken' and 'put' do not collocate with 'arrangements'."
       }
     ]
   },
@@ -462,11 +462,11 @@
         "choices": [
           "clarify",
           "claim",
-          "clean",
+          "cut",
           "clear"
         ],
         "answerIndex": 3,
-        "explanation": "Tenants are asked to 'clear' items from beneath sinks so that the contractors can gain access. 'Clean', 'clarify' and 'claim' do not achieve that purpose."
+        "explanation": "Tenants are asked to 'clear' items from beneath the sinks so that contractors can reach them. 'Clarify', 'claim' and 'cut' do not describe emptying a space."
       },
       {
         "blank": 3,

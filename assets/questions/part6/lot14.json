@@ -75,13 +75,13 @@
         "blank": 2,
         "category": "vocabulary",
         "choices": [
-          "deeply",
+          "yet",
           "strongly",
           "thoroughly",
           "highly"
         ],
         "answerIndex": 3,
-        "explanation": "'Highly advantageous' is the standard collocation. 'Thoroughly', 'strongly' and 'deeply' are not used to intensify this adjective."
+        "explanation": "'Highly advantageous' is the collocation. 'Strongly' and 'thoroughly' do not modify 'advantageous', and 'yet' does not fit."
       },
       {
         "blank": 3,
@@ -267,10 +267,10 @@
           "from",
           "on",
           "with",
-          "to"
+          "about"
         ],
         "answerIndex": 1,
-        "explanation": "'rely on' is the fixed collocation, and 'rather than on a single score' confirms the preposition. 'rely to', 'rely from' and 'rely with' do not exist."
+        "explanation": "The verb 'rely' takes 'on'. 'From', 'with' and 'about' cannot follow 'rely'."
       }
     ]
   },
@@ -417,13 +417,13 @@
         "blank": 3,
         "category": "connector",
         "choices": [
-          "in order that",
-          "failing which",
+          "even though",
+          "otherwise",
           "provided that",
-          "even though"
+          "in order that"
         ],
         "answerIndex": 1,
-        "explanation": "'failing which' means 'if they do not', which links the notification deadline to the lack of a guaranteed loading bay. 'provided that', 'in order that' and 'even though' reverse or distort this logic."
+        "explanation": "'Otherwise' means 'if they do not notify us', so a bay cannot be guaranteed. 'Provided that' and 'in order that' reverse the logic, and 'even though' expresses a concession."
       },
       {
         "blank": 4,

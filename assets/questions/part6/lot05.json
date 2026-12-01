@@ -374,13 +374,13 @@
         "blank": 4,
         "category": "connector",
         "choices": [
-          "Upon",
+          "Following",
           "Despite",
-          "Notwithstanding",
-          "Pending"
+          "Without",
+          "Until"
         ],
         "answerIndex": 0,
-        "explanation": "'Upon satisfactory completion' marks the moment at which the balance will be released. 'Pending' would mean the balance is held while the work is awaited, and 'despite' and 'notwithstanding' would mean the balance is released even without satisfactory completion."
+        "explanation": "'Following satisfactory completion of the work' marks the moment from which the balance is released. 'Until' and 'without' make the payment depend on the work not being finished, and 'despite' ignores the condition."
       }
     ]
   },

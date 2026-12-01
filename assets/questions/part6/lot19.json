@@ -89,11 +89,11 @@
         "choices": [
           "so that",
           "even though",
-          "in order that",
-          "inasmuch as"
+          "unless",
+          "since"
         ],
         "answerIndex": 3,
-        "explanation": "'Inasmuch as' introduces the reason the system protects franchisees: one weak outlet harms the others. 'Even though' is contrastive, and 'so that' and 'in order that' express purpose, which would make the result illogical."
+        "explanation": "'Since one poorly run outlet can damage trade at every other' gives the reason the system protects franchisees. 'So that' expresses purpose, 'even though' contrast, and 'unless' a condition."
       },
       {
         "blank": 4,
@@ -142,13 +142,13 @@
         "blank": 3,
         "category": "vocabulary",
         "choices": [
-          "complicity",
-          "impunity",
-          "immunity",
-          "impartiality"
+          "privacy",
+          "comfort",
+          "speed",
+          "fairness"
         ],
         "answerIndex": 3,
-        "explanation": "Relatives tempted to soften testimony threaten 'impartiality', which cannot then be guaranteed. 'Immunity', 'impunity' and 'complicity' do not describe an interpreter's neutrality."
+        "explanation": "Informal help could soften testimony, so the 'fairness' of the hearing cannot be guaranteed. 'Privacy', 'comfort' and 'speed' are not threatened by that risk."
       },
       {
         "blank": 4,
@@ -157,10 +157,10 @@
           "dismiss",
           "terminate",
           "annul",
-          "adjourn"
+          "postpone"
         ],
         "answerIndex": 3,
-        "explanation": "A judge may 'adjourn' a hearing 'until the following day'. 'Dismiss', 'terminate' and 'annul' end or cancel proceedings and cannot be combined with 'until the following day'."
+        "explanation": "A judge may 'postpone' a hearing until the following day. 'Dismiss', 'terminate' and 'annul' would end it for good and do not combine with 'until the following day'."
       }
     ]
   },
@@ -173,13 +173,13 @@
         "blank": 1,
         "category": "vocabulary",
         "choices": [
-          "demystify",
-          "obscure",
+          "explain",
+          "hide",
           "complicate",
-          "mystify"
+          "weaken"
         ],
         "answerIndex": 0,
-        "explanation": "The reviewer praises the chapters for making duty rules clear, so 'demystify' fits. 'Mystify', 'complicate' and 'obscure' would make the praise contradictory."
+        "explanation": "The chapters 'explain' how duty is levied, which is why the book is praised. 'Hide', 'complicate' and 'weaken' are negative and contradict the praise."
       },
       {
         "blank": 2,

@@ -32,13 +32,13 @@
         "blank": 3,
         "category": "vocabulary",
         "choices": [
-          "reply",
-          "attest",
-          "attribute",
-          "attend"
+          "respond",
+          "speak",
+          "contact",
+          "belong"
         ],
         "answerIndex": 1,
-        "explanation": "A referee 'attests to' someone's capacity, meaning confirms it. 'Attend to', 'attribute to' and 'reply to' do not produce a sensible statement about a candidate's capacity for study."
+        "explanation": "A referee can 'speak to' an applicant's capacity, meaning describe it. 'Respond', 'contact' and 'belong' do not combine with 'to their capacity' in this sense."
       },
       {
         "blank": 4,
@@ -66,10 +66,10 @@
           "unbalanced",
           "undisclosed",
           "unchanged",
-          "unsettled"
+          "unpaid"
         ],
         "answerIndex": 2,
-        "explanation": "The three groups are 'increased', 'remained ...' and 'reduced', so the middle group has stayed at the same level: 'unchanged'. 'Unsettled', 'undisclosed' and 'unbalanced' do not describe spending that neither rose nor fell."
+        "explanation": "Accounts that neither increased nor reduced spending 'have remained unchanged'. 'Unbalanced', 'undisclosed' and 'unpaid' do not describe a stable level of spending."
       },
       {
         "blank": 2,
@@ -197,13 +197,13 @@
         "blank": 3,
         "category": "vocabulary",
         "choices": [
-          "subsidized",
-          "subordinated",
-          "substantiated",
-          "substituted"
+          "replaced",
+          "removed",
+          "supported",
+          "measured"
         ],
         "answerIndex": 2,
-        "explanation": "Conclusions that the author has not 'substantiated' are conclusions not supported by evidence. 'Subsidized' means financed, 'subordinated' means ranked lower and 'substituted' means replaced, none of which fits conclusions the reader must draw."
+        "explanation": "Conclusions can be 'supported' by evidence, and here the author has not done so. 'Replaced', 'removed' and 'measured' do not describe what an author does to a conclusion."
       },
       {
         "blank": 4,
@@ -338,13 +338,13 @@
         "blank": 1,
         "category": "vocabulary",
         "choices": [
-          "accustom",
-          "acquaint",
-          "associate",
-          "accompany"
+          "accompany",
+          "provide",
+          "invite",
+          "trust"
         ],
         "answerIndex": 1,
-        "explanation": "'Acquaint you with the layout' is the standard construction meaning to make someone familiar with something. 'Associate' changes the meaning, 'accustom' takes 'to' rather than 'with', and 'accompany' cannot be followed by 'with the layout'."
+        "explanation": "'Provide you with the layout' means give you information about it. 'Accompany', 'invite' and 'trust' do not take 'you with' in this sense."
       },
       {
         "blank": 2,
@@ -353,7 +353,7 @@
           "A dinner in your honor will follow at 5 p.m., and a table has been reserved for you and the Institute's director.",
           "A dinner in your honor will follow at 8.30 p.m., and a table has been reserved for you and the Institute's director.",
           "A dinner in your honor will follow at 8.30 p.m., and a table has been reserved for the Institute's director and our donors.",
-          "A dinner in your honor will follow at 7 p.m., and a table has been reserved for you and the Institute's director."
+          "A dinner in your honor will follow at 6.45 p.m., and a table has been reserved for you and the Institute's director."
         ],
         "answerIndex": 1,
         "explanation": "The lecture starts at 6.30 p.m. and lasts about fifty minutes plus questions, so a dinner that 'will follow' must start after about 8 p.m.; 8.30 p.m. fits. A dinner at 7 p.m. would overlap the lecture, 5 p.m. falls before it begins, and a table reserved only for the director and donors makes 'in your honor' illogical."
@@ -540,12 +540,12 @@
         "category": "vocabulary",
         "choices": [
           "submit",
-          "subdue",
-          "subtract",
-          "subscribe"
+          "translate",
+          "decline",
+          "pay"
         ],
         "answerIndex": 0,
-        "explanation": "Participants are expected to 'submit a short report', meaning hand it in. 'Subscribe' needs 'to', 'subtract' means take away and 'subdue' means bring under control, so none of them takes 'report' as an object."
+        "explanation": "Participants must 'submit' a report, meaning hand it in. 'Translate', 'decline' and 'pay' do not fit 'a short report on your experience'."
       }
     ]
   }

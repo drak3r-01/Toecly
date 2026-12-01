@@ -63,13 +63,13 @@
         "blank": 1,
         "category": "vocabulary",
         "choices": [
-          "stockpile",
-          "requisition",
-          "reallocate",
-          "dispense"
+          "donate",
+          "purchase",
+          "sell",
+          "return"
         ],
         "answerIndex": 1,
-        "explanation": "To 'requisition' supplies 'from a distributor' means to order them formally. 'Reallocate' and 'dispense' describe internal handling, and 'stockpile' contradicts the aim of reducing the stock held on wards."
+        "explanation": "The hospital will 'purchase' consumables from one distributor instead of six suppliers. 'Donate', 'sell' and 'return' do not fit 'from a single regional distributor' in this context."
       },
       {
         "blank": 2,
@@ -78,10 +78,10 @@
           "fluctuated",
           "receded",
           "dwindled",
-          "ballooned"
+          "increased"
         ],
         "answerIndex": 3,
-        "explanation": "Stock that 'tied up capital' and raised the risk of expired items must have grown, so 'ballooned' fits. 'Dwindled' and 'receded' mean decreased, and 'fluctuated' does not explain a net rise of 'almost a fifth'."
+        "explanation": "Stock that ties up capital has 'increased' by a fifth. 'Receded' and 'dwindled' mean it fell, and 'fluctuated' does not fit 'by almost a fifth over two years'."
       },
       {
         "blank": 3,
@@ -118,13 +118,13 @@
         "blank": 1,
         "category": "vocabulary",
         "choices": [
-          "constrain",
+          "restrict",
           "extinguish",
           "condone",
-          "perpetuate"
+          "repeat"
         ],
         "answerIndex": 0,
-        "explanation": "The rules 'constrain, but not eliminate' the practice of routing profits, which is the sense of limiting it. 'Extinguish' contradicts 'not eliminate', while 'perpetuate' and 'condone' would mean the rules keep or accept the practice."
+        "explanation": "The rules will 'restrict, but not eliminate' the practice. 'Extinguish' would mean eliminate, 'condone' means accept it, and 'repeat' does not fit."
       },
       {
         "blank": 2,
@@ -154,13 +154,13 @@
         "blank": 4,
         "category": "vocabulary",
         "choices": [
-          "reiterate",
           "reinstate",
-          "relinquish",
-          "reconfigure"
+          "retire",
+          "repeat",
+          "reorganize"
         ],
         "answerIndex": 3,
-        "explanation": "Firms approaching the threshold should 'reconfigure' their arrangements ahead of the filing deadline, meaning restructure them. 'Reinstate', 'reiterate' and 'relinquish' do not describe adapting transfer-pricing arrangements to new rules."
+        "explanation": "Firms near the threshold should 'reorganize' their transfer-pricing arrangements before the deadline. 'Reinstate', 'retire' and 'repeat' do not fit 'arrangements' in this context."
       }
     ]
   },
@@ -295,13 +295,13 @@
         "blank": 2,
         "category": "vocabulary",
         "choices": [
-          "disbursed",
+          "paid",
           "declared",
           "deferred",
-          "deducted"
+          "cut"
         ],
         "answerIndex": 0,
-        "explanation": "An advance 'disbursed' within fourteen days means money paid out to the member. 'Deducted' and 'deferred' contradict the idea of an advance payment, and 'declared' does not describe a payment."
+        "explanation": "An advance is 'paid' within fourteen days of delivery. 'Declared' and 'cut' do not fit, and 'deferred' would mean it is delayed, which contradicts 'within fourteen days'."
       },
       {
         "blank": 3,
@@ -472,25 +472,25 @@
         "blank": 3,
         "category": "vocabulary",
         "choices": [
-          "redeemable",
-          "refundable",
-          "recoverable",
-          "returnable"
+          "cancelled",
+          "sold",
+          "covered",
+          "repaired"
         ],
         "answerIndex": 2,
-        "explanation": "A loss is 'recoverable' under an insurance policy when the insurer will pay for it. 'Refundable' applies to payments, while 'redeemable' and 'returnable' do not describe losses."
+        "explanation": "Losses that are not 'covered under this policy' will not be paid by the insurer. 'Cancelled', 'sold' and 'repaired' do not fit 'under this policy'."
       },
       {
         "blank": 4,
         "category": "connector",
         "choices": [
-          "irrespective of whether",
-          "insofar as",
-          "on condition that",
-          "provided that"
+          "even if",
+          "provided that",
+          "only if",
+          "as long as"
         ],
         "answerIndex": 0,
-        "explanation": "'Irrespective of whether' conveys that the exclusion applies even if the goods were well packed. 'Provided that', 'in so far as' and 'on condition that' would make the exclusion depend on good packing, which contradicts the sentence."
+        "explanation": "'Even if the consignment was otherwise properly packed' says the exclusion applies despite good packing. 'Provided that', 'only if' and 'as long as' would make the exclusion depend on good packing."
       }
     ]
   },
@@ -527,13 +527,13 @@
         "blank": 3,
         "category": "vocabulary",
         "choices": [
-          "misrepresent",
-          "conceal",
-          "disclose",
-          "suppress"
+          "hide",
+          "ignore",
+          "declare",
+          "forget"
         ],
         "answerIndex": 2,
-        "explanation": "Panel members must 'disclose' a relationship to protect the integrity of scoring. 'Conceal', 'misrepresent' and 'suppress' mean the opposite of what a conflict-of-interest rule requires."
+        "explanation": "Panel members must 'declare' any relationship with a bidder before scoring. 'Hide', 'ignore' and 'forget' would defeat the purpose of the rule."
       },
       {
         "blank": 4,

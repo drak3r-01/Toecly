@@ -44,13 +44,13 @@
         "blank": 4,
         "category": "vocabulary",
         "choices": [
-          "mitigate",
-          "worsen",
-          "exacerbate",
-          "perpetuate"
+          "reduce",
+          "raise",
+          "increase",
+          "repeat"
         ],
         "answerIndex": 0,
-        "explanation": "A second carrier would help to 'mitigate' the impact of a future disruption, meaning reduce it. 'Worsen', 'exacerbate' and 'perpetuate' all suggest making or keeping a problem worse, which contradicts the purpose of the negotiation."
+        "explanation": "A second carrier would help to 'reduce' the impact of a future disruption. 'Raise', 'increase' and 'repeat' would make the impact greater or recurring, which contradicts 'help'."
       }
     ]
   },
@@ -75,7 +75,7 @@
         "blank": 2,
         "category": "sentence_insertion",
         "choices": [
-          "Normal service will resume at noon each day, although hot water will then remain unavailable until the next morning.",
+          "Normal service will resume at 9 a.m. each day, and hot water will then remain available until the next morning.",
           "Normal service will resume at noon on the final day only, and hot water will then remain available until the next morning.",
           "Normal service will resume at 3 p.m. each day, and hot water will then remain available until the next morning.",
           "Normal service will resume at noon each day, and hot water will then remain available until the following morning."
@@ -431,11 +431,11 @@
         "choices": [
           "fit",
           "join",
-          "belong",
-          "merge"
+          "merge",
+          "adapt"
         ],
         "answerIndex": 1,
-        "explanation": "One 'joins a team', meaning becomes a member of it. 'Fit' and 'belong' would need 'in' or 'to', and 'merge' needs 'with', so none takes 'a team' directly."
+        "explanation": "One 'joins a team', meaning becomes a member of it. 'Fit' and 'adapt' need 'in' or 'to', and 'merge' needs 'with', so none takes 'a team' directly."
       }
     ]
   },
@@ -472,13 +472,13 @@
         "blank": 3,
         "category": "connector",
         "choices": [
-          "failing which",
-          "regarding which",
-          "in which case",
-          "following which"
+          "otherwise",
+          "therefore",
+          "moreover",
+          "instead"
         ],
         "answerIndex": 0,
-        "explanation": "'Failing which these cannot be considered' means 'if they do not include the letters, the projects cannot be considered'. 'In which case', 'following which' and 'regarding which' yield contradictory or meaningless statements."
+        "explanation": "'Otherwise' means 'if they are not included', so unsigned projects cannot be considered. 'Therefore', 'moreover' and 'instead' do not express the consequence of leaving the letters out."
       },
       {
         "blank": 4,

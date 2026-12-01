@@ -21,12 +21,12 @@
         "category": "vocabulary",
         "choices": [
           "deferred",
-          "recalled",
           "refunded",
-          "forfeited"
+          "doubled",
+          "cancelled"
         ],
         "answerIndex": 3,
-        "explanation": "Points that remain unused after twenty-four months are 'forfeited', meaning lost. 'Refunded', 'recalled' and 'deferred' would not describe an expiry that happens 'automatically'."
+        "explanation": "Points that remain valid for twenty-four months are 'cancelled' automatically afterwards. 'Refunded' and 'doubled' would reward the member, and 'deferred' would extend validity."
       },
       {
         "blank": 3,
@@ -63,13 +63,13 @@
         "blank": 1,
         "category": "vocabulary",
         "choices": [
-          "reconcile",
-          "reserve",
-          "reciprocate",
-          "relegate"
+          "match",
+          "send",
+          "cut",
+          "open"
         ],
         "answerIndex": 0,
-        "explanation": "To 'reconcile' time records with invoices means to make them agree. 'Reciprocate', 'reserve' and 'relegate' do not combine with 'with' in this sense."
+        "explanation": "Firms struggle to 'match' time records with client invoices, meaning make them agree. 'Send', 'cut' and 'open' do not fit 'with client invoices'."
       },
       {
         "blank": 2,

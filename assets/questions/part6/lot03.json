@@ -119,12 +119,12 @@
         "category": "vocabulary",
         "choices": [
           "reservations",
-          "sureties",
-          "safeguards",
-          "pledges"
+          "pledges",
+          "protection",
+          "rewards"
         ],
         "answerIndex": 2,
-        "explanation": "'Without adequate safeguards' is the standard collocation for missing protective measures on stored data; 'reservations' are doubts or bookings, 'sureties' are financial guarantees, and 'pledges' are promises, not protective measures."
+        "explanation": "Data stored 'without adequate protection' is the natural collocation. 'Reservations', 'pledges' and 'rewards' do not describe how personal details are kept safe."
       },
       {
         "blank": 2,
@@ -197,13 +197,13 @@
         "blank": 3,
         "category": "vocabulary",
         "choices": [
-          "predisposed",
-          "precipitated",
-          "prescribed",
-          "predicated"
+          "resolved",
+          "created",
+          "solved",
+          "ended"
         ],
         "answerIndex": 1,
-        "explanation": "Unrealistically low offers have 'precipitated' (triggered) contractual disputes. 'Predicated' means based on, 'prescribed' means ordered, and 'predisposed' means inclined, none of which takes 'disputes' as an object here."
+        "explanation": "Unrealistically low offers have 'created' contractual disputes, meaning led to them. 'Resolved', 'solved' and 'ended' would mean the disputes were settled, which contradicts the need for a written justification."
       },
       {
         "blank": 4,
@@ -307,13 +307,13 @@
         "blank": 3,
         "category": "vocabulary",
         "choices": [
-          "entertained",
-          "enacted",
-          "entailed",
-          "entrusted"
+          "accepted",
+          "printed",
+          "shared",
+          "copied"
         ],
         "answerIndex": 0,
-        "explanation": "A late claim 'will not be entertained', meaning it will not be considered. 'Entailed' means involved as a consequence, 'entrusted' means given in trust and 'enacted' means made into law; none describes how a claim is handled."
+        "explanation": "Late claims 'will not be accepted' means they will be refused. 'Printed', 'shared' and 'copied' do not describe what happens to a claim after the deadline."
       },
       {
         "blank": 4,
@@ -462,11 +462,11 @@
         "choices": [
           "While",
           "Provided",
-          "Because",
-          "Since"
+          "Unless",
+          "Until"
         ],
         "answerIndex": 0,
-        "explanation": "'While such a clause would give both sides valuable flexibility, we appreciate that ...' concedes a benefit before stating a drawback. 'Because' and 'since' would present the flexibility as the reason for the tenant's reluctance, and 'provided' needs 'that' and expresses a condition."
+        "explanation": "'While such a clause would give both sides valuable flexibility, we appreciate that ...' concedes a benefit before stating a drawback. 'Unless' and 'until' do not fit this contrast, and 'provided' needs 'that' and expresses a condition."
       },
       {
         "blank": 3,

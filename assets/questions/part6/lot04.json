@@ -252,13 +252,13 @@
         "blank": 3,
         "category": "vocabulary",
         "choices": [
-          "counterfeit",
-          "counterbalance",
-          "countersign",
-          "counteract"
+          "pay",
+          "cancel",
+          "sign",
+          "invoice"
         ],
         "answerIndex": 2,
-        "explanation": "A contract that has already been signed by the university is 'countersigned' by the appointee; 'counterbalance' means offset, 'counteract' means neutralize and 'counterfeit' means forge."
+        "explanation": "A candidate who accepts an offer is asked to 'sign' the contract and return it. 'Pay', 'cancel' and 'invoice' do not match 'the enclosed contract' and 'return it'."
       },
       {
         "blank": 4,
@@ -266,11 +266,11 @@
         "choices": [
           "Unless",
           "Were",
-          "Had",
+          "Did",
           "Should"
         ],
         "answerIndex": 3,
-        "explanation": "'Should we not have received it' is an inverted conditional meaning 'if we have not received it'. 'Had we not received it' refers to an unreal past, 'were we not have' is ungrammatical, and 'unless' cannot be combined with 'not' without a double negative."
+        "explanation": "'Should we not have received it' is an inverted conditional meaning 'if we have not received it'. 'Did we not have received' and 'were we not have' are ungrammatical, and 'unless' cannot be combined with 'not' without a double negative."
       }
     ]
   },
@@ -539,13 +539,13 @@
         "blank": 4,
         "category": "vocabulary",
         "choices": [
-          "enacted",
-          "entailed",
-          "entrusted",
-          "entertained"
+          "sorted",
+          "repaired",
+          "printed",
+          "considered"
         ],
         "answerIndex": 3,
-        "explanation": "A late submission 'will not be entertained' means it will not be considered. 'Entailed' means involved, 'entrusted' means given responsibility for, and 'enacted' means passed into law, so none can describe the board's handling of a late request."
+        "explanation": "Late submissions 'will not be considered' means they will not be looked at. 'Sorted', 'repaired' and 'printed' do not fit a deadline rule."
       }
     ]
   }
