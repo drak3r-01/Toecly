@@ -65,3 +65,5 @@ Target: a realistic TOEIC mix, **A2 to C1, mostly B1 and B2**; at most about 15%
 **Before submitting a lot**: `dart run tool/validate_questions.dart` must pass.
 
 Reference recap: [docs/question-recaps/part6.md](../../../docs/question-recaps/part6.md).
+
+Writing and correction rules for all parts: [docs/question-writing-guide.md](../../../docs/question-writing-guide.md).

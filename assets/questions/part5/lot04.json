@@ -13,17 +13,17 @@
     "explanation": "A singular passive in the past: 'was delivered'. 'Were' and 'have been' do not agree with 'package'."
   },
   {
-    "id": "p5-2832",
-    "sentence": "The offices ___ cleaned every evening.",
+    "id": "p5-3056",
+    "sentence": "Prices ___ steadily over the past decade.",
     "choices": [
-      "is",
-      "does",
-      "has",
-      "are"
+      "have risen",
+      "rose",
+      "are rising",
+      "will rise"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "category": "grammar",
-    "explanation": "A plural subject needs 'are' for a passive."
+    "explanation": "'Over the past decade' links the past to the present, which calls for the present perfect."
   },
   {
     "id": "p5-2761",
@@ -68,14 +68,14 @@
     "id": "p5-2906",
     "sentence": "Please ___ a copy of your passport to the application.",
     "choices": [
-      "attack",
-      "attain",
+      "remove",
+      "borrow",
       "attach",
-      "attend"
+      "reply"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "To 'attach' is to add or fix something to something else."
+    "explanation": "'Attach a copy to the application' means 'add it as a supporting document'. Remove, borrow and reply do not fit with 'to the application'."
   },
   {
     "id": "p5-2137",
@@ -91,30 +91,30 @@
     "explanation": "A preposition plus relative pronoun for a thing requires 'which'. 'That' cannot follow a preposition, 'whom' refers to people, and 'whose' expresses possession."
   },
   {
-    "id": "p5-2927",
-    "sentence": "I will wait here ___ you come back.",
+    "id": "p5-3057",
+    "sentence": "Management is ___ about the delay in the delivery of the new servers.",
     "choices": [
-      "by",
-      "until",
-      "during",
-      "since"
+      "concerned",
+      "concerning",
+      "concern",
+      "concerns"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'Until' gives the time up to which something continues."
+    "explanation": "'Be concerned about' describes a feeling. 'Concerning' means 'about' and cannot follow 'is', and the other two are not adjectives."
   },
   {
-    "id": "p5-2708",
-    "sentence": "The company hired ten new ___ this summer.",
+    "id": "p5-3058",
+    "sentence": "The first ___ of spare parts will leave the warehouse on Monday.",
     "choices": [
-      "entrepreneurs",
-      "entrances",
-      "employees",
-      "elements"
+      "shipment",
+      "invoice",
+      "contract",
+      "vacancy"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Employees' are people who work for a company."
+    "explanation": "A 'shipment' is a batch of goods being sent. An invoice, a contract and a vacancy cannot leave a warehouse."
   },
   {
     "id": "p5-1330",
@@ -123,7 +123,7 @@
       "ahead of to",
       "in spite",
       "owing to",
-      "in view"
+      "in favour"
     ],
     "answerIndex": 2,
     "category": "grammar",
@@ -156,56 +156,56 @@
     "explanation": "'Once' means 'as soon as'."
   },
   {
-    "id": "p5-2657",
-    "sentence": "I have worked here ___ five years.",
+    "id": "p5-3059",
+    "sentence": "Mr. Torres is the person ___ responsibility it is to approve overtime.",
     "choices": [
-      "since",
-      "during",
-      "from",
-      "for"
+      "whose",
+      "who",
+      "whom",
+      "that"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'For' is used with a length of time (five years)."
+    "explanation": "'Whose' shows possession and links the person with 'responsibility'. The other pronouns cannot be followed by a noun this way."
   },
   {
-    "id": "p5-2781",
-    "sentence": "The new schedule is ___ from the old one.",
+    "id": "p5-3060",
+    "sentence": "Retailers often work on a small profit ___, sometimes less than five percent.",
     "choices": [
-      "different",
-      "differ",
-      "difference",
-      "differently"
+      "marker",
+      "budget",
+      "margin",
+      "salary"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "A 'profit margin' is the percentage of profit on sales. The other nouns do not form this term."
+  },
+  {
+    "id": "p5-3061",
+    "sentence": "Mr. Dunn will ___ for his colleague at the conference because she is ill.",
+    "choices": [
+      "substitute",
+      "succeed",
+      "suggest",
+      "participate"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Different from' is the pattern with an adjective."
+    "explanation": "'Substitute for' means 'take someone's place'. The other verbs do not take 'for' with this meaning."
   },
   {
-    "id": "p5-2884",
-    "sentence": "The new store will ___ on the first of May.",
+    "id": "p5-3062",
+    "sentence": "A new manager was brought in to ___ the struggling department.",
     "choices": [
-      "oppose",
-      "open",
-      "order",
-      "owe"
+      "turn over",
+      "turn out",
+      "turn around",
+      "turn down"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "A store 'opens' on a date."
-  },
-  {
-    "id": "p5-2774",
-    "sentence": "We need to ___ the room before the guests arrive.",
-    "choices": [
-      "prevent",
-      "prepare",
-      "predict",
-      "pretend"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "To 'prepare' a room is to get it ready."
+    "explanation": "'Turn around' a department means to make it successful again. 'Turn over' and 'turn out' have other meanings, and 'turn down' means to refuse."
   },
   {
     "id": "p5-2799",
@@ -234,17 +234,17 @@
     "explanation": "'Have just received' expresses a very recent action."
   },
   {
-    "id": "p5-2802",
-    "sentence": "Please make sure that all windows ___ closed before leaving.",
+    "id": "p5-3063",
+    "sentence": "Ms. Park is in favor ___ extending the deadline by a week.",
     "choices": [
-      "is",
-      "being",
-      "been",
-      "are"
+      "of",
+      "for",
+      "with",
+      "to"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'Windows' is plural, so 'are'."
+    "explanation": "'In favor of' is the fixed phrase. The other prepositions do not form it."
   },
   {
     "id": "p5-1355",
@@ -273,56 +273,56 @@
     "explanation": "An 'application' period closes on a date."
   },
   {
-    "id": "p5-2929",
-    "sentence": "Please wait ___ I check the schedule.",
+    "id": "p5-3064",
+    "sentence": "It was not until the end of the meeting ___ she mentioned the problem.",
     "choices": [
-      "while",
-      "during",
-      "for",
-      "since"
+      "when",
+      "which",
+      "that",
+      "then"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'While' introduces a clause."
+    "explanation": "The cleft pattern 'It was not until ... that' is fixed. The other words do not complete it."
   },
   {
-    "id": "p5-2699",
-    "sentence": "The warehouse is ___ of finished products.",
+    "id": "p5-3065",
+    "sentence": "He was dismissed for a serious ___ of company rules.",
     "choices": [
-      "tall",
-      "full",
-      "wide",
-      "heavy"
+      "breach",
+      "defeat",
+      "escape",
+      "damage"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "A 'breach of rules' means breaking them. The other nouns do not take 'of company rules'."
+  },
+  {
+    "id": "p5-3066",
+    "sentence": "When the two firms merged, forty positions became ___.",
+    "choices": [
+      "reluctant",
+      "redundant",
+      "resistant",
+      "relevant"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "'Full of' is the correct collocation."
+    "explanation": "'Redundant' means 'no longer needed'. The other adjectives do not describe positions after a merger."
   },
   {
-    "id": "p5-2858",
-    "sentence": "Please ___ the attached document and let me know your comments.",
+    "id": "p5-3067",
+    "sentence": "The firm plans to ___ its product line to reduce its dependence on a single market.",
     "choices": [
-      "revive",
-      "rinse",
-      "review",
-      "rebuild"
+      "duplicate",
+      "exclude",
+      "diversify",
+      "rehearse"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "To 'review' a document is to read it carefully and judge it."
-  },
-  {
-    "id": "p5-2893",
-    "sentence": "The ___ of the building is around ten million dollars.",
-    "choices": [
-      "valley",
-      "vision",
-      "vein",
-      "value"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "The 'value' of a building is how much it is worth."
+    "explanation": "'Diversify' means 'offer a wider range of products'. 'Duplicate' would copy the same products, and the other two do not fit."
   },
   {
     "id": "p5-2637",
@@ -338,30 +338,30 @@
     "explanation": "'By next June' points to a completed action in the future: future perfect."
   },
   {
-    "id": "p5-2632",
-    "sentence": "Ms. Brown is the person ___ is in charge of recruitment.",
+    "id": "p5-3068",
+    "sentence": "Despite ___ a high salary, he left the company after a year.",
     "choices": [
-      "who",
-      "which",
-      "whose",
-      "whom"
+      "being offered",
+      "offering",
+      "to offer",
+      "having offered"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'Who' is the relative pronoun for a person that acts as the subject of the clause."
+    "explanation": "'Despite' is followed by a gerund; the passive is needed because he received the offer."
   },
   {
     "id": "p5-2903",
     "sentence": "He asked for a ___ of the contract in French.",
     "choices": [
-      "transition",
-      "transaction",
-      "transmission",
+      "receipt",
+      "signature",
+      "extension",
       "translation"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "A 'translation' is a text in another language."
+    "explanation": "A 'translation' is a version in another language. A receipt, a signature and an extension are not versions of a contract in French."
   },
   {
     "id": "p5-2536",
@@ -403,43 +403,43 @@
     "explanation": "A comparative adjective is needed before 'than'."
   },
   {
-    "id": "p5-2947",
-    "sentence": "The customer complained ___ the poor service.",
+    "id": "p5-3069",
+    "sentence": "The new regulations are expected ___ into effect in March.",
     "choices": [
-      "about",
-      "for",
-      "of",
-      "at"
+      "coming",
+      "to come",
+      "come",
+      "came"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'Be expected' is followed by an infinitive with 'to'. The other forms cannot follow the passive verb here."
+  },
+  {
+    "id": "p5-3070",
+    "sentence": "There is ___ evidence that the new method works better.",
+    "choices": [
+      "few",
+      "many",
+      "little",
+      "several"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Evidence' is uncountable, and 'little' means almost none. The other quantifiers need countable plural nouns."
+  },
+  {
+    "id": "p5-3071",
+    "sentence": "The cost of living has become ___ expensive in major cities.",
+    "choices": [
+      "increasingly",
+      "increased",
+      "increase",
+      "increasing"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'Complain about' is the correct phrase."
-  },
-  {
-    "id": "p5-2820",
-    "sentence": "Employees who are ___ vacation should set an automatic reply.",
-    "choices": [
-      "in",
-      "at",
-      "by",
-      "on"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'On vacation' is the fixed phrase."
-  },
-  {
-    "id": "p5-2683",
-    "sentence": "The meeting will be held ___ room 204.",
-    "choices": [
-      "on",
-      "to",
-      "by",
-      "in"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'In' is used with rooms and enclosed spaces."
+    "explanation": "An adverb is needed to modify the adjective 'expensive'. The other forms are a participle and a noun."
   },
   {
     "id": "p5-2990",
@@ -468,43 +468,43 @@
     "explanation": "The adverb 'conveniently' modifies the adjective 'near'."
   },
   {
-    "id": "p5-2695",
-    "sentence": "Our customers are ___ with the new design.",
+    "id": "p5-3072",
+    "sentence": "New hires are paired with a senior ___ who answers their questions.",
     "choices": [
-      "satisfied",
-      "satisfy",
-      "satisfying",
-      "satisfaction"
+      "monitor",
+      "mediator",
+      "moderator",
+      "mentor"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "'Satisfied with' means pleased with. 'Satisfying' describes a thing, not a person's feeling."
+    "explanation": "A 'mentor' is an experienced person who advises a newcomer. The other nouns describe different roles."
   },
   {
-    "id": "p5-2769",
-    "sentence": "Mr. Park gave a short ___ at the beginning of the conference.",
+    "id": "p5-3073",
+    "sentence": "All expenses must be ___ by original receipts.",
     "choices": [
-      "speech",
-      "speed",
-      "spell",
-      "spill"
+      "supplied",
+      "supported",
+      "surveyed",
+      "suspected"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "A 'speech' is a talk given to an audience."
+    "explanation": "'Supported by' means 'backed up with evidence'. The other verbs do not fit with 'by receipts'."
   },
   {
-    "id": "p5-2750",
-    "sentence": "Passengers must show their ___ at the gate.",
+    "id": "p5-3074",
+    "sentence": "Thanks to the new software, errors have fallen by a ___ amount.",
     "choices": [
-      "boarding passes",
-      "bonuses",
-      "branches",
-      "bridges"
+      "conscious",
+      "cautious",
+      "considerable",
+      "fortunate"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "A 'boarding pass' is needed to get on a plane."
+    "explanation": "'Considerable' means 'large'. 'Conscious' means aware, 'cautious' means careful, and 'fortunate' means lucky, so none describes a size."
   },
   {
     "id": "p5-2407",

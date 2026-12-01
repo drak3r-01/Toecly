@@ -26,95 +26,95 @@
     "explanation": "A past unreal condition with a passive needs 'could have been' plus the participle. 'Could have' lacks 'been' and so cannot precede 'avoided' passively, while 'would be' and 'could be' refer to the present or future."
   },
   {
-    "id": "p5-2955",
-    "sentence": "The package was sent ___ mistake to another address.",
+    "id": "p5-3075",
+    "sentence": "By next year, the company ___ in the market for twenty years.",
     "choices": [
-      "with",
-      "by",
-      "in",
-      "on"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'By mistake' is a fixed phrase."
-  },
-  {
-    "id": "p5-2984",
-    "sentence": "The ___ of the new store attracted many customers.",
-    "choices": [
-      "opinion",
-      "option",
-      "opposite",
-      "opening"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "An 'opening' is the start of business for a store."
-  },
-  {
-    "id": "p5-2603",
-    "sentence": "Our new store will open ___ Monday morning.",
-    "choices": [
-      "on",
-      "at",
-      "in",
-      "by"
+      "will have been",
+      "is",
+      "has been",
+      "was"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "Use 'on' with days of the week. 'At' is for clock times and 'in' for months or years."
+    "explanation": "'By next year' needs the future perfect to count the time up to a future point. The other tenses do not fit."
   },
   {
-    "id": "p5-2677",
-    "sentence": "I look ___ to hearing from you soon.",
+    "id": "p5-3076",
+    "sentence": "Customers praised the company's prompt ___ to their complaints.",
     "choices": [
-      "ahead",
-      "front",
-      "forward",
-      "after"
+      "response",
+      "resource",
+      "payment",
+      "reduction"
     ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'Look forward to' is a fixed expression for expecting something with pleasure."
-  },
-  {
-    "id": "p5-2891",
-    "sentence": "Do you have a ___ for me to sign?",
-    "choices": [
-      "pan",
-      "pin",
-      "pen",
-      "pit"
-    ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "We sign with a 'pen'."
+    "explanation": "A 'response to complaints' is a reply or action. The other nouns do not take 'to complaints'."
+  },
+  {
+    "id": "p5-3077",
+    "sentence": "We received ___ applications than we had expected, so we extended the deadline.",
+    "choices": [
+      "fewer",
+      "less",
+      "lesser",
+      "least"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'Fewer' is used with countable nouns such as 'applications'. 'Less' is for uncountable nouns."
+  },
+  {
+    "id": "p5-3078",
+    "sentence": "Neither of the two proposals ___ a detailed budget.",
+    "choices": [
+      "are including",
+      "have included",
+      "to include",
+      "includes"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'Neither of' takes a singular verb in formal usage. The other choices are plural or the wrong form."
+  },
+  {
+    "id": "p5-3079",
+    "sentence": "To ___ costs, the company has frozen all hiring.",
+    "choices": [
+      "contain",
+      "expand",
+      "overspend",
+      "widen"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "'Contain costs' means 'keep them under control'. 'Expand' would increase them, and 'overspend' and 'widen' do not fit."
   },
   {
     "id": "p5-2869",
     "sentence": "The meeting was ___ because the manager was out of town.",
     "choices": [
-      "positioned",
+      "attended",
       "postponed",
-      "possessed",
-      "posted"
+      "announced",
+      "recorded"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "To 'postpone' is to move something to a later time."
+    "explanation": "'Postponed' means 'moved to a later time', which fits the manager's absence. The other verbs do not give a reason connected to the manager being away."
   },
   {
-    "id": "p5-2916",
-    "sentence": "When I arrived, the meeting ___ already begun.",
+    "id": "p5-3080",
+    "sentence": "The hotel staff were extremely ___ to guests with young children.",
     "choices": [
-      "has",
-      "had",
-      "was",
-      "have"
+      "accommodate",
+      "accommodation",
+      "accommodated",
+      "accommodating"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "category": "grammar",
-    "explanation": "The past perfect 'had begun' shows an earlier action."
+    "explanation": "An adjective is needed after 'extremely'. 'Accommodating' means 'helpful in meeting someone's needs'."
   },
   {
     "id": "p5-2420",
@@ -173,26 +173,26 @@
     "sentence": "She was ___ from her duties pending the outcome of the internal investigation.",
     "choices": [
       "suspicious",
-      "suspected",
+      "promoted",
       "suspended",
-      "suspenseful"
+      "praised"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "Suspended from duties means temporarily removed. Suspected, suspicious and suspenseful do not take from duties."
+    "explanation": "'Suspended from her duties' means 'temporarily removed from work'. Suspicious describes a feeling, and promoted and praised do not fit with an investigation."
   },
   {
-    "id": "p5-2963",
-    "sentence": "The ___ of our new office is near the harbor.",
+    "id": "p5-3081",
+    "sentence": "Several ___ were made to the original design before production started.",
     "choices": [
-      "locker",
-      "lecture",
-      "league",
-      "location"
+      "modifications",
+      "motivations",
+      "qualifications",
+      "mortgages"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "The 'location' is the place."
+    "explanation": "'Modifications' are small changes. The other nouns do not describe changes to a design."
   },
   {
     "id": "p5-2082",
@@ -208,17 +208,17 @@
     "explanation": "Adjacent to means right next to something. Adhesive means sticky, apparent means obvious, and adept means skilful, so none of them can describe a building's position relative to a station."
   },
   {
-    "id": "p5-2725",
-    "sentence": "Staff who work overtime receive extra ___.",
+    "id": "p5-3082",
+    "sentence": "Because of the circumstances, the hotel agreed to ___ the late-cancellation fee.",
     "choices": [
-      "pace",
-      "pay",
-      "pad",
-      "pen"
+      "double",
+      "dispute",
+      "itemise",
+      "waive"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "'Extra pay' is money for additional hours worked."
+    "explanation": "'Waive a fee' means 'agree not to charge it'. The other verbs do not fit with an agreement made because of the circumstances."
   },
   {
     "id": "p5-2992",
@@ -260,30 +260,30 @@
     "explanation": "A past perfect continuous shows a duration before a past event. The others use present or future tenses."
   },
   {
-    "id": "p5-2731",
-    "sentence": "The ___ was held in the main hall of the hotel.",
+    "id": "p5-3083",
+    "sentence": "The new role will ___ some travel abroad.",
     "choices": [
-      "banquet",
-      "bandage",
-      "bargain",
-      "barrel"
+      "require",
+      "resign",
+      "remind",
+      "disappoint"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "A 'banquet' is a formal dinner for many guests."
+    "explanation": "'Require' means 'make necessary'. The other verbs do not take 'travel' as an object in this sense."
   },
   {
-    "id": "p5-2935",
-    "sentence": "We need someone ___ can speak Japanese.",
+    "id": "p5-3084",
+    "sentence": "Ms. Roth, ___ is also a trained accountant, leads the marketing team.",
     "choices": [
       "whom",
-      "who",
       "whose",
-      "which"
+      "which",
+      "who"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'Who' is the relative pronoun for a person as the subject."
+    "explanation": "'Who' is the subject of 'is' and refers to a person. 'Whom' is the object form and 'whose' shows possession."
   },
   {
     "id": "p5-1442",
@@ -312,43 +312,43 @@
     "explanation": "A number of is followed by a plural verb because it means several. Has and is are singular, and being is not a finite verb."
   },
   {
-    "id": "p5-2876",
-    "sentence": "The bank ___ to lend us the money.",
+    "id": "p5-3085",
+    "sentence": "After a six-month trial, she was offered a ___ position in the Singapore office.",
     "choices": [
-      "agreeing",
-      "agreeable",
-      "agreement",
-      "agreed"
+      "permanent",
+      "perpetual",
+      "medical",
+      "verbal"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Agreed to lend' is the correct form."
+    "explanation": "A 'permanent position' is a job with no end date. 'Perpetual', 'medical' and 'verbal' do not describe a job offer."
   },
   {
     "id": "p5-2855",
     "sentence": "We would be ___ if you could reply by Monday.",
     "choices": [
-      "graceful",
-      "gradual",
+      "reluctant",
+      "anxious",
       "grateful",
-      "grateful for"
+      "responsible"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "'Grateful' means thankful, used in polite requests."
+    "explanation": "'Be grateful if' is the polite request structure meaning 'would appreciate it'. Reluctant, anxious and responsible do not fit with 'if you could reply'."
   },
   {
-    "id": "p5-2977",
-    "sentence": "The customer asked to speak with a ___.",
+    "id": "p5-3086",
+    "sentence": "City inspectors will ___ the new safety rules starting next month.",
     "choices": [
-      "supervision",
-      "supply",
-      "supper",
-      "supervisor"
+      "enlarge",
+      "enforce",
+      "restore",
+      "entertain"
     ],
-    "answerIndex": 3,
+    "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "A 'supervisor' is a person in charge of staff."
+    "explanation": "'Enforce' means 'make people obey a rule'. The other verbs do not take 'rules' as an object in this sense."
   },
   {
     "id": "p5-2487",
@@ -364,30 +364,30 @@
     "explanation": "After 'until' in a future context, the present perfect shows the review is complete beforehand. 'Will finish' and 'would finish' put a future modal in the time clause, and 'finished' is a past form that clashes with 'will not release'."
   },
   {
-    "id": "p5-2730",
-    "sentence": "The company ___ its employees with health insurance.",
+    "id": "p5-3087",
+    "sentence": "Every meeting room is ___ with a projector and a video-conferencing system.",
     "choices": [
-      "prevents",
-      "protests",
-      "provides",
-      "pretends"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "'Provides ... with' means gives something needed."
-  },
-  {
-    "id": "p5-2966",
-    "sentence": "The product is ___ in three colors.",
-    "choices": [
-      "avoidable",
-      "able",
-      "aware",
-      "available"
+      "covered",
+      "assigned",
+      "enrolled",
+      "equipped"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "'Available' means that you can get it."
+    "explanation": "'Equipped with' means 'provided with equipment'. The other verbs do not take 'with' in this sense."
+  },
+  {
+    "id": "p5-3088",
+    "sentence": "We have a three-hour ___ in Frankfurt before the connecting flight.",
+    "choices": [
+      "layover",
+      "lawsuit",
+      "layout",
+      "landmark"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "A 'layover' is a stop between two flights. The other nouns do not describe a stop on a journey."
   },
   {
     "id": "p5-2815",
@@ -403,30 +403,30 @@
     "explanation": "'Such a + adjective + noun + that' shows a result."
   },
   {
-    "id": "p5-2755",
-    "sentence": "Our ___ is to provide the best service in the industry.",
+    "id": "p5-3089",
+    "sentence": "The hotel is ___ located for visitors to the trade fair.",
     "choices": [
-      "gate",
-      "grain",
-      "goal",
-      "grade"
+      "narrowly",
+      "ideally",
+      "hardly",
+      "barely"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "A 'goal' is an aim."
+    "explanation": "'Ideally located' means 'in a perfect position'. The other adverbs have negative or limiting meanings."
   },
   {
-    "id": "p5-2905",
-    "sentence": "Ms. Davis is the ___ of the human resources department.",
+    "id": "p5-3090",
+    "sentence": "The company's ___ to quality has earned it several industry awards.",
     "choices": [
-      "hand",
-      "heap",
-      "heel",
-      "head"
+      "commission",
+      "reaction",
+      "reputation",
+      "commitment"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "The 'head' is the person who leads a department."
+    "explanation": "'Commitment to quality' means 'dedication to it'. A commission is a fee or an official task, and a reputation or a reaction does not take 'to quality'."
   },
   {
     "id": "p5-2908",
@@ -442,17 +442,17 @@
     "explanation": "'Boring' describes the seminar; 'bored' would describe the people's feeling."
   },
   {
-    "id": "p5-2853",
-    "sentence": "We need to ___ a solution to this problem quickly.",
+    "id": "p5-3091",
+    "sentence": "We should ___ a backup plan in case the supplier cannot deliver on time.",
     "choices": [
-      "feed",
-      "fill",
-      "fold",
-      "find"
+      "devise",
+      "devote",
+      "abandon",
+      "inherit"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Find a solution' is the natural collocation."
+    "explanation": "'Devise a plan' means 'invent one'. 'Devote' needs 'to', and 'abandon' and 'inherit' do not fit a plan made in case of a problem."
   },
   {
     "id": "p5-2693",
@@ -494,29 +494,29 @@
     "explanation": "The passive 'has been interviewed' is needed."
   },
   {
-    "id": "p5-2813",
-    "sentence": "It was such a ___ presentation that everyone applauded.",
+    "id": "p5-3092",
+    "sentence": "The speaker, together with two assistants, ___ a presentation at noon.",
     "choices": [
-      "well",
-      "better",
-      "good",
-      "best"
+      "are giving",
+      "is giving",
+      "were giving",
+      "give"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "category": "grammar",
-    "explanation": "An adjective is needed before the noun 'presentation'."
+    "explanation": "The subject is 'the speaker', which is singular; 'together with' does not make it plural."
   },
   {
-    "id": "p5-2936",
-    "sentence": "He asked ___ the meeting would start.",
+    "id": "p5-3093",
+    "sentence": "All employees, ___ of their rank, must wear safety goggles in the workshop.",
     "choices": [
-      "when",
-      "whose",
-      "to",
-      "than"
+      "regarding",
+      "regarded",
+      "regards",
+      "regardless"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'When' introduces an indirect question."
+    "explanation": "'Regardless of' is the fixed phrase meaning 'whatever'. The other forms are not used with 'of' in this way."
   }
 ]

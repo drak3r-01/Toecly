@@ -4,13 +4,13 @@
     "sentence": "Her ___ to the company has been recognized with an award.",
     "choices": [
       "contribution",
-      "contraction",
-      "contest",
-      "contact"
+      "complaint",
+      "absence",
+      "hesitation"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "A 'contribution' is what someone gives or does to help."
+    "explanation": "A 'contribution to the company' is something given or done to help it, and awards recognise it. A complaint, an absence or a hesitation would not be rewarded."
   },
   {
     "id": "p5-2497",
@@ -26,43 +26,43 @@
     "explanation": "An adverb is needed to modify the adjective 'stable', so 'remarkably' fits. 'Remarkable' is an adjective that cannot modify another adjective, 'remarked' is a past verb form, and 'remark' is a noun or verb."
   },
   {
-    "id": "p5-2690",
-    "sentence": "The company will ___ a new product next month.",
+    "id": "p5-3019",
+    "sentence": "The firm signed a five-year ___ on the downtown office space.",
     "choices": [
-      "burn",
-      "launch",
-      "attach",
-      "wander"
+      "loan",
+      "lien",
+      "lease",
+      "levy"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "'Launch' means to introduce a new product to the market. The other verbs do not collocate with 'product' here."
+    "explanation": "A 'lease' is a contract to rent property. A loan is borrowed money, and the others are legal or tax terms."
   },
   {
-    "id": "p5-2994",
-    "sentence": "She has ___ finished the report, so you can read it now.",
+    "id": "p5-3020",
+    "sentence": "Many users have difficulty ___ the online form.",
     "choices": [
-      "yet",
-      "already",
-      "still",
-      "ever"
+      "to complete",
+      "complete",
+      "completing",
+      "completed"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'Already' is used in positive present perfect sentences."
+    "explanation": "'Have difficulty' is followed by a gerund. The infinitive and the other forms are not used."
   },
   {
-    "id": "p5-2605",
-    "sentence": "Please send the documents to ___ as soon as possible.",
+    "id": "p5-3021",
+    "sentence": "The supervisor recommended ___ the report before submitting it.",
     "choices": [
-      "I",
-      "me",
-      "my",
-      "mine"
+      "to proofread",
+      "proofread",
+      "proofreading",
+      "to proofreading"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "category": "grammar",
-    "explanation": "After the preposition 'to' we need the object pronoun 'me'. 'I' is a subject, 'my' a possessive adjective and 'mine' a possessive pronoun."
+    "explanation": "'Recommend' is followed by a gerund when there is no object. The infinitive forms do not follow this verb."
   },
   {
     "id": "p5-2477",
@@ -78,17 +78,17 @@
     "explanation": "'Be tempted to' takes an infinitive. 'Selling' and 'sell' cannot follow 'tempted' directly, and 'to selling' wrongly treats 'to' as a preposition."
   },
   {
-    "id": "p5-2913",
-    "sentence": "They have already ___ the files to the client.",
+    "id": "p5-3022",
+    "sentence": "The sales figures, as well as the forecast, ___ presented at the meeting.",
     "choices": [
-      "send",
-      "sending",
-      "sent",
-      "sends"
+      "was",
+      "is",
+      "has",
+      "were"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "category": "grammar",
-    "explanation": "After 'have already', a past participle is needed."
+    "explanation": "The subject is 'sales figures', which is plural; 'as well as' does not change it. 'Was', 'is' and 'has' are singular."
   },
   {
     "id": "p5-1696",
@@ -117,17 +117,17 @@
     "explanation": "'Inconvenience' is the trouble caused by a problem, a polite word in apologies."
   },
   {
-    "id": "p5-2943",
-    "sentence": "I look forward to ___ from you.",
+    "id": "p5-3023",
+    "sentence": "The firm is accustomed ___ tight deadlines from its largest clients.",
     "choices": [
-      "hearing",
-      "hear",
-      "heard",
-      "be hearing"
+      "with",
+      "for",
+      "to",
+      "at"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'Look forward to' is followed by -ing."
+    "explanation": "'Be accustomed to' is the fixed phrase meaning 'used to'. The other prepositions do not form it."
   },
   {
     "id": "p5-2639",
@@ -156,17 +156,17 @@
     "explanation": "An adverb is needed to modify the participle 'written': 'clearly'."
   },
   {
-    "id": "p5-2790",
-    "sentence": "The office ___ I work is on the fourth floor.",
+    "id": "p5-3024",
+    "sentence": "Candidates must be ___ to work in any of our European offices.",
     "choices": [
-      "where",
-      "who",
-      "what",
-      "whom"
+      "willingly",
+      "willingness",
+      "willing",
+      "will"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'Where' refers to a place."
+    "explanation": "'Be willing to' is the standard adjective pattern. 'Willingly' is an adverb and 'willingness' a noun."
   },
   {
     "id": "p5-2682",
@@ -182,56 +182,56 @@
     "explanation": "'Thank someone for something' is the fixed pattern."
   },
   {
-    "id": "p5-2844",
-    "sentence": "Please let me ___ if you need help.",
+    "id": "p5-3025",
+    "sentence": "The two firms signed the agreement ___ the presence of a lawyer.",
     "choices": [
-      "know",
-      "to know",
-      "knowing",
-      "known"
+      "in",
+      "at",
+      "on",
+      "by"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "After 'let me', use the base form."
+    "explanation": "'In the presence of' is the fixed phrase. The other prepositions do not form it."
   },
   {
-    "id": "p5-2697",
-    "sentence": "Please keep the ___ as proof of purchase.",
+    "id": "p5-3026",
+    "sentence": "The company accepts no ___ for items left in the cloakroom.",
     "choices": [
-      "recipe",
-      "region",
-      "recess",
-      "receipt"
+      "likelihood",
+      "liberty",
+      "literacy",
+      "liability"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "A 'receipt' is the paper proof of payment."
+    "explanation": "'Accept no liability' means 'not be legally responsible'. The other nouns do not fit."
   },
   {
-    "id": "p5-2877",
-    "sentence": "Our company ___ more than 2,000 people worldwide.",
+    "id": "p5-3027",
+    "sentence": "The project suffered a serious ___ when the main supplier went bankrupt.",
     "choices": [
-      "enjoys",
-      "employs",
-      "enters",
-      "encloses"
+      "settlement",
+      "setback",
+      "upturn",
+      "landmark"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "A company 'employs' people."
+    "explanation": "A 'setback' is a problem that delays progress. A settlement is an agreement, an upturn is an improvement, and a landmark is a notable place."
   },
   {
-    "id": "p5-2968",
-    "sentence": "The restaurant is ___ for its fresh seafood.",
+    "id": "p5-3028",
+    "sentence": "Several firms have ___ their head offices to cheaper cities.",
     "choices": [
-      "popularly",
-      "popular",
-      "popularity",
-      "populate"
+      "recalled",
+      "redecorated",
+      "relocated",
+      "reserved"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "An adjective is needed after 'is': 'popular'."
+    "explanation": "'Relocate' means 'move to a new place'. 'Recalled', 'redecorated' and 'reserved' do not describe moving an office."
   },
   {
     "id": "p5-1749",
@@ -286,17 +286,17 @@
     "explanation": "A 'summary' is a short version of the main points."
   },
   {
-    "id": "p5-2732",
-    "sentence": "Please speak to the ___ if you have a problem with your room.",
+    "id": "p5-3029",
+    "sentence": "We apologise, but the item you ordered is currently ___.",
     "choices": [
-      "receptionist",
-      "reporter",
-      "reviewer",
-      "resident"
+      "unavailable",
+      "unreliable",
+      "unable",
+      "expensive"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "A 'receptionist' works at the front desk of a hotel or office."
+    "explanation": "'Unavailable' means 'not in stock'. 'Unreliable' and 'expensive' do not fit an apology about an order, and 'unable' describes people."
   },
   {
     "id": "p5-2510",
@@ -312,17 +312,17 @@
     "explanation": "'Worth' is followed by a gerund. 'To consider' and 'consider' are infinitive forms, and 'considered' is a past participle that cannot follow 'worth'."
   },
   {
-    "id": "p5-2975",
-    "sentence": "The company's new policy ___ remote work.",
+    "id": "p5-3030",
+    "sentence": "Many firms ___ their customer support to overseas call centres.",
     "choices": [
-      "allocates",
-      "allies",
-      "allows",
-      "alerts"
+      "outweigh",
+      "reduce",
+      "undervalue",
+      "outsource"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "To 'allow' something is to permit it."
+    "explanation": "'Outsource' means 'give work to an outside company'. The other verbs do not take 'support' as an object in this sense."
   },
   {
     "id": "p5-2521",
@@ -338,17 +338,17 @@
     "explanation": "Adjourn means to break off a meeting to resume at a later time. Dismiss cannot take 'until Monday', conclude means to end for good, and abolish means to do away with an institution."
   },
   {
-    "id": "p5-2801",
-    "sentence": "A number of customers ___ complained about the delay.",
+    "id": "p5-3031",
+    "sentence": "The new software is powerful; ___, it requires some training before staff can use it well.",
     "choices": [
-      "has",
-      "have",
-      "is",
-      "was"
+      "moreover",
+      "however",
+      "therefore",
+      "likewise"
     ],
     "answerIndex": 1,
     "category": "grammar",
-    "explanation": "'A number of' takes a plural verb."
+    "explanation": "'However' marks the contrast between the strength and the difficulty. 'Moreover' and 'likewise' add similar ideas, and 'therefore' gives a result."
   },
   {
     "id": "p5-2895",
@@ -364,17 +364,17 @@
     "explanation": "To 'summarize' is to repeat the main points briefly."
   },
   {
-    "id": "p5-2687",
-    "sentence": "Our flight leaves ___ 7 a.m., so we must be at the airport early.",
+    "id": "p5-3032",
+    "sentence": "___ the contract carefully, she noticed an error in clause six.",
     "choices": [
-      "in",
-      "at",
-      "on",
-      "for"
+      "Read",
+      "Being read",
+      "Reading",
+      "Reads"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "category": "grammar",
-    "explanation": "Use 'at' with a precise time."
+    "explanation": "A present participle clause shows two actions by the same person at the same time. 'Read' and 'being read' do not fit."
   },
   {
     "id": "p5-2525",
@@ -390,17 +390,17 @@
     "explanation": "Compatible with means able to work together without problems. Suitable, adequate and appropriate take 'for' or 'to' rather than 'with', so none can be followed by 'with our software'."
   },
   {
-    "id": "p5-2726",
-    "sentence": "The train to the airport runs ___ every fifteen minutes.",
+    "id": "p5-3033",
+    "sentence": "The team worked overtime to ___ the deadline for the product launch.",
     "choices": [
-      "previously",
-      "rarely",
-      "frequently",
-      "hardly"
+      "meet",
+      "catch",
+      "follow",
+      "hold"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Every fifteen minutes' means the service is frequent."
+    "explanation": "'Meet a deadline' is the standard collocation. The other verbs do not collocate with 'deadline'."
   },
   {
     "id": "p5-2722",
@@ -416,17 +416,17 @@
     "explanation": "A 'policy' is a rule set by an organization."
   },
   {
-    "id": "p5-2780",
-    "sentence": "The company is ___ for new office space downtown.",
+    "id": "p5-3034",
+    "sentence": "The retailer will ___ its loyalty app in all stores by June.",
     "choices": [
-      "settling",
-      "searching",
-      "scoring",
-      "shaking"
+      "roll up",
+      "roll over",
+      "roll back",
+      "roll out"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "'Searching for' means looking for."
+    "explanation": "'Roll out' means 'introduce gradually'. 'Roll back' means to reverse, and the others do not fit."
   },
   {
     "id": "p5-2945",
@@ -468,30 +468,30 @@
     "explanation": "'Manage' is followed by 'to + verb'."
   },
   {
-    "id": "p5-2679",
-    "sentence": "The new employee will ___ next Monday.",
+    "id": "p5-3035",
+    "sentence": "The board turned ___ the offer because the price was too high.",
     "choices": [
-      "starts",
-      "starting",
-      "started",
-      "start"
+      "off",
+      "down",
+      "out",
+      "up"
     ],
-    "answerIndex": 3,
+    "answerIndex": 1,
     "category": "grammar",
-    "explanation": "After 'will', the base form is used."
+    "explanation": "'Turn down' means 'refuse'. 'Turn off' and 'turn out' have other meanings, and 'turn up' means 'arrive'."
   },
   {
-    "id": "p5-2616",
-    "sentence": "The shop is open ___ Monday to Saturday.",
+    "id": "p5-3036",
+    "sentence": "There is no point in ___ more money on advertising this year.",
     "choices": [
-      "since",
-      "by",
-      "during",
-      "from"
+      "to spend",
+      "spend",
+      "spending",
+      "spent"
     ],
-    "answerIndex": 3,
+    "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'From ... to ...' gives the start and end of a period. The other prepositions do not pair with 'to' here."
+    "explanation": "'There is no point in' is followed by a gerund."
   },
   {
     "id": "p5-1440",

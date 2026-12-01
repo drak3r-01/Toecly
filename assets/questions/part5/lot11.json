@@ -1,29 +1,29 @@
 [
   {
-    "id": "p5-2738",
-    "sentence": "The ___ will be held in the conference room at noon.",
+    "id": "p5-3188",
+    "sentence": "Volunteers will ___ leaflets to every household in the district.",
     "choices": [
-      "luncheon",
-      "lantern",
-      "ladder",
-      "landing"
+      "distribute",
+      "describe",
+      "demonstrate",
+      "delegate"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "A 'luncheon' is a formal lunch event."
+    "explanation": "'Distribute' means 'give out to many people'. 'Describe', 'delegate' and 'demonstrate' do not take 'leaflets to every household' in this sense."
   },
   {
-    "id": "p5-2777",
-    "sentence": "Our team is ___ for handling customer complaints.",
+    "id": "p5-3189",
+    "sentence": "The new software will ___ the process of approving expenses.",
     "choices": [
-      "responded",
-      "responsibly",
-      "responsible",
-      "responsibility"
+      "streamline",
+      "stretch",
+      "reverse",
+      "duplicate"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Responsible for' means in charge of."
+    "explanation": "'Streamline' means 'make more efficient'. The other verbs do not describe simplifying a process."
   },
   {
     "id": "p5-2930",
@@ -39,17 +39,17 @@
     "explanation": "'Whether ... or ...' presents two options."
   },
   {
-    "id": "p5-2759",
-    "sentence": "We're sorry, but the item you ordered is out of ___.",
+    "id": "p5-3190",
+    "sentence": "The printer promises a two-day ___ on all standard orders.",
     "choices": [
-      "stock",
-      "state",
-      "stage",
-      "step"
+      "turnover",
+      "brochure",
+      "turnaround",
+      "specification"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "'Out of stock' means not available in the store."
+    "explanation": "'Turnaround' is the time needed to complete an order. Turnover is sales or staff leaving, a brochure is a leaflet, and a specification is a detailed description."
   },
   {
     "id": "p5-1357",
@@ -65,17 +65,17 @@
     "explanation": "'Lessen reliance' means reduce. 'Lesson' is a noun, 'loosen' means slacken, and 'lighten' means make less heavy."
   },
   {
-    "id": "p5-2692",
-    "sentence": "The hotel offers free ___ to the airport.",
+    "id": "p5-3191",
+    "sentence": "It is ___ that prices will fall before the end of the year.",
     "choices": [
-      "education",
-      "decoration",
-      "transportation",
-      "imagination"
+      "unlikely",
+      "unlike",
+      "unable",
+      "unaware"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Transportation' (a shuttle service) fits a hotel offering airport transfers."
+    "explanation": "'It is unlikely that' means 'it probably will not happen'. The other adjectives do not follow 'It is' with a 'that' clause."
   },
   {
     "id": "p5-2979",
@@ -91,17 +91,17 @@
     "explanation": "To 'improve' a strategy is to make it better."
   },
   {
-    "id": "p5-2831",
-    "sentence": "She was ___ by her colleagues for her excellent work.",
+    "id": "p5-3192",
+    "sentence": "Once the contract ___, the work can begin.",
     "choices": [
-      "praising",
-      "praise",
-      "praised",
-      "to praise"
+      "will sign",
+      "signing",
+      "is signed",
+      "signs"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "A passive is needed: 'was praised'."
+    "explanation": "After 'once', a present form is used for a future event, and the passive is needed because the contract is the object."
   },
   {
     "id": "p5-2701",
@@ -169,17 +169,17 @@
     "explanation": "A power outage is a period without electricity. An outbreak is a sudden occurrence of disease, an outcry is a public protest, and an outlay is a sum spent, so none of them is a loss of power."
   },
   {
-    "id": "p5-2883",
-    "sentence": "Customers are asked to ___ their comments on the form.",
+    "id": "p5-3193",
+    "sentence": "A ___ in the printer caused the brochures to arrive late.",
     "choices": [
-      "wrap",
-      "weigh",
-      "wipe",
-      "write"
+      "rumour",
+      "malfunction",
+      "anniversary",
+      "disagreement"
     ],
-    "answerIndex": 3,
+    "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "We 'write' comments on a form."
+    "explanation": "A 'malfunction' is a failure of a machine. A rumour, an anniversary or a disagreement is not something that happens in a printer."
   },
   {
     "id": "p5-2492",
@@ -195,30 +195,30 @@
     "explanation": "'Entitled to' means having a right to something. 'Eligible' takes 'for' before a noun, 'qualified' takes 'for' or an infinitive, and 'permitted' takes an infinitive or a direct object, so none can precede 'to an additional week'."
   },
   {
-    "id": "p5-2624",
-    "sentence": "He is interested ___ the sales manager position.",
+    "id": "p5-3194",
+    "sentence": "Employees are expected to complete the forms ___ without help from supervisors.",
     "choices": [
-      "at",
-      "in",
-      "for",
-      "on"
+      "themselves",
+      "them",
+      "theirs",
+      "their own"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'Interested in' is the fixed phrase."
+    "explanation": "A reflexive pronoun emphasises that the employees do the work on their own. The other forms cannot be used this way."
   },
   {
-    "id": "p5-2620",
-    "sentence": "She asked me ___ I had finished the invoice.",
+    "id": "p5-3195",
+    "sentence": "___ you have any difficulty logging in, please call the help desk.",
     "choices": [
-      "what",
-      "if",
-      "which",
-      "whose"
+      "Would",
+      "Had",
+      "Should",
+      "Did"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'If' introduces an indirect yes/no question. The other words need a noun or a different structure."
+    "explanation": "'Should you have' is a formal inverted condition meaning 'if you have'. The other auxiliaries do not form a present or future condition this way."
   },
   {
     "id": "p5-1830",
@@ -247,30 +247,30 @@
     "explanation": "An 'itinerary' is the planned route and schedule of a journey. An 'agenda' lists items for a meeting, a 'manifest' lists cargo or passengers, and a 'prospectus' is a document describing a school or investment, not a personal travel plan."
   },
   {
-    "id": "p5-2602",
-    "sentence": "Ms. Lee has worked for this company ___ 2015.",
+    "id": "p5-3196",
+    "sentence": "___ of the information in the report is out of date.",
     "choices": [
-      "for",
-      "during",
-      "since",
-      "from"
+      "Many",
+      "Much",
+      "Few",
+      "Several"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "category": "grammar",
-    "explanation": "'Since' is used with a starting point in time (2015) and the present perfect. 'For' needs a length of time; 'during' and 'from' do not fit the present perfect here."
+    "explanation": "'Information' is uncountable, so 'much' is needed. The other quantifiers go with countable plural nouns."
   },
   {
-    "id": "p5-2888",
-    "sentence": "The firm is ___ to hire two more people.",
+    "id": "p5-3197",
+    "sentence": "The restaurant is known for its ___ service and elegant décor.",
     "choices": [
-      "playing",
-      "placing",
-      "planning",
-      "pleasing"
+      "impeccable",
+      "impartial",
+      "ordinary",
+      "unprofessional"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Planning to' means intending to."
+    "explanation": "'Impeccable' means 'perfect'. The other adjectives do not describe praiseworthy service."
   },
   {
     "id": "p5-2207",
@@ -299,17 +299,17 @@
     "explanation": "A courtesy car is a free vehicle lent to a customer. Polite, civil and gracious are adjectives describing manners and cannot describe a car in this way."
   },
   {
-    "id": "p5-2747",
-    "sentence": "The ___ of the road will cause traffic delays this week.",
+    "id": "p5-3198",
+    "sentence": "Several factors ___ to the fall in sales.",
     "choices": [
-      "repute",
-      "repair",
-      "reward",
-      "relief"
+      "distributed",
+      "attributed",
+      "contributed",
+      "subtracted"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "'Repair' of a road causes delays."
+    "explanation": "'Contribute to' means 'help cause'. 'Attributed' would need a passive structure, and the others do not take 'to' with this meaning."
   },
   {
     "id": "p5-2636",
@@ -338,82 +338,82 @@
     "explanation": "The past perfect continuous shows an action in progress before the power cut."
   },
   {
-    "id": "p5-2749",
-    "sentence": "The ___ is responsible for ordering office supplies.",
+    "id": "p5-3199",
+    "sentence": "Passengers with ___ tickets can change their flight at no extra charge.",
     "choices": [
-      "assignment",
-      "assistant",
-      "assumption",
-      "assembly"
+      "adjustable",
+      "flexible",
+      "fluid",
+      "soft"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "An 'assistant' is a person; the other nouns are not people."
+    "explanation": "A 'flexible ticket' can be changed. The other adjectives are not used for tickets."
   },
   {
-    "id": "p5-2654",
-    "sentence": "Can you tell me ___ the nearest printer is?",
+    "id": "p5-3200",
+    "sentence": "The company is known for its ___ approach to customer complaints.",
     "choices": [
-      "what",
-      "who",
-      "where",
-      "how"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'Where' introduces an indirect question about a place."
-  },
-  {
-    "id": "p5-2681",
-    "sentence": "She ___ the office at 6 p.m. every day.",
-    "choices": [
-      "leaves",
-      "leave",
-      "is leave",
-      "leaving"
+      "responsive",
+      "respond",
+      "response",
+      "responsively"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "A habit in the present simple with 'she' needs 's': 'leaves'."
+    "explanation": "An adjective is needed before 'approach'. 'Respond' is a verb, 'response' is a noun and 'responsively' is an adverb."
   },
   {
-    "id": "p5-2920",
-    "sentence": "They have lived here ___ ten years.",
+    "id": "p5-3201",
+    "sentence": "On the way to the meeting, he stopped ___ a coffee.",
     "choices": [
-      "at",
-      "in",
-      "for",
-      "by"
+      "buying",
+      "buy",
+      "to buy",
+      "bought"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'For' is used with a length of time."
+    "explanation": "'Stop to' plus a verb gives the purpose of stopping. 'Stop buying' would mean he quit the habit."
   },
   {
-    "id": "p5-2845",
-    "sentence": "My manager made me ___ the report again.",
+    "id": "p5-3202",
+    "sentence": "Had we known about the delay, we ___ another carrier.",
     "choices": [
-      "to redo",
-      "redoing",
-      "redone",
-      "redo"
+      "will choose",
+      "would have chosen",
+      "chose",
+      "would choose"
     ],
-    "answerIndex": 3,
+    "answerIndex": 1,
     "category": "grammar",
-    "explanation": "After 'made me', use the base form."
+    "explanation": "'Had we known' is an inverted past unreal condition, so the result clause needs 'would have' plus a past participle."
   },
   {
-    "id": "p5-2710",
-    "sentence": "The shipment will ___ at the port on Wednesday.",
+    "id": "p5-3203",
+    "sentence": "Applications received ___ the closing date will not be considered.",
     "choices": [
-      "arrange",
-      "argue",
-      "apply",
-      "arrive"
+      "after",
+      "until",
+      "during",
+      "within"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'After' marks a point later than the deadline. 'Until' and 'during' do not fit with 'received', and 'within' needs a period."
+  },
+  {
+    "id": "p5-3204",
+    "sentence": "The workshop aims to ___ employees' presentation skills.",
+    "choices": [
+      "enlist",
+      "endure",
+      "enhance",
+      "enclose"
+    ],
+    "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "A shipment 'arrives' at a place. 'Arrange' and 'argue' need different objects; 'approach' needs a direct object."
+    "explanation": "'Enhance' means 'improve'. 'Enlist' means to recruit, 'endure' means to tolerate, and 'enclose' means to put inside an envelope."
   },
   {
     "id": "p5-2719",
@@ -442,17 +442,17 @@
     "explanation": "A 'warranty' is a guarantee that covers repairs."
   },
   {
-    "id": "p5-2928",
-    "sentence": "Check the figures ___ you send the report.",
+    "id": "p5-3205",
+    "sentence": "The seminar was cancelled ___ a lack of registrations.",
     "choices": [
-      "before",
-      "during",
-      "since",
-      "unless"
+      "because",
+      "due to",
+      "so",
+      "despite"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "category": "grammar",
-    "explanation": "'Before' is followed by a clause here."
+    "explanation": "'Due to' is followed by a noun phrase and gives the cause. 'Because' and 'so' need a clause, and 'despite' gives the wrong meaning."
   },
   {
     "id": "p5-1333",
@@ -481,17 +481,17 @@
     "explanation": "'Mustn't' expresses prohibition."
   },
   {
-    "id": "p5-2854",
-    "sentence": "The ___ will take place at the Grand Hotel on Friday.",
+    "id": "p5-3206",
+    "sentence": "All new staff sign a ___ agreement to protect client information.",
     "choices": [
-      "confidence",
-      "conflict",
+      "confidentiality",
+      "negotiation",
       "conference",
-      "consent"
+      "insurance"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "A 'conference' is a large meeting, usually held in a hotel or hall."
+    "explanation": "A 'confidentiality agreement' keeps information secret. The other nouns do not form this fixed phrase."
   },
   {
     "id": "p5-704",
@@ -507,16 +507,16 @@
     "explanation": "Deferred means put off until a later time. Adjourned is used for meetings or hearings, while prolonged and extended mean made longer, not moved to a later date."
   },
   {
-    "id": "p5-2648",
-    "sentence": "Our office is ___ the corner of Main Street and Fifth Avenue.",
+    "id": "p5-3207",
+    "sentence": "If the supplier had delivered on time, we ___ the deadline.",
     "choices": [
-      "in",
-      "to",
-      "for",
-      "on"
+      "will meet",
+      "would meet",
+      "would have met",
+      "had met"
     ],
-    "answerIndex": 3,
+    "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'On the corner of' is the fixed expression."
+    "explanation": "A past unreal condition ('had delivered') needs 'would have' plus a past participle in the result clause."
   }
 ]

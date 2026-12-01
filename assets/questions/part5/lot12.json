@@ -1,16 +1,16 @@
 [
   {
-    "id": "p5-2667",
-    "sentence": "Please read the ___ carefully before you sign the contract.",
+    "id": "p5-3208",
+    "sentence": "The firm's decision to relocate was ___ by rising rental costs.",
     "choices": [
-      "instruct",
-      "instructions",
-      "instructive",
-      "instructed"
+      "influential",
+      "influenced",
+      "influencing",
+      "influence"
     ],
     "answerIndex": 1,
     "category": "grammar",
-    "explanation": "A noun is needed as the object of 'read': 'instructions'."
+    "explanation": "A past participle completes the passive 'was influenced by'. 'Influential' means powerful and cannot take 'by' here."
   },
   {
     "id": "p5-1650",
@@ -26,69 +26,69 @@
     "explanation": "'Two of which' is a non-defining relative. 'them' and 'those' would create a comma splice and 'whom' is for people."
   },
   {
-    "id": "p5-2700",
-    "sentence": "Our company ___ computers to schools.",
+    "id": "p5-3209",
+    "sentence": "The flight was ___, so several passengers were offered a later departure.",
     "choices": [
-      "dominates",
-      "donates",
-      "demolishes",
-      "describes"
+      "overdrawn",
+      "outdated",
+      "overbooked",
+      "insured"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "'Overbooked' means 'more tickets were sold than seats'. 'Overdrawn' refers to a bank account, and 'outdated' and 'insured' do not fit."
+  },
+  {
+    "id": "p5-3210",
+    "sentence": "The seminar will cover topics ranging ___ budgeting to staff motivation.",
+    "choices": [
+      "of",
+      "from",
+      "in",
+      "between"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'Ranging from ... to' is the standard pattern. The other prepositions do not pair with 'to'."
+  },
+  {
+    "id": "p5-3211",
+    "sentence": "The vote in favour of the merger was ___.",
+    "choices": [
+      "anonymous",
+      "enormous",
+      "unanimous",
+      "autonomous"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "'Unanimous' means 'agreed by everyone'. 'Anonymous' means with no name, and the others do not describe a vote."
+  },
+  {
+    "id": "p5-3212",
+    "sentence": "The firm's Brazilian ___ employs two hundred people.",
+    "choices": [
+      "subscriber",
+      "subsidiary",
+      "pension",
+      "slogan"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "To 'donate' means to give for free."
+    "explanation": "A 'subsidiary' is a company owned by a larger one. The other nouns describe different roles."
   },
   {
-    "id": "p5-2658",
-    "sentence": "The new software is easy ___ use.",
+    "id": "p5-3213",
+    "sentence": "All suppliers must ___ with our environmental standards.",
     "choices": [
-      "for",
-      "at",
-      "to",
-      "of"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'Easy to use' is the correct pattern."
-  },
-  {
-    "id": "p5-2691",
-    "sentence": "Please ___ your seat belt during take-off.",
-    "choices": [
-      "paste",
-      "mend",
-      "pour",
-      "fasten"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "We 'fasten' a seat belt. The other verbs do not go with seat belts."
-  },
-  {
-    "id": "p5-2748",
-    "sentence": "We ask all visitors to ___ the building through the main entrance.",
-    "choices": [
-      "enter",
-      "enjoy",
-      "entitle",
-      "enlarge"
+      "comply",
+      "agree",
+      "adapt",
+      "abide"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "To 'enter' a building is to go inside."
-  },
-  {
-    "id": "p5-2705",
-    "sentence": "The store gives a ten percent ___ to students.",
-    "choices": [
-      "distance",
-      "district",
-      "disease",
-      "discount"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "A 'discount' is a lower price."
+    "explanation": "'Comply with' means 'obey'. 'Agree with' means to share an opinion, 'adapt to' needs 'to', and 'abide by' needs 'by'."
   },
   {
     "id": "p5-2846",
@@ -169,43 +169,43 @@
     "explanation": "Whether can be followed directly by a to-infinitive. If cannot be, that cannot introduce an infinitive, and which would need an object to choose between."
   },
   {
-    "id": "p5-2734",
-    "sentence": "The ___ of this machine is explained in the user manual.",
+    "id": "p5-3214",
+    "sentence": "Sales were ___ during the first half of the year but recovered in the autumn.",
     "choices": [
-      "operation",
-      "opposition",
-      "occasion",
-      "option"
+      "slender",
+      "slippery",
+      "sluggish",
+      "sloppy"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "'Operation' means the way a machine works."
+    "explanation": "'Sluggish' means 'slow and weak'. The other adjectives do not describe sales."
   },
   {
-    "id": "p5-2938",
-    "sentence": "Do you mind ___ the window?",
+    "id": "p5-3215",
+    "sentence": "We are committed to ___ our carbon emissions by thirty percent.",
     "choices": [
-      "opening",
-      "to open",
-      "open",
-      "opened"
+      "reduce",
+      "reduced",
+      "be reducing",
+      "reducing"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'Mind' is followed by the -ing form."
+    "explanation": "In 'committed to', 'to' is a preposition, so a gerund follows. The base form and participle are not possible."
   },
   {
-    "id": "p5-2688",
-    "sentence": "The CEO is going to ___ a speech tomorrow.",
+    "id": "p5-3216",
+    "sentence": "Her attention ___ detail makes her an excellent editor.",
     "choices": [
-      "gives",
-      "give",
-      "gave",
-      "given"
+      "on",
+      "to",
+      "for",
+      "at"
     ],
     "answerIndex": 1,
     "category": "grammar",
-    "explanation": "After 'going to', the base form is used. 'Give a speech' is a common collocation."
+    "explanation": "'Attention to detail' is the fixed phrase. The other prepositions do not collocate with 'attention' here."
   },
   {
     "id": "p5-1079",
@@ -221,17 +221,17 @@
     "explanation": "Slashed means cut sharply. Lessened is used for effects or pain, shrank is intransitive, and declined is intransitive or means refused, so none takes 'its prices' as an object."
   },
   {
-    "id": "p5-2867",
-    "sentence": "The company is ___ for its fast delivery service.",
+    "id": "p5-3217",
+    "sentence": "The bank sets a ___ of ten thousand dollars on its basic credit card.",
     "choices": [
-      "known",
-      "knowing",
-      "knowledge",
-      "knot"
+      "limit",
+      "margin",
+      "border",
+      "boundary"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Known for' means famous for."
+    "explanation": "A 'credit limit' is the maximum amount that can be spent. The other nouns do not collocate with 'credit' here."
   },
   {
     "id": "p5-2512",
@@ -260,43 +260,43 @@
     "explanation": "We 'return' a product to a store to get a refund."
   },
   {
-    "id": "p5-2971",
-    "sentence": "The ___ of the office is quiet and comfortable.",
+    "id": "p5-3218",
+    "sentence": "The ___ line was shut down for two days after the power failure.",
     "choices": [
-      "apartment",
-      "appetite",
-      "attitude",
-      "atmosphere"
+      "assistance",
+      "allowance",
+      "assembly",
+      "pension"
     ],
-    "answerIndex": 3,
+    "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "'Atmosphere' means the feeling of a place."
+    "explanation": "An 'assembly line' is where products are put together. The other nouns do not form this term."
   },
   {
-    "id": "p5-2937",
-    "sentence": "I wonder ___ they will accept our offer.",
+    "id": "p5-3219",
+    "sentence": "We had better ___ the tickets now before the price goes up.",
     "choices": [
-      "that",
-      "if",
-      "what",
-      "as"
+      "to book",
+      "booking",
+      "booked",
+      "book"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'Had better' is followed by the base form without 'to'."
+  },
+  {
+    "id": "p5-3220",
+    "sentence": "She apologized for not ___ to the email earlier.",
+    "choices": [
+      "reply",
+      "replying",
+      "replied",
+      "to reply"
     ],
     "answerIndex": 1,
     "category": "grammar",
-    "explanation": "'If' introduces an indirect yes/no question."
-  },
-  {
-    "id": "p5-2614",
-    "sentence": "The manager was pleased ___ the results of the survey.",
-    "choices": [
-      "of",
-      "on",
-      "by",
-      "with"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'Pleased with' is the usual phrase. The other prepositions do not collocate with 'pleased' in this meaning."
+    "explanation": "After a preposition ('for'), a gerund is needed. The other forms are not possible."
   },
   {
     "id": "p5-693",
@@ -312,43 +312,43 @@
     "explanation": "Dismissed as means rejected as unworthy of consideration. Refused and denied cannot be followed by 'as unrealistic', and disproved is used for a theory shown to be false."
   },
   {
-    "id": "p5-2672",
-    "sentence": "The firm hopes to ___ its market share next year.",
+    "id": "p5-3221",
+    "sentence": "Customers have ___ asked for a mobile version of the booking site.",
     "choices": [
-      "increasingly",
-      "increased",
-      "increase",
-      "increases"
+      "repeatedly",
+      "repeated",
+      "repetition",
+      "repeating"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "An adverb is needed between 'have' and the participle 'asked'. The other forms are adjective, noun and participle."
+  },
+  {
+    "id": "p5-3222",
+    "sentence": "The director refused ___ the decision despite the complaints.",
+    "choices": [
+      "reversing",
+      "reverse",
+      "to reverse",
+      "reversed"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "After 'to', use the base verb: 'to increase'."
+    "explanation": "'Refuse' is followed by an infinitive with 'to'. A gerund does not follow it."
   },
   {
-    "id": "p5-2823",
-    "sentence": "The product is made ___ recycled materials.",
+    "id": "p5-3223",
+    "sentence": "The more carefully you plan the trip, ___ problems you will have.",
     "choices": [
-      "by",
-      "at",
-      "to",
-      "from"
+      "fewer",
+      "the fewest",
+      "the few",
+      "the fewer"
     ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'Made from' is used for materials that change form."
-  },
-  {
-    "id": "p5-2814",
-    "sentence": "The printer was ___ expensive that we could not buy it.",
-    "choices": [
-      "such",
-      "so",
-      "too much",
-      "very much"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'So + adjective + that' shows a result."
+    "explanation": "The 'the ... the' structure needs a comparative with 'the'. 'Problems' is countable, so 'the fewer' is needed."
   },
   {
     "id": "p5-2851",
@@ -377,17 +377,17 @@
     "explanation": "'Lead time' is the delay between placing an order and receiving it. A 'deadline' is a final date, 'shelf life' is how long a product stays usable, and a 'stopgap' is a temporary measure."
   },
   {
-    "id": "p5-2882",
-    "sentence": "The company will ___ twenty percent of its workforce next year.",
+    "id": "p5-3224",
+    "sentence": "Only ___ staff are allowed to enter the laboratory.",
     "choices": [
-      "hire",
-      "hide",
-      "hike",
-      "hint"
+      "genuine",
+      "authorised",
+      "ambitious",
+      "unqualified"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "'Hire' means to give a job to someone."
+    "explanation": "'Authorised' means 'having official permission'. The other adjectives do not describe people allowed to enter."
   },
   {
     "id": "p5-2944",
@@ -403,56 +403,56 @@
     "explanation": "'It is time to + verb' is the pattern."
   },
   {
-    "id": "p5-2969",
-    "sentence": "Our sales have ___ by ten percent this month.",
+    "id": "p5-3225",
+    "sentence": "The customer was ___ by the repeated delays and asked to speak to a manager.",
     "choices": [
-      "dropping",
-      "drops",
-      "dropped",
-      "drop up"
+      "frustrated",
+      "flattered",
+      "fortunate",
+      "fascinated"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "'Frustrated' means 'annoyed because something does not work'. The other adjectives describe positive reactions."
+  },
+  {
+    "id": "p5-3226",
+    "sentence": "The seminar will ___ with a question-and-answer session.",
+    "choices": [
+      "conduct",
+      "depart",
+      "conclude",
+      "participate"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "'Dropped by' means decreased."
+    "explanation": "'Conclude with' means 'end with'. The other verbs do not take 'with' to show how an event ends."
   },
   {
-    "id": "p5-2886",
-    "sentence": "The restaurant has a ___ menu for lunch.",
+    "id": "p5-3227",
+    "sentence": "Mr. Gray is not only a skilled engineer but also a ___ leader.",
     "choices": [
-      "fixture",
-      "fixed",
-      "fixing",
-      "fixate"
+      "naturally",
+      "nature",
+      "naturalize",
+      "natural"
     ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "A 'fixed menu' has set dishes at a set price."
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "An adjective is needed before the noun 'leader'. The other forms are an adverb, a noun and a verb."
   },
   {
-    "id": "p5-2640",
-    "sentence": "The manager ___ the proposal and approved it at once.",
+    "id": "p5-3228",
+    "sentence": "I wish the meeting ___ so long yesterday; I missed my train.",
     "choices": [
-      "reads",
-      "read",
-      "reading",
-      "to read"
+      "didn't last",
+      "hadn't lasted",
+      "wouldn't last",
+      "doesn't last"
     ],
     "answerIndex": 1,
     "category": "grammar",
-    "explanation": "A simple past verb is needed to match 'approved': 'read' (past form)."
-  },
-  {
-    "id": "p5-2827",
-    "sentence": "She is good ___ solving problems quickly.",
-    "choices": [
-      "in",
-      "at",
-      "on",
-      "by"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'Good at' is the fixed phrase."
+    "explanation": "'Wish' about a past event needs the past perfect."
   },
   {
     "id": "p5-2531",
@@ -481,17 +481,17 @@
     "explanation": "To 'appoint' someone is to choose them for a job."
   },
   {
-    "id": "p5-2704",
-    "sentence": "Please ___ your name and address on the form.",
+    "id": "p5-3229",
+    "sentence": "The company's market ___ fell from twenty to twelve percent in two years.",
     "choices": [
-      "print",
-      "paint",
-      "point",
-      "plant"
+      "share",
+      "part",
+      "piece",
+      "portion"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "To 'print' here means to write clearly in capital letters."
+    "explanation": "'Market share' is the fixed term for a firm's percentage of sales. The other nouns do not form this term."
   },
   {
     "id": "p5-2608",
@@ -507,16 +507,16 @@
     "explanation": "'Yesterday' marks a finished moment in the past, so the simple past 'published' is correct."
   },
   {
-    "id": "p5-2828",
-    "sentence": "Our team depends ___ reliable data.",
+    "id": "p5-3230",
+    "sentence": "___ behalf of the entire board, I would like to thank you for your service.",
     "choices": [
-      "at",
-      "on",
-      "by",
-      "to"
+      "In",
+      "At",
+      "On",
+      "For"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'Depend on' is the fixed phrase."
+    "explanation": "'On behalf of' is the fixed phrase meaning 'representing'. The other prepositions do not form it."
   }
 ]

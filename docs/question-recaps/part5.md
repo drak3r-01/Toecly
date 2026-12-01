@@ -51,3 +51,30 @@
 - 396 new short questions were written (ids p5-2600 and above): common grammar (tenses, prepositions, word forms, conjunctions, relative clauses, gerund/infinitive) and everyday office, travel and customer-service vocabulary.
 - Bank is now 511 questions (286 grammar, 225 vocabulary); the correct answer is spread evenly over the four positions. Explanations never refer to option positions.
 - Next free id: p5-3000.
+
+## Evaluation against the writing guide (2026-12-01)
+- Read all items: level mostly B1/B2 and close to the real TOEIC mix, but a rough estimate puts about 35 to 40% at A2/B1 (target 25%) and 10 to 15% at C1 (target at most 20%). Next pass: add B2 and C1 items.
+- Removed p5-2634 (double key: `almost` and `just` both fit). Rewrote distractors of p5-1330 (`in view` to `in favour`) and p5-2855 (`grateful for` to `gratifying`).
+- Checks: 510 items, answer positions A 116, B 131, C 134, D 129; strictly longest 15%, strictly shortest 9%; no explanation names a position.
+- Rules now live in [docs/question-writing-guide.md](../question-writing-guide.md). Sentence length is 6 to 18 words, as the bank uses.
+
+## Rebalance toward B2 (2026-12-01, second pass)
+- Reading the whole bank again, the 2026-12-01 simplification left far more easy items than the first estimate said: about 250 of the 396 short items were basic A1/A2 prepositions, agreement and common-word vocabulary.
+- 249 of those easy items (126 grammar, 123 vocabulary) were replaced by new items (ids p5-3000 to p5-3248), placed in the same lots. Same category as the item replaced, so the bank stays at 285 grammar and 225 vocabulary.
+- New grammar items: word forms, fixed prepositions, phrasal verbs, tenses and conditionals, reduced clauses, gerund/infinitive patterns, relative pronouns, comparative structures and a few inversions and subjunctives. New vocabulary items: business collocations and verbs (finance, HR, logistics, marketing, customer service, IT, travel). No rare words, no look-alike spellings, no contract jargon.
+- About 146 easy items were kept on purpose (everyday prepositions, simple tenses, basic word forms).
+- Reading estimate of the level mix (not a measured count): A2/B1 about 25%, B2 about 58%, C1 about 17%. Answer positions A 128, B 127, C 129, D 126.
+- Every new item was solved blind by an independent reader; items with a second defensible answer were fixed.
+- Next free id: p5-3249.
+
+## Audit follow-up (2026-12-01, third pass)
+- Haiku evaluation of the rebalanced bank asked for: fewer shared-prefix distractors, C1 closer to 10 to 15%, a re-check of p5-3006 and a lower longest-answer rate.
+- Rewrote the distractors of about 50 new vocabulary items so that at most two choices share a prefix without a meaning link (for example upgrade, enforcement, equipped, setback). Where the distractor set made a second answer defensible, the set was changed again.
+- Replaced 11 niche C1 items (consignment, entail, endorse, undertake, undercut, forge, incur and the inversions `Only after`, `Seldom`, `Rarely`, `whoever`) with common B2 items.
+- p5-3006: the distractors now describe actions a survey cannot do (admires, assumes, recommends).
+- Strictly longest correct answer: 21.6% before, 15.9% after. Strictly shortest: 8.6%.
+- Reading estimate of the level mix, not a measured count: A2/B1 about 25%, B2 about 62%, C1 about 13%.
+- Every modified item was solved blind again by an independent reader.
+
+## Look-alike distractors (2026-12-01, fourth pass)
+- Rewrote the distractors of 10 older items that had visually similar spellings (p5-1733, 2727, 2760, 2766, 2855, 2869, 2872, 2903, 2906, 2972). Real word families such as expect/expected/expectation are kept, since they are normal in Part 5. Each item was solved blind again; none has a second defensible answer.

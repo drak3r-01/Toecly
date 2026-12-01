@@ -13,43 +13,43 @@
     "explanation": "'So far this year' requires the present perfect."
   },
   {
-    "id": "p5-2644",
-    "sentence": "Our department needs ___ more staff this winter.",
+    "id": "p5-3169",
+    "sentence": "I would appreciate your ___ me know by Monday.",
     "choices": [
-      "a",
-      "each",
-      "every",
-      "some"
+      "let",
+      "to let",
+      "letting",
+      "lets"
     ],
-    "answerIndex": 3,
+    "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'Some' goes with plural countable nouns. 'A', 'each' and 'every' require a singular noun."
+    "explanation": "After the possessive 'your', a gerund is used. The other forms are not possible here."
   },
   {
-    "id": "p5-2974",
-    "sentence": "The shop offers a free ___ service for large items.",
+    "id": "p5-3170",
+    "sentence": "The consultant charges a flat ___ for the whole project.",
     "choices": [
-      "deliberate",
-      "delivery",
-      "delicate",
-      "delay"
+      "fee",
+      "fare",
+      "fine",
+      "toll"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Delivery service' is a common phrase."
+    "explanation": "A 'fee' is a payment for professional services. A fare is for transport, a fine is a penalty, and a toll is for using a road."
   },
   {
-    "id": "p5-2897",
-    "sentence": "The sales ___ is leaving the company next month.",
+    "id": "p5-3171",
+    "sentence": "The sudden ___ in oil prices surprised even experienced analysts.",
     "choices": [
-      "moment",
-      "monument",
-      "manager",
-      "memory"
+      "surplus",
+      "scale",
+      "surge",
+      "shipment"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "A 'manager' is a person who works in a company."
+    "explanation": "A 'surge' is a sudden increase. A surplus is an excess, a scale is a range, and a shipment is a delivery of goods, so none describes a change in prices."
   },
   {
     "id": "p5-2475",
@@ -117,30 +117,30 @@
     "explanation": "'About' means 'approximately' before a number. The other words do not express an estimate."
   },
   {
-    "id": "p5-2848",
-    "sentence": "Where ___ you go on your last business trip?",
+    "id": "p5-3172",
+    "sentence": "The company will refund the full price ___ the product is returned within thirty days.",
     "choices": [
-      "do",
-      "did",
-      "have",
-      "are"
+      "in case",
+      "so that",
+      "even though",
+      "provided that"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "category": "grammar",
-    "explanation": "A past question uses 'did' + base form."
+    "explanation": "'Provided that' sets the condition for the refund. The other connectors express a precaution, a purpose or a contrast."
   },
   {
-    "id": "p5-2754",
-    "sentence": "A tour guide will ___ the group around the factory.",
+    "id": "p5-3173",
+    "sentence": "Three firms are ___ for the contract to build the new terminal.",
     "choices": [
-      "show",
-      "shoot",
-      "shrink",
-      "shout"
+      "competing",
+      "comparing",
+      "collecting",
+      "conducting"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Show a group around' means to guide visitors."
+    "explanation": "'Compete for a contract' means 'try to win it'. The other verbs do not take 'for' in this meaning."
   },
   {
     "id": "p5-1263",
@@ -156,17 +156,17 @@
     "explanation": "Strike a deal means to reach an agreement. Hit and knock are physical actions with no such collocation, and hammer needs 'out' to mean negotiate."
   },
   {
-    "id": "p5-2894",
-    "sentence": "Our ___ team answers questions about orders and payments.",
+    "id": "p5-3174",
+    "sentence": "The ___ audience for the magazine is women aged 25 to 40.",
     "choices": [
-      "customer sales",
-      "customs service",
-      "customer service",
-      "costume"
+      "goal",
+      "aim",
+      "target",
+      "objective"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "'Customer service' helps clients."
+    "explanation": "'Target audience' is the fixed term for the group a product is made for. The other nouns do not form this term."
   },
   {
     "id": "p5-2803",
@@ -195,17 +195,17 @@
     "explanation": "A passive is needed for the product: 'will be released'."
   },
   {
-    "id": "p5-2970",
-    "sentence": "I need to ___ an appointment with the dentist.",
+    "id": "p5-3175",
+    "sentence": "The presentation was ___ by a fire drill.",
     "choices": [
-      "do",
-      "hold",
-      "make",
-      "bring"
+      "introduced",
+      "approved",
+      "reconsidered",
+      "interrupted"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "We 'make an appointment'."
+    "explanation": "'Interrupted' means 'stopped for a time'. A presentation cannot be introduced, approved or reconsidered by a fire drill."
   },
   {
     "id": "p5-2918",
@@ -221,17 +221,17 @@
     "explanation": "A comparative adverb is needed."
   },
   {
-    "id": "p5-2919",
-    "sentence": "We should hurry; the shop closes ___ ten minutes.",
+    "id": "p5-3176",
+    "sentence": "The new policy applies ___ all full-time employees, regardless of seniority.",
     "choices": [
-      "in",
+      "to",
+      "for",
       "at",
-      "on",
-      "for"
+      "with"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'In ten minutes' means ten minutes from now."
+    "explanation": "The verb 'apply' takes 'to' when it means 'be relevant to'. The other prepositions do not collocate with it."
   },
   {
     "id": "p5-1604",
@@ -247,30 +247,30 @@
     "explanation": "'Owing to' gives the cause. The others are not suitable."
   },
   {
-    "id": "p5-2717",
-    "sentence": "The travel agent will ___ the flight and the hotel.",
+    "id": "p5-3177",
+    "sentence": "With a ___ budget, we cannot afford to hire extra staff.",
     "choices": [
-      "bake",
-      "bend",
-      "bury",
-      "book"
+      "narrow",
+      "close",
+      "tight",
+      "thin"
     ],
-    "answerIndex": 3,
+    "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "We 'book' flights and hotels, meaning we reserve them."
+    "explanation": "'Tight budget' is the fixed collocation meaning 'very limited'. The other adjectives do not collocate with 'budget'."
   },
   {
-    "id": "p5-2956",
-    "sentence": "They are ___ strike this week.",
+    "id": "p5-3178",
+    "sentence": "___ the high cost, many firms continue to invest in staff training.",
     "choices": [
-      "in",
-      "at",
-      "by",
-      "on"
+      "Although",
+      "However",
+      "Whereas",
+      "Despite"
     ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'On strike' is a fixed phrase."
+    "explanation": "'Despite' is followed by a noun phrase. 'Although' and 'whereas' need a clause, and 'however' stands on its own."
   },
   {
     "id": "p5-2901",
@@ -338,30 +338,30 @@
     "explanation": "'A proportion of the revenue' takes a singular verb. The others are plural."
   },
   {
-    "id": "p5-2618",
-    "sentence": "I would like to know ___ the train leaves.",
+    "id": "p5-3179",
+    "sentence": "The ___ of the new tax rules will affect small firms the most.",
     "choices": [
-      "what",
-      "when",
-      "who",
-      "whose"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'When' introduces a question about time. 'What', 'who' and 'whose' do not fit the sense."
-  },
-  {
-    "id": "p5-2954",
-    "sentence": "The store is open ___ Saturdays.",
-    "choices": [
-      "on",
-      "in",
-      "at",
-      "for"
+      "implementation",
+      "implement",
+      "implemented",
+      "implementing"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'On Saturdays' means every Saturday."
+    "explanation": "A noun is needed after 'the' and before 'of'. 'Implement' and 'implemented' are verb forms, and 'implementing' does not take 'the ... of' naturally."
+  },
+  {
+    "id": "p5-3180",
+    "sentence": "She said that she ___ the signed contract the following day.",
+    "choices": [
+      "will send",
+      "sends",
+      "would send",
+      "has sent"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "Reported speech after 'said' moves 'will' back to 'would'. The other forms keep the original tense."
   },
   {
     "id": "p5-2809",
@@ -390,43 +390,43 @@
     "explanation": "Follow up with someone means to contact them again to check progress. Follow on, follow out and follow around are not used with 'with you' to mean contacting someone again."
   },
   {
-    "id": "p5-2622",
-    "sentence": "Our clients appreciate ___ service.",
+    "id": "p5-3181",
+    "sentence": "The proposal, ___ by the finance team, will be discussed on Monday.",
     "choices": [
-      "fastly",
-      "fast",
-      "faster than",
-      "fasting"
+      "reviewing",
+      "to review",
+      "review",
+      "reviewed"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "category": "grammar",
-    "explanation": "An adjective is needed before the noun 'service': 'fast service'. 'Fastly' is not a word."
+    "explanation": "A past participle introduces a reduced passive clause: 'which was reviewed by'. The other forms do not."
   },
   {
-    "id": "p5-2961",
-    "sentence": "Please ___ the form in black ink.",
+    "id": "p5-3182",
+    "sentence": "Employees may ___ up to five unused vacation days into the next year.",
     "choices": [
-      "compete",
-      "complete",
-      "compare",
-      "complain"
+      "carry over",
+      "carry on",
+      "carry off",
+      "carry out"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "To 'complete' a form is to fill it in."
+    "explanation": "'Carry over' means 'transfer to the next period'. 'Carry on' means continue, 'carry off' means succeed with, and 'carry out' means perform."
   },
   {
-    "id": "p5-2702",
-    "sentence": "She sent her ___ to the personnel department.",
+    "id": "p5-3183",
+    "sentence": "Her ___ in international logistics made her the obvious choice to lead the team.",
     "choices": [
-      "resource",
-      "résumé",
-      "reserve",
-      "resident"
+      "expense",
+      "pressure",
+      "expertise",
+      "distance"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "A 'résumé' lists a person's work history, sent when applying for a job."
+    "explanation": "'Expertise' means 'expert knowledge'. The other nouns do not describe a skill in a field."
   },
   {
     "id": "p5-2422",
@@ -442,17 +442,17 @@
     "explanation": "Compensation is money paid to make up for a loss or inconvenience. Remuneration is pay for work, gratitude is a feeling of thanks, and recognition is acknowledgement, so none describes payment for a cancelled flight."
   },
   {
-    "id": "p5-2837",
-    "sentence": "This is the ___ project we have ever run.",
+    "id": "p5-3184",
+    "sentence": "Sales of electric vehicles grew ___ last year, exceeding every forecast.",
     "choices": [
-      "largest",
-      "larger",
-      "large",
-      "more large"
+      "dramatic",
+      "drama",
+      "dramatize",
+      "dramatically"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "category": "grammar",
-    "explanation": "After 'the ... ever', a superlative is needed."
+    "explanation": "An adverb is needed to modify the verb 'grew'. The other forms are an adjective, a noun and a verb."
   },
   {
     "id": "p5-1358",
@@ -468,17 +468,17 @@
     "explanation": "'Rejected a request' means refused it. 'Rebuked' means criticised, 'rectified' means corrected, and 'relayed' means passed on."
   },
   {
-    "id": "p5-2627",
-    "sentence": "Please reply to this email ___ you are available on Thursday.",
+    "id": "p5-3185",
+    "sentence": "The manager, ___ the staff respect deeply, is retiring next month.",
     "choices": [
-      "unless",
-      "during",
-      "whereas",
-      "if"
+      "whom",
+      "who",
+      "whose",
+      "which"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'If' introduces a condition. 'Unless' would reverse the meaning and the other words do not fit."
+    "explanation": "'Whom' is the object of 'respect' and refers to a person. 'Who' would be the subject, 'whose' shows possession, and 'which' is for things."
   },
   {
     "id": "p5-1681",
@@ -494,29 +494,29 @@
     "explanation": "A passive reporting verb is used with a thing subject. The active forms need a person subject."
   },
   {
-    "id": "p5-2652",
-    "sentence": "The company ___ twenty new products last year.",
+    "id": "p5-3186",
+    "sentence": "The two firms plan to team ___ with a local partner on the research project.",
     "choices": [
-      "launched",
-      "launches",
-      "will launch",
-      "is launching"
+      "on",
+      "over",
+      "up",
+      "out"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'Last year' calls for the simple past: 'launched'."
+    "explanation": "'Team up with' means 'join together to work'. The other particles do not form a phrasal verb with 'team'."
   },
   {
-    "id": "p5-2843",
-    "sentence": "I haven't received ___ message from him.",
+    "id": "p5-3187",
+    "sentence": "Ms. Alvarez is widely ___ as the best negotiator in the department.",
     "choices": [
-      "some",
-      "any",
-      "a few",
-      "none"
+      "regarding",
+      "regards",
+      "regard",
+      "regarded"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'Any' is used in negative sentences."
+    "explanation": "'Be regarded as' is a passive construction. 'Regarding' and 'regard' do not fit after 'is', and 'regards' lacks the passive form."
   }
 ]

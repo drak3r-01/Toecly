@@ -1,16 +1,16 @@
 [
   {
-    "id": "p5-2976",
-    "sentence": "I would like to ___ my order, please.",
+    "id": "p5-3111",
+    "sentence": "A recent ___ shows that most commuters prefer to travel by train.",
     "choices": [
-      "chance",
-      "charge",
-      "change",
-      "chase"
+      "surge",
+      "insurance",
+      "slogan",
+      "survey"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "To 'change' an order is to modify it."
+    "explanation": "A 'survey' collects people's opinions. A surge is a sudden rise, insurance is cover against loss, and a slogan is a short advertising phrase."
   },
   {
     "id": "p5-2440",
@@ -26,30 +26,30 @@
     "explanation": "'Despite' is a preposition that can be followed by a noun with a participle phrase. 'Although' and 'whereas' need a finite clause, and 'owing to' gives a cause that contradicts the contrast with 'still posted a loss'."
   },
   {
-    "id": "p5-2910",
-    "sentence": "We are ___ in your proposal and would like to meet.",
+    "id": "p5-3112",
+    "sentence": "On ___ the report, the committee asked for several changes.",
     "choices": [
-      "interested",
-      "interesting",
-      "interest",
-      "interests"
+      "reviewed",
+      "review",
+      "to review",
+      "reviewing"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'Interested in' describes a person's feeling."
+    "explanation": "'On' followed by a gerund means 'as soon as'. The other forms do not follow 'on' in this pattern."
   },
   {
-    "id": "p5-2757",
-    "sentence": "The restaurant is very ___ at lunchtime, so please arrive early.",
+    "id": "p5-3113",
+    "sentence": "A famous athlete agreed to ___ the new line of sports shoes.",
     "choices": [
-      "crowded",
-      "curious",
-      "careless",
-      "cheerful"
+      "prevent",
+      "promote",
+      "postpone",
+      "withdraw"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "'Crowded' describes a place full of people."
+    "explanation": "'Promote a product' means 'advertise it'. The other verbs do not fit with a product line."
   },
   {
     "id": "p5-1209",
@@ -65,17 +65,17 @@
     "explanation": "'Given' followed by a noun phrase means 'considering'. 'Despite that' needs a different structure, 'Provided' needs 'that', and 'Lest' needs a clause."
   },
   {
-    "id": "p5-2649",
-    "sentence": "The meeting was postponed ___ the manager was ill.",
+    "id": "p5-3114",
+    "sentence": "Neither the director nor her assistants ___ available this afternoon.",
     "choices": [
-      "although",
-      "unless",
-      "because",
-      "so"
+      "is",
+      "was",
+      "has been",
+      "are"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'Because' gives the reason for the postponement."
+    "explanation": "With 'neither ... nor', the verb agrees with the nearer subject, 'assistants', which is plural. The time reference is the present."
   },
   {
     "id": "p5-2807",
@@ -91,43 +91,43 @@
     "explanation": "'Yet' is used with the present perfect in negatives."
   },
   {
-    "id": "p5-2989",
-    "sentence": "The technician ___ the printer in ten minutes.",
+    "id": "p5-3115",
+    "sentence": "The report was delayed because the data we received was ___.",
     "choices": [
-      "repeated",
-      "replied",
-      "repaired",
-      "repaid"
+      "incoming",
+      "incomplete",
+      "reliable",
+      "enthusiastic"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "To 'repair' is to fix."
+    "explanation": "'Incomplete' means 'missing some parts'. 'Incoming' means arriving, 'reliable' would not explain a delay, and 'enthusiastic' describes people."
   },
   {
-    "id": "p5-2659",
-    "sentence": "The sales figures were ___ than last year.",
+    "id": "p5-3116",
+    "sentence": "You ___ attend the briefing if you have already completed the course.",
     "choices": [
-      "low",
-      "lowest",
-      "lowly",
-      "lower"
+      "mustn't",
+      "can't",
+      "wouldn't",
+      "needn't"
     ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "The comparative 'lower' is needed because of 'than'."
+    "explanation": "'Needn't' means 'it is not necessary'. 'Mustn't' forbids, and the other two do not express lack of obligation."
   },
   {
-    "id": "p5-2775",
-    "sentence": "The ___ in the lobby will help you find your way.",
+    "id": "p5-3117",
+    "sentence": "The agency is responsible for the ___ of safety standards in factories.",
     "choices": [
-      "directive",
-      "discovery",
-      "dictionary",
-      "directory"
+      "enforcement",
+      "employment",
+      "attendance",
+      "enrolment"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "A 'directory' lists names and room numbers in a building."
+    "explanation": "'Enforcement' means making sure rules are followed. Employment, attendance and enrolment do not describe applying safety standards."
   },
   {
     "id": "p5-2786",
@@ -143,69 +143,56 @@
     "explanation": "A passive future is needed: 'will be finished'."
   },
   {
-    "id": "p5-2991",
-    "sentence": "The department needs ___ people to handle the extra work.",
+    "id": "p5-3118",
+    "sentence": "The invoice ___ to the client last Friday was returned unpaid.",
     "choices": [
-      "more",
-      "most",
-      "much",
-      "a lot"
+      "sending",
+      "sent",
+      "sends",
+      "to send"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "category": "grammar",
-    "explanation": "'More people' is a comparative quantity before a plural noun."
+    "explanation": "A past participle introduces a reduced passive clause: 'which was sent'. 'Sending' would mean the invoice itself did the sending."
   },
   {
-    "id": "p5-2634",
-    "sentence": "They have ___ finished the budget; it only needs a final check.",
+    "id": "p5-3119",
+    "sentence": "The CEO demanded that the report ___ ready by Friday.",
     "choices": [
-      "hardly",
-      "never",
-      "almost",
-      "just"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'Almost finished' means nearly complete. 'Hardly' and 'never' give the opposite meaning."
-  },
-  {
-    "id": "p5-2812",
-    "sentence": "The room is not big ___ for all of us.",
-    "choices": [
-      "too",
-      "so",
-      "enough",
-      "very"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'Not big enough' is the correct pattern; 'enough' follows the adjective."
-  },
-  {
-    "id": "p5-2696",
-    "sentence": "The manager will ___ the budget before the meeting.",
-    "choices": [
-      "reveal",
-      "remove",
-      "rescue",
-      "review"
+      "is",
+      "was",
+      "will be",
+      "be"
     ],
     "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "To 'review' is to check something carefully. The other verbs do not fit 'budget' before a meeting."
+    "category": "grammar",
+    "explanation": "After verbs of demand, the base form is used in the subjunctive. The other forms do not follow 'demanded that'."
   },
   {
-    "id": "p5-2874",
-    "sentence": "The store is having a clearance ___ this weekend.",
+    "id": "p5-3120",
+    "sentence": "The CEO is a ___ figure in the industry, admired by many competitors.",
     "choices": [
-      "sail",
-      "sell",
-      "sale",
-      "sole"
+      "prominent",
+      "previous",
+      "peripheral",
+      "prompt"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "A 'clearance sale' sells goods at low prices."
+    "explanation": "'Prominent' means 'well known and important'. The other adjectives do not describe a person's status."
+  },
+  {
+    "id": "p5-3121",
+    "sentence": "The production team is under ___ to meet the new deadline.",
+    "choices": [
+      "tension",
+      "pressure",
+      "force",
+      "weight"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "'Under pressure to' is the fixed phrase meaning 'urged strongly to'. The other nouns do not take this structure."
   },
   {
     "id": "p5-2873",
@@ -221,17 +208,17 @@
     "explanation": "To 'award' a prize is to give it."
   },
   {
-    "id": "p5-2962",
-    "sentence": "The airline lost my ___, so I had no clothes for the trip.",
+    "id": "p5-3122",
+    "sentence": "Staff are asked to ___ to the latest version of the software by Friday.",
     "choices": [
-      "language",
-      "luggage",
-      "leather",
-      "legend"
+      "uphold",
+      "relocate",
+      "apply",
+      "upgrade"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "'Luggage' is the bags a traveler carries."
+    "explanation": "'Upgrade to' means 'switch to a newer version'. 'Uphold' means to support, 'relocate' means to move, and 'apply' does not take 'to the latest version' here."
   },
   {
     "id": "p5-2856",
@@ -260,17 +247,17 @@
     "explanation": "Downtime is a period when a system is unavailable. Latency is a delay in response, bandwidth is capacity, and throughput is the volume processed, and none of them is something maintenance causes for two hours."
   },
   {
-    "id": "p5-2630",
-    "sentence": "___ she was tired, she finished the presentation.",
+    "id": "p5-3123",
+    "sentence": "The new employee asked ___ she could take the afternoon off.",
     "choices": [
-      "Despite",
-      "Because",
-      "So that",
-      "Although"
+      "whether",
+      "that",
+      "what",
+      "unless"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'Although' introduces a contrast and is followed by a clause. 'Despite' needs a noun."
+    "explanation": "'Whether' introduces an indirect yes/no question. 'That' states a fact, and the others do not fit."
   },
   {
     "id": "p5-2889",
@@ -286,30 +273,30 @@
     "explanation": "To 'notify' is to inform."
   },
   {
-    "id": "p5-2819",
-    "sentence": "Mr. Silva is ___ the phone at the moment.",
+    "id": "p5-3124",
+    "sentence": "Visitors are ___ from entering the laboratory without protective clothing.",
     "choices": [
-      "on",
-      "at",
-      "by",
-      "in"
+      "prohibitive",
+      "prohibited",
+      "prohibition",
+      "prohibiting"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "category": "grammar",
-    "explanation": "'On the phone' is the fixed phrase."
+    "explanation": "'Be prohibited from' is the passive pattern. 'Prohibitive' is an adjective for prices that are too high."
   },
   {
-    "id": "p5-2651",
-    "sentence": "Please do not ___ the documents unattended.",
+    "id": "p5-3125",
+    "sentence": "Since the merger, the company ___ its workforce by nearly ten percent.",
     "choices": [
-      "leaves",
-      "leaving",
-      "leave",
-      "left"
+      "reduces",
+      "reduced",
+      "will reduce",
+      "has reduced"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "category": "grammar",
-    "explanation": "After 'do not', use the base form: 'leave'."
+    "explanation": "'Since the merger' links the past to the present, so the present perfect is used. Simple past and the other tenses do not fit with 'since'."
   },
   {
     "id": "p5-2684",
@@ -325,17 +312,17 @@
     "explanation": "'By' marks a deadline."
   },
   {
-    "id": "p5-2953",
-    "sentence": "We have a meeting ___ the afternoon.",
+    "id": "p5-3126",
+    "sentence": "It is no use ___ the supplier again; he never answers.",
     "choices": [
-      "in",
-      "on",
-      "at",
-      "by"
+      "calling",
+      "to call",
+      "call",
+      "called"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'In the afternoon' is the fixed phrase."
+    "explanation": "'It is no use' is followed by a gerund."
   },
   {
     "id": "p5-2798",
@@ -351,30 +338,30 @@
     "explanation": "'Twice as fast as' is the correct comparison."
   },
   {
-    "id": "p5-2604",
-    "sentence": "The meeting starts ___ 9:30 a.m. in the conference room.",
+    "id": "p5-3127",
+    "sentence": "The audit revealed several ___ in the way expenses were recorded.",
     "choices": [
-      "on",
-      "in",
-      "at",
-      "for"
+      "inconsistent",
+      "inconsistently",
+      "inconsistencies",
+      "inconsistency"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "Use 'at' with clock times. 'On' is for days and dates, 'in' for months and years."
+    "explanation": "After 'several' a plural noun is needed. 'Inconsistency' is singular, and the other two are an adjective and an adverb."
   },
   {
-    "id": "p5-2958",
-    "sentence": "The factory runs ___ the clock to meet demand.",
+    "id": "p5-3128",
+    "sentence": "It is worth ___ a backup of your files before the software upgrade.",
     "choices": [
-      "around",
-      "over",
-      "through",
-      "above"
+      "to make",
+      "making",
+      "make",
+      "made"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "category": "grammar",
-    "explanation": "'Around the clock' means all day and night."
+    "explanation": "The structure 'be worth' is followed by a gerund. The infinitive and the other forms are not used."
   },
   {
     "id": "p5-2638",
@@ -403,17 +390,17 @@
     "explanation": "'Comparable with' means similar in size or value. 'Comparative' means relative or involving comparison and does not take 'with' here, 'comparing' cannot follow 'are broadly' in this sense, and 'comparison' is a noun."
   },
   {
-    "id": "p5-2821",
-    "sentence": "The company moved its headquarters ___ Chicago to Dallas.",
+    "id": "p5-3129",
+    "sentence": "By the time the auditors arrive, we ___ all the records.",
     "choices": [
-      "from",
-      "of",
-      "at",
-      "by"
+      "have updated",
+      "are updating",
+      "updated",
+      "will have updated"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'From ... to ...' shows the starting and ending place."
+    "explanation": "'By the time' with a future event needs the future perfect for an action completed before it. The other forms do not show a future deadline."
   },
   {
     "id": "p5-626",
@@ -429,43 +416,43 @@
     "explanation": "'Whose' introduces a non-restrictive relative clause with a possessive meaning. 'her' leaves two clauses without a link, 'that' cannot be possessive, and 'of whom' needs a different structure."
   },
   {
-    "id": "p5-2689",
-    "sentence": "Our products are ___ in over forty countries.",
+    "id": "p5-3130",
+    "sentence": "She is one of the few managers who ___ to every email personally.",
     "choices": [
-      "sold",
-      "sell",
-      "selling",
-      "sale"
+      "respond",
+      "responds",
+      "is responding",
+      "has responded"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "A passive is needed: 'are sold'."
+    "explanation": "'Who' refers to 'managers' and takes a plural verb, even though the sentence starts with 'one of'."
   },
   {
-    "id": "p5-2948",
-    "sentence": "She is not ___ to speak at the event, so we need a replacement.",
+    "id": "p5-3131",
+    "sentence": "It is ___ that all passwords be changed every ninety days.",
     "choices": [
-      "able",
-      "can",
-      "capable",
-      "possible"
+      "essentially",
+      "essence",
+      "essential",
+      "essentials"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'Be able to' is the correct form; 'can' cannot follow 'is not'."
+    "explanation": "An adjective follows 'It is' and introduces the 'that' clause. 'Essentially' is an adverb and the others are nouns."
   },
   {
     "id": "p5-2872",
     "sentence": "Please ___ the project manager before making any changes.",
     "choices": [
-      "consume",
-      "construct",
-      "contest",
+      "replace",
+      "observe",
+      "entertain",
       "consult"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "To 'consult' someone is to ask for their opinion first."
+    "explanation": "'Consult someone' means 'ask for their advice'. Replace, observe and entertain do not fit with 'before making any changes'."
   },
   {
     "id": "p5-2866",
@@ -507,16 +494,16 @@
     "explanation": "'Unless' introduces an exception. 'since', 'whereas' and 'once' do not."
   },
   {
-    "id": "p5-2838",
-    "sentence": "I'd like ___ coffee, please.",
+    "id": "p5-3132",
+    "sentence": "Prices are subject ___ change without notice.",
     "choices": [
-      "some",
-      "a",
-      "a few",
-      "each"
+      "for",
+      "to",
+      "at",
+      "with"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "category": "grammar",
-    "explanation": "'Some' is used with uncountable nouns like 'coffee' in requests."
+    "explanation": "'Subject to' is the fixed phrase meaning 'liable to'. The other prepositions do not collocate with 'subject' here."
   }
 ]
