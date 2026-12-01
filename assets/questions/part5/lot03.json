@@ -26,17 +26,17 @@
     "explanation": "'It takes time + to + verb' is the pattern."
   },
   {
-    "id": "p5-2661",
-    "sentence": "He apologized ___ the delay in shipping.",
+    "id": "p5-3037",
+    "sentence": "There are two candidates, both of ___ have degrees in finance.",
     "choices": [
-      "for",
-      "on",
-      "at",
-      "with"
+      "whom",
+      "them",
+      "which",
+      "who"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'Apologize for' is the fixed pattern."
+    "explanation": "After 'both of' a relative pronoun for people is needed: 'both of whom'. 'Them' would not connect the clauses, and 'which' is for things."
   },
   {
     "id": "p5-1415",
@@ -78,30 +78,30 @@
     "explanation": "Considerably can modify a comparative adjective. Exceptionally, highly and fairly modify base adjectives, not comparatives."
   },
   {
-    "id": "p5-2628",
-    "sentence": "The factory will close ___ the holiday season.",
+    "id": "p5-3038",
+    "sentence": "Participation in the workshop is limited ___ twenty people.",
     "choices": [
-      "while",
-      "since",
-      "during",
-      "between"
+      "to",
+      "at",
+      "by",
+      "for"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'During' is followed by a noun phrase ('the holiday season'). 'While' needs a clause."
+    "explanation": "'Limited to' introduces the maximum number. 'Limited by' would name a cause, and 'at' and 'for' do not collocate with 'limited' here."
   },
   {
-    "id": "p5-2668",
-    "sentence": "Mr. Ito is a very ___ salesperson.",
+    "id": "p5-3039",
+    "sentence": "We are in the process of ___ our database to a new server.",
     "choices": [
-      "success",
-      "successful",
-      "succeed",
-      "successfully"
+      "transferring",
+      "transferred",
+      "to transfer",
+      "transfer"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "category": "grammar",
-    "explanation": "An adjective is needed before the noun 'salesperson': 'successful'."
+    "explanation": "'In the process of' is a prepositional phrase and is followed by a gerund."
   },
   {
     "id": "p5-2985",
@@ -143,17 +143,17 @@
     "explanation": "To be 'weighed' is to have the weight measured."
   },
   {
-    "id": "p5-2836",
-    "sentence": "The company is ___ than its competitors.",
+    "id": "p5-3040",
+    "sentence": "The decision ___ by the board last week has been widely criticised.",
     "choices": [
-      "big",
-      "bigger",
-      "biggest",
-      "more big"
+      "making",
+      "to make",
+      "makes",
+      "made"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'Bigger than' is the correct comparative."
+    "explanation": "A past participle introduces a reduced passive clause: 'which was made'."
   },
   {
     "id": "p5-1840",
@@ -169,17 +169,17 @@
     "explanation": "'Found to have breached' is a reduced passive relative clause. 'Finding' is active, and 'find' and 'finds' are finite verbs."
   },
   {
-    "id": "p5-2822",
-    "sentence": "Our customers can pay ___ credit card at any of our stores.",
+    "id": "p5-3041",
+    "sentence": "Our new office is ___ larger than the old one.",
     "choices": [
-      "in",
-      "by",
-      "at",
-      "to"
+      "far",
+      "very",
+      "most",
+      "more"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'By credit card' is the usual phrase."
+    "explanation": "'Far' intensifies a comparative adjective. 'Very' does not combine with comparatives, and 'more' or 'most' would double the comparison."
   },
   {
     "id": "p5-2762",
@@ -195,17 +195,17 @@
     "explanation": "To 'reduce' costs is to make them lower."
   },
   {
-    "id": "p5-2830",
-    "sentence": "We prefer to work ___ small groups.",
+    "id": "p5-3042",
+    "sentence": "The faster we respond, ___ the customer is.",
     "choices": [
-      "at",
-      "by",
-      "to",
-      "in"
+      "happier",
+      "the happiest",
+      "more happy",
+      "the happier"
     ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'In small groups' is the natural phrase."
+    "explanation": "The 'the ... the' pattern needs a comparative with 'the' in both parts."
   },
   {
     "id": "p5-2349",
@@ -247,17 +247,17 @@
     "explanation": "'Benefits' are extras given to employees."
   },
   {
-    "id": "p5-2740",
-    "sentence": "She works as a sales ___ for a software firm.",
+    "id": "p5-3043",
+    "sentence": "The council voted to ___ the ban on overnight parking.",
     "choices": [
-      "rehearsal",
-      "revision",
-      "remainder",
-      "representative"
+      "lend",
+      "lift",
+      "pull",
+      "carry"
     ],
-    "answerIndex": 3,
+    "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "A 'sales representative' sells products for a company."
+    "explanation": "'Lift a ban' means to end it. The other verbs do not collocate with 'ban'."
   },
   {
     "id": "p5-2923",
@@ -273,43 +273,43 @@
     "explanation": "'So' shows the result of being late."
   },
   {
-    "id": "p5-2907",
-    "sentence": "The CEO ___ her appreciation for the team's hard work.",
+    "id": "p5-3044",
+    "sentence": "The venue requires a non-refundable ___ to hold the date.",
     "choices": [
-      "expelled",
-      "expired",
-      "expressed",
-      "exposed"
+      "deposit",
+      "subscription",
+      "allowance",
+      "donation"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "To 'express appreciation' is to show gratitude."
+    "explanation": "A 'deposit' is an advance payment that secures a booking. A subscription is a regular fee, an allowance is a set amount given to someone, and a donation is a gift."
   },
   {
-    "id": "p5-2669",
-    "sentence": "We were ___ to hear about your promotion.",
+    "id": "p5-3045",
+    "sentence": "So ___ employees signed up that the session was cancelled.",
     "choices": [
-      "delighting",
-      "delight",
-      "delighted",
-      "delightfully"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "The adjective 'delighted' describes how people feel."
-  },
-  {
-    "id": "p5-2789",
-    "sentence": "Do you know the man ___ is talking to the manager?",
-    "choices": [
-      "which",
-      "whose",
-      "where",
-      "who"
+      "little",
+      "less",
+      "fewer",
+      "few"
     ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'Who' is the subject relative pronoun for a person."
+    "explanation": "'Few' goes with countable plural nouns in 'so ... that'. 'Little' and 'less' are for uncountable nouns, and 'fewer' needs 'than'."
+  },
+  {
+    "id": "p5-3046",
+    "sentence": "The refund will be issued ___ receipt of the damaged item.",
+    "choices": [
+      "at",
+      "on",
+      "by",
+      "for"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'On receipt of' is the fixed phrase meaning 'as soon as it is received'. The other prepositions do not form this phrase."
   },
   {
     "id": "p5-2785",
@@ -325,43 +325,43 @@
     "explanation": "First conditional: 'if' + present simple, then 'will' + base form."
   },
   {
-    "id": "p5-2879",
-    "sentence": "We are ___ a new advertising campaign next month.",
+    "id": "p5-3047",
+    "sentence": "Customers may return any item with a manufacturing ___ within a year.",
     "choices": [
-      "landing",
-      "lasting",
-      "leaning",
-      "launching"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "We 'launch' an advertising campaign."
-  },
-  {
-    "id": "p5-2655",
-    "sentence": "She is the ___ experienced member of our team.",
-    "choices": [
-      "more",
-      "much",
-      "very",
-      "most"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "With 'the' and a long adjective, the superlative uses 'most'."
-  },
-  {
-    "id": "p5-2707",
-    "sentence": "We are happy to ___ you to our new office.",
-    "choices": [
-      "wonder",
-      "worry",
-      "welcome",
-      "warn"
+      "deficit",
+      "default",
+      "defect",
+      "debt"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "We 'welcome' someone to a place."
+    "explanation": "A 'manufacturing defect' is a fault in a product. A deficit and a debt are financial terms, and a default is a failure to pay."
+  },
+  {
+    "id": "p5-3048",
+    "sentence": "Only after the figures were checked ___ the report released.",
+    "choices": [
+      "was",
+      "did",
+      "has",
+      "were"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'Only after' at the start of the sentence requires inversion, and the passive past needs 'was' with a singular subject."
+  },
+  {
+    "id": "p5-3049",
+    "sentence": "Our lease on the warehouse expires in March, so we must decide whether to ___ it.",
+    "choices": [
+      "rebuild",
+      "relieve",
+      "reveal",
+      "renew"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "'Renew a lease' means 'extend it for another period'. A lease cannot be rebuilt, relieved or revealed."
   },
   {
     "id": "p5-2921",
@@ -390,30 +390,30 @@
     "explanation": "'Avoid' is followed by the -ing form."
   },
   {
-    "id": "p5-2751",
-    "sentence": "The company ___ a new branch in Lyon last month.",
+    "id": "p5-3050",
+    "sentence": "The firm will ___ a full review of its safety procedures.",
     "choices": [
-      "opposed",
-      "opened",
-      "offered",
-      "owed"
+      "underline",
+      "undertake",
+      "undermine",
+      "underwrite"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "A company 'opens' a branch."
+    "explanation": "'Undertake a review' means 'carry one out'. The other verbs do not collocate with 'review'."
   },
   {
-    "id": "p5-2721",
-    "sentence": "We ___ all of our customers a full refund.",
+    "id": "p5-3051",
+    "sentence": "A project manager will ___ the work of all three teams.",
     "choices": [
-      "order",
-      "obtain",
-      "observe",
-      "offer"
+      "cooperate",
+      "correspond",
+      "coordinate",
+      "collaborate"
     ],
-    "answerIndex": 3,
+    "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "We 'offer' a refund to customers. The other verbs do not fit this sentence."
+    "explanation": "'Coordinate' takes a direct object and means 'organise so that people work together'. The other verbs do not take a direct object."
   },
   {
     "id": "p5-624",
@@ -429,30 +429,30 @@
     "explanation": "'Twice what it was' uses the free relative 'what'. 'that' and 'which' need an antecedent, and 'how much' is a question word."
   },
   {
-    "id": "p5-2703",
-    "sentence": "The ___ will be interviewed on Monday.",
+    "id": "p5-3052",
+    "sentence": "The order was ___ from the warehouse on Tuesday and should arrive by Friday.",
     "choices": [
-      "applicants",
-      "appliances",
-      "appointments",
-      "apartments"
+      "dispatched",
+      "dismissed",
+      "distracted",
+      "declared"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Applicants' are people who apply for a job. The other nouns are things."
+    "explanation": "'Dispatched' means 'sent off'. The other verbs do not describe sending goods."
   },
   {
-    "id": "p5-2770",
-    "sentence": "The company is known for its ___ products.",
+    "id": "p5-3053",
+    "sentence": "The new model is ___ to the old one in every respect.",
     "choices": [
-      "innovation",
-      "innovative",
-      "innovate",
-      "innovator"
+      "senior",
+      "previous",
+      "former",
+      "superior"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "An adjective is needed before 'products': 'innovative'."
+    "explanation": "'Superior to' means 'better than'. 'Senior' refers to rank, and 'previous' and 'former' do not take 'to'."
   },
   {
     "id": "p5-2428",
@@ -468,30 +468,30 @@
     "explanation": "A loyalty scheme rewards repeat customers. Faithful is an adjective, and allegiance and devotion describe commitment to a person or cause, but neither forms this expression."
   },
   {
-    "id": "p5-2862",
-    "sentence": "The factory ___ about 500 cars every week.",
+    "id": "p5-3054",
+    "sentence": "All visitors must ___ at reception and collect a badge.",
     "choices": [
-      "provides",
-      "produces",
-      "promotes",
-      "projects"
+      "sign up",
+      "sign in",
+      "sign off",
+      "sign over"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "A factory 'produces' goods."
+    "explanation": "'Sign in' means 'register your arrival'. 'Sign up' means to join, 'sign off' means to approve, and 'sign over' means to transfer."
   },
   {
-    "id": "p5-2909",
-    "sentence": "The audience was ___ by the speaker's story.",
+    "id": "p5-3055",
+    "sentence": "The software is easy to install, ___ makes it popular with beginners.",
     "choices": [
-      "fascinated",
-      "fascinating",
-      "fascinate",
-      "fascination"
+      "what",
+      "it",
+      "which",
+      "that"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'Fascinated' describes how people feel."
+    "explanation": "'Which' refers to the whole previous clause after a comma. 'It' would create a comma splice, and 'what' and 'that' do not work here."
   },
   {
     "id": "p5-2941",

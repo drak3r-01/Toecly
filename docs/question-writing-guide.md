@@ -72,4 +72,4 @@ Check the mix by reading the bank, then write the estimate in the recap (`docs/q
 
 ## 9. Recent state (2026-12-01)
 
-Part 5 was evaluated against this guide. The bank has 510 items after one double-key item was removed (p5-2634). Answers are A 116, B 131, C 134, D 129. The correct answer is strictly longest in about 15% of items and strictly shortest in about 9%. No explanation names a position. Two more double-key distractors were rewritten (p5-1330, p5-2855). Main gap, by a reading estimate and not a measured count: roughly 35 to 40% of items are A2/B1, above the 25% target, and roughly 10 to 15% are C1. The next pass should add B2 and C1 items rather than remove the easy ones.
+Part 5 was evaluated against this guide, then rebalanced: 249 easy A1/A2 items were replaced by B2 items (a few C1). The bank has 510 items (285 grammar, 225 vocabulary). Reading estimate, not a measured count: A2/B1 about 25%, B2 about 58%, C1 about 17%. Answers are A 128, B 127, C 129, D 126. No explanation names a position. The next pass should check the mix with an independent audit before adding more items. Do the same level check on Parts 6 and 7 and the word cards.

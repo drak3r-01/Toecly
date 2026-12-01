@@ -26,30 +26,30 @@
     "explanation": "'Merge into' is the usual phrase."
   },
   {
-    "id": "p5-2711",
-    "sentence": "The ___ of the building is open to the public.",
+    "id": "p5-3231",
+    "sentence": "After the harvest, the cooperative sold its ___ stock abroad.",
     "choices": [
-      "lobster",
-      "lobby",
-      "limit",
-      "layout"
+      "sparse",
+      "scarce",
+      "slight",
+      "surplus"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "A 'lobby' is the entrance hall of a building."
+    "explanation": "'Surplus stock' means 'more than needed'. The other adjectives mean 'little' or 'small', which would not be sold abroad."
   },
   {
-    "id": "p5-2685",
-    "sentence": "The company offers free parking ___ all employees.",
+    "id": "p5-3232",
+    "sentence": "By 2030, the firm ___ its entire fleet with electric vehicles.",
     "choices": [
-      "with",
-      "at",
-      "to",
-      "about"
+      "has replaced",
+      "will have replaced",
+      "replaces",
+      "replaced"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "category": "grammar",
-    "explanation": "We offer something 'to' someone."
+    "explanation": "'By 2030' needs the future perfect for an action completed before a future date."
   },
   {
     "id": "p5-2384",
@@ -65,17 +65,17 @@
     "explanation": "'So ... as to' links an adjective to its result. 'Such' needs a noun phrase, 'very' cannot be followed by 'as to', and 'too' is followed by 'to' without 'as'."
   },
   {
-    "id": "p5-2698",
-    "sentence": "We need to ___ the date of the interview.",
+    "id": "p5-3233",
+    "sentence": "The airline will ___ passengers on the next available flight.",
     "choices": [
-      "convince",
-      "contain",
-      "confirm",
-      "consume"
+      "rebook",
+      "resume",
+      "reform",
+      "retain"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Confirm' means to make sure a date is fixed."
+    "explanation": "'Rebook' means 'arrange a new reservation'. 'Resume', 'reform' and 'retain' do not take passengers as objects in this sense."
   },
   {
     "id": "p5-2411",
@@ -130,17 +130,17 @@
     "explanation": "The reduced passive relative 'shortlisted for the post' replaces 'who have been shortlisted'. 'Shortlisting' would make the candidates the agents, 'shortlist' is a bare verb with no relative marker, and 'to shortlist' suggests purpose."
   },
   {
-    "id": "p5-2981",
-    "sentence": "The report shows a ___ increase in online sales.",
+    "id": "p5-3234",
+    "sentence": "One ___ of the plan is its high initial cost.",
     "choices": [
-      "significant",
-      "signature",
-      "signal",
-      "significance"
+      "drawer",
+      "drawing",
+      "draught",
+      "drawback"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "An adjective is needed: 'significant' means large."
+    "explanation": "A 'drawback' is a disadvantage. A drawer is part of a desk, and the other nouns do not fit."
   },
   {
     "id": "p5-2942",
@@ -156,17 +156,17 @@
     "explanation": "'Allow someone to + verb' is the pattern."
   },
   {
-    "id": "p5-2771",
-    "sentence": "The restaurant requires ___ for groups of eight or more.",
+    "id": "p5-3235",
+    "sentence": "An ___ of the factory's machinery is carried out every six months.",
     "choices": [
-      "resolutions",
-      "reservations",
-      "reservoirs",
-      "resources"
+      "instruction",
+      "inspection",
+      "inflation",
+      "invitation"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "'Reservations' are bookings for tables."
+    "explanation": "An 'inspection' is a careful check. The other nouns do not describe a check of machinery."
   },
   {
     "id": "p5-2957",
@@ -182,160 +182,160 @@
     "explanation": "'Within walking distance' is the fixed phrase."
   },
   {
-    "id": "p5-2617",
-    "sentence": "There ___ three vacancies in the accounting department.",
+    "id": "p5-3236",
+    "sentence": "The warehouse is at ___ capacity, so we cannot accept more stock.",
     "choices": [
-      "are",
-      "is",
-      "be",
-      "has"
+      "full",
+      "fully",
+      "fill",
+      "filled"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'Three vacancies' is plural, so 'there are' is correct."
+    "explanation": "'At full capacity' is the fixed phrase: an adjective is needed before 'capacity'."
   },
   {
-    "id": "p5-2960",
-    "sentence": "The ___ of this flight is Boston.",
+    "id": "p5-3237",
+    "sentence": "The contract was ___ after both sides failed to meet its conditions.",
     "choices": [
-      "decision",
-      "definition",
-      "delivery",
-      "destination"
+      "tolerated",
+      "terrified",
+      "transmitted",
+      "terminated"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "A 'destination' is where a trip ends."
+    "explanation": "'Terminated' means 'ended'. A contract cannot be tolerated, terrified or transmitted in this sense."
   },
   {
-    "id": "p5-2987",
-    "sentence": "The firm has a good ___ for paying its bills on time.",
+    "id": "p5-3238",
+    "sentence": "Several staff members have been ___ to the Paris office.",
     "choices": [
-      "reputed",
-      "reporter",
-      "reaction",
-      "reputation"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "A 'reputation' is how people see you."
-  },
-  {
-    "id": "p5-2983",
-    "sentence": "The new manager is very ___ and listens to everyone.",
-    "choices": [
-      "approximate",
-      "approachable",
-      "appropriate",
-      "apparent"
+      "transported",
+      "transferred",
+      "translated",
+      "transformed"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "'Approachable' means easy to talk to."
+    "explanation": "'Transferred to' means 'moved to another place of work'. 'Transported' is for goods, and the others do not fit."
   },
   {
-    "id": "p5-2933",
-    "sentence": "The woman ___ car is parked outside is a client.",
+    "id": "p5-3239",
+    "sentence": "We must act ___ to stop the problem from getting worse.",
     "choices": [
-      "whose",
-      "who",
-      "which",
-      "whom"
+      "promptly",
+      "partially",
+      "precisely",
+      "previously"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "'Promptly' means 'without delay'. 'Presently' means soon or now, 'precisely' means exactly, and 'previously' refers to the past."
+  },
+  {
+    "id": "p5-3240",
+    "sentence": "The ___ of the accounting team is evident in the clean audit.",
+    "choices": [
+      "professional",
+      "professionally",
+      "profession",
+      "professionalism"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "A noun meaning 'high standards of work' is needed after 'The' and before 'of'. 'Profession' means a type of job."
+  },
+  {
+    "id": "p5-3241",
+    "sentence": "A major ___ in the supply chain delayed all deliveries this month.",
+    "choices": [
+      "disposal",
+      "disruption",
+      "display",
+      "discount"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "A 'disruption' is a break in normal operation. The other nouns do not describe a problem in a supply chain."
+  },
+  {
+    "id": "p5-3242",
+    "sentence": "Staff are not permitted ___ personal devices on the production floor.",
+    "choices": [
+      "to use",
+      "using",
+      "use",
+      "used"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'Whose' shows possession."
+    "explanation": "'Be permitted' is followed by an infinitive with 'to'. A gerund would only follow 'permit' when there is no subject."
   },
   {
-    "id": "p5-2752",
-    "sentence": "We can ___ you a free sample of the product.",
+    "id": "p5-3243",
+    "sentence": "Seldom ___ a client so patient with delays.",
     "choices": [
-      "sink",
-      "spoil",
-      "shrink",
-      "send"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "'Send someone a sample' is the natural expression."
-  },
-  {
-    "id": "p5-2842",
-    "sentence": "He is ___ of the best engineers in the company.",
-    "choices": [
-      "each",
-      "one",
-      "some",
-      "every"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'One of the best' is a fixed pattern."
-  },
-  {
-    "id": "p5-2611",
-    "sentence": "The new printer is ___ than the old one.",
-    "choices": [
-      "fast",
-      "fastest",
-      "more fast",
-      "faster"
+      "I had seen",
+      "I did see",
+      "I saw",
+      "have I seen"
     ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'Than' signals a comparison, so the comparative 'faster' is needed. 'Fastest' is a superlative and 'more fastest' is incorrect."
+    "explanation": "A negative adverb at the start needs inversion: auxiliary before the subject. 'I have seen' keeps the normal word order."
   },
   {
-    "id": "p5-2967",
-    "sentence": "Please ___ the invoice to the accounting department.",
+    "id": "p5-3244",
+    "sentence": "The company had to ___ its sales forecast after a weak spring.",
     "choices": [
-      "forget",
-      "forbid",
-      "forward",
-      "fortune"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "To 'forward' something is to send it on."
-  },
-  {
-    "id": "p5-2744",
-    "sentence": "This ___ explains how to assemble the desk.",
-    "choices": [
-      "mandate",
-      "manual",
-      "manner",
-      "mansion"
+      "retrieve",
+      "revise",
+      "retain",
+      "resume"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "A 'manual' is a book of instructions."
+    "explanation": "'Revise' means 'change after review'. 'Retrieve' means to get back, 'retain' means to keep, and 'resume' means to restart."
   },
   {
-    "id": "p5-2729",
-    "sentence": "The ___ of the museum are from nine to five.",
+    "id": "p5-3245",
+    "sentence": "The firm offers an ___ to employees who suggest cost-saving ideas.",
     "choices": [
-      "hearts",
-      "hours",
-      "heights",
-      "homes"
+      "incentive",
+      "incident",
+      "increment",
+      "income"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Opening hours' are the times a place is open."
+    "explanation": "An 'incentive' is a reward for good work. An incident is an event, and an increment is a small rise in pay."
   },
   {
-    "id": "p5-2898",
-    "sentence": "The ___ train leaves from platform three.",
+    "id": "p5-3246",
+    "sentence": "The technician promised to ___ the fault by the end of the day.",
     "choices": [
-      "explore",
-      "expose",
-      "expand",
-      "express"
+      "reinforce",
+      "reproduce",
+      "reclaim",
+      "rectify"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "An 'express train' is a fast train; here 'express' is an adjective."
+    "explanation": "'Rectify' means 'put right'. You reinforce a structure, reproduce a copy, or reclaim something lost."
+  },
+  {
+    "id": "p5-3247",
+    "sentence": "The ___ of the new hospital wing took almost three years.",
+    "choices": [
+      "consumption",
+      "construction",
+      "donation",
+      "reduction"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "'Construction' means 'building'. The other nouns do not describe a building project."
   },
   {
     "id": "p5-2758",
@@ -351,17 +351,17 @@
     "explanation": "To 'indicate' is to show or state."
   },
   {
-    "id": "p5-2745",
-    "sentence": "The package was ___ to the wrong address.",
+    "id": "p5-3248",
+    "sentence": "The company had to ___ a loan to pay for the new equipment.",
     "choices": [
-      "delayed",
-      "delivered",
-      "deleted",
-      "declared"
+      "take out",
+      "take off",
+      "take over",
+      "take in"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "A package is 'delivered' to an address."
+    "explanation": "'Take out a loan' means 'borrow money from a bank'. The other phrasal verbs do not collocate with 'loan'."
   },
   {
     "id": "p5-2716",

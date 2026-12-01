@@ -13,17 +13,17 @@
     "explanation": "A 'convincing' presentation persuades the audience."
   },
   {
-    "id": "p5-2973",
-    "sentence": "Employees can use the ___ to store their bags.",
+    "id": "p5-3000",
+    "sentence": "Hotel prices are ___ higher during the film festival.",
     "choices": [
-      "locks",
-      "lockdowns",
-      "lockers",
-      "locations"
+      "significantly",
+      "scarcely",
+      "initially",
+      "previously"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Lockers' are small storage cabinets."
+    "explanation": "'Significantly higher' means 'by a large amount'. The other adverbs do not modify a comparative like this."
   },
   {
     "id": "p5-2443",
@@ -78,30 +78,30 @@
     "explanation": "'Either ... or ...' offers two options."
   },
   {
-    "id": "p5-2899",
-    "sentence": "We're ___ for a person who speaks fluent Spanish.",
+    "id": "p5-3001",
+    "sentence": "We ___ a rise in demand during the holiday season.",
     "choices": [
-      "seeing",
-      "watching",
-      "looking",
-      "staring"
+      "anticipate",
+      "accumulate",
+      "abandon",
+      "apologise"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Looking for' means searching for."
+    "explanation": "'Anticipate' means 'expect'. The other verbs do not take 'a rise in demand' as an object."
   },
   {
-    "id": "p5-2880",
-    "sentence": "Please ___ me know if you have any questions.",
+    "id": "p5-3002",
+    "sentence": "The head of HR will ___ the training of all new employees.",
     "choices": [
-      "lead",
-      "lend",
-      "let",
-      "lay"
+      "overlook",
+      "overtake",
+      "overcome",
+      "oversee"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "'Let me know' is the common phrase."
+    "explanation": "'Oversee' means 'supervise'. 'Overlook' means to fail to notice, 'overtake' means to pass, and 'overcome' means to defeat."
   },
   {
     "id": "p5-2934",
@@ -117,43 +117,43 @@
     "explanation": "'Who' is the subject relative pronoun."
   },
   {
-    "id": "p5-2746",
-    "sentence": "The ___ includes breakfast and a free parking space.",
+    "id": "p5-3003",
+    "sentence": "Accounting must ___ the figures on every invoice before payment is released.",
     "choices": [
-      "rail",
-      "rank",
-      "rare",
-      "rate"
+      "verify",
+      "assemble",
+      "compensate",
+      "negotiate"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "'Verify' means 'check that something is correct'. You do not assemble, compensate or negotiate figures in this sense."
+  },
+  {
+    "id": "p5-3004",
+    "sentence": "He accepted the job ___ the salary was lower than he had hoped.",
+    "choices": [
+      "so that",
+      "as if",
+      "in case",
+      "even though"
     ],
     "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "A hotel 'rate' is the price per night."
-  },
-  {
-    "id": "p5-2847",
-    "sentence": "The documents ___ on your desk.",
-    "choices": [
-      "is",
-      "be",
-      "are",
-      "has"
-    ],
-    "answerIndex": 2,
     "category": "grammar",
-    "explanation": "A plural subject takes 'are'."
+    "explanation": "'Even though' introduces a surprising contrast. The other connectors express purpose, comparison or precaution."
   },
   {
-    "id": "p5-2868",
-    "sentence": "Employees must ___ safety rules at all times.",
+    "id": "p5-3005",
+    "sentence": "The sales team ___ its monthly target by fifteen percent.",
     "choices": [
-      "fellow",
-      "follow",
-      "fold",
-      "float"
+      "exceeded",
+      "excluded",
+      "exempted",
+      "expanded"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "To 'follow' rules means to obey them."
+    "explanation": "'Exceed a target' means 'go beyond it'. 'Excluded' and 'exempted' mean leave out, and 'expanded' does not fit with 'target'."
   },
   {
     "id": "p5-2776",
@@ -182,17 +182,17 @@
     "explanation": "'So as to' plus a bare infinitive expresses purpose. 'in order that' and 'so that' need a full clause, and 'such as to' expresses result."
   },
   {
-    "id": "p5-2864",
-    "sentence": "The workers went on ___ to demand higher pay.",
+    "id": "p5-3006",
+    "sentence": "A recent survey ___ that most customers prefer to book online.",
     "choices": [
-      "string",
-      "stripe",
-      "strike",
-      "stroke"
+      "proposes",
+      "pretends",
+      "assumes",
+      "indicates"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "To go 'on strike' is to stop working as a protest."
+    "explanation": "'Indicates' means 'shows'. A survey cannot propose or pretend, and 'assumes' would mean it did not check the facts."
   },
   {
     "id": "p5-1273",
@@ -221,30 +221,30 @@
     "explanation": "'Scheduled for' means planned for a time."
   },
   {
-    "id": "p5-2951",
-    "sentence": "The CEO will arrive ___ 10 a.m. and leave at noon.",
+    "id": "p5-3007",
+    "sentence": "The delegates were held ___ at customs for several hours.",
     "choices": [
-      "between",
-      "around",
-      "among",
-      "beside"
+      "on",
+      "out",
+      "up",
+      "off"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'Around' means approximately."
+    "explanation": "'Held up' means 'delayed'. The other particles change the meaning or do not combine with 'held' here."
   },
   {
-    "id": "p5-2952",
-    "sentence": "Please send your application ___ email.",
+    "id": "p5-3008",
+    "sentence": "The board objected to ___ the budget without further review.",
     "choices": [
-      "by",
-      "on",
-      "at",
-      "to"
+      "approving",
+      "approve",
+      "be approved",
+      "approved"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'By email' is the usual phrase."
+    "explanation": "In 'objected to', 'to' is a preposition, so a gerund follows."
   },
   {
     "id": "p5-2795",
@@ -260,43 +260,43 @@
     "explanation": "'Stop + -ing' means to end an activity. 'To work' would mean stopping in order to work."
   },
   {
-    "id": "p5-2852",
-    "sentence": "The company plans to ___ its operations to Asia next year.",
+    "id": "p5-3009",
+    "sentence": "After a long debate, the committee finally reached a ___.",
     "choices": [
-      "expand",
-      "expose",
-      "explain",
-      "explode"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "To 'expand' operations is to make a business larger or extend it to new places."
-  },
-  {
-    "id": "p5-2712",
-    "sentence": "Employees can ___ vacation days with their manager's approval.",
-    "choices": [
-      "bring",
-      "pull",
-      "hold",
-      "take"
+      "consequence",
+      "consent",
+      "construction",
+      "consensus"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "We 'take' vacation days. The other verbs do not collocate with 'vacation'."
+    "explanation": "A 'consensus' is a general agreement. You 'reach' a consensus, but not a consequence or a construction."
   },
   {
-    "id": "p5-2863",
-    "sentence": "The ___ in the lobby will direct you to the right department.",
+    "id": "p5-3010",
+    "sentence": "Every employee receives a performance ___ twice a year.",
     "choices": [
-      "sign",
-      "sigh",
-      "size",
-      "sink"
+      "approval",
+      "appliance",
+      "appraisal",
+      "appointment"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "A 'performance appraisal' is a formal evaluation of work. The other nouns do not collocate with 'performance'."
+  },
+  {
+    "id": "p5-3011",
+    "sentence": "The company offers bonuses to ___ its best staff.",
+    "choices": [
+      "retain",
+      "replace",
+      "retrieve",
+      "reclaim"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "A 'sign' gives written directions."
+    "explanation": "'Retain staff' means 'keep them'. The other verbs do not take 'staff' in this sense."
   },
   {
     "id": "p5-2763",
@@ -312,17 +312,17 @@
     "explanation": "To 'display' a badge means to show it."
   },
   {
-    "id": "p5-2978",
-    "sentence": "Mr. Jones is an ___ speaker who keeps the audience interested.",
+    "id": "p5-3012",
+    "sentence": "We would appreciate ___ if you could reply by Friday.",
     "choices": [
-      "excellence",
-      "excel",
-      "excellently",
-      "excellent"
+      "that",
+      "this",
+      "you",
+      "it"
     ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "An adjective is needed before 'speaker'."
+    "explanation": "'Appreciate it if' is the usual structure. The other pronouns do not fit before 'if'."
   },
   {
     "id": "p5-2377",
@@ -338,17 +338,17 @@
     "explanation": "Wish + would expresses annoyance at someone else's repeated behaviour and a desire for change. Will cannot follow wish, did would need the main verb in a different form, and had cannot be followed by a bare infinitive."
   },
   {
-    "id": "p5-2805",
-    "sentence": "She ___ here for ten years before she moved to London.",
+    "id": "p5-3013",
+    "sentence": "___ the quarterly figures were disappointing, the board approved the expansion plan.",
     "choices": [
-      "had worked",
-      "has worked",
-      "works",
-      "was working at"
+      "Despite",
+      "Although",
+      "Because",
+      "Unless"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "category": "grammar",
-    "explanation": "The past perfect 'had worked' shows an action before another past action."
+    "explanation": "'Although' introduces a clause of contrast. 'Despite' needs a noun phrase, and 'because' and 'unless' do not express the contrast."
   },
   {
     "id": "p5-2766",
@@ -377,17 +377,17 @@
     "explanation": "'Which' refers to the thing (the seminar) in a non-defining clause."
   },
   {
-    "id": "p5-2900",
-    "sentence": "The software helps managers ___ their schedules.",
+    "id": "p5-3014",
+    "sentence": "A good manager knows when to ___ tasks to members of the team.",
     "choices": [
-      "originate",
-      "orbit",
-      "oppress",
-      "organize"
+      "delight",
+      "deliver",
+      "delegate",
+      "delay"
     ],
-    "answerIndex": 3,
+    "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "To 'organize' a schedule is to arrange it."
+    "explanation": "'Delegate' means 'give responsibility to someone else'. The other verbs do not take 'tasks to members' in this sense."
   },
   {
     "id": "p5-2255",
@@ -416,17 +416,17 @@
     "explanation": "'Stakeholders' are people with an interest in or affected by a project. 'Bystanders' and 'onlookers' are passive observers, and 'eyewitnesses' are people who saw an event, so none have a say in a business decision."
   },
   {
-    "id": "p5-2735",
-    "sentence": "The printer is out of ___; please order a new cartridge.",
+    "id": "p5-3015",
+    "sentence": "Engineers will present the first working ___ of the device in June.",
     "choices": [
-      "ice",
-      "iron",
-      "image",
-      "ink"
+      "prototype",
+      "protocol",
+      "prospect",
+      "provision"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Out of ink' is a typical printer problem."
+    "explanation": "A 'prototype' is a first model of a product. A protocol is a set of rules, and the others do not fit."
   },
   {
     "id": "p5-2329",
@@ -455,17 +455,17 @@
     "explanation": "'The number of' takes a singular verb."
   },
   {
-    "id": "p5-2811",
-    "sentence": "This product is ___ expensive for small businesses.",
+    "id": "p5-3016",
+    "sentence": "Mr. Chen is said ___ the best salesperson in the region.",
     "choices": [
-      "enough",
-      "very much",
-      "so much",
-      "too"
+      "being",
+      "be",
+      "been",
+      "to be"
     ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'Too expensive for' means more expensive than is acceptable."
+    "explanation": "'Is said' is followed by an infinitive with 'to'. The other forms are not possible after the passive of 'say'."
   },
   {
     "id": "p5-2458",
@@ -481,17 +481,17 @@
     "explanation": "A ceiling is an upper limit on an amount. Summit, roof and pinnacle all refer to a high point physically, but none is used for a limit on prices."
   },
   {
-    "id": "p5-2753",
-    "sentence": "Please ___ to the instructions on the screen.",
+    "id": "p5-3017",
+    "sentence": "The conference hall can ___ up to four hundred guests.",
     "choices": [
-      "refer",
-      "react",
-      "recall",
-      "retreat"
+      "furnish",
+      "accommodate",
+      "supervise",
+      "nominate"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "'Refer to' means to look at for information."
+    "explanation": "'Accommodate' means 'have enough room for'. The other verbs do not describe the capacity of a room."
   },
   {
     "id": "p5-2326",
@@ -507,16 +507,16 @@
     "explanation": "Causative get with a person as object takes a to-infinitive. The bare infinitive complete belongs to have or make, while completing and completed give the wrong sense for people who were asked to do the work."
   },
   {
-    "id": "p5-2694",
-    "sentence": "The ___ shows all the flights leaving today.",
+    "id": "p5-3018",
+    "sentence": "Because of staff shortages, each employee's ___ has increased considerably.",
     "choices": [
-      "slogan",
-      "scenery",
-      "surface",
-      "schedule"
+      "workshop",
+      "workplace",
+      "workload",
+      "workforce"
     ],
-    "answerIndex": 3,
+    "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "A 'schedule' lists times of departures. The other nouns are unrelated."
+    "explanation": "A 'workload' is the amount of work a person has. A workshop is a training session or room, and the other nouns do not fit with 'each employee's'."
   }
 ]

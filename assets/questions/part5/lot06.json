@@ -1,16 +1,16 @@
 [
   {
-    "id": "p5-2674",
-    "sentence": "The flight was ___ because of heavy fog.",
+    "id": "p5-3094",
+    "sentence": "The repair was ___ completed within an hour of the call.",
     "choices": [
-      "cancelling",
-      "cancel",
-      "cancels",
-      "cancelled"
+      "promptly",
+      "prompt",
+      "promptness",
+      "prompted"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "category": "grammar",
-    "explanation": "A past participle is needed for the passive: 'was cancelled'."
+    "explanation": "An adverb is needed between 'was' and the participle 'completed'. 'Prompt' is an adjective and 'promptness' a noun."
   },
   {
     "id": "p5-2433",
@@ -39,17 +39,17 @@
     "explanation": "'Reveals' means shows something previously hidden. 'Relays' means passes on, 'retains' means keeps, and 'refuses' means declines."
   },
   {
-    "id": "p5-2678",
-    "sentence": "He has been ___ the company for ten years.",
+    "id": "p5-3095",
+    "sentence": "I would have attended the seminar if I ___ about it.",
     "choices": [
-      "to",
-      "by",
-      "with",
-      "about"
+      "knew",
+      "have known",
+      "would know",
+      "had known"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'With the company' means being employed by it."
+    "explanation": "A past unreal condition needs the past perfect in the 'if' clause."
   },
   {
     "id": "p5-2783",
@@ -143,30 +143,30 @@
     "explanation": "The adjective 'responsible' is followed by 'for'."
   },
   {
-    "id": "p5-2673",
-    "sentence": "Please fill ___ the form and return it to the front desk.",
+    "id": "p5-3096",
+    "sentence": "Please keep your receipt; ___ you will not be able to return the item.",
     "choices": [
-      "out",
-      "off",
-      "away",
-      "over"
+      "otherwise",
+      "therefore",
+      "moreover",
+      "meanwhile"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'Fill out' a form is the phrasal verb used in this context."
+    "explanation": "'Otherwise' means 'if you do not'. 'Therefore' and 'moreover' do not state this condition, and 'meanwhile' is about time."
   },
   {
-    "id": "p5-2675",
-    "sentence": "The bus ___ every ten minutes during rush hour.",
+    "id": "p5-3097",
+    "sentence": "Could you fill me ___ on what happened at yesterday's meeting?",
     "choices": [
-      "runs",
-      "run",
-      "is run",
-      "running"
+      "up",
+      "out",
+      "off",
+      "in"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "category": "grammar",
-    "explanation": "A singular subject 'bus' needs 'runs' in the present simple for a regular schedule."
+    "explanation": "'Fill someone in' means 'give them the details'. The other particles do not form this phrasal verb."
   },
   {
     "id": "p5-2488",
@@ -195,17 +195,17 @@
     "explanation": "The second conditional uses 'were' after 'if' for an unreal situation."
   },
   {
-    "id": "p5-2782",
-    "sentence": "The speaker ___ the audience for coming.",
+    "id": "p5-3098",
+    "sentence": "I will ___ the matter with our legal team and get back to you.",
     "choices": [
-      "thinned",
-      "thanked",
-      "thrilled",
-      "thumbed"
+      "take up",
+      "take off",
+      "take in",
+      "take out"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "We 'thank' people for coming."
+    "explanation": "'Take up a matter with someone' means 'raise it with them'. The other phrasal verbs have different meanings."
   },
   {
     "id": "p5-2794",
@@ -247,30 +247,30 @@
     "explanation": "Present perfect passive: 'has not been signed'."
   },
   {
-    "id": "p5-2676",
-    "sentence": "Please turn ___ your phones before the presentation begins.",
+    "id": "p5-3099",
+    "sentence": "I am writing ___ your recent order of fifty office chairs.",
     "choices": [
-      "at",
-      "off",
-      "to",
-      "for"
+      "regarded",
+      "regarding",
+      "regards",
+      "regard"
     ],
     "answerIndex": 1,
     "category": "grammar",
-    "explanation": "'Turn off' means to switch a device off."
+    "explanation": "'Regarding' works as a preposition meaning 'about'. The other forms are not prepositions in this position."
   },
   {
-    "id": "p5-2778",
-    "sentence": "A ___ of the building will be conducted on Tuesday.",
+    "id": "p5-3100",
+    "sentence": "Government ___ on education rose by six percent last year.",
     "choices": [
-      "tune",
-      "toll",
-      "toy",
-      "tour"
+      "expedition",
+      "exposition",
+      "exhibition",
+      "expenditure"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "A 'tour' of a building is a guided visit."
+    "explanation": "'Expenditure' means 'money spent'. The other nouns do not describe spending."
   },
   {
     "id": "p5-2736",
@@ -286,17 +286,17 @@
     "explanation": "To 'submit' a report is to hand it in."
   },
   {
-    "id": "p5-2601",
-    "sentence": "The manager asked us ___ the report by Friday.",
+    "id": "p5-3101",
+    "sentence": "I have been asked ___ you that the position has been filled.",
     "choices": [
-      "finish",
-      "finishing",
-      "to finish",
-      "finished"
+      "to inform",
+      "informing",
+      "inform",
+      "informed"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'Ask someone to + verb' is the pattern. The other forms do not follow 'asked us'."
+    "explanation": "'Be asked' is followed by an infinitive with 'to'. The other forms cannot follow the passive verb here."
   },
   {
     "id": "p5-2773",
@@ -325,69 +325,69 @@
     "explanation": "The causative 'have something done' requires a past participle because the minutes receive the action. 'Destroy' would need an agent after 'had', 'destroying' implies the minutes act, and 'be destroyed' is a passive infinitive that cannot follow 'had'."
   },
   {
-    "id": "p5-2779",
-    "sentence": "The bank offers a low ___ rate on small business loans.",
+    "id": "p5-3102",
+    "sentence": "The factory's ___ rose by ten percent after the new machines were installed.",
     "choices": [
-      "interval",
-      "interest",
-      "intention",
-      "interview"
+      "outlet",
+      "output",
+      "outlook",
+      "outcome"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "'Interest rate' is the standard term for loans."
+    "explanation": "'Output' is the amount produced. An outlet is a shop or exit, an outlook is a forecast, and an outcome is a result."
   },
   {
-    "id": "p5-2865",
-    "sentence": "Our ___ will be on a business trip all next week.",
+    "id": "p5-3103",
+    "sentence": "Ms. Cho took the ___ and organised the training session herself.",
     "choices": [
-      "directory",
-      "direction",
-      "director",
-      "dictator"
+      "intention",
+      "instinct",
+      "insight",
+      "initiative"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "A 'director' is a person at the head of a department."
+    "explanation": "'Take the initiative' means 'act without being asked'. The other nouns do not collocate with 'take the'."
   },
   {
-    "id": "p5-2733",
-    "sentence": "Our ___ offers a wide selection of fresh vegetables.",
+    "id": "p5-3104",
+    "sentence": "The software will automatically ___ your files every night.",
     "choices": [
-      "spectator",
-      "survivor",
-      "supplier",
-      "stranger"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "A 'supplier' provides goods to a business."
-  },
-  {
-    "id": "p5-2621",
-    "sentence": "The report must be ___ before the board meeting.",
-    "choices": [
-      "completed",
-      "complete",
-      "completing",
-      "completes"
+      "back up",
+      "back off",
+      "back out",
+      "back down"
     ],
     "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "After 'must be' we need a past participle for the passive: 'completed'."
+    "category": "vocabulary",
+    "explanation": "'Back up' means 'make a copy of data'. The other phrasal verbs mean retreat or withdraw."
   },
   {
-    "id": "p5-2993",
-    "sentence": "The delivery was ___ than we expected.",
+    "id": "p5-3105",
+    "sentence": "The agency's ___ in the negotiations helped both sides reach a deal.",
     "choices": [
-      "quick",
-      "quickest",
-      "quicker",
-      "quickly"
+      "involve",
+      "involvement",
+      "involved",
+      "involving"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "category": "grammar",
-    "explanation": "A comparative adjective is needed after 'was'."
+    "explanation": "A noun is needed after the possessive 'agency's'. The other forms are verb forms."
+  },
+  {
+    "id": "p5-3106",
+    "sentence": "Unless the budget ___ this week, the project will be postponed.",
+    "choices": [
+      "will be approved",
+      "would be approved",
+      "approving",
+      "is approved"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "After 'unless' a future meaning uses the present simple. 'Will' and 'would' are not used in the 'unless' clause."
   },
   {
     "id": "p5-2471",
@@ -403,17 +403,17 @@
     "explanation": "After 'the' a noun is needed, and 'disposal' is the noun for getting rid of something. 'Dispose' is a verb, 'disposable' an adjective meaning designed to be thrown away, and 'disposed' a participle or adjective meaning inclined."
   },
   {
-    "id": "p5-2645",
-    "sentence": "Each employee ___ a copy of the handbook.",
+    "id": "p5-3107",
+    "sentence": "The new rule ___ to reduce waiting times at the front desk.",
     "choices": [
-      "receive",
-      "are receiving",
-      "receives",
-      "have received"
+      "is intended",
+      "intention",
+      "intending",
+      "intend"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'Each' is followed by a singular verb: 'receives'."
+    "explanation": "The passive 'is intended to' means 'has the purpose of'. The other forms are a noun and base or participle forms that cannot follow 'is'."
   },
   {
     "id": "p5-1648",
@@ -442,30 +442,30 @@
     "explanation": "A 'refund' is money paid back."
   },
   {
-    "id": "p5-2600",
-    "sentence": "All staff must ___ their badges when entering the building.",
+    "id": "p5-3108",
+    "sentence": "The merger ___ announced next week, according to sources.",
     "choices": [
-      "wear",
-      "wears",
-      "wearing",
-      "wore"
+      "has been",
+      "will be",
+      "was",
+      "had been"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "category": "grammar",
-    "explanation": "After 'must' the base form is used: 'wear'. The others are inflected forms that cannot follow a modal verb."
+    "explanation": "'Next week' needs a future passive. The other forms point to the past."
   },
   {
-    "id": "p5-2860",
-    "sentence": "The new employee has to ___ a confidentiality agreement.",
+    "id": "p5-3109",
+    "sentence": "The support team is working overtime to clear a ___ of unanswered requests.",
     "choices": [
-      "sink",
-      "skip",
-      "soak",
-      "sign"
+      "backdrop",
+      "backbone",
+      "backup",
+      "backlog"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "We 'sign' an agreement."
+    "explanation": "A 'backlog' is a pile of work not yet done. A backdrop is a setting, a backbone is the main support, and a backup is a spare copy."
   },
   {
     "id": "p5-2505",
@@ -507,16 +507,16 @@
     "explanation": "'Nevertheless' shows contrast."
   },
   {
-    "id": "p5-2924",
-    "sentence": "I like this design, ___ it is too expensive.",
+    "id": "p5-3110",
+    "sentence": "Provided that the funding ___, construction will begin in May.",
     "choices": [
-      "but",
-      "so",
-      "because",
-      "or"
+      "is secured",
+      "will be secured",
+      "secures",
+      "would secure"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'But' shows contrast between liking it and the price."
+    "explanation": "After 'provided that' a present form is used for a future condition, and the passive is needed because the funding does not secure itself."
   }
 ]

@@ -26,30 +26,30 @@
     "explanation": "Half as many as is used with countable nouns. Half as much is for uncountables, half more lacks as, and half again does not form a comparison with as."
   },
   {
-    "id": "p5-2835",
-    "sentence": "The assistant ___ answers the phone is called Tom.",
+    "id": "p5-3151",
+    "sentence": "The sudden ___ of the lead engineer left the project without direction.",
     "choices": [
-      "which",
-      "whom",
-      "what",
-      "who"
+      "departure",
+      "depart",
+      "departing",
+      "departed"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'Who' refers to a person as the subject."
+    "explanation": "A noun is needed after 'The sudden' and before 'of'. 'Depart' and the other forms are verb forms."
   },
   {
-    "id": "p5-2890",
-    "sentence": "Visitors can ___ a map at the information desk.",
+    "id": "p5-3152",
+    "sentence": "The plant operates around the clock, so employees work in ___.",
     "choices": [
-      "pick out",
-      "pick up",
-      "pick on",
-      "pick at"
+      "shifts",
+      "steps",
+      "stages",
+      "sessions"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Pick up' means to collect something."
+    "explanation": "'Work in shifts' means 'work in set periods, one team after another'. The other nouns do not collocate with 'work in'."
   },
   {
     "id": "p5-2455",
@@ -91,30 +91,30 @@
     "explanation": "'Held accountable for' is the fixed adjective phrase. 'Accounting' is a noun or participle, 'accountably' is an adverb, and 'accountant' is a person."
   },
   {
-    "id": "p5-2660",
-    "sentence": "We will let you know ___ the order ships.",
+    "id": "p5-3153",
+    "sentence": "Applicants are encouraged to submit their forms ___ possible.",
     "choices": [
-      "while",
-      "during",
-      "than",
-      "when"
+      "the earliest",
+      "as earlier",
+      "as early as",
+      "more early"
     ],
-    "answerIndex": 3,
+    "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'When' introduces the time clause. In time clauses, the present tense is used for the future."
+    "explanation": "'As early as possible' is the fixed comparative structure. The other choices do not follow the 'as ... as' pattern."
   },
   {
-    "id": "p5-2904",
-    "sentence": "The ___ at the front desk will help you check in.",
+    "id": "p5-3154",
+    "sentence": "The firm's strategy is to ___ its competitors by offering lower prices.",
     "choices": [
-      "clerk",
-      "clock",
-      "close",
-      "club"
+      "undercut",
+      "undergo",
+      "undertake",
+      "underline"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "A 'clerk' is an office or hotel worker."
+    "explanation": "'Undercut' means 'sell at a lower price than rivals'. The other verbs do not take 'competitors' in this sense."
   },
   {
     "id": "p5-1334",
@@ -143,17 +143,17 @@
     "explanation": "After the preposition 'for', use the -ing form: 'sending'."
   },
   {
-    "id": "p5-2988",
-    "sentence": "We offer a ___ of services to small companies.",
+    "id": "p5-3155",
+    "sentence": "Thank you for your ___ response to my inquiry.",
     "choices": [
-      "range",
-      "rank",
-      "rage",
-      "rate"
+      "timid",
+      "tiring",
+      "timely",
+      "timeless"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "'A range of' means a variety of."
+    "explanation": "A 'timely response' is one that comes at the right time. The other adjectives do not describe a response."
   },
   {
     "id": "p5-2686",
@@ -234,17 +234,17 @@
     "explanation": "Interpreted as means understood in a particular way. Defined as is used for terms, deciphered as for codes or handwriting, and diagnosed as for illnesses or faults, not for remarks."
   },
   {
-    "id": "p5-2840",
-    "sentence": "We don't have ___ time to finish today.",
+    "id": "p5-3156",
+    "sentence": "Please remember ___ off the lights before you leave the office.",
     "choices": [
-      "much",
-      "many",
-      "few",
-      "a few"
+      "switching",
+      "to switch",
+      "switch",
+      "switched"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "category": "grammar",
-    "explanation": "'Time' is uncountable, so 'much' is used in negatives."
+    "explanation": "'Remember to' plus a verb means 'do not forget to'. 'Remember switching' would mean recalling a past action."
   },
   {
     "id": "p5-2610",
@@ -260,30 +260,30 @@
     "explanation": "In a first conditional, the main clause uses 'will' + base form: 'will be cancelled'."
   },
   {
-    "id": "p5-2728",
-    "sentence": "Please ___ the file to this email before sending it.",
+    "id": "p5-3157",
+    "sentence": "The agent arranged a ___ of the apartment for Saturday morning.",
     "choices": [
-      "attach",
-      "attack",
-      "attend",
-      "attempt"
+      "viewing",
+      "viewer",
+      "vision",
+      "scenery"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "To 'attach' a file to an email is to add it."
+    "explanation": "A 'viewing' is a visit to look at a property. A viewer is a person, and 'vision' and 'scenery' do not fit with 'arranged a'."
   },
   {
-    "id": "p5-2887",
-    "sentence": "Our regional ___ is in charge of five stores.",
+    "id": "p5-3158",
+    "sentence": "The store closes for a day each year to count its ___.",
     "choices": [
-      "manager",
-      "manner",
-      "manual",
-      "marker"
+      "debts",
+      "holidays",
+      "inventory",
+      "routes"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "A 'regional manager' oversees stores in an area."
+    "explanation": "'Inventory' is the stock of goods a business holds. You do not count debts, holidays or routes in a store this way."
   },
   {
     "id": "p5-2272",
@@ -299,30 +299,30 @@
     "explanation": "Stop + to-infinitive means pause in order to do something, which matches the purpose clause. Checking would mean he ceased the activity, and to checking and check are ungrammatical after stop."
   },
   {
-    "id": "p5-2767",
-    "sentence": "The manager ___ the meeting at 4:00 p.m.",
+    "id": "p5-3159",
+    "sentence": "Mr. Okafor submitted his ___ after twenty years with the company.",
     "choices": [
-      "ended",
-      "entered",
-      "enjoyed",
-      "enclosed"
+      "retirement",
+      "resignation",
+      "reservation",
+      "relocation"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "A manager 'ends' a meeting."
+    "explanation": "You 'submit a resignation' when you leave a job. You do not submit a revolution, a resolution or a retirement."
   },
   {
-    "id": "p5-2743",
-    "sentence": "The shop assistant helped me ___ a gift for my boss.",
+    "id": "p5-3160",
+    "sentence": "To ___ the risk of data loss, we back up all files daily.",
     "choices": [
-      "choose",
-      "chase",
-      "change",
-      "charge"
+      "exaggerate",
+      "emphasise",
+      "finalise",
+      "minimise"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "To 'choose' means to select. The other verbs do not fit this structure."
+    "explanation": "'Minimise' means 'reduce to the lowest level'. 'Exaggerate' and 'emphasise' would make the risk look bigger, and 'finalise' means to complete."
   },
   {
     "id": "p5-2834",
@@ -364,56 +364,56 @@
     "explanation": "A present participle clause expresses the result of the main action. To leave and left do not form a result clause, and being left would need a person subject."
   },
   {
-    "id": "p5-2613",
-    "sentence": "Our delivery is ___ reliable than theirs.",
+    "id": "p5-3161",
+    "sentence": "The committee's ___ of the proposal surprised everyone in the room.",
     "choices": [
-      "more",
-      "most",
-      "much",
-      "very"
+      "rejection",
+      "reject",
+      "rejecting",
+      "rejects"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "With a long adjective, the comparative is formed with 'more' + adjective + 'than'."
+    "explanation": "A noun is needed after 'The committee's' and before 'of'. 'Reject' and 'rejects' are verbs, and 'rejecting' cannot take 'of' here."
   },
   {
-    "id": "p5-2914",
-    "sentence": "Our manager ___ in New York for a conference this week.",
+    "id": "p5-3162",
+    "sentence": "All the files must be backed up ___ the system is updated.",
     "choices": [
-      "are",
-      "be",
-      "have",
-      "is"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "A singular subject with the present continuous requires 'is'."
-  },
-  {
-    "id": "p5-2662",
-    "sentence": "The company is famous ___ its excellent customer service.",
-    "choices": [
-      "of",
-      "with",
-      "for",
-      "by"
+      "during",
+      "unless",
+      "before",
+      "meanwhile"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'Famous for' is the usual phrase."
+    "explanation": "'Before' introduces a clause of time that gives the order of actions. 'During' needs a noun and 'unless' gives a condition."
   },
   {
-    "id": "p5-2896",
-    "sentence": "Customers can ___ their orders online.",
+    "id": "p5-3163",
+    "sentence": "Bring your ID ___ the security guard asks to see it.",
     "choices": [
-      "place",
-      "plant",
-      "plead",
-      "please"
+      "even if",
+      "in case",
+      "as though",
+      "whereas"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'In case' means 'because it might happen'. 'Even if' and 'as though' change the logic, and 'whereas' contrasts two facts."
+  },
+  {
+    "id": "p5-3164",
+    "sentence": "Please ___ the brochure carefully for spelling mistakes before it goes to print.",
+    "choices": [
+      "rehearse",
+      "reorder",
+      "reload",
+      "proofread"
+    ],
+    "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "We 'place' an order."
+    "explanation": "'Proofread' means 'check a text for errors'. You rehearse a speech, reorder goods, and reload software."
   },
   {
     "id": "p5-2551",
@@ -442,43 +442,43 @@
     "explanation": "'Insist on' is followed by an -ing form."
   },
   {
-    "id": "p5-2741",
-    "sentence": "We have a lot of ___ for next month's convention.",
+    "id": "p5-3165",
+    "sentence": "Staff must wear ___ clothing when working near the machinery.",
     "choices": [
-      "predictions",
-      "precautions",
-      "preferences",
-      "preparations"
+      "protective",
+      "protected",
+      "protracted",
+      "prospective"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Preparations' means getting ready for an event."
+    "explanation": "'Protective clothing' is the fixed phrase for clothes that guard against danger. The other adjectives do not collocate with 'clothing'."
   },
   {
-    "id": "p5-2713",
-    "sentence": "The seminar will ___ at ten o'clock sharp.",
+    "id": "p5-3166",
+    "sentence": "The ___ department makes sure everyone is paid on the last working day of the month.",
     "choices": [
-      "become",
-      "believe",
-      "begin",
-      "belong"
+      "payoff",
+      "paycheck",
+      "payroll",
+      "payback"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "'Begin' means to start. The other verbs do not mean this."
+    "explanation": "The 'payroll department' handles salaries. The other nouns do not form this fixed department name."
   },
   {
-    "id": "p5-2633",
-    "sentence": "The laptop ___ I bought last week is already broken.",
+    "id": "p5-3167",
+    "sentence": "We ___ for the results all morning, but none have arrived.",
     "choices": [
-      "which",
-      "who",
-      "where",
-      "what"
+      "wait",
+      "have been waiting",
+      "had waited",
+      "will wait"
     ],
-    "answerIndex": 0,
+    "answerIndex": 1,
     "category": "grammar",
-    "explanation": "'Which' refers to a thing. 'Who' is for people, 'where' for places."
+    "explanation": "A duration up to now ('all morning') with a present result takes the present perfect continuous."
   },
   {
     "id": "p5-1275",
@@ -507,16 +507,16 @@
     "explanation": "'Lightweight' describes something that does not weigh much."
   },
   {
-    "id": "p5-2641",
-    "sentence": "We are looking forward to ___ you at the conference.",
+    "id": "p5-3168",
+    "sentence": "The decision to merge was not ___ lightly.",
     "choices": [
-      "meet",
-      "met",
-      "meeting",
-      "be meeting"
+      "took",
+      "taking",
+      "take",
+      "taken"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "category": "grammar",
-    "explanation": "After 'look forward to', the verb takes the -ing form."
+    "explanation": "'Be taken' is the passive of 'take a decision'. 'Took' is the active past, and the other forms do not follow 'was'."
   }
 ]

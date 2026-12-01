@@ -57,3 +57,12 @@
 - Removed p5-2634 (double key: `almost` and `just` both fit). Rewrote distractors of p5-1330 (`in view` to `in favour`) and p5-2855 (`grateful for` to `gratifying`).
 - Checks: 510 items, answer positions A 116, B 131, C 134, D 129; strictly longest 15%, strictly shortest 9%; no explanation names a position.
 - Rules now live in [docs/question-writing-guide.md](../question-writing-guide.md). Sentence length is 6 to 18 words, as the bank uses.
+
+## Rebalance toward B2 (2026-12-01, second pass)
+- Reading the whole bank again, the 2026-12-01 simplification left far more easy items than the first estimate said: about 250 of the 396 short items were basic A1/A2 prepositions, agreement and common-word vocabulary.
+- 249 of those easy items (126 grammar, 123 vocabulary) were replaced by new items (ids p5-3000 to p5-3248), placed in the same lots. Same category as the item replaced, so the bank stays at 285 grammar and 225 vocabulary.
+- New grammar items: word forms, fixed prepositions, phrasal verbs, tenses and conditionals, reduced clauses, gerund/infinitive patterns, relative pronouns, comparative structures and a few inversions and subjunctives. New vocabulary items: business collocations and verbs (finance, HR, logistics, marketing, customer service, IT, travel). No rare words, no look-alike spellings, no contract jargon.
+- About 146 easy items were kept on purpose (everyday prepositions, simple tenses, basic word forms).
+- Reading estimate of the level mix (not a measured count): A2/B1 about 25%, B2 about 58%, C1 about 17%. Answer positions A 128, B 127, C 129, D 126.
+- Every new item was solved blind by an independent reader; items with a second defensible answer were fixed.
+- Next free id: p5-3249.

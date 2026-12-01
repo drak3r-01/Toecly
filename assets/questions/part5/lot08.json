@@ -1,16 +1,16 @@
 [
   {
-    "id": "p5-2612",
-    "sentence": "This is the ___ restaurant in the whole city.",
+    "id": "p5-3133",
+    "sentence": "The new hires were given ___ instructions about the security procedure.",
     "choices": [
-      "good",
-      "better",
-      "best",
-      "well"
+      "detailing",
+      "detailed",
+      "detail",
+      "details"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "category": "grammar",
-    "explanation": "A superlative is needed after 'the ... in the whole city': 'the best'."
+    "explanation": "An adjective is needed before 'instructions'. 'Detailing' and 'details' do not describe the noun this way, and 'detail' is not used as an adjective here."
   },
   {
     "id": "p5-1416",
@@ -39,43 +39,43 @@
     "explanation": "An adjective is needed before 'cost': 'estimated'."
   },
   {
-    "id": "p5-2881",
-    "sentence": "The ___ offers a wide range of financial services.",
+    "id": "p5-3134",
+    "sentence": "The firm is keen to ___ a partnership with a local distributor.",
     "choices": [
-      "bark",
-      "bank",
-      "bake",
-      "bench"
+      "forgo",
+      "forge",
+      "forfeit",
+      "forecast"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "A 'bank' offers financial services."
+    "explanation": "'Forge a partnership' means 'create one'. 'Forget', 'forgo' and 'forfeit' would mean giving something up, which does not fit 'keen to'."
   },
   {
-    "id": "p5-2825",
-    "sentence": "The customer was angry ___ the late delivery.",
+    "id": "p5-3135",
+    "sentence": "This year's attendance was ___ higher than last year's.",
     "choices": [
-      "about",
-      "for",
-      "to",
-      "from"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Angry about something' is the correct phrase."
-  },
-  {
-    "id": "p5-2870",
-    "sentence": "The hotel is ___ located close to the convention center.",
-    "choices": [
-      "convenient",
-      "conveniences",
-      "conveniently",
-      "convenience"
+      "very",
+      "most",
+      "considerably",
+      "more"
     ],
     "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Considerably' can modify a comparative adjective. 'Very', 'most' and 'more' cannot be used with 'higher' in this way."
+  },
+  {
+    "id": "p5-3136",
+    "sentence": "The ticket is fully ___ if cancelled at least a week before travel.",
+    "choices": [
+      "reliable",
+      "refundable",
+      "reputable",
+      "reversible"
+    ],
+    "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "An adverb is needed before the participle 'located'."
+    "explanation": "'Refundable' means 'the money can be returned'. The other adjectives do not describe a ticket this way."
   },
   {
     "id": "p5-2797",
@@ -130,17 +130,17 @@
     "explanation": "'Take over' means to assume responsibility."
   },
   {
-    "id": "p5-2925",
-    "sentence": "You can pay now ___ at the time of delivery.",
+    "id": "p5-3137",
+    "sentence": "We need to come ___ with a new slogan before the campaign starts.",
     "choices": [
-      "but",
-      "so",
-      "nor",
-      "or"
+      "over",
+      "along",
+      "across",
+      "up"
     ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'Or' offers a choice."
+    "explanation": "'Come up with' means 'think of'. The other particles give different meanings."
   },
   {
     "id": "p5-2369",
@@ -182,43 +182,43 @@
     "explanation": "A 'ticket' is a logged support request. A 'voucher' and a 'coupon' are exchangeable for goods or discounts, and a 'receipt' is proof of payment, so none tracks a customer request."
   },
   {
-    "id": "p5-2824",
-    "sentence": "We will discuss the matter ___ the next meeting.",
+    "id": "p5-3138",
+    "sentence": "Rarely ___ such a detailed proposal been submitted to the board.",
     "choices": [
-      "on",
-      "in",
-      "of",
-      "at"
+      "have",
+      "did",
+      "has",
+      "is"
     ],
-    "answerIndex": 3,
+    "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'At a meeting' is the usual phrase."
+    "explanation": "After 'Rarely' the auxiliary comes before the subject. 'Proposal' is singular, so the present perfect 'has been' is needed."
   },
   {
-    "id": "p5-2650",
-    "sentence": "The new manager is ___ than I expected.",
+    "id": "p5-3139",
+    "sentence": "Applicants should be ___ with spreadsheet software.",
     "choices": [
-      "friendly",
-      "friendlier",
-      "friendliest",
-      "most friendly"
+      "familiarly",
+      "familiar",
+      "familiarity",
+      "familiarize"
     ],
     "answerIndex": 1,
     "category": "grammar",
-    "explanation": "The comparative 'friendlier' is needed before 'than'."
+    "explanation": "'Be familiar with' is the adjective pattern. The other forms are an adverb, a noun and a verb."
   },
   {
-    "id": "p5-2765",
-    "sentence": "The ___ of the flight was announced over the speakers.",
+    "id": "p5-3140",
+    "sentence": "The two firms decided to ___ their efforts to develop the technology.",
     "choices": [
-      "debate",
-      "depth",
-      "deposit",
-      "departure"
+      "compose",
+      "confine",
+      "commence",
+      "combine"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "A 'departure' is when a flight leaves."
+    "explanation": "'Combine efforts' means 'work together'. You cannot compose, confine or commence efforts in this sense."
   },
   {
     "id": "p5-2653",
@@ -234,17 +234,17 @@
     "explanation": "'Within' marks a time limit: no more than thirty days."
   },
   {
-    "id": "p5-2671",
-    "sentence": "Our company has a ___ reputation for quality.",
+    "id": "p5-3141",
+    "sentence": "Our flight was delayed, ___ meant we missed the connection.",
     "choices": [
-      "strongly",
-      "strength",
-      "strengthen",
-      "strong"
+      "what",
+      "who",
+      "which",
+      "that"
     ],
-    "answerIndex": 3,
+    "answerIndex": 2,
     "category": "grammar",
-    "explanation": "An adjective is needed before the noun 'reputation'."
+    "explanation": "'Which' refers to the whole previous clause. 'What' and 'that' cannot do this after a comma."
   },
   {
     "id": "p5-2850",
@@ -286,17 +286,17 @@
     "explanation": "'Must' expresses a logical deduction."
   },
   {
-    "id": "p5-2859",
-    "sentence": "The ___ date for the project is the end of June.",
+    "id": "p5-3142",
+    "sentence": "The airline agreed to ___ passengers for the lost baggage.",
     "choices": [
-      "decline",
-      "default",
-      "deadline",
-      "deposit"
+      "compose",
+      "compensate",
+      "compare",
+      "compile"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "A 'deadline' is the latest time something must be finished."
+    "explanation": "'Compensate someone for' means 'pay them for a loss'. The other verbs do not take 'for' in this sense."
   },
   {
     "id": "p5-2500",
@@ -364,30 +364,30 @@
     "explanation": "The past continuous 'was driving' describes an action in progress that was interrupted by 'rang'."
   },
   {
-    "id": "p5-2609",
-    "sentence": "The sales team ___ a meeting every Tuesday.",
+    "id": "p5-3143",
+    "sentence": "The new manager had been here for only a week ___ he introduced the changes.",
     "choices": [
-      "have",
-      "having",
-      "has",
-      "to have"
+      "since",
+      "while",
+      "during",
+      "when"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "After 'had been ... for only a week', 'when' links the two events in time. 'Since' and 'during' do not fit this structure."
+  },
+  {
+    "id": "p5-3144",
+    "sentence": "All visitors are ___ to wear identification at all times.",
+    "choices": [
+      "requiring",
+      "requirement",
+      "required",
+      "requires"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'Team' is a singular noun, so the verb takes 'has'. 'Have' is plural and the other forms are not finite verbs."
-  },
-  {
-    "id": "p5-2791",
-    "sentence": "He suggested ___ the meeting to Thursday.",
-    "choices": [
-      "moving",
-      "to move",
-      "moved",
-      "move"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Suggest' is followed by the -ing form."
+    "explanation": "'Be required to' is a passive pattern followed by an infinitive. The other forms are not past participles."
   },
   {
     "id": "p5-2629",
@@ -403,43 +403,43 @@
     "explanation": "'Despite' is followed by a noun phrase and shows contrast. 'Because' gives a reason and 'however' is not followed by a noun in this way."
   },
   {
-    "id": "p5-2816",
-    "sentence": "The offer is valid ___ the end of June.",
+    "id": "p5-3145",
+    "sentence": "Of all the candidates, Ms. Park has the ___ experience.",
     "choices": [
-      "by",
-      "until",
-      "since",
-      "during"
+      "more extensive",
+      "most extensive",
+      "extensively",
+      "extensive"
     ],
     "answerIndex": 1,
     "category": "grammar",
-    "explanation": "'Until' shows how long the offer lasts."
+    "explanation": "The superlative is needed after 'the' when comparing with all the candidates. 'More extensive' compares only two."
   },
   {
-    "id": "p5-2680",
-    "sentence": "___ you help me carry these boxes, please?",
+    "id": "p5-3146",
+    "sentence": "Hardly ___ the meeting started when the fire alarm went off.",
     "choices": [
-      "Do",
-      "Are",
-      "Could",
-      "Have"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'Could you ... please?' is a polite request. The other auxiliaries do not form this request."
-  },
-  {
-    "id": "p5-2902",
-    "sentence": "She is in ___ of the marketing department.",
-    "choices": [
-      "change",
-      "charm",
-      "chase",
-      "charge"
+      "has",
+      "did",
+      "was",
+      "had"
     ],
     "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'Hardly' at the start needs the inverted past perfect: 'had the meeting started'. The other auxiliaries break the pattern."
+  },
+  {
+    "id": "p5-3147",
+    "sentence": "The firm signed a ___ deal with a major supermarket chain.",
+    "choices": [
+      "lucrative",
+      "lucid",
+      "lethal",
+      "lenient"
+    ],
+    "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'In charge of' means responsible for."
+    "explanation": "A 'lucrative deal' brings a lot of money. The other adjectives do not describe a deal."
   },
   {
     "id": "p5-2023",
@@ -455,17 +455,17 @@
     "explanation": "Probation is a trial period at the start of a job, during which dismissal is easier. Secondment is a temporary transfer, sabbatical is extended leave, and tenure is secure employment, so none carries a short notice rule for new starters."
   },
   {
-    "id": "p5-2946",
-    "sentence": "He apologised for ___ late.",
+    "id": "p5-3148",
+    "sentence": "The company has been operating ___ a loss since the product recall.",
     "choices": [
-      "be",
-      "being",
-      "been",
-      "to be"
+      "on",
+      "by",
+      "at",
+      "with"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "category": "grammar",
-    "explanation": "After a preposition, use the -ing form."
+    "explanation": "'At a loss' is the fixed phrase meaning 'making less money than it spends'. The other prepositions do not form it."
   },
   {
     "id": "p5-2931",
@@ -481,17 +481,17 @@
     "explanation": "'That' refers to a thing and works as an object relative pronoun."
   },
   {
-    "id": "p5-2615",
-    "sentence": "Applicants must submit their forms ___ the end of the month.",
+    "id": "p5-3149",
+    "sentence": "If I were in charge of the budget, I ___ more on staff training.",
     "choices": [
-      "at",
-      "on",
-      "since",
-      "by"
+      "will invest",
+      "would invest",
+      "invested",
+      "had invested"
     ],
-    "answerIndex": 3,
+    "answerIndex": 1,
     "category": "grammar",
-    "explanation": "'By' means 'no later than' a deadline. 'At', 'on' and 'since' do not express a deadline."
+    "explanation": "A present unreal condition ('were') takes 'would' plus the base form in the result clause."
   },
   {
     "id": "p5-2031",
@@ -507,16 +507,16 @@
     "explanation": "Fluctuate means to rise and fall irregularly, and it needs no object. Accelerate means to speed up, dwindle means to shrink steadily, and inflate needs an object, so none of them describes prices that swing widely."
   },
   {
-    "id": "p5-2892",
-    "sentence": "The company will pay for your ___ expenses, including meals and hotels.",
+    "id": "p5-3150",
+    "sentence": "The factory had to ___ fifty workers when demand collapsed.",
     "choices": [
-      "trouble",
-      "trial",
-      "travel",
-      "tribe"
+      "lay out",
+      "lay down",
+      "lay by",
+      "lay off"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "'Travel expenses' are costs of a trip."
+    "explanation": "'Lay off' means 'dismiss workers because of lack of work'. The other phrasal verbs do not have this meaning."
   }
 ]
