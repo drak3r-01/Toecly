@@ -1,354 +1,393 @@
 [
   {
-    "id": "p5-985",
-    "sentence": "The team could hardly ___ the scale of the problem until the audit was finished.",
+    "id": "p5-2674",
+    "sentence": "The flight was ___ because of heavy fog.",
     "choices": [
-      "have anticipated",
-      "been anticipating",
-      "anticipate to",
-      "anticipating"
+      "cancelling",
+      "cancel",
+      "cancels",
+      "cancelled"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'Could hardly have anticipated' expresses an unrealised past ability. The others are malformed."
+    "explanation": "A past participle is needed for the passive: 'was cancelled'."
   },
   {
-    "id": "p5-2453",
-    "sentence": "If only we ___ the penalty clause before signing; now the cancellation fees are unavoidable.",
+    "id": "p5-2433",
+    "sentence": "The call centre struggles with high staff ___, losing roughly a third of its agents every year.",
     "choices": [
-      "had read",
-      "have read",
-      "would read",
-      "read"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'If only' with the past perfect expresses regret about the past, as 'before signing' and 'now' show. 'Read' (past simple) refers to the present or future, 'would read' expresses a wish for future change, and 'have read' cannot follow 'if only'."
-  },
-  {
-    "id": "p5-1821",
-    "sentence": "The CEO resigned ___ allegations of insider trading, although he denied any wrongdoing.",
-    "choices": [
-      "atop",
-      "amid",
-      "alongside",
-      "aboard"
+      "upkeep",
+      "turnover",
+      "overhead",
+      "output"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "Amid means in the midst of. The others do not."
+    "explanation": "Staff 'turnover' is the rate at which employees leave and are replaced. 'Output' is the amount produced, 'overhead' is running cost, and 'upkeep' is maintenance, so none refers to people leaving."
   },
   {
-    "id": "p5-2429",
-    "sentence": "The data breach ___ avoided if the IT team had applied the security patch in time.",
+    "id": "p5-1213",
+    "sentence": "The company's balance sheet ___ a significant exposure to foreign-exchange fluctuations.",
     "choices": [
-      "would be",
-      "could have been",
-      "could be",
-      "could have"
+      "relays",
+      "retains",
+      "reveals",
+      "refuses"
     ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "A past unreal condition with a passive needs 'could have been' plus the participle. 'Could have' lacks 'been' and so cannot precede 'avoided' passively, while 'would be' and 'could be' refer to the present or future."
-  },
-  {
-    "id": "p5-2462",
-    "sentence": "Entrepreneurs can buy a ___ and trade under the famous brand name while paying royalties to its owner.",
-    "choices": [
-      "franchise",
-      "monopoly",
-      "subsidiary",
-      "patent"
-    ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "A franchise is a licence to trade under a brand in return for fees. A monopoly is sole control of a market, a subsidiary is a company owned by another, and a patent protects an invention, so none can be bought to trade under a brand."
+    "explanation": "'Reveals' means shows something previously hidden. 'Relays' means passes on, 'retains' means keeps, and 'refuses' means declines."
   },
   {
-    "id": "p5-1885",
-    "sentence": "The board has rejected the unsolicited bid as ___ undervaluing the company's long-term growth prospects.",
+    "id": "p5-2678",
+    "sentence": "He has been ___ the company for ten years.",
     "choices": [
-      "gently",
-      "generally",
-      "gradually",
-      "grossly"
+      "to",
+      "by",
+      "with",
+      "about"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'With the company' means being employed by it."
+  },
+  {
+    "id": "p5-2783",
+    "sentence": "Employees are ___ to take a break every two hours.",
+    "choices": [
+      "enclosed",
+      "enlarged",
+      "endured",
+      "encouraged"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "'Grossly' means extremely or flagrantly, suiting a rejection. 'Gradually', 'generally' and 'gently' do not convey a severe undervaluation."
+    "explanation": "'Encouraged to' means told that it is a good idea."
   },
   {
-    "id": "p5-1863",
-    "sentence": "___ Article 14 of the shareholders' agreement, any transfer of shares requires unanimous consent.",
+    "id": "p5-1785",
+    "sentence": "Rigorous quality ___ procedures ensure that every unit is tested before leaving the plant.",
     "choices": [
-      "Pursuant to",
-      "In lieu of",
-      "Prior to",
-      "On behalf of"
+      "warranty",
+      "guarantee",
+      "assurance",
+      "confidence"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "Quality assurance is the standard process of making sure products meet requirements. Guarantee and warranty are promises given to customers, and confidence is a feeling, not a set of procedures."
+  },
+  {
+    "id": "p5-2709",
+    "sentence": "All ___ must be sent to the finance office before Friday.",
+    "choices": [
+      "inventions",
+      "interests",
+      "invoices",
+      "instincts"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "'Invoices' are bills sent to the finance office for payment."
+  },
+  {
+    "id": "p5-1685",
+    "sentence": "She got the vendor ___ the delivery date by two weeks without any penalty.",
+    "choices": [
+      "postpone",
+      "to postponing",
+      "to postpone",
+      "postponed"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Get someone to do' takes an infinitive. 'postpone' is the wrong form and 'postponed' implies a passive."
+  },
+  {
+    "id": "p5-2808",
+    "sentence": "Our sales ___ since last quarter.",
+    "choices": [
+      "grew",
+      "have grown",
+      "are growing",
+      "grow"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'Since last quarter' goes with the present perfect."
+  },
+  {
+    "id": "p5-2451",
+    "sentence": "Please ___ receipt of this email so that we know the customer has been contacted.",
+    "choices": [
+      "admit",
+      "congratulate",
+      "acknowledge",
+      "recognise"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "To 'acknowledge' receipt is to confirm that something has arrived. 'Recognise' means to identify, 'admit' means to confess or let in, and 'congratulate' means to praise someone for an achievement, so none is the usual collocation with receipt."
+  },
+  {
+    "id": "p5-2606",
+    "sentence": "Mr. Tanaka is responsible ___ training new employees.",
+    "choices": [
+      "for",
+      "to",
+      "with",
+      "at"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'Pursuant to' means in accordance with a legal provision. 'In lieu of' means instead of, 'On behalf of' means representing, and 'Prior to' means before."
+    "explanation": "The adjective 'responsible' is followed by 'for'."
   },
   {
-    "id": "p5-1298",
-    "sentence": "Many analysts believe the retailer is ___ for a major restructuring.",
+    "id": "p5-2673",
+    "sentence": "Please fill ___ the form and return it to the front desk.",
     "choices": [
-      "poised",
-      "inclined",
-      "liable",
-      "prone"
+      "out",
+      "off",
+      "away",
+      "over"
     ],
     "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "Poised for means ready and about to undergo something. Inclined and prone need 'to', and liable means legally responsible or, with 'to', likely, not 'for' a restructuring."
+    "category": "grammar",
+    "explanation": "'Fill out' a form is the phrasal verb used in this context."
   },
   {
-    "id": "p5-2339",
-    "sentence": "The extent ___ the new rules will affect smaller suppliers is still unclear.",
+    "id": "p5-2675",
+    "sentence": "The bus ___ every ten minutes during rush hour.",
     "choices": [
-      "to which",
+      "runs",
+      "run",
+      "is run",
+      "running"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "A singular subject 'bus' needs 'runs' in the present simple for a regular schedule."
+  },
+  {
+    "id": "p5-2488",
+    "sentence": "The consultant's report was far more ___ than the internal analysis the board had commissioned earlier.",
+    "choices": [
+      "persuasion",
+      "persuadable",
+      "persuasive",
+      "persuaded"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Persuasive' describes a document that convinces readers. 'Persuaded' describes a person who has been convinced, 'persuasion' is a noun that cannot follow 'more', and 'persuadable' describes someone open to being convinced, not a report."
+  },
+  {
+    "id": "p5-2784",
+    "sentence": "If I ___ you, I would ask for a raise.",
+    "choices": [
+      "am",
+      "was being",
+      "were",
+      "will be"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "The second conditional uses 'were' after 'if' for an unreal situation."
+  },
+  {
+    "id": "p5-2782",
+    "sentence": "The speaker ___ the audience for coming.",
+    "choices": [
+      "thinned",
+      "thanked",
+      "thrilled",
+      "thumbed"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "We 'thank' people for coming."
+  },
+  {
+    "id": "p5-2794",
+    "sentence": "I'm not used to ___ so early.",
+    "choices": [
+      "get up",
+      "got up",
+      "getting",
+      "getting up"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'Be used to' is followed by the -ing form. 'Getting' alone is incomplete."
+  },
+  {
+    "id": "p5-2787",
+    "sentence": "Ms. Wong, ___ office is on the third floor, will meet you.",
+    "choices": [
+      "who",
+      "whose",
       "which",
-      "insofar as",
-      "to that"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "The extent to which is the standard relative phrase for degree. Which alone lacks the preposition, to that is a demonstrative phrase that cannot link a clause, and insofar as is a conjunction that cannot follow the noun extent."
-  },
-  {
-    "id": "p5-1602",
-    "sentence": "The product launch was a success; ___, the campaign cost twice what had been budgeted.",
-    "choices": [
-      "therefore",
-      "however",
-      "hence",
-      "moreover"
+      "whom"
     ],
     "answerIndex": 1,
     "category": "grammar",
-    "explanation": "'However' marks contrast. 'therefore' and 'hence' give result, and 'moreover' adds."
+    "explanation": "'Whose' shows possession: her office."
   },
   {
-    "id": "p5-1834",
-    "sentence": "Under the new rules, directors are held personally ___ for misstatements in the published accounts.",
+    "id": "p5-2833",
+    "sentence": "The contract has not ___ signed yet.",
     "choices": [
-      "accountable",
-      "accountably",
-      "accounting",
-      "accountant"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Held accountable for' is the fixed adjective phrase. 'Accounting' is a noun or participle, 'accountably' is an adverb, and 'accountant' is a person."
-  },
-  {
-    "id": "p5-2002",
-    "sentence": "The team will ___ on the prototype after each round of user testing until the design is settled.",
-    "choices": [
-      "recur",
-      "iterate",
-      "rotate",
-      "reiterate"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "Iterate on something means to refine it through repeated cycles. Reiterate means to repeat a statement, recur means to happen again, and rotate means to turn, so none takes 'on the prototype' with this meaning."
-  },
-  {
-    "id": "p5-2524",
-    "sentence": "We have received ___ on the pilot scheme, so it is too early to judge.",
-    "choices": [
-      "hardly any feedback",
-      "many feedback",
-      "hardly any feedbacks",
-      "a few feedback"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Feedback' is uncountable, so it takes 'hardly any' and no plural. 'Feedbacks' wrongly pluralises it, and 'a few' and 'many' are used only with plural countable nouns."
-  },
-  {
-    "id": "p5-2396",
-    "sentence": "Exports to Asia fell by six per cent; ___, sales within the eurozone grew steadily.",
-    "choices": [
-      "likewise",
-      "conversely",
-      "accordingly",
-      "otherwise"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "Conversely introduces an opposite situation. Likewise suggests a similar one, accordingly signals a result, and otherwise means if not, so none marks a contrast between two trends."
-  },
-  {
-    "id": "p5-1622",
-    "sentence": "___ or not the regulator approves the deal, we will proceed with the integration plan.",
-    "choices": [
-      "Whether",
-      "If",
-      "Although",
-      "Unless"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Whether or not' is the fixed structure. 'If' cannot be separated from 'or not' here, 'Unless' and 'Although' do not allow 'or not'."
-  },
-  {
-    "id": "p5-1626",
-    "sentence": "___ the board been informed earlier, the share price would not have fallen so sharply.",
-    "choices": [
-      "Were",
-      "Having",
-      "Has",
-      "Had"
+      "be",
+      "being",
+      "was",
+      "been"
     ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "Inverted third conditional uses 'Had' plus a past participle. 'Has' is present perfect, 'Having' is a participle and 'Were' needs 'to'."
+    "explanation": "Present perfect passive: 'has not been signed'."
   },
   {
-    "id": "p5-2299",
-    "sentence": "___ as the board admired her proposal, it could not justify the additional expense.",
+    "id": "p5-2676",
+    "sentence": "Please turn ___ your phones before the presentation begins.",
     "choices": [
-      "Most",
-      "More",
-      "Much",
-      "Many"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "Much as is the concessive opener meaning however much, here followed by the admiring clause. Many as, more as and most as are not established concessive openers."
-  },
-  {
-    "id": "p5-2487",
-    "sentence": "The board will not release the figures until the external audit ___ its review.",
-    "choices": [
-      "will finish",
-      "finished",
-      "would finish",
-      "has finished"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "After 'until' in a future context, the present perfect shows the review is complete beforehand. 'Will finish' and 'would finish' put a future modal in the time clause, and 'finished' is a past form that clashes with 'will not release'."
-  },
-  {
-    "id": "p5-2533",
-    "sentence": "While your vehicle is being repaired, the garage will provide a ___ car free of charge.",
-    "choices": [
-      "civil",
-      "courtesy",
-      "gracious",
-      "polite"
+      "at",
+      "off",
+      "to",
+      "for"
     ],
     "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "A courtesy car is a free vehicle lent to a customer. Polite, civil and gracious are adjectives describing manners and cannot describe a car in this way."
+    "category": "grammar",
+    "explanation": "'Turn off' means to switch a device off."
   },
   {
-    "id": "p5-2023",
-    "sentence": "Employees on ___ can be dismissed with only one week's notice during their first six months.",
+    "id": "p5-2778",
+    "sentence": "A ___ of the building will be conducted on Tuesday.",
     "choices": [
-      "sabbatical",
-      "secondment",
-      "probation",
-      "tenure"
+      "tune",
+      "toll",
+      "toy",
+      "tour"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "A 'tour' of a building is a guided visit."
+  },
+  {
+    "id": "p5-2736",
+    "sentence": "Please ___ your expense report by the end of the week.",
+    "choices": [
+      "subtract",
+      "suspect",
+      "submit",
+      "survive"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "Probation is a trial period at the start of a job, during which dismissal is easier. Secondment is a temporary transfer, sabbatical is extended leave, and tenure is secure employment, so none carries a short notice rule for new starters."
+    "explanation": "To 'submit' a report is to hand it in."
   },
   {
-    "id": "p5-1676",
-    "sentence": "The invoice does not appear in the system, so the supplier ___ it to the wrong address.",
+    "id": "p5-2601",
+    "sentence": "The manager asked us ___ the report by Friday.",
     "choices": [
-      "had to send",
-      "must have sent",
-      "can't have sent",
-      "needn't have sent"
+      "finish",
+      "finishing",
+      "to finish",
+      "finished"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Ask someone to + verb' is the pattern. The other forms do not follow 'asked us'."
+  },
+  {
+    "id": "p5-2773",
+    "sentence": "The ___ of the new software starts next week.",
+    "choices": [
+      "installation",
+      "inflation",
+      "insulation",
+      "inspection"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "'Installation' is putting software on computers."
+  },
+  {
+    "id": "p5-2520",
+    "sentence": "The CEO had the board minutes ___ before the press could obtain a copy of them.",
+    "choices": [
+      "destroying",
+      "destroy",
+      "destroyed",
+      "be destroyed"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "The causative 'have something done' requires a past participle because the minutes receive the action. 'Destroy' would need an agent after 'had', 'destroying' implies the minutes act, and 'be destroyed' is a passive infinitive that cannot follow 'had'."
+  },
+  {
+    "id": "p5-2779",
+    "sentence": "The bank offers a low ___ rate on small business loans.",
+    "choices": [
+      "interval",
+      "interest",
+      "intention",
+      "interview"
     ],
     "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'Must have' expresses a logical deduction about the past. The others deny, express no need or obligation."
+    "category": "vocabulary",
+    "explanation": "'Interest rate' is the standard term for loans."
   },
   {
-    "id": "p5-2355",
-    "sentence": "Few employees object ___ to work flexible hours, provided they receive adequate notice of any change.",
+    "id": "p5-2865",
+    "sentence": "Our ___ will be on a business trip all next week.",
     "choices": [
-      "to ask",
-      "being asked",
-      "to be asked",
-      "to being asked"
+      "directory",
+      "direction",
+      "director",
+      "dictator"
     ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "Object to is followed by a gerund, here passive, because to is a preposition. To ask and to be asked treat to as an infinitive marker, and being asked lacks the preposition."
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "A 'director' is a person at the head of a department."
   },
   {
-    "id": "p5-2360",
-    "sentence": "The firm is renegotiating its leases ___ reducing occupancy costs by roughly a fifth.",
+    "id": "p5-2733",
+    "sentence": "Our ___ offers a wide selection of fresh vegetables.",
     "choices": [
-      "so as to",
-      "with a view to",
-      "in an effort to",
-      "in order to"
+      "spectator",
+      "survivor",
+      "supplier",
+      "stranger"
     ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "With a view to takes a gerund and expresses a goal. In order to, so as to and in an effort to are all followed by a base-form verb, so each fails before reducing."
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "A 'supplier' provides goods to a business."
   },
   {
-    "id": "p5-2374",
-    "sentence": "The committee has yet to decide ___ to extend the pilot programme beyond the end of June.",
+    "id": "p5-2621",
+    "sentence": "The report must be ___ before the board meeting.",
     "choices": [
-      "that",
-      "whether",
-      "which",
-      "if"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "Whether can be followed directly by a to-infinitive. If cannot be, that cannot introduce an infinitive, and which would need an object to choose between."
-  },
-  {
-    "id": "p5-2547",
-    "sentence": "The supplier offered a five percent discount ___ a guaranteed two-year order volume.",
-    "choices": [
-      "in exchange for",
-      "in the face of",
-      "in lieu of",
-      "on behalf of"
+      "completed",
+      "complete",
+      "completing",
+      "completes"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'In exchange for' means in return for something given. 'In lieu of' means instead of, 'on behalf of' means representing, and 'in the face of' means despite, so none shows a trade of discount for commitment."
+    "explanation": "After 'must be' we need a past participle for the passive: 'completed'."
   },
   {
-    "id": "p5-1209",
-    "sentence": "___ the volatility of commodity markets, the treasury team hedges every long-term purchase contract.",
+    "id": "p5-2993",
+    "sentence": "The delivery was ___ than we expected.",
     "choices": [
-      "Lest",
-      "Despite that",
-      "Given",
-      "Provided"
+      "quick",
+      "quickest",
+      "quicker",
+      "quickly"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'Given' followed by a noun phrase means 'considering'. 'Despite that' needs a different structure, 'Provided' needs 'that', and 'Lest' needs a clause."
-  },
-  {
-    "id": "p5-1798",
-    "sentence": "Administrators should ___ access privileges to the minimum necessary for each employee's role.",
-    "choices": [
-      "withhold",
-      "prohibit",
-      "restrict",
-      "revoke"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "Restrict means to keep within limits. Revoke and withhold remove access entirely, and prohibit forbids it, so none of them fits 'to the minimum necessary'."
+    "explanation": "A comparative adjective is needed after 'was'."
   },
   {
     "id": "p5-2471",
@@ -364,159 +403,120 @@
     "explanation": "After 'the' a noun is needed, and 'disposal' is the noun for getting rid of something. 'Dispose' is a verb, 'disposable' an adjective meaning designed to be thrown away, and 'disposed' a participle or adjective meaning inclined."
   },
   {
-    "id": "p5-1416",
-    "sentence": "The director got the project ___ despite repeated budget cuts and two changes of leadership.",
+    "id": "p5-2645",
+    "sentence": "Each employee ___ a copy of the handbook.",
     "choices": [
-      "completed",
-      "completing",
-      "complete",
-      "to complete"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Get + object + past participle' means cause something to be done. 'complete' and 'completing' do not fit, and 'to complete' implies persuading someone."
-  },
-  {
-    "id": "p5-959",
-    "sentence": "Under the terms of the contract, all intellectual property ___ to the client upon completion.",
-    "choices": [
-      "reverts",
-      "retains",
-      "retreats",
-      "resides"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "'Reverts to' means returns to a former owner. 'Resides' needs 'in', 'retreats' means withdraws, and 'retains' needs an object."
-  },
-  {
-    "id": "p5-2050",
-    "sentence": "___ his lack of formal qualifications, he was appointed head of department on the strength of his record.",
-    "choices": [
-      "Consequently",
-      "Notwithstanding",
-      "Nevertheless",
-      "Correspondingly"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'Notwithstanding' is a preposition meaning despite, so it takes the noun phrase 'his lack'. 'Nevertheless', 'consequently' and 'correspondingly' are adverbs that link clauses and cannot precede a noun phrase."
-  },
-  {
-    "id": "p5-2375",
-    "sentence": "Counsel strongly advised the directors ___ any public statement until the investigation was complete.",
-    "choices": [
-      "to make",
-      "against making",
-      "from making",
-      "not making"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "Advise someone against + gerund recommends not doing something. Not making and from making do not follow advise, and to make would recommend the opposite action."
-  },
-  {
-    "id": "p5-1442",
-    "sentence": "The study, ___ over a period of five years, tracked the career progress of five thousand graduates.",
-    "choices": [
-      "conduct",
-      "to conduct",
-      "conducted",
-      "conducting"
+      "receive",
+      "are receiving",
+      "receives",
+      "have received"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "A past participle reduces a passive relative clause. The others do not fit."
+    "explanation": "'Each' is followed by a singular verb: 'receives'."
   },
   {
-    "id": "p5-2357",
-    "sentence": "___ the final decision, all affected employees will receive at least three months' notice.",
+    "id": "p5-1648",
+    "sentence": "___ with the original estimate, the final cost was nearly forty percent higher.",
     "choices": [
-      "Whatever",
-      "However",
-      "Whenever",
-      "Whoever"
+      "Compare",
+      "Having compared",
+      "Compared",
+      "To compare"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "category": "grammar",
-    "explanation": "Whatever followed by a noun phrase means no matter what the decision is. Whenever refers to time, whoever refers to people, and however is an adverb or conjunction of manner."
+    "explanation": "A past participle with passive sense: the cost was compared. The other forms have a different meaning or subject."
   },
   {
-    "id": "p5-2321",
-    "sentence": "The committee recommended that the draft report ___ outside the department until legal had cleared it.",
+    "id": "p5-2861",
+    "sentence": "Because of the delay, the client asked for a ___.",
     "choices": [
-      "not circulated",
-      "not circulating",
-      "not to be circulated",
-      "not be circulated"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "Recommend that takes the subjunctive, negated by placing not before be. Not circulated, not to be circulated and not circulating lack a finite verb in the that-clause."
-  },
-  {
-    "id": "p5-1906",
-    "sentence": "Because the vendor's component arrived late, the project was ___ for three weeks and the launch was rescheduled.",
-    "choices": [
-      "stalled",
-      "stagnated",
-      "dawdled",
-      "languished"
+      "refund",
+      "remark",
+      "refuge",
+      "refrain"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "Stalled means came to a standstill. Stagnated and languished are intransitive and cannot be passive here, and dawdled describes people wasting time."
+    "explanation": "A 'refund' is money paid back."
   },
   {
-    "id": "p5-2077",
-    "sentence": "The firm's profitability is largely ___ on a handful of key accounts.",
+    "id": "p5-2600",
+    "sentence": "All staff must ___ their badges when entering the building.",
     "choices": [
-      "dependently",
-      "dependence",
-      "depended",
-      "dependent"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'Dependent on' is the adjective pattern after 'is'. 'Depended' is a verb form, 'dependence' is a noun, and 'dependently' is an adverb."
-  },
-  {
-    "id": "p5-2273",
-    "sentence": "The contract ___ by the legal department before it was sent out, but nobody checked it.",
-    "choices": [
-      "should have been reviewed",
-      "should be reviewed",
-      "must have been reviewed",
-      "should have reviewed"
+      "wear",
+      "wears",
+      "wearing",
+      "wore"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "Should have been + past participle expresses an unfulfilled past obligation in the passive. Should be reviewed is present, must have been reviewed asserts that the review happened, and should have reviewed is active, so it cannot take contract as its subject."
+    "explanation": "After 'must' the base form is used: 'wear'. The others are inflected forms that cannot follow a modal verb."
   },
   {
-    "id": "p5-2272",
-    "sentence": "The inspector stopped ___ the pressure gauge so that he could record an accurate reading.",
+    "id": "p5-2860",
+    "sentence": "The new employee has to ___ a confidentiality agreement.",
     "choices": [
-      "check",
-      "to check",
-      "to checking",
-      "checking"
+      "sink",
+      "skip",
+      "soak",
+      "sign"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "We 'sign' an agreement."
+  },
+  {
+    "id": "p5-2505",
+    "sentence": "The team ___ on the prototype for three weeks, yet the main component still is not finished.",
+    "choices": [
+      "had been working",
+      "is working",
+      "has been working",
+      "will have worked"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'For three weeks' with an unfinished situation relevant now takes the present perfect continuous. 'Had been working' needs a past reference, 'is working' cannot take 'for three weeks', and 'will have worked' is a future perfect."
+  },
+  {
+    "id": "p5-979",
+    "sentence": "Few of the proposals were as ___ as the one submitted by the engineering team.",
+    "choices": [
+      "vital",
+      "viable",
+      "vivid",
+      "visible"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "'Viable' means workable. 'Vital' means essential, 'vivid' means bright or lifelike, and 'visible' means able to be seen."
+  },
+  {
+    "id": "p5-2922",
+    "sentence": "The meeting was long; ___, it was useful.",
+    "choices": [
+      "therefore",
+      "nevertheless",
+      "because",
+      "so that"
     ],
     "answerIndex": 1,
     "category": "grammar",
-    "explanation": "Stop + to-infinitive means pause in order to do something, which matches the purpose clause. Checking would mean he ceased the activity, and to checking and check are ungrammatical after stop."
+    "explanation": "'Nevertheless' shows contrast."
   },
   {
-    "id": "p5-2033",
-    "sentence": "The company's success is attributable ___ to its marketing strategy as to the loyalty of its workforce.",
+    "id": "p5-2924",
+    "sentence": "I like this design, ___ it is too expensive.",
     "choices": [
-      "not so much",
-      "no more",
-      "not as many",
-      "so much as"
+      "but",
+      "so",
+      "because",
+      "or"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'Not so much ... as' compares two causes. 'No more', 'not as many' and 'so much as' do not complete the correlative with 'as to'."
+    "explanation": "'But' shows contrast between liking it and the price."
   }
 ]

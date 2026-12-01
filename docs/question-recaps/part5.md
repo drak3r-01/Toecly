@@ -1,8 +1,7 @@
 # Recap: corrections and level for Part 5 (Incomplete Sentences)
 
 ## Target level
-- Realistic TOEIC mix, A2 to C1 (mostly B1/B2), no niche words or convoluted sentences (guideline updated 2026-12-01; the existing bank was written to a higher target).
-- No item should be solvable by memorizing a basic rule.
+- Realistic TOEIC level: A2 to C1, mostly B1/B2 (updated 2026-12-01, see the last section). The earlier C1 target was too hard.
 
 ## Problems in the previous B1 corpus
 - Too much basic grammar: simple passive, common prepositions, quantifiers.
@@ -45,3 +44,10 @@
 - Of the 180 drafted new items, 26 were dropped after the blind review (rare words, double keys, B1 level) and 30 more to avoid worsening the length bias.
 - Bank is now 783 questions (415 grammar, 368 vocabulary). The correct answer is at an extreme length (ties included) in 53% of the bank, down from 55%.
 - Next free id: p5-2600.
+
+## Simplification (2026-12-01)
+- Feedback: Part 5 was far too hard (niche vocabulary, convoluted sentences). The C1-minimum rule is replaced by a realistic mix of A2 to C1, mostly B1/B2, with everyday business vocabulary.
+- 668 questions with rare words, legal or financial jargon, inversion or other heavy structures were removed. 115 clear B2 questions were kept.
+- 396 new short questions were written (ids p5-2600 and above): common grammar (tenses, prepositions, word forms, conjunctions, relative clauses, gerund/infinitive) and everyday office, travel and customer-service vocabulary.
+- Bank is now 511 questions (286 grammar, 225 vocabulary); the correct answer is spread evenly over the four positions. Explanations never refer to option positions.
+- Next free id: p5-3000.

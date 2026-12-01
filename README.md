@@ -68,7 +68,7 @@ Niveau réaliste du TOEIC (de A2 à C1, surtout B1/B2), avec une explication pou
 
 | Partie | Contenu | Questions |
 |---|---|---|
-| **5** | Phrases à compléter | 783 |
+| **5** | Phrases à compléter | 511 |
 | **6** | Textes à compléter | 916 |
 | **7** | Compréhension (documents simples et multiples) | 764 |
 

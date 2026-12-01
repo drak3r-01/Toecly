@@ -1,55 +1,94 @@
 [
   {
-    "id": "p5-2026",
-    "sentence": "Rather than make staff redundant, management chose to ___ them to other departments.",
+    "id": "p5-2727",
+    "sentence": "Her ___ to the company has been recognized with an award.",
     "choices": [
-      "retire",
-      "remunerate",
-      "redeploy",
-      "reprimand"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "Redeploy means to move staff to different duties or locations. Reprimand means to scold formally, remunerate means to pay, and retire means to stop working, so none can mean moving staff to a new department."
-  },
-  {
-    "id": "p5-2212",
-    "sentence": "The airline is understood ___ talks with two potential buyers at the moment, though it declines to comment.",
-    "choices": [
-      "to be holding",
-      "to have been holding",
-      "to have held",
-      "to be held"
+      "contribution",
+      "contraction",
+      "contest",
+      "contact"
     ],
     "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "Passive reporting verbs take a continuous infinitive for an action in progress now, which matches at the moment. To have been holding and to have held refer to earlier time, and to be held is passive, so it cannot take talks as its object."
-  },
-  {
-    "id": "p5-2133",
-    "sentence": "A government subsidy will help ___ the expense of installing the new production line.",
-    "choices": [
-      "deplete",
-      "deflect",
-      "defray",
-      "deter"
-    ],
-    "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "Defray means to provide money to cover part of a cost. Deplete means to use up, deflect means to turn aside, and deter means to discourage, so none takes 'the expense' with this sense."
+    "explanation": "A 'contribution' is what someone gives or does to help."
   },
   {
-    "id": "p5-1881",
-    "sentence": "The acquirer agreed to ___ the target's outstanding debts as part of the purchase price.",
+    "id": "p5-2497",
+    "sentence": "The fund's returns have remained ___ stable despite the volatility in global markets.",
     "choices": [
-      "resume",
-      "presume",
-      "consume",
-      "assume"
+      "remarked",
+      "remarkably",
+      "remarkable",
+      "remark"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "An adverb is needed to modify the adjective 'stable', so 'remarkably' fits. 'Remarkable' is an adjective that cannot modify another adjective, 'remarked' is a past verb form, and 'remark' is a noun or verb."
+  },
+  {
+    "id": "p5-2690",
+    "sentence": "The company will ___ a new product next month.",
+    "choices": [
+      "burn",
+      "launch",
+      "attach",
+      "wander"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "'Launch' means to introduce a new product to the market. The other verbs do not collocate with 'product' here."
+  },
+  {
+    "id": "p5-2994",
+    "sentence": "She has ___ finished the report, so you can read it now.",
+    "choices": [
+      "yet",
+      "already",
+      "still",
+      "ever"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'Already' is used in positive present perfect sentences."
+  },
+  {
+    "id": "p5-2605",
+    "sentence": "Please send the documents to ___ as soon as possible.",
+    "choices": [
+      "I",
+      "me",
+      "my",
+      "mine"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "After the preposition 'to' we need the object pronoun 'me'. 'I' is a subject, 'my' a possessive adjective and 'mine' a possessive pronoun."
+  },
+  {
+    "id": "p5-2477",
+    "sentence": "Faced with falling prices, some investors are tempted ___ their entire holdings.",
+    "choices": [
+      "sell",
+      "to selling",
+      "selling",
+      "to sell"
     ],
     "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "To 'assume' debts means to take responsibility for them. 'Presume' means to suppose, 'resume' means to continue, and 'consume' means to use up."
+    "category": "grammar",
+    "explanation": "'Be tempted to' takes an infinitive. 'Selling' and 'sell' cannot follow 'tempted' directly, and 'to selling' wrongly treats 'to' as a preposition."
+  },
+  {
+    "id": "p5-2913",
+    "sentence": "They have already ___ the files to the client.",
+    "choices": [
+      "send",
+      "sending",
+      "sent",
+      "sends"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "After 'have already', a past participle is needed."
   },
   {
     "id": "p5-1696",
@@ -65,121 +104,199 @@
     "explanation": "'The former ... the latter' refers back to two items. The other phrases do not refer to the second of two."
   },
   {
-    "id": "p5-1263",
-    "sentence": "The firm hopes to ___ a deal with the union before the current contract lapses.",
+    "id": "p5-2737",
+    "sentence": "We apologize for the ___ and thank you for your patience.",
     "choices": [
-      "hit",
-      "knock",
-      "hammer",
-      "strike"
+      "independence",
+      "inclusion",
+      "insurance",
+      "inconvenience"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "Strike a deal means to reach an agreement. Hit and knock are physical actions with no such collocation, and hammer needs 'out' to mean negotiate."
+    "explanation": "'Inconvenience' is the trouble caused by a problem, a polite word in apologies."
   },
   {
-    "id": "p5-1355",
-    "sentence": "The analyst described the company's strategy as ___ given the current market volatility.",
+    "id": "p5-2943",
+    "sentence": "I look forward to ___ from you.",
     "choices": [
-      "prodigious",
-      "prudent",
-      "prudish",
-      "pretentious"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "'Prudent' means wise and careful. 'Prudish' means easily shocked, 'pretentious' means showy, and 'prodigious' means enormous."
-  },
-  {
-    "id": "p5-2016",
-    "sentence": "Production will ___ next month once the new robotic arms are fully operational.",
-    "choices": [
-      "wind down",
-      "ramp up",
-      "tail off",
-      "hold up"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "To ramp up is to increase gradually in scale. Wind down and tail off mean to decrease, and hold up means to endure or delay, so none of them describes growth once new machines are running."
-  },
-  {
-    "id": "p5-2135",
-    "sentence": "She spent six months on ___ at the Singapore subsidiary before returning to head office.",
-    "choices": [
-      "secondment",
-      "tenure",
-      "suspension",
-      "furlough"
+      "hearing",
+      "hear",
+      "heard",
+      "be hearing"
     ],
     "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "Secondment is a temporary transfer to another part of an organisation. Suspension means being barred from work, tenure means security of a post, and furlough means leave from work, so none describes working at a subsidiary before returning."
+    "category": "grammar",
+    "explanation": "'Look forward to' is followed by -ing."
   },
   {
-    "id": "p5-1778",
-    "sentence": "The mortgage was ___ against the property, giving the lender a claim if repayments stop.",
+    "id": "p5-2639",
+    "sentence": "Employees are ___ to arrive before 9 a.m.",
     "choices": [
-      "secured",
-      "sequenced",
-      "secreted",
-      "sealed"
+      "expecting",
+      "expected",
+      "expect",
+      "expectation"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'Are expected to' is the passive structure. The other forms do not fit after 'are'."
+  },
+  {
+    "id": "p5-2664",
+    "sentence": "The report was ___ written and easy to understand.",
+    "choices": [
+      "clear",
+      "clearer",
+      "clearness",
+      "clearly"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "An adverb is needed to modify the participle 'written': 'clearly'."
+  },
+  {
+    "id": "p5-2790",
+    "sentence": "The office ___ I work is on the fourth floor.",
+    "choices": [
+      "where",
+      "who",
+      "what",
+      "whom"
     ],
     "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "Secured against property means backed by it. The others do not fit."
+    "category": "grammar",
+    "explanation": "'Where' refers to a place."
   },
   {
-    "id": "p5-2427",
-    "sentence": "The lender insists that the borrower not ___ any additional debt without its prior consent.",
+    "id": "p5-2682",
+    "sentence": "We would like to thank you ___ your support.",
     "choices": [
-      "incurs",
-      "to incur",
-      "incur",
-      "incurred"
+      "by",
+      "to",
+      "for",
+      "about"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "After 'insist that', the mandative subjunctive uses the bare infinitive, and negation puts 'not' before it. 'Incurs' and 'incurred' are inflected, and 'to incur' is an infinitive that cannot follow 'not' after 'that'."
+    "explanation": "'Thank someone for something' is the fixed pattern."
   },
   {
-    "id": "p5-1237",
-    "sentence": "The agency's guidelines are not ___ but firms are strongly encouraged to follow them.",
+    "id": "p5-2844",
+    "sentence": "Please let me ___ if you need help.",
     "choices": [
-      "restricted",
-      "binding",
-      "obligated",
-      "compelled"
+      "know",
+      "to know",
+      "knowing",
+      "known"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "After 'let me', use the base form."
+  },
+  {
+    "id": "p5-2697",
+    "sentence": "Please keep the ___ as proof of purchase.",
+    "choices": [
+      "recipe",
+      "region",
+      "recess",
+      "receipt"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "A 'receipt' is the paper proof of payment."
+  },
+  {
+    "id": "p5-2877",
+    "sentence": "Our company ___ more than 2,000 people worldwide.",
+    "choices": [
+      "enjoys",
+      "employs",
+      "enters",
+      "encloses"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "Binding means legally obliging compliance. Obligated and compelled describe people who are made to act, not guidelines, and restricted describes things limited in scope or access."
+    "explanation": "A company 'employs' people."
   },
   {
-    "id": "p5-1757",
-    "sentence": "To ___ the risk of fraud, the bank introduced dual authorization for large transfers.",
+    "id": "p5-2968",
+    "sentence": "The restaurant is ___ for its fresh seafood.",
     "choices": [
-      "mitigate",
-      "relieve",
-      "assuage",
-      "appease"
+      "popularly",
+      "popular",
+      "popularity",
+      "populate"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "An adjective is needed after 'is': 'popular'."
+  },
+  {
+    "id": "p5-1749",
+    "sentence": "The new directive is ___ to all companies with more than 250 employees.",
+    "choices": [
+      "accountable",
+      "amenable",
+      "adaptable",
+      "applicable"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "Applicable to means relevant to. Adaptable, amenable and accountable do not suit to all companies as scope."
+  },
+  {
+    "id": "p5-2841",
+    "sentence": "___ of the employees attended the party; the others were busy.",
+    "choices": [
+      "Almost",
+      "The most",
+      "Mostly",
+      "Most"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'Most of the employees' means the majority."
+  },
+  {
+    "id": "p5-1371",
+    "sentence": "The company's accounts were ___ with the regulator in compliance with statutory deadlines.",
+    "choices": [
+      "filed",
+      "archived",
+      "tabled",
+      "reported"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "To mitigate a risk is to reduce its severity. Relieve is used for pain or burdens, assuage for fears or feelings, and appease for people or demands, not for a risk."
+    "explanation": "Filed with means formally submitted to an authority. Archived means stored away, reported takes 'to', and tabled is used for presenting at a meeting, none of which pairs with 'with the regulator'."
   },
   {
-    "id": "p5-2325",
-    "sentence": "I wish the warehouse team ___ us about the stock shortage before the client phoned.",
+    "id": "p5-2718",
+    "sentence": "The manager asked for a ___ of the sales figures.",
     "choices": [
-      "warned",
-      "had warned",
-      "has warned",
-      "would warn"
+      "summary",
+      "summit",
+      "supply",
+      "surgery"
     ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "Wish + past perfect expresses regret about a past event. Would warn and warned refer to present or future time, and has warned cannot follow wish with a past reference."
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "A 'summary' is a short version of the main points."
+  },
+  {
+    "id": "p5-2732",
+    "sentence": "Please speak to the ___ if you have a problem with your room.",
+    "choices": [
+      "receptionist",
+      "reporter",
+      "reviewer",
+      "resident"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "A 'receptionist' works at the front desk of a hotel or office."
   },
   {
     "id": "p5-2510",
@@ -195,328 +312,211 @@
     "explanation": "'Worth' is followed by a gerund. 'To consider' and 'consider' are infinitive forms, and 'considered' is a past participle that cannot follow 'worth'."
   },
   {
-    "id": "p5-2078",
-    "sentence": "Property values in the area have ___ steadily since the new rail link opened.",
+    "id": "p5-2975",
+    "sentence": "The company's new policy ___ remote work.",
     "choices": [
-      "appreciated",
-      "capitalized",
-      "appraised",
-      "enhanced"
+      "allocates",
+      "allies",
+      "allows",
+      "alerts"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "To 'allow' something is to permit it."
+  },
+  {
+    "id": "p5-2521",
+    "sentence": "The chair decided to ___ the meeting until Monday because several key participants were still stuck in transit.",
+    "choices": [
+      "adjourn",
+      "conclude",
+      "abolish",
+      "dismiss"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "To appreciate is to rise in value, and it needs no object. Appraised and enhanced need an object, and capitalized is not used for values that rise on their own."
+    "explanation": "Adjourn means to break off a meeting to resume at a later time. Dismiss cannot take 'until Monday', conclude means to end for good, and abolish means to do away with an institution."
   },
   {
-    "id": "p5-2218",
-    "sentence": "I would rather you ___ the figures last week; we are now dealing with the fallout.",
+    "id": "p5-2801",
+    "sentence": "A number of customers ___ complained about the delay.",
     "choices": [
-      "do not release",
-      "did not release",
-      "had not released",
-      "would not release"
+      "has",
+      "have",
+      "is",
+      "was"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'A number of' takes a plural verb."
+  },
+  {
+    "id": "p5-2895",
+    "sentence": "The speaker ___ the main points at the end of the talk.",
+    "choices": [
+      "summoned",
+      "summarized",
+      "surrounded",
+      "supplied"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "To 'summarize' is to repeat the main points briefly."
+  },
+  {
+    "id": "p5-2687",
+    "sentence": "Our flight leaves ___ 7 a.m., so we must be at the airport early.",
+    "choices": [
+      "in",
+      "at",
+      "on",
+      "for"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "Use 'at' with a precise time."
+  },
+  {
+    "id": "p5-2525",
+    "sentence": "Before ordering the new scanners, check that they are ___ with our existing document-management software.",
+    "choices": [
+      "suitable",
+      "compatible",
+      "appropriate",
+      "adequate"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "Compatible with means able to work together without problems. Suitable, adequate and appropriate take 'for' or 'to' rather than 'with', so none can be followed by 'with our software'."
+  },
+  {
+    "id": "p5-2726",
+    "sentence": "The train to the airport runs ___ every fifteen minutes.",
+    "choices": [
+      "previously",
+      "rarely",
+      "frequently",
+      "hardly"
     ],
     "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "Would rather + subject + past perfect expresses regret about someone else's past action. Did not release, do not release and would not release refer to present or future time and clash with last week."
+    "category": "vocabulary",
+    "explanation": "'Every fifteen minutes' means the service is frequent."
   },
   {
-    "id": "p5-2262",
-    "sentence": "The agency issued an ___ note urging firms to review their data-handling practices.",
+    "id": "p5-2722",
+    "sentence": "The company has a strict ___ on smoking in the building.",
     "choices": [
-      "advisory",
-      "advisable",
-      "advised",
-      "advisedly"
+      "policy",
+      "pillow",
+      "passage",
+      "patient"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "A 'policy' is a rule set by an organization."
+  },
+  {
+    "id": "p5-2780",
+    "sentence": "The company is ___ for new office space downtown.",
+    "choices": [
+      "settling",
+      "searching",
+      "scoring",
+      "shaking"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "'Searching for' means looking for."
+  },
+  {
+    "id": "p5-2945",
+    "sentence": "We are considering ___ a larger office.",
+    "choices": [
+      "renting",
+      "to rent",
+      "rent",
+      "rented"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'Advisory' is the adjective meaning giving guidance, as in 'advisory note'. 'Advised' is a participle, 'advisable' means sensible to do, and 'advisedly' is an adverb."
+    "explanation": "'Consider' is followed by the -ing form."
   },
   {
-    "id": "p5-2181",
-    "sentence": "The new policy will take effect ___ the legal team's final review of the revised text.",
+    "id": "p5-2666",
+    "sentence": "The ___ of the new system will take two weeks.",
     "choices": [
-      "pended",
-      "depending",
-      "pending on",
-      "pending"
+      "installed",
+      "install",
+      "installer",
+      "installation"
     ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'Pending' is a preposition meaning until or while awaiting. 'Pended' is not used here, 'pending on' is incorrect, and 'depending' requires 'on'."
+    "explanation": "After 'The', a noun is needed: 'installation'."
   },
   {
-    "id": "p5-2372",
-    "sentence": "Although ___ by the board, the plan still requires a vote of the shareholders.",
+    "id": "p5-2940",
+    "sentence": "He managed ___ the contract despite the difficulties.",
     "choices": [
-      "approved",
-      "to approve",
-      "approve",
-      "approving"
+      "to win",
+      "winning",
+      "win",
+      "won"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "Although plus a past participle is a reduced passive meaning although it has been approved. Approving is active, while approve and to approve do not form a reduced clause."
+    "explanation": "'Manage' is followed by 'to + verb'."
   },
   {
-    "id": "p5-2006",
-    "sentence": "The authority threatened to ___ the firm's licence unless it corrected the breaches within thirty days.",
+    "id": "p5-2679",
+    "sentence": "The new employee will ___ next Monday.",
     "choices": [
-      "restore",
-      "revoke",
-      "retract",
-      "repeal"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "Revoke means to officially withdraw a licence. Repeal applies to laws, retract to statements, and restore means to give back, so none fits a threat to withdraw a licence."
-  },
-  {
-    "id": "p5-1415",
-    "sentence": "The company had its accounts ___ by an independent firm before the flotation.",
-    "choices": [
-      "auditing",
-      "audit",
-      "to audit",
-      "audited"
+      "starts",
+      "starting",
+      "started",
+      "start"
     ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'Have + object + past participle' is the passive causative. The others do not fit."
+    "explanation": "After 'will', the base form is used."
   },
   {
-    "id": "p5-1719",
-    "sentence": "Failure to disclose the conflict of interest constituted a ___ of fiduciary duty.",
+    "id": "p5-2616",
+    "sentence": "The shop is open ___ Monday to Saturday.",
     "choices": [
-      "brunt",
-      "breeze",
-      "breach",
-      "breadth"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "A breach of duty is a violation. Breadth, breeze and brunt do not collocate with of duty."
-  },
-  {
-    "id": "p5-2417",
-    "sentence": "We invited representatives from every department so that all key ___ could voice their concerns early.",
-    "choices": [
-      "eyewitnesses",
-      "bystanders",
-      "stakeholders",
-      "onlookers"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "'Stakeholders' are people with an interest in or affected by a project. 'Bystanders' and 'onlookers' are passive observers, and 'eyewitnesses' are people who saw an event, so none have a say in a business decision."
-  },
-  {
-    "id": "p5-1419",
-    "sentence": "The firm has been ___ to bankruptcy by years of mismanagement and unwise acquisitions.",
-    "choices": [
-      "fallen",
-      "lowered",
-      "dropped",
-      "reduced"
+      "since",
+      "by",
+      "during",
+      "from"
     ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'Reduced to bankruptcy' is the fixed phrase. 'lowered' and 'dropped' do not collocate, and 'fallen' is intransitive."
+    "explanation": "'From ... to ...' gives the start and end of a period. The other prepositions do not pair with 'to' here."
   },
   {
-    "id": "p5-2359",
-    "sentence": "Sales have remained remarkably stable ever since the board ___ the pricing structure two years ago.",
+    "id": "p5-1440",
+    "sentence": "Applicants ___ for senior roles are expected to hold a recognised professional qualification.",
     "choices": [
-      "revised",
-      "had revised",
-      "has been revising",
-      "has revised"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "A completed action with a definite past time (two years ago) takes the simple past, even inside a since-clause. Has revised and has been revising clash with a fixed past time, and had revised would need an earlier past reference point."
-  },
-  {
-    "id": "p5-1229",
-    "sentence": "Candidates must demonstrate a proven ___ of managing multi-million-pound budgets under tight deadlines.",
-    "choices": [
-      "track record",
-      "reputation",
-      "portfolio",
-      "credentials"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "Track record of means a documented history of achievement in something. Portfolio is a set of work samples or investments, reputation takes 'for', and credentials are qualifications, so none is followed by 'of managing'."
-  },
-  {
-    "id": "p5-2531",
-    "sentence": "The retailer reported losses for three ___ quarters before the new management intervened.",
-    "choices": [
-      "succession",
-      "successful",
-      "successive",
-      "successively"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'Successive' means following one after another and modifies 'quarters'. 'Successful' would mean prosperous, 'succession' is a noun, and 'successively' is an adverb that cannot sit before a noun."
-  },
-  {
-    "id": "p5-2208",
-    "sentence": "So severe ___ the supply disruption that the plant suspended production for an entire week.",
-    "choices": [
-      "were",
-      "did",
-      "was",
-      "had"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "After so plus an adjective at the start, be is inverted and agrees with the singular disruption. Were is plural, did needs a base verb, and had would require a past participle."
-  },
-  {
-    "id": "p5-2178",
-    "sentence": "Scheduled maintenance will cause roughly two hours of ___ on Sunday night, mostly affecting overseas users.",
-    "choices": [
-      "bandwidth",
-      "downtime",
-      "latency",
-      "throughput"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "Downtime is a period when a system is unavailable. Latency is a delay in response, bandwidth is capacity, and throughput is the volume processed, and none of them is something maintenance causes for two hours."
-  },
-  {
-    "id": "p5-1878",
-    "sentence": "Auditors are required to remain ___ throughout the engagement and avoid any conflict of interest.",
-    "choices": [
-      "impartial",
-      "impassive",
-      "aloof",
-      "apathetic"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "Impartial means fair and not favouring either side. Apathetic means uninterested, aloof means distant and unfriendly, and impassive means showing no emotion, none of which is a professional duty to avoid conflicts."
-  },
-  {
-    "id": "p5-2313",
-    "sentence": "Rising interest rates have raised serious doubts about the ___ of highly leveraged buyers.",
-    "choices": [
-      "solvency",
-      "solving",
-      "solvent",
-      "solvable"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "A noun is needed after 'the' and before 'of': 'solvency' means ability to pay debts. 'Solvent' and 'solvable' are adjectives, and 'solving' is a gerund that does not fit after 'the'."
-  },
-  {
-    "id": "p5-1273",
-    "sentence": "The report identified several risks, the most serious of ___ was the dependence on a single supplier.",
-    "choices": [
-      "those",
-      "which",
-      "them",
-      "what"
+      "applied",
+      "applying",
+      "who applies",
+      "to apply"
     ],
     "answerIndex": 1,
     "category": "grammar",
-    "explanation": "'Of which' joins the relative clause after a quantifier and refers to things. 'them' and 'those' leave the clauses unlinked, and 'what' is not relative here."
+    "explanation": "A present participle reduces an active relative clause. The others do not fit."
   },
   {
-    "id": "p5-1890",
-    "sentence": "The contractor was disqualified for failing to meet the mandatory ___ criteria set out in the tender.",
+    "id": "p5-2670",
+    "sentence": "The training session was very ___.",
     "choices": [
-      "legitimacy",
-      "credentials",
-      "eligibility",
-      "authenticity"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "Eligibility criteria are the conditions that qualify a bidder to take part. Legitimacy and authenticity concern whether something is lawful or genuine, and credentials is a plural noun that does not work as a modifier before 'criteria'."
-  },
-  {
-    "id": "p5-2457",
-    "sentence": "Wages in the sector are broadly ___ with those paid by competitors in neighbouring countries.",
-    "choices": [
-      "comparison",
-      "comparing",
-      "comparable",
-      "comparative"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'Comparable with' means similar in size or value. 'Comparative' means relative or involving comparison and does not take 'with' here, 'comparing' cannot follow 'are broadly' in this sense, and 'comparison' is a noun."
-  },
-  {
-    "id": "p5-1824",
-    "sentence": "Operating expenses were ___ by a one-off restructuring charge in the third quarter.",
-    "choices": [
-      "heightened",
-      "exaggerated",
-      "inflated",
-      "enlarged"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "Inflated means pushed artificially higher. Exaggerated means overstated rather than actually increased, enlarged describes physical size, and heightened is used for feelings or awareness, not expenses."
-  },
-  {
-    "id": "p5-1400",
-    "sentence": "The arbitrator suggested that both parties ___ their claims before the hearing resumed.",
-    "choices": [
-      "withdraw",
-      "withdrawn",
-      "withdrew",
-      "withdraws"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Suggested that' takes the subjunctive base form. The others are indicative or a participle."
-  },
-  {
-    "id": "p5-2483",
-    "sentence": "We ___ the whole shipment overnight; the client has just postponed the launch until March.",
-    "choices": [
-      "might not have rushed",
-      "needn't have rushed",
-      "mustn't have rushed",
-      "can't have rushed"
+      "inform",
+      "informative",
+      "information",
+      "informed"
     ],
     "answerIndex": 1,
     "category": "grammar",
-    "explanation": "'Needn't have' plus a past participle says an action was done but turned out unnecessary. 'Mustn't have rushed' is not a normal deduction form, 'can't have rushed' denies that it happened, and 'might not have rushed' expresses doubt about whether it happened."
-  },
-  {
-    "id": "p5-1305",
-    "sentence": "Local authorities are ___ with enforcing the new waste regulations.",
-    "choices": [
-      "chased",
-      "charged",
-      "checked",
-      "chosen"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "'Charged with' means given responsibility for. The others do not fit."
-  },
-  {
-    "id": "p5-1282",
-    "sentence": "The merger was ___ off at the last minute when the lead investor withdrew its backing.",
-    "choices": [
-      "cut",
-      "coined",
-      "called",
-      "cast"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "'Called off' means cancelled. 'Cast off', 'cut off' and 'coined off' have different meanings or do not exist."
+    "explanation": "After 'was very', an adjective is needed. 'Informative' describes the session."
   }
 ]

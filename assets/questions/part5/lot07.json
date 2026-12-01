@@ -1,522 +1,522 @@
 [
   {
-    "id": "p5-2249",
-    "sentence": "The organisers will refund every ticket ___ the event be cancelled for any reason.",
+    "id": "p5-2976",
+    "sentence": "I would like to ___ my order, please.",
     "choices": [
-      "had",
-      "unless",
-      "should",
-      "were"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "Should + subject + base form is an inverted condition meaning if the event were to be cancelled. Were and had cannot be followed by the subjunctive be here, and unless would reverse the meaning."
-  },
-  {
-    "id": "p5-2504",
-    "sentence": "The landing page features a ___ from a satisfied customer who praised the product's durability.",
-    "choices": [
-      "accreditation",
-      "testimonial",
-      "testament",
-      "transcript"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "A 'testimonial' is a statement praising a product. A 'testament' is evidence or proof in general, a 'transcript' is a written record of speech, and an 'accreditation' is official recognition of standards."
-  },
-  {
-    "id": "p5-1685",
-    "sentence": "She got the vendor ___ the delivery date by two weeks without any penalty.",
-    "choices": [
-      "postpone",
-      "to postponing",
-      "to postpone",
-      "postponed"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'Get someone to do' takes an infinitive. 'postpone' is the wrong form and 'postponed' implies a passive."
-  },
-  {
-    "id": "p5-1733",
-    "sentence": "She was ___ from her duties pending the outcome of the internal investigation.",
-    "choices": [
-      "suspicious",
-      "suspected",
-      "suspended",
-      "suspenseful"
+      "chance",
+      "charge",
+      "change",
+      "chase"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "Suspended from duties means temporarily removed. Suspected, suspicious and suspenseful do not take from duties."
+    "explanation": "To 'change' an order is to modify it."
   },
   {
-    "id": "p5-1620",
-    "sentence": "___ the delay, the rollout remains on schedule and all pilot sites will be live by October.",
+    "id": "p5-2440",
+    "sentence": "___ sales having risen sharply, the company still posted a loss for the quarter.",
     "choices": [
+      "Although",
+      "Despite",
       "Owing to",
-      "Because of",
-      "On account of",
-      "In spite of"
+      "Whereas"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'Despite' is a preposition that can be followed by a noun with a participle phrase. 'Although' and 'whereas' need a finite clause, and 'owing to' gives a cause that contradicts the contrast with 'still posted a loss'."
+  },
+  {
+    "id": "p5-2910",
+    "sentence": "We are ___ in your proposal and would like to meet.",
+    "choices": [
+      "interested",
+      "interesting",
+      "interest",
+      "interests"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'Interested in' describes a person's feeling."
+  },
+  {
+    "id": "p5-2757",
+    "sentence": "The restaurant is very ___ at lunchtime, so please arrive early.",
+    "choices": [
+      "crowded",
+      "curious",
+      "careless",
+      "cheerful"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "'Crowded' describes a place full of people."
+  },
+  {
+    "id": "p5-1209",
+    "sentence": "___ the volatility of commodity markets, the treasury team hedges every long-term purchase contract.",
+    "choices": [
+      "Lest",
+      "Despite that",
+      "Given",
+      "Provided"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Given' followed by a noun phrase means 'considering'. 'Despite that' needs a different structure, 'Provided' needs 'that', and 'Lest' needs a clause."
+  },
+  {
+    "id": "p5-2649",
+    "sentence": "The meeting was postponed ___ the manager was ill.",
+    "choices": [
+      "although",
+      "unless",
+      "because",
+      "so"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Because' gives the reason for the postponement."
+  },
+  {
+    "id": "p5-2807",
+    "sentence": "I ___ him yet, so I can't tell you how he is.",
+    "choices": [
+      "haven't met",
+      "didn't meet",
+      "won't meet",
+      "am not meeting"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'Yet' is used with the present perfect in negatives."
+  },
+  {
+    "id": "p5-2989",
+    "sentence": "The technician ___ the printer in ten minutes.",
+    "choices": [
+      "repeated",
+      "replied",
+      "repaired",
+      "repaid"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "To 'repair' is to fix."
+  },
+  {
+    "id": "p5-2659",
+    "sentence": "The sales figures were ___ than last year.",
+    "choices": [
+      "low",
+      "lowest",
+      "lowly",
+      "lower"
     ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'In spite of' is concessive and fits the contrast. The other three express cause, which contradicts the sense."
+    "explanation": "The comparative 'lower' is needed because of 'than'."
   },
   {
-    "id": "p5-2115",
-    "sentence": "The proposal is at odds ___ the company's stated environmental objectives.",
+    "id": "p5-2775",
+    "sentence": "The ___ in the lobby will help you find your way.",
     "choices": [
-      "against",
+      "directive",
+      "discovery",
+      "dictionary",
+      "directory"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "A 'directory' lists names and room numbers in a building."
+  },
+  {
+    "id": "p5-2786",
+    "sentence": "The report ___ by the time the client arrives.",
+    "choices": [
+      "will be finished",
+      "finished",
+      "is finishing",
+      "finishing"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "A passive future is needed: 'will be finished'."
+  },
+  {
+    "id": "p5-2991",
+    "sentence": "The department needs ___ people to handle the extra work.",
+    "choices": [
+      "more",
+      "most",
+      "much",
+      "a lot"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'More people' is a comparative quantity before a plural noun."
+  },
+  {
+    "id": "p5-2634",
+    "sentence": "They have ___ finished the budget; it only needs a final check.",
+    "choices": [
+      "hardly",
+      "never",
+      "almost",
+      "just"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Almost finished' means nearly complete. 'Hardly' and 'never' give the opposite meaning."
+  },
+  {
+    "id": "p5-2812",
+    "sentence": "The room is not big ___ for all of us.",
+    "choices": [
+      "too",
+      "so",
+      "enough",
+      "very"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Not big enough' is the correct pattern; 'enough' follows the adjective."
+  },
+  {
+    "id": "p5-2696",
+    "sentence": "The manager will ___ the budget before the meeting.",
+    "choices": [
+      "reveal",
+      "remove",
+      "rescue",
+      "review"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "To 'review' is to check something carefully. The other verbs do not fit 'budget' before a meeting."
+  },
+  {
+    "id": "p5-2874",
+    "sentence": "The store is having a clearance ___ this weekend.",
+    "choices": [
+      "sail",
+      "sell",
+      "sale",
+      "sole"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "A 'clearance sale' sells goods at low prices."
+  },
+  {
+    "id": "p5-2873",
+    "sentence": "The company will ___ a prize to the best salesperson.",
+    "choices": [
+      "aware",
+      "afford",
+      "award",
+      "avoid"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "To 'award' a prize is to give it."
+  },
+  {
+    "id": "p5-2962",
+    "sentence": "The airline lost my ___, so I had no clothes for the trip.",
+    "choices": [
+      "language",
+      "luggage",
+      "leather",
+      "legend"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "'Luggage' is the bags a traveler carries."
+  },
+  {
+    "id": "p5-2856",
+    "sentence": "The manager ___ the team for finishing the project early.",
+    "choices": [
+      "convinced",
+      "considered",
+      "congratulated",
+      "contained"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "To 'congratulate' is to praise for an achievement."
+  },
+  {
+    "id": "p5-2178",
+    "sentence": "Scheduled maintenance will cause roughly two hours of ___ on Sunday night, mostly affecting overseas users.",
+    "choices": [
+      "bandwidth",
+      "downtime",
+      "latency",
+      "throughput"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "Downtime is a period when a system is unavailable. Latency is a delay in response, bandwidth is capacity, and throughput is the volume processed, and none of them is something maintenance causes for two hours."
+  },
+  {
+    "id": "p5-2630",
+    "sentence": "___ she was tired, she finished the presentation.",
+    "choices": [
+      "Despite",
+      "Because",
+      "So that",
+      "Although"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'Although' introduces a contrast and is followed by a clause. 'Despite' needs a noun."
+  },
+  {
+    "id": "p5-2889",
+    "sentence": "We will ___ you by email when your order has been shipped.",
+    "choices": [
+      "nurse",
+      "nod",
+      "notify",
+      "number"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "To 'notify' is to inform."
+  },
+  {
+    "id": "p5-2819",
+    "sentence": "Mr. Silva is ___ the phone at the moment.",
+    "choices": [
+      "on",
+      "at",
+      "by",
+      "in"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'On the phone' is the fixed phrase."
+  },
+  {
+    "id": "p5-2651",
+    "sentence": "Please do not ___ the documents unattended.",
+    "choices": [
+      "leaves",
+      "leaving",
+      "leave",
+      "left"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "After 'do not', use the base form: 'leave'."
+  },
+  {
+    "id": "p5-2684",
+    "sentence": "The manager wants the report ___ Friday at the latest.",
+    "choices": [
+      "since",
       "from",
-      "with",
-      "to"
+      "by",
+      "until"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'At odds with' is the fixed phrase meaning in conflict with. 'To', 'against' and 'from' do not form this idiom."
+    "explanation": "'By' marks a deadline."
   },
   {
-    "id": "p5-1790",
-    "sentence": "Engineers must ___ the equipment to the manufacturer's specifications before production begins.",
+    "id": "p5-2953",
+    "sentence": "We have a meeting ___ the afternoon.",
     "choices": [
-      "calibrate",
-      "synchronise",
-      "assess",
-      "gauge"
+      "in",
+      "on",
+      "at",
+      "by"
     ],
     "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "To calibrate equipment is to adjust it so that it measures or works accurately. Gauge and assess mean to estimate or evaluate, and synchronise means to make things happen at the same time, none of which means setting equipment to a specification."
+    "category": "grammar",
+    "explanation": "'In the afternoon' is the fixed phrase."
   },
   {
-    "id": "p5-704",
-    "sentence": "The product launch was ___ until the final safety tests could be completed.",
+    "id": "p5-2798",
+    "sentence": "Our new model is twice ___ as the old one.",
     "choices": [
-      "prolonged",
-      "extended",
-      "adjourned",
-      "deferred"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "Deferred means put off until a later time. Adjourned is used for meetings or hearings, while prolonged and extended mean made longer, not moved to a later date."
-  },
-  {
-    "id": "p5-1827",
-    "sentence": "The new engine is remarkably ___ with fuel, cutting consumption by nearly a fifth.",
-    "choices": [
-      "economy",
-      "economic",
-      "economical",
-      "economically"
+      "faster",
+      "fastest",
+      "as fast",
+      "more fast"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'Economical' means careful with resources and takes 'with fuel'. 'Economic' concerns the economy; 'economy' is a noun; 'economically' is an adverb and cannot follow 'is remarkably' to describe the engine."
+    "explanation": "'Twice as fast as' is the correct comparison."
   },
   {
-    "id": "p5-2497",
-    "sentence": "The fund's returns have remained ___ stable despite the volatility in global markets.",
+    "id": "p5-2604",
+    "sentence": "The meeting starts ___ 9:30 a.m. in the conference room.",
     "choices": [
-      "remarked",
-      "remarkably",
-      "remarkable",
-      "remark"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "An adverb is needed to modify the adjective 'stable', so 'remarkably' fits. 'Remarkable' is an adjective that cannot modify another adjective, 'remarked' is a past verb form, and 'remark' is a noun or verb."
-  },
-  {
-    "id": "p5-2467",
-    "sentence": "The department will ___ new laptops through the approved vendor list rather than buying them locally.",
-    "choices": [
-      "proclaim",
-      "pursue",
-      "procure",
-      "produce"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "'Procure' means to obtain goods or services, often in an organised way. 'Pursue' means to chase or follow, 'produce' means to make, and 'proclaim' means to announce publicly, so none fits obtaining laptops from vendors."
-  },
-  {
-    "id": "p5-1703",
-    "sentence": "Analysts expect the acquisition to deliver significant cost ___ within eighteen months of closing.",
-    "choices": [
-      "synopses",
-      "sympathies",
-      "symmetries",
-      "synergies"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "Cost synergies are savings from combining firms. Sympathies, symmetries and synopses are not financial benefits."
-  },
-  {
-    "id": "p5-1406",
-    "sentence": "The ruling applies only ___ the contract was concluded after the new law took effect.",
-    "choices": [
-      "insofar as",
-      "in view of",
-      "on behalf of",
-      "apart from"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Insofar as' limits scope and introduces a clause. The others are prepositional and need nouns."
-  },
-  {
-    "id": "p5-2481",
-    "sentence": "Support staff must log every incoming request as a ___ so that nothing falls through the cracks.",
-    "choices": [
-      "voucher",
-      "coupon",
-      "receipt",
-      "ticket"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "A 'ticket' is a logged support request. A 'voucher' and a 'coupon' are exchangeable for goods or discounts, and a 'receipt' is proof of payment, so none tracks a customer request."
-  },
-  {
-    "id": "p5-987",
-    "sentence": "No sooner had the contract been signed ___ the client requested several changes.",
-    "choices": [
-      "when",
-      "that",
-      "than",
-      "then"
+      "on",
+      "in",
+      "at",
+      "for"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'No sooner... than' is the fixed correlative. 'when' goes with 'hardly', and 'that' and 'then' are incorrect."
+    "explanation": "Use 'at' with clock times. 'On' is for days and dates, 'in' for months and years."
   },
   {
-    "id": "p5-2036",
-    "sentence": "Because lead times are long, we hold ___ stock to protect against sudden spikes in demand.",
+    "id": "p5-2958",
+    "sentence": "The factory runs ___ the clock to meet demand.",
     "choices": [
-      "buffer",
-      "bulwark",
-      "cushion",
-      "bumper"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "Buffer stock is extra inventory kept as protection against shortages, and the phrase is fixed. Cushion, bumper and bulwark are not used to modify stock in that sense."
-  },
-  {
-    "id": "p5-2107",
-    "sentence": "The loan agreement lets the bank ___ the full outstanding balance immediately if two payments are missed.",
-    "choices": [
-      "invoke",
-      "enforce",
-      "summon",
-      "call in"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "Call in means to demand repayment of a loan. Summon is used for people, invoke for a clause or right, and enforce for a rule, so none takes a balance as its object."
-  },
-  {
-    "id": "p5-2330",
-    "sentence": "The chairman declined the offer, ___ surprised no one familiar with his priorities.",
-    "choices": [
-      "which",
-      "that",
-      "what",
-      "whatever"
+      "around",
+      "over",
+      "through",
+      "above"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "Which can refer back to a whole clause after a comma. What cannot follow a comma this way, that cannot introduce a non-defining clause, and whatever lacks an antecedent."
+    "explanation": "'Around the clock' means all day and night."
   },
   {
-    "id": "p5-2363",
-    "sentence": "By the end of this decade, automation ___ the way most warehouses operate.",
+    "id": "p5-2638",
+    "sentence": "The workshop is ___ for beginners.",
     "choices": [
-      "will have transformed",
-      "had transformed",
-      "is transforming",
-      "transformed"
+      "design",
+      "designing",
+      "designed",
+      "designs"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "The passive 'is designed for' is the correct pattern."
+  },
+  {
+    "id": "p5-2457",
+    "sentence": "Wages in the sector are broadly ___ with those paid by competitors in neighbouring countries.",
+    "choices": [
+      "comparison",
+      "comparing",
+      "comparable",
+      "comparative"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Comparable with' means similar in size or value. 'Comparative' means relative or involving comparison and does not take 'with' here, 'comparing' cannot follow 'are broadly' in this sense, and 'comparison' is a noun."
+  },
+  {
+    "id": "p5-2821",
+    "sentence": "The company moved its headquarters ___ Chicago to Dallas.",
+    "choices": [
+      "from",
+      "of",
+      "at",
+      "by"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "By the end of this decade sets a future deadline, so the future perfect is needed. Transformed and had transformed are past forms, and is transforming describes a process under way rather than one complete by the deadline."
+    "explanation": "'From ... to ...' shows the starting and ending place."
   },
   {
-    "id": "p5-2013",
-    "sentence": "The hospital installed a backup generator so that essential services continue during any power ___.",
+    "id": "p5-626",
+    "sentence": "The newly appointed director, ___ experience in logistics is unmatched, will oversee the relocation.",
     "choices": [
-      "outlay",
-      "outbreak",
-      "outcry",
-      "outage"
+      "whose",
+      "her",
+      "of whom",
+      "that"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'Whose' introduces a non-restrictive relative clause with a possessive meaning. 'her' leaves two clauses without a link, 'that' cannot be possessive, and 'of whom' needs a different structure."
+  },
+  {
+    "id": "p5-2689",
+    "sentence": "Our products are ___ in over forty countries.",
+    "choices": [
+      "sold",
+      "sell",
+      "selling",
+      "sale"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "A passive is needed: 'are sold'."
+  },
+  {
+    "id": "p5-2948",
+    "sentence": "She is not ___ to speak at the event, so we need a replacement.",
+    "choices": [
+      "able",
+      "can",
+      "capable",
+      "possible"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'Be able to' is the correct form; 'can' cannot follow 'is not'."
+  },
+  {
+    "id": "p5-2872",
+    "sentence": "Please ___ the project manager before making any changes.",
+    "choices": [
+      "consume",
+      "construct",
+      "contest",
+      "consult"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "A power outage is a period without electricity. An outbreak is a sudden occurrence of disease, an outcry is a public protest, and an outlay is a sum spent, so none of them is a loss of power."
+    "explanation": "To 'consult' someone is to ask for their opinion first."
   },
   {
-    "id": "p5-2501",
-    "sentence": "Several applicants were considered ___ for the role and would probably have left within a year.",
+    "id": "p5-2866",
+    "sentence": "The CEO has ___ the plan to expand overseas.",
     "choices": [
-      "overrated",
-      "overqualified",
-      "overdue",
-      "overcompensated"
+      "approached",
+      "approved",
+      "appeared",
+      "applied"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "'Overqualified' means having more skills or experience than a job needs. 'Overrated' means valued too highly, 'overdue' means late, and 'overcompensated' means paid or rewarded too much, and none explains leaving within a year."
+    "explanation": "To 'approve' a plan is to officially accept it."
   },
   {
-    "id": "p5-1623",
-    "sentence": "The delay was caused ___ by the weather as by poor planning on the part of the contractor.",
+    "id": "p5-1656",
+    "sentence": "Management has decided against ___ additional staff until the second-quarter results are published.",
     "choices": [
-      "not so much",
-      "not only",
-      "not as many",
-      "no sooner"
+      "hiring",
+      "hire",
+      "to hire",
+      "having hired"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'Not so much ... as' compares two causes, so 'as' completes the correlative. 'Not only' would need 'but also', 'not as many' goes with countable nouns, and 'no sooner' requires 'than'."
+    "explanation": "'Decide against' takes a gerund. The others use an infinitive or a perfect gerund that changes the meaning."
   },
   {
-    "id": "p5-2093",
-    "sentence": "The retailer decided to ___ its pricing strategy after customers complained about frequent, confusing promotions.",
+    "id": "p5-1601",
+    "sentence": "The deal will go through ___ the shareholders vote against it at the meeting on Friday.",
     "choices": [
-      "recondition",
-      "refurbish",
-      "renovate",
-      "overhaul"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "To overhaul is to thoroughly reform. Renovate, refurbish and recondition are used for physical buildings or objects, not for a pricing strategy."
-  },
-  {
-    "id": "p5-2539",
-    "sentence": "Please request an ___ receipt so that each meal can be matched against your expense claim.",
-    "choices": [
-      "encrypted",
-      "itemised",
-      "extended",
-      "abridged"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "An 'itemised' receipt lists each purchase separately. 'Extended' means lengthened, 'abridged' describes a shortened text, and 'encrypted' means coded for security, so none allows individual meals to be matched."
-  },
-  {
-    "id": "p5-1270",
-    "sentence": "Never before ___ so many applicants competed for so few senior posts in the logistics sector.",
-    "choices": [
-      "have",
-      "were",
-      "has been",
-      "had been"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Never before' at the start requires inversion; 'have so many applicants competed' uses the present perfect. The others do not agree or fit."
-  },
-  {
-    "id": "p5-2378",
-    "sentence": "The new data protection rules will mean ___ every supplier contract before the end of the year.",
-    "choices": [
-      "review",
-      "to review",
-      "to have reviewed",
-      "reviewing"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "Mean + gerund expresses a consequence or necessary result, whereas mean + to-infinitive expresses intention. To review and to have reviewed would signal intention or past time, and review is a bare form that cannot follow mean here."
-  },
-  {
-    "id": "p5-1630",
-    "sentence": "___ for the generous donation, the foundation would have been forced to close its doors.",
-    "choices": [
-      "Even",
-      "Only",
-      "Not",
-      "But"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'But for' means 'without'. The other words cannot form this phrase."
-  },
-  {
-    "id": "p5-2388",
-    "sentence": "The board meets ___ month, so only six meetings are held each year.",
-    "choices": [
-      "the other",
-      "every other",
-      "all other",
-      "each and every"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'Every other' means alternate. 'Each and every' would mean all twelve months, 'all other' needs a plural noun, and 'the other month' means a recent month."
-  },
-  {
-    "id": "p5-2538",
-    "sentence": "The senior partner will ___ over the meeting, since the managing director is travelling abroad this week.",
-    "choices": [
-      "preside",
-      "govern",
-      "supervise",
-      "direct"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "Preside over means to chair a meeting. Supervise, govern and direct are real verbs, but they take their object directly and cannot be followed by 'over'."
-  },
-  {
-    "id": "p5-2139",
-    "sentence": "Software development costs may be ___ as an intangible asset once technical feasibility has been demonstrated.",
-    "choices": [
-      "expensed",
-      "capitalised",
-      "impaired",
-      "apportioned"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "To capitalise a cost is to record it as an asset on the balance sheet. Expensed is the opposite treatment, apportioned means divided up, and impaired means reduced in value, so none fits 'as an intangible asset' here."
-  },
-  {
-    "id": "p5-1409",
-    "sentence": "The scheme is open to all staff; ___, preference will be given to those with the longest service.",
-    "choices": [
-      "thereby",
-      "however",
-      "hence",
+      "unless",
+      "since",
+      "once",
       "whereas"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'However' contrasts within a semicolon structure. 'Thereby' and 'hence' show result, and 'whereas' needs a clause."
+    "explanation": "'Unless' introduces an exception. 'since', 'whereas' and 'once' do not."
   },
   {
-    "id": "p5-2059",
-    "sentence": "If the supplier were to default again, we ___ obliged to terminate the contract.",
+    "id": "p5-2838",
+    "sentence": "I'd like ___ coffee, please.",
     "choices": [
-      "have been",
-      "will be",
-      "would be",
-      "would have been"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'If ... were to' marks a hypothetical future condition and takes 'would' in the result clause. 'Will be' belongs to a real condition, and the two perfect forms refer to the past."
-  },
-  {
-    "id": "p5-1883",
-    "sentence": "The deal values the target at a ___ of thirty percent above its undisturbed share price.",
-    "choices": [
-      "dividend",
-      "premium",
-      "discount",
-      "deficit"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "A 'premium' is an amount above the market value. A 'discount' is below, a 'deficit' is a shortfall, and a 'dividend' is a payout."
-  },
-  {
-    "id": "p5-1877",
-    "sentence": "The finance director refused to ___ the accounts until the outstanding reconciliation issues had been resolved.",
-    "choices": [
-      "witness",
-      "notarise",
-      "sign off",
-      "vouch"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "Sign off means to formally approve and sign. Notarise is done by a notary, witness refers to observing a signature, and vouch needs 'for', so none means approving the accounts directly."
-  },
-  {
-    "id": "p5-2282",
-    "sentence": "The new logo is ___ the brand's long heritage of understated design.",
-    "choices": [
-      "in excess of",
-      "in lieu of",
-      "in need of",
-      "in keeping with"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'In keeping with' means consistent with. 'In lieu of' means instead of, 'in excess of' means more than, and 'in need of' means requiring."
-  },
-  {
-    "id": "p5-2353",
-    "sentence": "___ by the sudden fall in orders, the factory suspended all overtime at once.",
-    "choices": [
-      "To be alarmed",
-      "Having alarmed",
-      "Alarmed",
-      "Alarming"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "A past participle clause has passive meaning here, since the factory was alarmed. Alarming and having alarmed make the factory the cause rather than the receiver, and to be alarmed expresses purpose."
-  },
-  {
-    "id": "p5-2073",
-    "sentence": "The licensee may not ___ its rights under this agreement without the prior written consent of the licensor.",
-    "choices": [
-      "assess",
-      "assign",
-      "allocate",
-      "bequeath"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "Assign means to transfer a right to another party. Allocate means to distribute resources, assess means to evaluate, and bequeath means to leave property by will, so none describes a licensee passing on contractual rights."
-  },
-  {
-    "id": "p5-2106",
-    "sentence": "It is questionable ___ the new scheme will deliver the savings that management has promised.",
-    "choices": [
-      "whenever",
-      "whereas",
-      "whether",
-      "wherever"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'Questionable whether' expresses doubt. 'Whereas' contrasts clauses, 'whenever' fixes a time, and 'wherever' fixes a place."
-  },
-  {
-    "id": "p5-1886",
-    "sentence": "Due diligence revealed several undisclosed ___ that reduced the target's value by nearly two hundred million dollars.",
-    "choices": [
-      "liabilities",
-      "liaisons",
-      "legislatures",
-      "libraries"
+      "some",
+      "a",
+      "a few",
+      "each"
     ],
     "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "'Liabilities' are debts or obligations that reduce value. 'Liaisons' are connections, 'libraries' are collections of books, and 'legislatures' are lawmaking bodies."
-  },
-  {
-    "id": "p5-2482",
-    "sentence": "Domestic revenue grew by eight percent, ___ export sales stagnated throughout the entire year.",
-    "choices": [
-      "so that",
-      "nonetheless",
-      "whereas",
-      "therefore"
-    ],
-    "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'Whereas' joins two contrasting facts in one sentence. 'Therefore' and 'nonetheless' are adverbs that cannot join clauses after a comma, and 'so that' introduces purpose or result rather than contrast."
+    "explanation": "'Some' is used with uncountable nouns like 'coffee' in requests."
   }
 ]

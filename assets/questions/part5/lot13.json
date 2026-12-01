@@ -1,522 +1,405 @@
 [
   {
-    "id": "p5-1331",
-    "sentence": "The directors ___ have been aware of the risks, since the warning appeared in three consecutive reports.",
+    "id": "p5-929",
+    "sentence": "The goods will be ___ from customs as soon as the import duties have been paid.",
     "choices": [
-      "must",
-      "can",
-      "need",
-      "might to"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Must have been' expresses logical deduction. The others do not fit."
-  },
-  {
-    "id": "p5-2191",
-    "sentence": "The supplier is under no obligation ___ the order if the buyer fails to pay the deposit.",
-    "choices": [
-      "fulfilling",
-      "fulfils",
-      "fulfilled",
-      "to fulfil"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'Obligation' is followed by an infinitive: 'to fulfil'. 'Fulfilling' and 'fulfilled' are participles, and 'fulfils' is a finite verb that cannot follow the noun."
-  },
-  {
-    "id": "p5-1789",
-    "sentence": "Raw materials are ___ from certified suppliers to meet the ethical sourcing policy.",
-    "choices": [
-      "dispensed",
-      "sourced",
-      "allocated",
-      "furnished"
+      "exempted",
+      "released",
+      "excused",
+      "liberated"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "Sourced means obtained from a particular supplier. Furnished takes 'by' or 'with' when something is supplied, allocated describes sharing out an existing amount, and dispensed describes handing out, none of which fit materials obtained from suppliers."
+    "explanation": "Released from customs means allowed to leave once procedures are completed. Liberated is used for people or places freed, excused takes 'from' a duty, and exempted would mean never subject to the duties, which contradicts their having been paid."
   },
   {
-    "id": "p5-1051",
-    "sentence": "The shipping delay was ___ by a dockworkers' strike at the main port.",
+    "id": "p5-2646",
+    "sentence": "The two companies agreed to merge ___ one larger firm.",
     "choices": [
-      "exacerbated",
-      "exaggerated",
-      "inflamed",
-      "escalated"
-    ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "Exacerbated means made a problem worse. Exaggerated means overstated, escalated means raised to a higher authority or level, and inflamed describes tempers or tissue, not a delay."
-  },
-  {
-    "id": "p5-1254",
-    "sentence": "The firm's executives have come under ___ to explain the sudden drop in the share price.",
-    "choices": [
-      "strain",
-      "pressure",
-      "duress",
-      "stress"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "Under pressure means being pushed to act, here to explain. Under strain and under stress describe tension, and under duress means being forced by threats, none of which pair with 'to explain'."
-  },
-  {
-    "id": "p5-2193",
-    "sentence": "After losing his main contract, the borrower was forced to ___ on the loan.",
-    "choices": [
-      "abscond",
-      "forfeit",
-      "default",
-      "deviate"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "To default on a loan is to fail to make the required repayments. Forfeit takes a direct object, abscond means to run away, and deviate means to depart from a course, so none of them is followed by 'on the loan'."
-  },
-  {
-    "id": "p5-2052",
-    "sentence": "Critics argue that planned ___ forces consumers to replace their devices every few years.",
-    "choices": [
-      "redundancy",
-      "obsolescence",
-      "depreciation",
-      "expiry"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "Planned obsolescence is the deliberate design of products to become outdated. Depreciation is an accounting fall in value, redundancy is a job no longer being needed, and expiry is the end of a validity period, so none forms the fixed phrase."
-  },
-  {
-    "id": "p5-2346",
-    "sentence": "The quarterly presentation ___ when the projector failed, forcing the team to improvise.",
-    "choices": [
-      "will barely have begun",
-      "had barely begun",
-      "barely begins",
-      "has barely begun"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "Barely ... when requires the past perfect for the earlier of two past events. Has barely begun and barely begins have present viewpoints, and will barely have begun looks forward."
-  },
-  {
-    "id": "p5-2100",
-    "sentence": "Should the merger ___ blocked by the regulator, the two firms will pursue alternative partnerships.",
-    "choices": [
-      "being",
-      "be",
-      "been",
-      "is"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'Should' at the start of a conditional is followed by the bare infinitive 'be'. 'Been', 'being' and 'is' cannot follow 'should'."
-  },
-  {
-    "id": "p5-1454",
-    "sentence": "The chair was unable to ___ order after the dispute between the two directors flared up.",
-    "choices": [
-      "revive",
-      "renew",
-      "restore",
-      "retrieve"
-    ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "Restore order means to bring back calm after a disturbance. Retrieve is used for objects, renew for licences or subscriptions, and revive for people or interest, not for order."
-  },
-  {
-    "id": "p5-624",
-    "sentence": "This year's revenue is nearly twice ___ it was in the previous fiscal year.",
-    "choices": [
-      "which",
-      "that",
-      "how much",
-      "what"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'Twice what it was' uses the free relative 'what'. 'that' and 'which' need an antecedent, and 'how much' is a question word."
-  },
-  {
-    "id": "p5-2494",
-    "sentence": "Several employees object ___ asked to work weekends without any additional compensation.",
-    "choices": [
-      "to having",
-      "to being",
-      "being",
-      "to be"
-    ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "'Object to' is followed by a gerund, and the passive gerund 'being asked' is needed here. 'To be' is an infinitive, 'to having' needs a participle ('having been asked'), and 'being' alone lacks the preposition."
-  },
-  {
-    "id": "p5-2520",
-    "sentence": "The CEO had the board minutes ___ before the press could obtain a copy of them.",
-    "choices": [
-      "destroying",
-      "destroy",
-      "destroyed",
-      "be destroyed"
+      "onto",
+      "between",
+      "into",
+      "from"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "The causative 'have something done' requires a past participle because the minutes receive the action. 'Destroy' would need an agent after 'had', 'destroying' implies the minutes act, and 'be destroyed' is a passive infinitive that cannot follow 'had'."
+    "explanation": "'Merge into' is the usual phrase."
   },
   {
-    "id": "p5-1440",
-    "sentence": "Applicants ___ for senior roles are expected to hold a recognised professional qualification.",
+    "id": "p5-2711",
+    "sentence": "The ___ of the building is open to the public.",
     "choices": [
-      "applied",
-      "applying",
-      "who applies",
-      "to apply"
+      "lobster",
+      "lobby",
+      "limit",
+      "layout"
     ],
     "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "A present participle reduces an active relative clause. The others do not fit."
+    "category": "vocabulary",
+    "explanation": "A 'lobby' is the entrance hall of a building."
   },
   {
-    "id": "p5-1867",
-    "sentence": "The statement was made ___ prejudice, so it cannot be cited in any later proceedings.",
+    "id": "p5-2685",
+    "sentence": "The company offers free parking ___ all employees.",
     "choices": [
       "with",
-      "under",
-      "lacking",
-      "without"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'Without prejudice' is a legal term meaning the statement cannot be used as evidence. 'With prejudice' has the opposite effect, and 'under' and 'lacking' do not form the phrase."
-  },
-  {
-    "id": "p5-2177",
-    "sentence": "It is high time the company ___ its outdated pricing structure, which no longer reflects costs.",
-    "choices": [
-      "revises",
-      "will revise",
-      "revised",
-      "revising"
+      "at",
+      "to",
+      "about"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'It is high time' is followed by the past simple, with a present or future meaning. 'Revises', 'will revise' and 'revising' do not fit."
+    "explanation": "We offer something 'to' someone."
   },
   {
-    "id": "p5-2505",
-    "sentence": "The team ___ on the prototype for three weeks, yet the main component still is not finished.",
+    "id": "p5-2384",
+    "sentence": "The terms were ___ unfavourable as to deter nearly every prospective bidder.",
     "choices": [
-      "had been working",
-      "is working",
-      "has been working",
-      "will have worked"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'For three weeks' with an unfinished situation relevant now takes the present perfect continuous. 'Had been working' needs a past reference, 'is working' cannot take 'for three weeks', and 'will have worked' is a future perfect."
-  },
-  {
-    "id": "p5-2046",
-    "sentence": "Executives should avoid making ___ claims about future earnings that cannot be supported by data.",
-    "choices": [
-      "unsophisticated",
-      "unsubstantiated",
-      "unsatisfactory",
-      "unsustainable"
-    ],
-    "answerIndex": 1,
-    "category": "vocabulary",
-    "explanation": "Unsubstantiated means not backed by evidence. Unsustainable means unable to continue, unsophisticated means simple, and unsatisfactory means not good enough, so none of them describes claims that lack supporting data."
-  },
-  {
-    "id": "p5-1673",
-    "sentence": "The team ___ on the prototype for six months when the funding was suddenly withdrawn.",
-    "choices": [
-      "has been working",
-      "will have been working",
-      "had been working",
-      "have been working"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "A past perfect continuous shows a duration before a past event. The others use present or future tenses."
-  },
-  {
-    "id": "p5-2422",
-    "sentence": "The airline offered ___ of two hundred euros to passengers whose flight was cancelled at short notice.",
-    "choices": [
-      "recognition",
-      "gratitude",
-      "remuneration",
-      "compensation"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "Compensation is money paid to make up for a loss or inconvenience. Remuneration is pay for work, gratitude is a feeling of thanks, and recognition is acknowledgement, so none describes payment for a cancelled flight."
-  },
-  {
-    "id": "p5-2356",
-    "sentence": "It was ___ a thorough audit that the regulator waived the planned follow-up inspection.",
-    "choices": [
-      "that much",
-      "so",
       "such",
+      "very",
+      "so",
       "too"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "Such precedes a, an and a noun phrase with an adjective. So would need the order so thorough an audit, and too and that much cannot introduce the construction."
+    "explanation": "'So ... as to' links an adjective to its result. 'Such' needs a noun phrase, 'very' cannot be followed by 'as to', and 'too' is followed by 'to' without 'as'."
   },
   {
-    "id": "p5-2219",
-    "sentence": "Applications ___ after the closing date will not be considered under any circumstances.",
+    "id": "p5-2698",
+    "sentence": "We need to ___ the date of the interview.",
     "choices": [
-      "submitting",
-      "submitted",
-      "having submitted",
-      "to submit"
+      "convince",
+      "contain",
+      "confirm",
+      "consume"
     ],
-    "answerIndex": 1,
-    "category": "grammar",
-    "explanation": "A reduced relative clause with a past participle has passive meaning (that are submitted). Submitting and having submitted would make the applications the doers, and to submit would imply obligation."
-  },
-  {
-    "id": "p5-2290",
-    "sentence": "The retailer cut its profit forecast ___ the quarterly results due to be published next week.",
-    "choices": [
-      "ahead of",
-      "in charge of",
-      "in lieu of",
-      "on behalf of"
-    ],
-    "answerIndex": 0,
-    "category": "grammar",
-    "explanation": "'Ahead of' means before a future event. 'On behalf of' means representing, 'in charge of' means responsible for, and 'in lieu of' means instead of."
-  },
-  {
-    "id": "p5-725",
-    "sentence": "The tour operator ___ all responsibility for items lost or stolen during the excursion.",
-    "choices": [
-      "disclaims",
-      "displaces",
-      "disowns",
-      "disputes"
-    ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "'Disclaims responsibility' is a standard legal collocation meaning denies. 'Disowns' is for people, 'disputes' means argues, and 'displaces' means moves."
+    "explanation": "'Confirm' means to make sure a date is fixed."
   },
   {
-    "id": "p5-2424",
-    "sentence": "Ask the ___ to arrange theatre tickets or a table at one of the local restaurants.",
+    "id": "p5-2411",
+    "sentence": "Despite repeated reminders, the vendor has ___ to submit the corrected invoice for the second quarter.",
     "choices": [
-      "concierge",
-      "chambermaid",
-      "bellhop",
-      "usher"
+      "already",
+      "ever",
+      "yet",
+      "just"
     ],
-    "answerIndex": 0,
-    "category": "vocabulary",
-    "explanation": "A 'concierge' helps hotel guests with bookings and recommendations. A 'bellhop' carries luggage, an 'usher' shows people to seats, and a 'chambermaid' cleans guest rooms."
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Has yet to' means 'has still not' and fits the sense of failure despite reminders. 'Already' and 'just' suggest the invoice was submitted, and 'ever' cannot precede 'to submit' here."
   },
   {
-    "id": "p5-1836",
-    "sentence": "The tenants requested that each unit ___ its own separately metered water supply.",
+    "id": "p5-2714",
+    "sentence": "The firm is looking for a ___ accountant with five years of experience.",
     "choices": [
-      "has",
-      "having",
-      "had",
-      "have"
+      "quantity",
+      "quickly",
+      "quiet",
+      "qualified"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "'Qualified' describes a person with the right training for a job."
+  },
+  {
+    "id": "p5-2915",
+    "sentence": "She ___ working here in 2018.",
+    "choices": [
+      "is starting",
+      "has started",
+      "starts",
+      "started"
     ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "'Requested that' triggers the subjunctive 'have'. 'Has' and 'had' are indicative forms, and 'having' is not finite."
+    "explanation": "The simple past is needed with a past date."
   },
   {
-    "id": "p5-1260",
-    "sentence": "The promotion is ___ to staff who have completed at least two years with the firm.",
+    "id": "p5-2459",
+    "sentence": "The candidates ___ for the senior post will be interviewed by the full board next week.",
     "choices": [
-      "entitled",
-      "eligible",
-      "restricted",
-      "subject"
+      "shortlisting",
+      "shortlisted",
+      "to shortlist",
+      "shortlist"
     ],
-    "answerIndex": 2,
-    "category": "vocabulary",
-    "explanation": "Restricted to means limited to a certain group. Entitled and eligible need 'to' or 'for' before a right, and subject needs 'to' before a condition, so none fits 'to staff who have completed'."
-  },
-  {
-    "id": "p5-2381",
-    "sentence": "The pilot scheme demonstrated the ___ of the new payment platform across all branches.",
-    "choices": [
-      "scaled",
-      "scalably",
-      "scalability",
-      "scalable"
-    ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "category": "grammar",
-    "explanation": "After 'the' and before 'of' a noun is required, and '-ability' forms 'scalability'. 'Scalable' is an adjective, 'scalably' an adverb, and 'scaled' a past participle."
+    "explanation": "The reduced passive relative 'shortlisted for the post' replaces 'who have been shortlisted'. 'Shortlisting' would make the candidates the agents, 'shortlist' is a bare verb with no relative marker, and 'to shortlist' suggests purpose."
   },
   {
-    "id": "p5-2284",
-    "sentence": "The temporary staff were made ___ extra hours without notice during the annual stocktake.",
+    "id": "p5-2981",
+    "sentence": "The report shows a ___ increase in online sales.",
     "choices": [
-      "to work",
-      "worked",
+      "significant",
+      "signature",
+      "signal",
+      "significance"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "An adjective is needed: 'significant' means large."
+  },
+  {
+    "id": "p5-2942",
+    "sentence": "The new rules allow employees ___ from home.",
+    "choices": [
+      "working",
       "work",
-      "working"
+      "to work",
+      "worked"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "category": "grammar",
-    "explanation": "In the passive, make is followed by a to-infinitive, whereas the active takes a bare infinitive. Work, working and worked do not follow were made."
+    "explanation": "'Allow someone to + verb' is the pattern."
   },
   {
-    "id": "p5-2532",
-    "sentence": "Executives ___ the shortfall on unusually mild weather rather than on weak demand.",
+    "id": "p5-2771",
+    "sentence": "The restaurant requires ___ for groups of eight or more.",
     "choices": [
-      "faulted",
-      "charged",
-      "accused",
-      "blamed"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'Blame something on' a cause is the fixed pattern. 'Accused' and 'charged' need a person plus 'of' or 'with', and 'faulted' needs a person plus 'for', so none can be followed by 'on' here."
-  },
-  {
-    "id": "p5-2230",
-    "sentence": "The two software tools are ___, each covering gaps in the other's functions.",
-    "choices": [
-      "complimented",
-      "complimentary",
-      "complementarity",
-      "complementary"
-    ],
-    "answerIndex": 3,
-    "category": "grammar",
-    "explanation": "'Complementary' means completing each other. 'Complimentary' means free of charge or praising, 'complimented' means praised, and 'complementarity' is a noun."
-  },
-  {
-    "id": "p5-2169",
-    "sentence": "The vendor will ___ the property to a family trust to avoid disputes among her heirs.",
-    "choices": [
-      "ferry",
-      "relay",
-      "transport",
-      "convey"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "To convey property is to transfer legal ownership of it. Relay means to pass on a message, while transport and ferry mean to carry something physically, which is not how ownership moves to a trust."
-  },
-  {
-    "id": "p5-2087",
-    "sentence": "The client will withhold a five per cent ___ until all defects have been remedied.",
-    "choices": [
-      "retainer",
-      "restraint",
-      "reservation",
-      "retention"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "Retention is a percentage of payment withheld until work is completed satisfactorily. A retainer is an advance fee, a reservation is a booking or a doubt, and restraint is self-control, so none is withheld pending defect repair."
-  },
-  {
-    "id": "p5-2491",
-    "sentence": "The sports star was signed as a brand ___ for the company's new range of trainers.",
-    "choices": [
-      "consul",
-      "ambassador",
-      "diplomat",
-      "envoy"
+      "resolutions",
+      "reservations",
+      "reservoirs",
+      "resources"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "A brand 'ambassador' is a public figure who promotes a product. A 'diplomat', an 'envoy' and a 'consul' all represent governments, so none is used for a brand."
+    "explanation": "'Reservations' are bookings for tables."
   },
   {
-    "id": "p5-2320",
-    "sentence": "The supplier's repeated late deliveries were ___ the terms of the framework agreement.",
+    "id": "p5-2957",
+    "sentence": "The hotel is ___ walking distance of the station.",
     "choices": [
-      "in step with",
-      "in view of",
-      "in breach of",
-      "in aid of"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'In breach of' means violating. 'In step with' means in harmony with, 'in view of' means considering, and 'in aid of' means in support of."
-  },
-  {
-    "id": "p5-2448",
-    "sentence": "The signing of the treaty was a ___ occasion for the entire shipping industry.",
-    "choices": [
-      "momentum",
-      "momentary",
-      "momentous",
-      "moment"
-    ],
-    "answerIndex": 2,
-    "category": "grammar",
-    "explanation": "'Momentous' means of great importance. 'Momentary' means lasting only an instant, 'momentum' is a noun meaning forward drive, and 'moment' is a noun that cannot modify 'occasion'."
-  },
-  {
-    "id": "p5-2234",
-    "sentence": "The union insisted that no member ___ to work overtime without prior written consent.",
-    "choices": [
-      "be required",
-      "being required",
-      "requiring",
-      "to be required"
+      "within",
+      "between",
+      "among",
+      "amid"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "Insist that takes the mandative subjunctive, here be + past participle. Being required, to be required and requiring cannot serve as the finite verb of a that-clause."
+    "explanation": "'Within walking distance' is the fixed phrase."
   },
   {
-    "id": "p5-2126",
-    "sentence": "The maintenance team is working through a ___ of repair requests that built up after the storm.",
+    "id": "p5-2617",
+    "sentence": "There ___ three vacancies in the accounting department.",
     "choices": [
-      "surplus",
-      "reservoir",
-      "stockpile",
-      "backlog"
-    ],
-    "answerIndex": 3,
-    "category": "vocabulary",
-    "explanation": "A backlog is an accumulation of work not yet done. A stockpile and a reservoir are stores of supplies, and a surplus is an excess, none of which describes requests waiting to be handled."
-  },
-  {
-    "id": "p5-2150",
-    "sentence": "Rarely ___ a firm of this size managed to expand into three new markets within a single year.",
-    "choices": [
-      "does",
-      "would",
+      "are",
       "is",
+      "be",
       "has"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'Rarely' at the start requires inversion, and the present perfect 'has managed' fits. 'Does', 'is' and 'would' cannot be followed by the past participle 'managed'."
+    "explanation": "'Three vacancies' is plural, so 'there are' is correct."
   },
   {
-    "id": "p5-1346",
-    "sentence": "The firm's expansion has been ___ by delays in obtaining planning permission.",
+    "id": "p5-2960",
+    "sentence": "The ___ of this flight is Boston.",
     "choices": [
-      "prohibited",
-      "barred",
-      "forbidden",
-      "impeded"
+      "decision",
+      "definition",
+      "delivery",
+      "destination"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "Impeded means slowed or obstructed. Prohibited and forbidden describe actions banned by a rule or law, and barred describes a person excluded from a place, none of which describe a delay holding back expansion."
+    "explanation": "A 'destination' is where a trip ends."
+  },
+  {
+    "id": "p5-2987",
+    "sentence": "The firm has a good ___ for paying its bills on time.",
+    "choices": [
+      "reputed",
+      "reporter",
+      "reaction",
+      "reputation"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "A 'reputation' is how people see you."
+  },
+  {
+    "id": "p5-2983",
+    "sentence": "The new manager is very ___ and listens to everyone.",
+    "choices": [
+      "approximate",
+      "approachable",
+      "appropriate",
+      "apparent"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "'Approachable' means easy to talk to."
+  },
+  {
+    "id": "p5-2933",
+    "sentence": "The woman ___ car is parked outside is a client.",
+    "choices": [
+      "whose",
+      "who",
+      "which",
+      "whom"
+    ],
+    "answerIndex": 0,
+    "category": "grammar",
+    "explanation": "'Whose' shows possession."
+  },
+  {
+    "id": "p5-2752",
+    "sentence": "We can ___ you a free sample of the product.",
+    "choices": [
+      "sink",
+      "spoil",
+      "shrink",
+      "send"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "'Send someone a sample' is the natural expression."
+  },
+  {
+    "id": "p5-2842",
+    "sentence": "He is ___ of the best engineers in the company.",
+    "choices": [
+      "each",
+      "one",
+      "some",
+      "every"
+    ],
+    "answerIndex": 1,
+    "category": "grammar",
+    "explanation": "'One of the best' is a fixed pattern."
+  },
+  {
+    "id": "p5-2611",
+    "sentence": "The new printer is ___ than the old one.",
+    "choices": [
+      "fast",
+      "fastest",
+      "more fast",
+      "faster"
+    ],
+    "answerIndex": 3,
+    "category": "grammar",
+    "explanation": "'Than' signals a comparison, so the comparative 'faster' is needed. 'Fastest' is a superlative and 'more fastest' is incorrect."
+  },
+  {
+    "id": "p5-2967",
+    "sentence": "Please ___ the invoice to the accounting department.",
+    "choices": [
+      "forget",
+      "forbid",
+      "forward",
+      "fortune"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "To 'forward' something is to send it on."
+  },
+  {
+    "id": "p5-2744",
+    "sentence": "This ___ explains how to assemble the desk.",
+    "choices": [
+      "mandate",
+      "manual",
+      "manner",
+      "mansion"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "A 'manual' is a book of instructions."
+  },
+  {
+    "id": "p5-2729",
+    "sentence": "The ___ of the museum are from nine to five.",
+    "choices": [
+      "hearts",
+      "hours",
+      "heights",
+      "homes"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "'Opening hours' are the times a place is open."
+  },
+  {
+    "id": "p5-2898",
+    "sentence": "The ___ train leaves from platform three.",
+    "choices": [
+      "explore",
+      "expose",
+      "expand",
+      "express"
+    ],
+    "answerIndex": 3,
+    "category": "vocabulary",
+    "explanation": "An 'express train' is a fast train; here 'express' is an adjective."
+  },
+  {
+    "id": "p5-2758",
+    "sentence": "Please ___ the date of your arrival in your reply.",
+    "choices": [
+      "indicate",
+      "imitate",
+      "irritate",
+      "inhabit"
+    ],
+    "answerIndex": 0,
+    "category": "vocabulary",
+    "explanation": "To 'indicate' is to show or state."
+  },
+  {
+    "id": "p5-2745",
+    "sentence": "The package was ___ to the wrong address.",
+    "choices": [
+      "delayed",
+      "delivered",
+      "deleted",
+      "declared"
+    ],
+    "answerIndex": 1,
+    "category": "vocabulary",
+    "explanation": "A package is 'delivered' to an address."
+  },
+  {
+    "id": "p5-2716",
+    "sentence": "I'm calling to ___ about the position advertised online.",
+    "choices": [
+      "insure",
+      "inspire",
+      "inquire",
+      "install"
+    ],
+    "answerIndex": 2,
+    "category": "vocabulary",
+    "explanation": "To 'inquire about' is to ask for information."
+  },
+  {
+    "id": "p5-2626",
+    "sentence": "How ___ employees attended the training session?",
+    "choices": [
+      "much",
+      "long",
+      "many",
+      "often"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Employees' is countable and plural, so we ask 'how many'."
+  },
+  {
+    "id": "p5-2839",
+    "sentence": "There aren't ___ chairs in the meeting room.",
+    "choices": [
+      "much",
+      "a little",
+      "enough",
+      "less"
+    ],
+    "answerIndex": 2,
+    "category": "grammar",
+    "explanation": "'Enough' is used with plural countable nouns in a negative sentence."
   }
 ]
