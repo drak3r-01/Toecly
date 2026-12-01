@@ -128,16 +128,16 @@
         "explanation": "Air conditioning accounts for about 40 percent of peak demand, which is less than half."
       },
       {
-        "prompt": "How much would Calloway Plastics receive each day if it cut its peak use by exactly 20 percent?",
+        "prompt": "How much does Gridco pay for each megawatt-hour saved?",
         "category": "detail",
         "choices": [
-          "45 euros",
-          "675 euros",
-          "135 euros",
-          "270 euros"
+          "60 euros",
+          "20 euros",
+          "90 euros",
+          "40 euros"
         ],
         "answerIndex": 2,
-        "explanation": "20 percent of 2.5 MW is 0.5 MW; over the three peak hours (17:00 to 20:00) that is 1.5 MWh, and 1.5 x 90 = 135 euros."
+        "explanation": "The article says companies that cut consumption by at least 20 percent receive 90 euros for each megawatt-hour saved."
       },
       {
         "prompt": "Why does the plant switch off its ovens between 17:00 and 20:00?",
@@ -205,16 +205,16 @@
         "explanation": "The page says that free parking is available for all delegates."
       },
       {
-        "prompt": "What will Meridian Pharma pay in total, excluding the deposit rules?",
+        "prompt": "Which room should Meridian Pharma book for 24 delegates?",
         "category": "detail",
         "choices": [
-          "4,050 euros",
-          "4,650 euros",
-          "3,882 euros",
-          "4,170 euros"
+          "The Ballroom",
+          "The Garden Room",
+          "A hotel guest room",
+          "The Alpine Room"
         ],
         "answerIndex": 3,
-        "explanation": "Alpine Room 450 + projector 120 = 570; coffee 2 x 6 x 24 = 288; lunch 28 x 24 = 672; rooms 12 x 110 x 2 = 2,640. Total 4,170 euros."
+        "explanation": "The Alpine Room holds up to 30 people and is the smallest room that can hold the group, as the request asks."
       },
       {
         "prompt": "Why is booking twelve rooms an advantage for Ms. Ibrahim's company?",
@@ -299,16 +299,16 @@
         "explanation": "He needs an afternoon session; the one on 9 December falls during his holiday (8 to 10 December), leaving 4 December."
       },
       {
-        "prompt": "How much will Mr. Meyer be paid for attending?",
+        "prompt": "What happens to staff who have not completed the course by 20 December?",
         "category": "detail",
         "choices": [
-          "72 euros",
-          "54 euros",
-          "144 euros",
-          "108 euros"
+          "They lose part of their holiday pay",
+          "They cannot operate lifting equipment",
+          "They are moved to the night shift",
+          "They must pay for the course again"
         ],
-        "answerIndex": 3,
-        "explanation": "The session lasts four hours (13:00 to 17:00), paid at 1.5 x 18 = 27 euros an hour: 4 x 27 = 108 euros."
+        "answerIndex": 1,
+        "explanation": "The memo says staff who have not completed the course by 20 December will not be permitted to operate lifting equipment."
       }
     ]
   },

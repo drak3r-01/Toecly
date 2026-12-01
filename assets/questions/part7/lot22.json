@@ -140,16 +140,16 @@
     ],
     "questions": [
       {
-        "prompt": "What is the total Mr. Marsh must pay?",
-        "category": "inference",
+        "prompt": "On which amount is value-added tax charged for Mr. Marsh's purchase?",
+        "category": "detail",
         "choices": [
-          "9,760 dollars",
-          "10,736 dollars",
-          "9,936 dollars",
-          "8,176 dollars"
+          "The whole hammer price",
+          "The storage charges",
+          "The buyer's premium only",
+          "The delivery to his country"
         ],
         "answerIndex": 2,
-        "explanation": "The premium is 22 percent of 8,000, which is 1,760, and tax applies to the premium only at 10 percent, which is 176. The total is 8,000 + 1,760 + 176 = 9,936; 9,760 omits the tax, 10,736 taxes the whole price and 8,176 omits the premium."
+        "explanation": "The terms state that value-added tax applies to the premium only, and the reply speaks of 'the premium and the tax on the premium'. The hammer price and storage are not taxed, and delivery is not mentioned."
       },
       {
         "prompt": "Why can Ms. Aguilar not treat the clock's condition as a claim?",

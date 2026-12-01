@@ -64,7 +64,7 @@ Elle fonctionne **entièrement hors ligne** : aucun compte, aucun appel réseau,
 
 ## 📚 Banque de questions
 
-Niveau **C1 minimum**, comme le vrai TOEIC, avec une explication pour chaque question.
+Niveau réaliste du TOEIC (de A2 à C1, surtout B1/B2), avec une explication pour chaque question.
 
 | Partie | Contenu | Questions |
 |---|---|---|

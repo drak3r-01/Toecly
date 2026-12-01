@@ -382,16 +382,16 @@
         "explanation": "It is a quotation with costs and terms."
       },
       {
-        "prompt": "How much is the deposit, calculated on the total?",
+        "prompt": "When is the balance of the quotation due?",
         "category": "detail",
         "choices": [
-          "About 849.20",
-          "About 1,528.56",
-          "About 1,860.00",
-          "About 3,566.64"
+          "When the quotation is accepted",
+          "When the work is completed",
+          "Thirty days after the quotation",
+          "Six weeks after the deposit"
         ],
         "answerIndex": 1,
-        "explanation": "30 percent of 5,095.20 is 1,528.56."
+        "explanation": "The terms say a deposit is paid on acceptance and 'the balance is due on completion'. Thirty days is the validity of the quotation and six weeks is the delay before work begins."
       },
       {
         "prompt": "Why might the final price be higher?",
