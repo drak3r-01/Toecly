@@ -25,12 +25,12 @@
         "prompt": "What difficulty did managers face?",
         "category": "detail",
         "choices": [
-          "Residents expect offices to stay open on Fridays",
-          "Staff refused to sign new contracts for Friday work",
           "The registry lacked space for extra employees",
+          "Staff refused to sign new contracts for Friday work",
+          "Residents expect offices to stay open on Fridays",
           "Sick leave increased once rotas were staggered"
         ],
-        "answerIndex": 0,
+        "answerIndex": 2,
         "explanation": "A council 'cannot simply close its doors on Fridays', so rotas had to be staggered."
       },
       {
@@ -70,18 +70,6 @@
     ],
     "questions": [
       {
-        "prompt": "Why is Mr. Farrar writing to Ms. Solheim?",
-        "category": "purpose",
-        "choices": [
-          "To report several errors found in the Tallinn records",
-          "To ask for a change in the date of an inspection",
-          "To cancel the audit plan approved by the board",
-          "To invite her team to test the new system"
-        ],
-        "answerIndex": 1,
-        "explanation": "He asks to move the audit from 12 March to the week of 7 April."
-      },
-      {
         "prompt": "According to the email, what would the auditors waste time on?",
         "category": "detail",
         "choices": [
@@ -104,18 +92,6 @@
         ],
         "answerIndex": 0,
         "explanation": "He recognizes she 'may be reluctant to reschedule' because the plan was approved."
-      },
-      {
-        "prompt": "What compromise does he offer?",
-        "category": "detail",
-        "choices": [
-          "Auditing only the new system, in March itself",
-          "Sending the board a full preliminary report",
-          "Reviewing the safety papers on the first date",
-          "Moving the whole audit to the main office"
-        ],
-        "answerIndex": 2,
-        "explanation": "The preliminary safety review could go ahead on the original date."
       }
     ]
   },
@@ -224,18 +200,6 @@
         ],
         "answerIndex": 1,
         "explanation": "It will not suit those wanting every hour planned, but rewards those who 'trust a strong guide'; some trips need more time than a usual holiday."
-      },
-      {
-        "prompt": "The word \"exact\" in paragraph 2 is closest in meaning to",
-        "category": "vocabulary_in_context",
-        "choices": [
-          "demanding",
-          "expensive",
-          "hurried",
-          "precise"
-        ],
-        "answerIndex": 3,
-        "explanation": "Being exact about timetable and buffet car means giving precise detail."
       }
     ]
   },
@@ -249,18 +213,6 @@
       }
     ],
     "questions": [
-      {
-        "prompt": "What is the main purpose of the memo?",
-        "category": "purpose",
-        "choices": [
-          "To announce the dismissal of a careless trainee",
-          "To explain a change in the firm's encryption supplier",
-          "To tighten rules after two document-handling lapses",
-          "To introduce a new list of sensitive clients"
-        ],
-        "answerIndex": 2,
-        "explanation": "The memo follows two incidents and sets new restrictions on how documents move."
-      },
       {
         "prompt": "What does the managing partner say about the incidents?",
         "category": "inference",
@@ -284,78 +236,6 @@
         ],
         "answerIndex": 3,
         "explanation": "Any such attachment 'must be reviewed by a second person before it is sent'."
-      },
-      {
-        "prompt": "What does the final sentence suggest about reporting breaches?",
-        "category": "inference",
-        "choices": [
-          "Minor breaches need not be reported",
-          "Prompt reporting will be viewed favorably",
-          "Reports must be made by the trainees themselves",
-          "Associates will be punished for any error"
-        ],
-        "answerIndex": 1,
-        "explanation": "Prompt reports 'will be treated as an act of responsibility, not as an admission of fault'."
-      }
-    ]
-  },
-  {
-    "id": "p7-271",
-    "documents": [
-      {
-        "type": "job_ad",
-        "title": "Head of Sustainability, Calder Packaging Group",
-        "text": "Calder Packaging Group, a family-owned manufacturer with plants in four countries, is seeking a Head of Sustainability to lead a program that the board has described as the most consequential of the decade. We have committed to halving the carbon footprint of our products by 2032, and we need a leader who can turn that commitment into practice, plant by plant.\n\nThe successful candidate will report directly to the chief executive and will sit on the executive committee. You will build and manage a small team, negotiate with suppliers of recycled materials, and represent the group in discussions with regulators. Equally important, you will persuade production managers, many of whom have spent their careers prioritizing speed over everything else, that the new targets are achievable without ruining their margins.\n\nWe expect at least ten years of experience, of which five should have been in an industrial setting; academic credentials alone will not suffice. Fluency in English and one other European language is essential. Experience of reporting under recognized international standards will be an advantage, though we are more concerned with a record of changing how factories actually operate than with a long list of certificates.\n\nThe salary is competitive and reflects the seniority of the post. Applications, including a one-page statement describing a sustainability project you led and what you would do differently, should be sent by 30 June."
-      }
-    ],
-    "questions": [
-      {
-        "prompt": "What is the main challenge of the role?",
-        "category": "main_idea",
-        "choices": [
-          "Raising money from investors for several new factories",
-          "Turning a company pledge into daily plant practice",
-          "Replacing the board with outside experts",
-          "Selling packaging to regulators in four countries"
-        ],
-        "answerIndex": 1,
-        "explanation": "The company wants someone to 'turn that commitment into practice, plant by plant'."
-      },
-      {
-        "prompt": "What kind of resistance may the successful candidate meet?",
-        "category": "inference",
-        "choices": [
-          "Suppliers who refuse to provide recycled materials",
-          "Board members who doubt the 2032 target",
-          "Regulators who oppose the footprint reduction",
-          "Managers who put speed ahead of other goals"
-        ],
-        "answerIndex": 3,
-        "explanation": "Managers have 'spent their careers prioritizing speed over everything else'."
-      },
-      {
-        "prompt": "What is said about qualifications?",
-        "category": "detail",
-        "choices": [
-          "Industry experience matters more than degrees",
-          "A degree in engineering is a strict requirement",
-          "Certificates are valued above practical results",
-          "Languages other than English are optional extras"
-        ],
-        "answerIndex": 0,
-        "explanation": "Academic credentials alone will not suffice; the company cares more about changing how factories operate than certificates."
-      },
-      {
-        "prompt": "What is required with the application?",
-        "category": "detail",
-        "choices": [
-          "A reference from a recycled-materials supplier",
-          "A plan for the 2032 target across four countries",
-          "A short account of a project and a better approach",
-          "A certificate from an international standards body"
-        ],
-        "answerIndex": 2,
-        "explanation": "Applicants send a one-page statement about a project they led and what they would do differently."
       }
     ]
   },
@@ -430,18 +310,6 @@
     ],
     "questions": [
       {
-        "prompt": "What is the purpose of the page?",
-        "category": "purpose",
-        "choices": [
-          "To explain the rules of a travel pass",
-          "To advertise a discount on express fares",
-          "To report on long delays in regional services",
-          "To compare the pass with a competitor's"
-        ],
-        "answerIndex": 0,
-        "explanation": "The page answers questions about conditions of the pass."
-      },
-      {
         "prompt": "When does the validity period begin?",
         "category": "detail",
         "choices": [
@@ -464,18 +332,6 @@
         ],
         "answerIndex": 1,
         "explanation": "The conductor 'has no discretion', so the full fare may be demanded."
-      },
-      {
-        "prompt": "Which statement is true?",
-        "category": "not_true",
-        "choices": [
-          "A cancelled train allows travel on a faster train",
-          "The pass is tied to the holder's passport number",
-          "Late use of an expired start date is not refundable",
-          "A voucher can be cashed in after a long delay"
-        ],
-        "answerIndex": 3,
-        "explanation": "Vouchers 'cannot be exchanged for cash', so the statement that they can is false."
       }
     ]
   },
@@ -490,27 +346,15 @@
     ],
     "questions": [
       {
-        "prompt": "What is the main purpose of the letter?",
-        "category": "purpose",
-        "choices": [
-          "To reply to some criticism of a thesis result",
-          "To invite a student to give a conference talk",
-          "To back a student's fellowship application",
-          "To propose a joint research project"
-        ],
-        "answerIndex": 2,
-        "explanation": "The professor supports Mr. Brandt's application for a doctoral fellowship."
-      },
-      {
         "prompt": "What example does the professor give of his strength?",
         "category": "detail",
         "choices": [
-          "He insisted on testing results at another site",
           "He completed his thesis three months early",
+          "He insisted on testing results at another site",
           "He wrote an entire article without supervision",
           "He rejected an offer from another university"
         ],
-        "answerIndex": 0,
+        "answerIndex": 1,
         "explanation": "He proposed repeating measurements at a second site, which overturned the original finding."
       },
       {
@@ -524,18 +368,6 @@
         ],
         "answerIndex": 3,
         "explanation": "The talks are 'accurate but dense' and need a story."
-      },
-      {
-        "prompt": "What can be inferred about the professor's view of him?",
-        "category": "inference",
-        "choices": [
-          "She believes he is quite unsuited to research",
-          "She thinks the weakness is minor and fixable",
-          "She doubts that he will accept advice",
-          "She expects the committee to hesitate"
-        ],
-        "answerIndex": 1,
-        "explanation": "She expects him to improve once problems are pointed out, and recommends him 'without reservation'."
       }
     ]
   },
@@ -562,18 +394,6 @@
         "explanation": "The reduction in traffic was 'modest, a few percent at most'."
       },
       {
-        "prompt": "What is the main idea of the article?",
-        "category": "main_idea",
-        "choices": [
-          "Free transit has failed on every test",
-          "Fares should be raised to buy new vehicles",
-          "Cities should adopt free transit at once",
-          "Free transit brought mixed results"
-        ],
-        "answerIndex": 3,
-        "explanation": "The article balances benefits for poor residents with modest traffic gains and unexpected costs."
-      },
-      {
         "prompt": "What does the researchers' finding imply about the new riders?",
         "category": "inference",
         "choices": [
@@ -584,18 +404,6 @@
         ],
         "answerIndex": 0,
         "explanation": "Much of the increase came from people who had previously walked or cycled."
-      },
-      {
-        "prompt": "What do skeptics suggest?",
-        "category": "inference",
-        "choices": [
-          "Fares should have covered all the operating costs",
-          "Bus drivers are being paid too much now",
-          "The money might be better spent on frequency",
-          "Cycling should be discouraged in city streets"
-        ],
-        "answerIndex": 2,
-        "explanation": "They argue that spending on more frequent services 'might have persuaded more motorists to switch'."
       }
     ]
   }

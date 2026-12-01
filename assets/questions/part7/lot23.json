@@ -70,18 +70,6 @@
     ],
     "questions": [
       {
-        "prompt": "What is the main purpose of the letter?",
-        "category": "purpose",
-        "choices": [
-          "To announce the sale of the building at Marlowe Court",
-          "To explain a delay and offer some compensation",
-          "To ask tenants to pay a higher service charge",
-          "To confirm that the roof repairs have been finished"
-        ],
-        "answerIndex": 1,
-        "explanation": "The writer apologizes, explains the causes of the delay and encloses a credit and a replacement offer."
-      },
-      {
         "prompt": "Why did the work take longer than expected?",
         "category": "detail",
         "choices": [
@@ -104,18 +92,6 @@
         ],
         "answerIndex": 0,
         "explanation": "He calls it 'not a settlement but an acknowledgement', so it does not close the matter."
-      },
-      {
-        "prompt": "The word \"candid\" in paragraph 2 is closest in meaning to",
-        "category": "vocabulary_in_context",
-        "choices": [
-          "polite",
-          "hopeful",
-          "frank",
-          "careful"
-        ],
-        "answerIndex": 2,
-        "explanation": "'I should be candid about the causes' introduces an honest explanation, so 'frank' fits."
       }
     ]
   },
@@ -135,10 +111,10 @@
         "choices": [
           "Supermarkets are opening more branches in city centers",
           "Delivery apps are losing customers to larger chains",
-          "Family businesses are being replaced by head offices",
-          "Small grocers are returning for practical reasons"
+          "Small grocers are returning for practical reasons",
+          "Family businesses are being replaced by head offices"
         ],
-        "answerIndex": 3,
+        "answerIndex": 2,
         "explanation": "The article explains why corner shops are returning, then notes uneven spread and fragility."
       },
       {
@@ -164,18 +140,6 @@
         ],
         "answerIndex": 2,
         "explanation": "He contrasts the shop as an emergency stop with its new role as a routine alternative to planned shopping."
-      },
-      {
-        "prompt": "What can be concluded about the trade association's warning?",
-        "category": "inference",
-        "choices": [
-          "The revival could fade unless shop costs are eased",
-          "The association expects most shops to close this year",
-          "Business rates have already been reformed in Leeds",
-          "Owners are ready to hand shops to their children"
-        ],
-        "answerIndex": 0,
-        "explanation": "It warns that without reform of business rates the recovery 'may prove to be a pause rather than a turning point'."
       }
     ]
   },
@@ -250,18 +214,6 @@
     ],
     "questions": [
       {
-        "prompt": "What is the advertisement mainly trying to do?",
-        "category": "purpose",
-        "choices": [
-          "Announce a reduction in fees for large manufacturers",
-          "Recruit consultants for a new office on Quay Street",
-          "Persuade readers that it values lasting placements",
-          "Invite candidates to a series of public lectures"
-        ],
-        "answerIndex": 2,
-        "explanation": "The agency says it measures success by how many placed people are still happy two years later."
-      },
-      {
         "prompt": "What is suggested about the agency's selectiveness?",
         "category": "inference",
         "choices": [
@@ -284,18 +236,6 @@
         ],
         "answerIndex": 3,
         "explanation": "Employers pay 'only after a placement has lasted six months'."
-      },
-      {
-        "prompt": "Why do candidates typically see only a few vacancies?",
-        "category": "inference",
-        "choices": [
-          "The agency receives few vacancies from manufacturers",
-          "Roles are filtered against both interview answers",
-          "Candidates are limited to one position per week",
-          "The agency refuses to advertise most positions"
-        ],
-        "answerIndex": 1,
-        "explanation": "Candidates are shown only vacancies that fit both interview answers, so they see four or five rather than forty."
       }
     ]
   }

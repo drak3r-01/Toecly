@@ -44,18 +44,6 @@
         ],
         "answerIndex": 3,
         "explanation": "Many were drawn by an unplanned evening in good company."
-      },
-      {
-        "prompt": "What do the researchers recommend?",
-        "category": "inference",
-        "choices": [
-          "Charging a modest fee to all attendees",
-          "Keep the events but reach other areas",
-          "Cancelling the concerts altogether",
-          "Moving the events to the city center"
-        ],
-        "answerIndex": 1,
-        "explanation": "They suggest spending on transport and publicity for neighborhoods that stay away."
       }
     ]
   },
@@ -190,18 +178,6 @@
     ],
     "questions": [
       {
-        "prompt": "What is the main idea of the advertisement?",
-        "category": "main_idea",
-        "choices": [
-          "The school teaches by real use of language",
-          "The school offers cheap courses online",
-          "The school specializes in written grammar",
-          "The school employs only very young teachers"
-        ],
-        "answerIndex": 0,
-        "explanation": "It stresses conversation and real-world projects."
-      },
-      {
         "prompt": "How are afternoons spent?",
         "category": "detail",
         "choices": [
@@ -224,18 +200,6 @@
         ],
         "answerIndex": 1,
         "explanation": "The first fortnight can be tiring because it demands constant concentration."
-      },
-      {
-        "prompt": "Who may receive a scholarship?",
-        "category": "detail",
-        "choices": [
-          "All students on their second course",
-          "Students who stay with a hotel",
-          "Teachers of foreign languages",
-          "Applicants younger than twenty-five"
-        ],
-        "answerIndex": 3,
-        "explanation": "Scholarships are awarded to applicants under twenty-five."
       }
     ]
   },
@@ -249,18 +213,6 @@
       }
     ],
     "questions": [
-      {
-        "prompt": "What is the main purpose of the document?",
-        "category": "main_idea",
-        "choices": [
-          "To announce the closing of the whole wing",
-          "To report the results of an alarm test",
-          "To inform staff of planned works this week",
-          "To describe the details of a client's visit"
-        ],
-        "answerIndex": 2,
-        "explanation": "It lists maintenance tasks day by day."
-      },
       {
         "prompt": "What will happen on Thursday?",
         "category": "detail",
@@ -284,18 +236,6 @@
         ],
         "answerIndex": 3,
         "explanation": "It was brought forward to avoid interfering with the Friday client visit."
-      },
-      {
-        "prompt": "Which statement is NOT true?",
-        "category": "not_true",
-        "choices": [
-          "Bottled water will be provided on Thursday",
-          "Staff must leave during the alarm test",
-          "Lift 1 is the nearest to the main entrance",
-          "The schedule replaces an earlier version"
-        ],
-        "answerIndex": 1,
-        "explanation": "The notice says 'no evacuation is required'."
       }
     ]
   },
@@ -344,18 +284,6 @@
         ],
         "answerIndex": 0,
         "explanation": "Both praised clarity and analysis; the lower mark reflects the small sample."
-      },
-      {
-        "prompt": "What option remains open to Ms. Varga?",
-        "category": "inference",
-        "choices": [
-          "A new dissertation within a month's time",
-          "A retake of the whole degree course here",
-          "A further review if process was irregular",
-          "A direct appeal to the hospital itself"
-        ],
-        "answerIndex": 2,
-        "explanation": "She may apply for a further review within twenty-eight days on the ground of irregular process."
       }
     ]
   },
@@ -369,18 +297,6 @@
       }
     ],
     "questions": [
-      {
-        "prompt": "What is the main point of the article?",
-        "category": "main_idea",
-        "choices": [
-          "Electronic voting has made elections unfair",
-          "Paper ballots are being abolished everywhere",
-          "Voters have welcomed the machines with delight",
-          "Electronic voting is quick but hard to verify"
-        ],
-        "answerIndex": 3,
-        "explanation": "The article weighs faster counts against the lack of a paper record."
-      },
       {
         "prompt": "What improvement did the machines bring?",
         "category": "detail",
@@ -404,18 +320,6 @@
         ],
         "answerIndex": 2,
         "explanation": "Without a paper trail, such evidence could not easily have been found."
-      },
-      {
-        "prompt": "What does the poll indicate?",
-        "category": "inference",
-        "choices": [
-          "Many voters doubt their vote is counted",
-          "Most voters want a return to paper ballots",
-          "Most voters fully trust the commission",
-          "Few voters use the touch-screen machines"
-        ],
-        "answerIndex": 0,
-        "explanation": "Sixty percent are not sure their vote is counted accurately."
       }
     ]
   },

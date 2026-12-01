@@ -50,7 +50,7 @@ Validate with `dart run tool/validate_questions.dart`.
 
 Target: a realistic TOEIC mix, **A2 to C1, mostly B1 and B2**; at most about 15% C1. Realistic texts (articles, notices, e-mails, reports, reviews, product sheets).
 
-**Text length**: single document 150 to 250 words; multiple documents 300 to 400 words in total. Single document: 2 to 4 questions. Multiple documents: exactly 5 questions, at least one requiring all the documents and at least two requiring a cross-reference between two documents.
+**Text length**: single document 150 to 250 words (schedules, invoices, forms and text messages can be shorter, about 90 words at least); multiple documents 300 to 400 words in total. Single document: 2 to 4 questions, ideally a mix close to the real test (about 40% of sets with 2 questions, 30% with 3, 30% with 4, so that 10 drawn sets give about 29 questions). Multiple documents: exactly 5 questions, at least one requiring all the documents and at least two requiring a cross-reference between two documents.
 
 **Question types**: vary them. No more than 35% detail questions in a lot. Mix main idea, purpose, inference, vocabulary in context, NOT-true and sentence insertion. Each exercise needs at least one inference question.
 
@@ -61,6 +61,8 @@ Target: a realistic TOEIC mix, **A2 to C1, mostly B1 and B2**; at most about 15%
 4. **No length bias**: the four choices have the same length within ±20%. The correct answer is never the only longest. Do not write a "complete" answer as a trap.
 5. For main idea: distractors are partial topics of the text; the correct answer covers the whole.
 6. Position: spread A, B, C, D at about 25% in each lot.
+
+**Sentence insertion**: the explanation names the anchor (the sentence before, or the word that points back to it), never the letter of the marker, because the letter is the answer.
 
 **Calculations**: keep them simple. Finding a figure across several documents is fine; heavy arithmetic is not. At most one operation (one addition, one subtraction, or one simple percentage of a round number), with every amount given in the text. No chained percentages, no multi-step totals, no percentage differences. Prefer asking for the amount, rule, date or condition itself.
 

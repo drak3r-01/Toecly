@@ -97,16 +97,16 @@
     ],
     "questions": [
       {
-        "prompt": "By how much did the average yield of urban hives exceed that of rural hives last season?",
+        "prompt": "By how many kilograms did the average yield of urban hives exceed that of rural hives last season?",
         "category": "detail",
         "choices": [
-          "By 50 percent",
-          "By 33 percent",
           "By 6 kilograms",
-          "By 30 percent"
+          "By 3 kilograms",
+          "By 12 kilograms",
+          "By 18 kilograms"
         ],
         "answerIndex": 0,
-        "explanation": "Urban hives produced 18 kilograms against 12 for rural ones: the difference of 6 kilograms is 50 percent of 12."
+        "explanation": "Urban hives produced an average of 18 kilograms against 12 for rural ones, a difference of 6 kilograms. Eighteen and twelve are the two yields, not the difference."
       },
       {
         "prompt": "What is the main point of Mr. Ngata's letter?",
@@ -137,7 +137,7 @@
         "category": "vocabulary_in_context",
         "choices": [
           "forbids",
-          "promises",
+          "proves",
           "denies",
           "warns"
         ],
@@ -148,12 +148,12 @@
         "prompt": "What is NOT true according to the article?",
         "category": "not_true",
         "choices": [
-          "Rooftop hives are easy for their keepers to reach",
           "Rooftop hives have been banned from several hospitals",
+          "Rooftop hives are easy for their keepers to reach",
           "The number of hives in the city has more than tripled",
           "Beekeepers will be offered training free of charge"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Hospitals are cited as sites of hives, not as banning them. Forty is more than three times twelve, and the training is free."
       }
     ]
@@ -207,11 +207,11 @@
         "category": "inference",
         "choices": [
           "The offices will be closed to staff over the weekend",
-          "Boxes cannot be moved between floors without lifts",
           "Staff are not allowed to leave boxes on any floor",
+          "Boxes cannot be moved between floors without lifts",
           "The IT department will need the space on Friday"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "The lifts will be out of service after 12:00 on Friday, and the note warns against carrying heavy boxes on the stairs."
       },
       {
@@ -285,7 +285,7 @@
         "choices": [
           "permission",
           "supervision",
-          "payment",
+          "contract",
           "evidence"
         ],
         "answerIndex": 0,
@@ -431,8 +431,8 @@
         "category": "inference",
         "choices": [
           "It was claimed after the deadline had passed",
-          "It was not supported by a receipt",
-          "It was lower than the excess",
+          "It was not supported by a valid receipt",
+          "It was lower than the excess on the policy",
           "The policy excludes costs of that kind"
         ],
         "answerIndex": 3,
@@ -442,12 +442,12 @@
         "prompt": "What is the main purpose of the letter?",
         "category": "purpose",
         "choices": [
-          "To ask a customer to provide further details",
           "To tell a customer the result of a claim",
+          "To ask a customer to provide further details",
           "To invite a customer to renew a policy",
           "To announce a change to an excess"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "The insurer confirms that the claim was accepted and sets out how the payment will be calculated."
       },
       {

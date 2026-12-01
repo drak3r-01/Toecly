@@ -10,18 +10,6 @@
     ],
     "questions": [
       {
-        "prompt": "What is the central concern of the article?",
-        "category": "main_idea",
-        "choices": [
-          "Medicines have become too costly for rural patients",
-          "Urban chains have bought most independent shops",
-          "Rural pharmacies are vanishing, and their role",
-          "Delivery vans have replaced all pharmacists"
-        ],
-        "answerIndex": 2,
-        "explanation": "The article links closures to lost access and lost informal care."
-      },
-      {
         "prompt": "Why can independent pharmacies not absorb the shortfall?",
         "category": "detail",
         "choices": [
@@ -44,18 +32,6 @@
         ],
         "answerIndex": 3,
         "explanation": "A van brings tablets but cannot notice that a patient has stopped coming in."
-      },
-      {
-        "prompt": "What can be inferred about the ministry's review?",
-        "category": "inference",
-        "choices": [
-          "Rates will be reduced again next year",
-          "A rate rise is possible, not promised",
-          "The subsidy will end after the review",
-          "The review has already been completed"
-        ],
-        "answerIndex": 1,
-        "explanation": "It will review rates but 'has given no guarantee of an increase'."
       }
     ]
   },
@@ -104,18 +80,6 @@
         ],
         "answerIndex": 0,
         "explanation": "Output is needed to meet orders from Halden Foods."
-      },
-      {
-        "prompt": "What does he imply about doing nothing?",
-        "category": "inference",
-        "choices": [
-          "The unit would be repaired by the manufacturer",
-          "The stoppages would end by themselves",
-          "The fault would probably worsen with time",
-          "The orders would be moved to another plant"
-        ],
-        "answerIndex": 2,
-        "explanation": "He expects stoppages to become more frequent as the unit ages."
       }
     ]
   },
@@ -164,18 +128,6 @@
         ],
         "answerIndex": 2,
         "explanation": "The kitchen seems 'capable of much more than it was being allowed to show'."
-      },
-      {
-        "prompt": "What is implied by the remark about the apology?",
-        "category": "inference",
-        "choices": [
-          "The mistake was corrected quickly",
-          "The staff were rude to the diners",
-          "The diners refused to wait",
-          "The sauce was never served"
-        ],
-        "answerIndex": 0,
-        "explanation": "The apology 'was longer than the wait for its replacement'."
       }
     ]
   },
@@ -189,18 +141,6 @@
       }
     ],
     "questions": [
-      {
-        "prompt": "What is the main purpose of the document?",
-        "category": "main_idea",
-        "choices": [
-          "To give the dates and fees of a course",
-          "To advertise a university degree course",
-          "To announce the closing of the center",
-          "To report the assessment results"
-        ],
-        "answerIndex": 0,
-        "explanation": "It lists the timetable, attendance rules and fees."
-      },
       {
         "prompt": "When will the missed Module 2 class be held?",
         "category": "detail",
@@ -224,18 +164,6 @@
         ],
         "answerIndex": 1,
         "explanation": "At least four sessions per module are needed; Module 1 has five sessions, so missing three leaves only two."
-      },
-      {
-        "prompt": "How much would a student save by registering for all modules early?",
-        "category": "inference",
-        "choices": [
-          "About 520 dollars off the first module",
-          "Nothing, since the fee is fixed",
-          "About 1,450 dollars in total",
-          "About 145 dollars off the certificate"
-        ],
-        "answerIndex": 3,
-        "explanation": "Ten percent of 1,450 dollars is 145 dollars."
       }
     ]
   },
@@ -249,18 +177,6 @@
       }
     ],
     "questions": [
-      {
-        "prompt": "What is the main purpose of the letter?",
-        "category": "purpose",
-        "choices": [
-          "To decline an invitation to speak",
-          "To request a refund of a conference fee",
-          "To accept an invitation, with changes",
-          "To report a failure in flood forecasts"
-        ],
-        "answerIndex": 2,
-        "explanation": "The director withdraws the offer and encloses a payment."
-      },
       {
         "prompt": "Why was the offer withdrawn?",
         "category": "detail",
@@ -279,23 +195,11 @@
         "choices": [
           "He was dismissed during the selection process",
           "He works for the Brightwell development",
-          "He has rejected the compensation",
-          "He may have told his employer already"
+          "He may have told his employer already",
+          "He has rejected the compensation"
         ],
-        "answerIndex": 3,
+        "answerIndex": 2,
         "explanation": "She mentions 'the notice you may already have discussed with your employer'."
-      },
-      {
-        "prompt": "What does she promise about the position?",
-        "category": "inference",
-        "choices": [
-          "To hire him for another department",
-          "To approach him first if it reopens",
-          "To reduce his notice period",
-          "To keep it open for eighteen months"
-        ],
-        "answerIndex": 1,
-        "explanation": "She will contact him 'before advertising the position elsewhere'."
       }
     ]
   },
@@ -309,18 +213,6 @@
       }
     ],
     "questions": [
-      {
-        "prompt": "What is the main finding of the study?",
-        "category": "main_idea",
-        "choices": [
-          "Commuters now prefer trains to all cars",
-          "Commutes shortened for the first time",
-          "Workers have moved to distant towns",
-          "Employers have refused all home working"
-        ],
-        "answerIndex": 1,
-        "explanation": "The study found the average commute falling by nearly four minutes each way."
-      },
       {
         "prompt": "How do the authors explain the change?",
         "category": "detail",
@@ -344,18 +236,6 @@
         ],
         "answerIndex": 0,
         "explanation": "A short commute becomes more valuable when the journey is occasional."
-      },
-      {
-        "prompt": "What do lower-paid workers experience?",
-        "category": "inference",
-        "choices": [
-          "Shorter journeys because of free transport",
-          "Greater freedom to work from home",
-          "Longer trips as nearby housing costs more",
-          "Higher wages in new office parks"
-        ],
-        "answerIndex": 2,
-        "explanation": "Their commutes have lengthened, partly because housing near new office parks is expensive."
       }
     ]
   }

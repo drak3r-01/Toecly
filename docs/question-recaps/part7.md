@@ -40,3 +40,18 @@
 - The bank now has 180 sets, 764 questions: 20 insertion, 52 vocabulary and 60 not-true.
 - Insertion rule that worked: the inserted sentence must contain an anchor that only one position satisfies (a pronoun or "those/that" pointing to the previous sentence, a number that is introduced just before, or a contrast). In a blind solve, sentences with a loose anchor ("That figure", "any other documents", "per session") were placed wrongly and were rewritten.
 - Blind solve: every question was answered by a second reader that saw only the documents and the choices. Four insertion questions differed and were rewritten and re-solved.
+
+## Level pass (2026-12-01, lots 19 to 46)
+Correction pass after an independent evaluation of the bank (180 sets, 764 questions).
+- **Insertion explanations**: the 18 sentence-insertion explanations named the marker letter, which is the answer. They now name the anchor sentence. The README says so.
+- **Calculations**: p7-377#2, 379#2, 384#1, 396#3, 412#1, 421#4, 426#4 and 375#5 (a date count) now need a lookup or a single operation. Multi-step items 418#4 and 420#4 were replaced by inference questions (these two sets had none).
+- **Double key** p7-384#1 (percentage and kilograms both right): rewritten to ask for the difference in kilograms.
+- **Choice lengths**: 34 items with a choice at least 1.5 times longer than another, and 11 vocabulary items where the answer tied for shortest or longest, were fixed by changing the distractors only. No item now exceeds a ratio of 1.5, and no vocabulary answer ties an extreme.
+- **Labels**: p7-254#2, 254#3 and 310#4 are `detail`, not `inference`.
+- **Set size**: single-document sets went from 132 of 134 with 4 questions to 50 with 2, 48 with 3 and 36 with 4 (average 2.9), by dropping the weakest questions (rare categories and one inference per set are kept). Question ids are positional, so ids of kept questions after a dropped one shift down by one.
+- **Mock exam**: it draws exercises, not questions. With the old bank (4 questions per single set) it drew about 111 questions. Now the average is 99.9 (range 92 to 109 over 20,000 simulated draws), which matches the real 100. It is not forced to exactly 100.
+- **Position**: balanced per lot (A 155, B 156, C 150, D 157 over 618 questions). Insertion questions keep the marker order. Choices are shuffled at draw time anyway.
+- **Level**: 12 dense single sets (lots 19 to 36, long sentences, many words of 9 letters or more) were removed, and 12 easy A2/B1 sets (lot46, p7-427 to p7-438: notice, e-mail, advertisement, job ad, text messages, schedule, invoice, web page, memo, review) were added. Surface estimate from sentence length and word length, not a CEFR measure: A2/B1 about 18%, B2 about 66%, C1 about 15% of the sets. A2/B1 is still under the 25% target.
+- **Chats and text messages** stay in Part 7 (17 sets plus 1 new): they exist in the real test. The guide now forbids them only in Part 6.
+- **Bank**: 181 sets, 618 questions (46 multi-document sets with 5 questions each; 135 single sets). Category mix: detail 29%, inference 38%, main idea 8%, purpose 8%, NOT true 8%, vocabulary 6%, insertion 3%.
+- **Blind solve**: the 78 new or changed questions (including all 31 new ones) were answered by a reader who saw only documents and choices: 78 of 78 matched the key, none flagged ambiguous. The unchanged questions were not re-solved.

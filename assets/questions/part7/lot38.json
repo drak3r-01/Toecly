@@ -32,27 +32,27 @@
         "explanation": "He asks whether lunch is included and whether the fair could open to him earlier than 15:30, which concerns the benefits of his Day Pass."
       },
       {
-        "prompt": "How much more would an upgrade cost Mr. Haddad than buying a lunch voucher?",
+        "prompt": "How much would Mr. Haddad have to pay to upgrade to a Full Pass?",
         "category": "detail",
         "choices": [
           "55 dollars",
-          "37 dollars",
-          "18 dollars",
-          "73 dollars"
+          "150 dollars",
+          "95 dollars",
+          "18 dollars"
         ],
-        "answerIndex": 1,
-        "explanation": "The upgrade costs 150 - 95 = 55 dollars; the voucher costs 18. The difference is 55 - 18 = 37 dollars."
+        "answerIndex": 0,
+        "explanation": "The upgrade is the difference between the Full Pass (150 dollars) and the Day Pass (95 dollars): 55 dollars. The 18 dollars is the price of a lunch voucher."
       },
       {
         "prompt": "Why might Mr. Haddad prefer to upgrade?",
         "category": "inference",
         "choices": [
-          "He could attend the keynote that he is going to miss",
           "He could spend far more time with the exhibitors",
+          "He could attend the keynote that he is going to miss",
           "He could choose a different workshop from W2",
           "He could remain at the summit after 17:30"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "With a Full Pass he could enter the fair on arrival, including at lunch, instead of having only the hour from 15:30 until he leaves at 16:30."
       },
       {
@@ -61,7 +61,7 @@
         "choices": [
           "dispute",
           "clash",
-          "delay",
+          "change",
           "payment"
         ],
         "answerIndex": 1,
@@ -138,7 +138,7 @@
         "choices": [
           "thankful",
           "entitled",
-          "encouraged",
+          "invited",
           "forced"
         ],
         "answerIndex": 3,
@@ -191,16 +191,16 @@
         "explanation": "The article reports that Calder & Finch will open a new flagship in the Harbour Quarter and close the old Eastgate branch."
       },
       {
-        "prompt": "How much severance would Ms. Gil receive if she decided not to transfer?",
+        "prompt": "For how many weeks' pay would Ms. Gil be entitled to severance if she did not transfer?",
         "category": "detail",
         "choices": [
-          "6,000 euros",
-          "7,200 euros",
-          "2,600 euros",
-          "600 euros"
+          "Ten weeks' pay",
+          "Twelve weeks' pay",
+          "Six weeks' pay",
+          "Eight weeks' pay"
         ],
         "answerIndex": 0,
-        "explanation": "Twelve years of service would give twelve weeks, but the maximum is ten weeks: 10 x 600 = 6,000 euros."
+        "explanation": "The memo gives one week's pay for each year of service, up to a maximum of ten weeks. Ms. Gil has twelve years of service, so the maximum of ten weeks applies."
       },
       {
         "prompt": "What can be inferred about Eastgate employees who wish to transfer?",
@@ -231,11 +231,11 @@
         "category": "detail",
         "choices": [
           "For the first six months",
-          "For the first twelve months",
+          "For as long as she stays",
           "Until she receives a raise",
-          "For as long as she stays"
+          "For the first twelve months"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "The memo says staff who transfer receive the premium 'for twelve months'."
       }
     ]
@@ -342,11 +342,11 @@
         "category": "detail",
         "choices": [
           "She needs a room for more than two hours",
-          "Her group is larger than Room 2 can hold",
+          "Room 2 is reserved by another group",
           "She wants the room available at the weekend",
-          "Room 2 is reserved by another group"
+          "Her group is larger than Room 2 can hold"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "She expects fourteen participants; Room 2 takes up to 12, whereas Room 3 takes up to 20."
       },
       {
@@ -468,7 +468,7 @@
         "choices": [
           "summary",
           "addition",
-          "replacement",
+          "review",
           "warning"
         ],
         "answerIndex": 1,

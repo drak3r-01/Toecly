@@ -70,18 +70,6 @@
     ],
     "questions": [
       {
-        "prompt": "What is the main purpose of the email?",
-        "category": "purpose",
-        "choices": [
-          "To complain about late deliveries of cartons",
-          "To press a supplier for pricing by a deadline",
-          "To cancel an existing packaging contract",
-          "To order cartons for the whole autumn range"
-        ],
-        "answerIndex": 1,
-        "explanation": "She repeats her request for pricing and asks for a reply by Friday."
-      },
-      {
         "prompt": "Why does Ms. Brandt need an answer soon?",
         "category": "detail",
         "choices": [
@@ -104,18 +92,6 @@
         ],
         "answerIndex": 0,
         "explanation": "A larger rise would make a competing offer attractive."
-      },
-      {
-        "prompt": "What does she offer if the price holds?",
-        "category": "inference",
-        "choices": [
-          "A larger order for the autumn range",
-          "A payment in advance for cartons",
-          "A renewal for a longer period",
-          "A visit to the Kestrel factory"
-        ],
-        "answerIndex": 2,
-        "explanation": "If Kestrel holds the price for a year, they would renew for a longer period."
       }
     ]
   },
@@ -129,18 +105,6 @@
       }
     ],
     "questions": [
-      {
-        "prompt": "What is the main purpose of the notice?",
-        "category": "main_idea",
-        "choices": [
-          "To announce a rise in the service charge",
-          "To report the results of the March survey",
-          "To invite bids from several roofing firms",
-          "To tell residents about the roof work"
-        ],
-        "answerIndex": 3,
-        "explanation": "The notice describes the work, schedule, noise and scaffolding."
-      },
       {
         "prompt": "What should residents do before 2 August?",
         "category": "detail",
@@ -164,18 +128,6 @@
         ],
         "answerIndex": 2,
         "explanation": "They are invited to contact the site manager to schedule loud work for least disturbance."
-      },
-      {
-        "prompt": "Which statement is NOT supported by the notice?",
-        "category": "not_true",
-        "choices": [
-          "A special levy will be charged this year",
-          "Work will take place only on weekdays",
-          "Block A will be scaffolded before the others",
-          "A residents' meeting will be held on 23 July"
-        ],
-        "answerIndex": 0,
-        "explanation": "The cost is met from the reserve fund and no additional levy will be charged this year."
       }
     ]
   },
@@ -224,18 +176,6 @@
         ],
         "answerIndex": 1,
         "explanation": "He agrees that earlier leaks were not escalated and reminds the team to report them."
-      },
-      {
-        "prompt": "What will happen if the cooling unit proves faulty?",
-        "category": "inference",
-        "choices": [
-          "It will be replaced the same day",
-          "The packing hall will close",
-          "The operator will be reassigned",
-          "It will be withdrawn until repaired"
-        ],
-        "answerIndex": 3,
-        "explanation": "It will be taken out of service until it is repaired."
       }
     ]
   },
@@ -310,18 +250,6 @@
     ],
     "questions": [
       {
-        "prompt": "What is the purpose of the page?",
-        "category": "purpose",
-        "choices": [
-          "To advertise vegetables for sale to the public",
-          "To explain the garden's membership and rules",
-          "To announce that the waiting list has closed",
-          "To recruit a new coordinator for the garden"
-        ],
-        "answerIndex": 1,
-        "explanation": "The FAQ covers eligibility, fees, pesticides, absence and selling."
-      },
-      {
         "prompt": "What does the annual fee cover?",
         "category": "detail",
         "choices": [
@@ -344,18 +272,6 @@
         ],
         "answerIndex": 0,
         "explanation": "Plots unattended for more than six weeks in the season may be reassigned."
-      },
-      {
-        "prompt": "What happens after a second offense of using pesticides?",
-        "category": "detail",
-        "choices": [
-          "The member pays a double annual fee",
-          "The member receives a further warning",
-          "The member loses the plot for good",
-          "The garden changes its rules for all"
-        ],
-        "answerIndex": 2,
-        "explanation": "A second offense leads to the loss of the plot."
       }
     ]
   },

@@ -37,8 +37,8 @@
         "choices": [
           "The school has more than 30 students in the group",
           "It was booked over 30 days before the visit",
-          "The booking includes a guided tour",
-          "The visit takes place in the first month after opening"
+          "The booking includes a guided tour for the group",
+          "The visit takes place soon after the gallery opens"
         ],
         "answerIndex": 1,
         "explanation": "The booking was made on 20 February for a visit on 25 March, which is 33 days later."
@@ -59,12 +59,12 @@
         "prompt": "The word \"keen\" in the article is closest in meaning to",
         "category": "vocabulary_in_context",
         "choices": [
-          "reluctant",
-          "eager",
+          "unsure",
+          "bound",
           "able",
-          "entitled"
+          "eager"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "If the museum is 'especially keen to attract school parties', it is eager to do so."
       },
       {
@@ -121,24 +121,24 @@
         "explanation": "The reviewer says the second module assumed coding knowledge and that the course 'should be honest about its level'; the content itself is praised."
       },
       {
-        "prompt": "How much would a learner pay to complete the course in two months and obtain the certificate?",
+        "prompt": "How much would a learner pay in fees to complete the course in two months, without the certificate?",
         "category": "detail",
         "choices": [
           "118 euros",
+          "59 euros",
           "84 euros",
-          "143 euros",
-          "59 euros"
+          "143 euros"
         ],
-        "answerIndex": 2,
-        "explanation": "Two months at 59 euros = 118 euros, plus the 25-euro certificate fee = 143 euros."
+        "answerIndex": 0,
+        "explanation": "The fee is 59 euros per month, so two months cost 118 euros. The certificate costs an extra 25 euros and is not requested."
       },
       {
         "prompt": "The word \"lured\" in the review is closest in meaning to",
         "category": "vocabulary_in_context",
         "choices": [
-          "forced into it",
-          "well trained",
-          "gently warned",
+          "obliged",
+          "relieved",
+          "warned",
           "attracted"
         ],
         "answerIndex": 3,
@@ -295,7 +295,7 @@
         "prompt": "The word \"cautioned\" in the article is closest in meaning to",
         "category": "vocabulary_in_context",
         "choices": [
-          "agreed",
+          "decided",
           "predicted",
           "insisted",
           "warned"
@@ -366,11 +366,11 @@
         "category": "inference",
         "choices": [
           "The registration closed earlier than expected",
-          "The event is scheduled according to another time zone",
           "The participants live in a different country from the speaker",
+          "The event is scheduled according to another time zone",
           "The recording will be sent after 48 hours"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "The webinar times are given in Central European Time, whereas the team is in Dubai."
       },
       {
@@ -418,12 +418,12 @@
         "prompt": "Which theme would best suit Dr. Teague's proposal?",
         "category": "inference",
         "choices": [
-          "Housing affordability",
           "Transport and mobility",
+          "Housing affordability",
           "Urban green space",
-          "The governance of smart cities"
+          "Smart city governance"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Cycling infrastructure in cities concerns how people move around, which falls under transport and mobility."
       },
       {
@@ -466,10 +466,10 @@
         "prompt": "The word \"extension\" in the e-mail is closest in meaning to",
         "category": "vocabulary_in_context",
         "choices": [
-          "further explanation",
+          "more information",
           "additional time",
           "a larger room",
-          "an enlarged abstract"
+          "a longer abstract"
         ],
         "answerIndex": 1,
         "explanation": "An extension of a deadline is extra time to submit."

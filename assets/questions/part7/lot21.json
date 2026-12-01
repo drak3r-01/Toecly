@@ -34,18 +34,6 @@
         "explanation": "Rosters 'replaced a sense of shared responsibility with a ledger of obligations'."
       },
       {
-        "prompt": "The word \"barometer\" in the second paragraph is closest in meaning to",
-        "category": "vocabulary_in_context",
-        "choices": [
-          "obstacle",
-          "reward",
-          "dispute",
-          "indicator"
-        ],
-        "answerIndex": 3,
-        "explanation": "The kitchen reveals how much goodwill exists elsewhere, so it is an indicator of the wider climate."
-      },
-      {
         "prompt": "What is NOT mentioned as a finding of the study?",
         "category": "not_true",
         "choices": [
@@ -56,66 +44,6 @@
         ],
         "answerIndex": 1,
         "explanation": "The study found disputes were cited more often than pay disagreements in exit interviews overall, not 'in every firm'; the other points appear in the article."
-      }
-    ]
-  },
-  {
-    "id": "p7-256",
-    "documents": [
-      {
-        "type": "notice",
-        "title": "Notice of proposed amendment to the Articles of the Harwell Residents' Association",
-        "text": "At its meeting of 12 March, the committee resolved to place before members a proposal to amend Article 9 of the Association's constitution, which currently requires that any change to the annual subscription be approved by a two-thirds majority of members present at a general meeting. The committee proposes that, in future, an increase not exceeding the rate of inflation as published by the national statistics office may be approved by a simple majority.\n\nThe reasoning, as set out in the committee's report, is that the present threshold has made modest adjustments disproportionately difficult. In the past six years the subscription has been raised only once, by an amount that failed to cover the increase in running costs, and the Association now relies on a reserve that will be exhausted within two years. Opponents may reasonably argue that lowering the threshold weakens the protection of members on fixed incomes, and the committee has therefore proposed that any increase above inflation continue to require a two-thirds majority.\n\nThe amendment will be put to a vote at the annual general meeting on 24 April at 7:00 p.m. in the Parish Hall. Members unable to attend may submit a proxy form, available from the secretary, by 17 April. Written comments on the proposal are invited and should reach the secretary by 3 April, so that they can be summarized in the papers circulated before the meeting."
-      }
-    ],
-    "questions": [
-      {
-        "prompt": "What is the main purpose of the notice?",
-        "category": "purpose",
-        "choices": [
-          "To announce an increase in the annual subscription",
-          "To outline a change to the rules on fee votes",
-          "To report the outcome of a vote held on 12 March",
-          "To invite members to stand for the committee"
-        ],
-        "answerIndex": 1,
-        "explanation": "The notice proposes amending Article 9 so that small subscription increases can be approved by simple majority."
-      },
-      {
-        "prompt": "Why does the committee consider the amendment necessary?",
-        "category": "detail",
-        "choices": [
-          "Members on fixed incomes have asked for lower fees",
-          "The national statistics office has changed its method",
-          "A reserve fund has recently been spent on repairs",
-          "Modest rises were hard to pass as costs grew"
-        ],
-        "answerIndex": 3,
-        "explanation": "The present threshold 'has made modest adjustments disproportionately difficult' and the single rise did not cover running costs."
-      },
-      {
-        "prompt": "What is implied about increases larger than inflation?",
-        "category": "inference",
-        "choices": [
-          "They would still need strong member backing",
-          "They would be banned under the new article",
-          "They would be approved by the committee alone",
-          "They would be discussed only at the next meeting"
-        ],
-        "answerIndex": 0,
-        "explanation": "The committee proposes that 'any increase above inflation continue to require a two-thirds majority'."
-      },
-      {
-        "prompt": "By which date must a member who wants to comment in writing act?",
-        "category": "detail",
-        "choices": [
-          "12 March",
-          "17 April",
-          "3 April",
-          "24 April"
-        ],
-        "answerIndex": 2,
-        "explanation": "Written comments 'should reach the secretary by 3 April'; 17 April is the proxy deadline and 24 April the meeting."
       }
     ]
   },
@@ -191,12 +119,12 @@
         "prompt": "What happens after the visit, according to the documents together?",
         "category": "inference",
         "choices": [
-          "A contract review may follow if no plan is given",
-          "The engineer must remove documents as evidence",
           "Borealis must photograph its production line",
-          "Ms. Idowu decides whether the contract continues"
+          "The engineer must remove documents as evidence",
+          "Ms. Idowu decides whether the contract continues",
+          "A contract review may follow if no plan is given"
         ],
-        "answerIndex": 0,
+        "answerIndex": 3,
         "explanation": "Findings go to the supplier, who has thirty days to submit a plan; Mr. Heller wants the findings so that procurement can decide on a review, which the policy allows if no plan is provided."
       }
     ]

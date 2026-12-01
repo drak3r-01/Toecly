@@ -59,10 +59,10 @@
         "prompt": "The word \"additional\" in the notice is closest in meaning to",
         "category": "vocabulary_in_context",
         "choices": [
-          "optional",
+          "free",
           "extra",
-          "smaller",
-          "previous"
+          "bigger",
+          "usual"
         ],
         "answerIndex": 1,
         "explanation": "Additional checked bags are bags carried over and above the free allowance."
@@ -138,7 +138,7 @@
         "choices": [
           "average situation",
           "final decision",
-          "usual length of a delay",
+          "typical waiting time",
           "most hopeful result"
         ],
         "answerIndex": 3,
@@ -206,12 +206,12 @@
         "prompt": "How much more would the en-suite room cost than the standard room for the year?",
         "category": "detail",
         "choices": [
-          "25 euros",
           "900 euros",
+          "25 euros",
           "1,125 euros",
           "300 euros"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "The difference is 25 euros a week over a 36-week year: 25 x 36 = 900 euros."
       },
       {
@@ -230,7 +230,7 @@
         "prompt": "What is NOT true about Ms. Okoro?",
         "category": "not_true",
         "choices": [
-          "She has a mobility requirement",
+          "She has a mobility requirement for her room",
           "She accepted the offer after the deadline had passed",
           "She has been given some priority on the waiting list",
           "She applied for accommodation on 2 June"
@@ -377,10 +377,10 @@
         "prompt": "The word \"firm\" in the text message is closest in meaning to",
         "category": "vocabulary_in_context",
         "choices": [
-          "flexible",
+          "lenient",
           "recent",
           "fixed",
-          "harsh"
+          "bitter"
         ],
         "answerIndex": 2,
         "explanation": "A firm rule is one that cannot be changed or negotiated."
@@ -418,12 +418,12 @@
         "prompt": "Why will Mia be unable to use the AI features?",
         "category": "detail",
         "choices": [
-          "Her version of Windows is too old",
           "Her graphics memory is too small",
+          "Her version of Windows is too old",
           "She has too little free disk space",
           "She has only a trial licence"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "The AI features require 4 GB of dedicated graphics memory; Mia's card has 2 GB."
       },
       {
@@ -466,12 +466,12 @@
         "prompt": "The word \"dedicated\" in the advertisement is closest in meaning to",
         "category": "vocabulary_in_context",
         "choices": [
-          "extremely expensive to buy",
           "kept for the graphics card",
+          "priced much higher than most",
           "recently and greatly improved",
           "loyal to one brand of cards"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Dedicated graphics memory is memory used only by the graphics card rather than shared with the rest of the system."
       }
     ]

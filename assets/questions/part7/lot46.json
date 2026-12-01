@@ -1,0 +1,518 @@
+[
+  {
+    "id": "p7-427",
+    "documents": [
+      {
+        "type": "notice",
+        "title": "Car park closure",
+        "text": "NOTICE TO ALL STAFF\n\nThe company car park behind the main building will be closed from Monday 8 May to Friday 12 May. Workers are painting new lines on the ground and repairing some holes. During this week, employees may park in the public car park on Mill Street, which is a five-minute walk from the office. The company will pay the parking fees. To get your money back, please keep your ticket and give it to Ms. Ortiz at reception by Friday 19 May.\n\nEmployees who usually come by car are asked to arrive a little earlier than normal, because the public car park becomes full quickly after 8:30. Those who cycle can use the bicycle shelter next to the main entrance, which will stay open all week. Cars from outside the company cannot enter the site during this period, so please do not invite guests by car. If you have any questions, please call reception on extension 120.\n\nThank you for your understanding.\nFacilities Department"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why was this notice written?",
+        "category": "purpose",
+        "choices": [
+          "To ask staff to stop using their cars",
+          "To tell staff where to park while work is done",
+          "To announce the opening of a new car park",
+          "To explain how to cycle safely to work"
+        ],
+        "answerIndex": 1,
+        "explanation": "The notice says the company car park is closed for repairs and suggests the public car park on Mill Street instead."
+      },
+      {
+        "prompt": "What should employees do to get their parking money back?",
+        "category": "detail",
+        "choices": [
+          "Call reception on extension 120 next week",
+          "Send an e-mail to the Facilities Department",
+          "Give their ticket to reception by 19 May",
+          "Show a receipt to the guard on Mill Street"
+        ],
+        "answerIndex": 2,
+        "explanation": "They must keep the ticket and give it to Ms. Ortiz at reception by Friday 19 May."
+      },
+      {
+        "prompt": "What can be inferred about the public car park on Mill Street?",
+        "category": "inference",
+        "choices": [
+          "It is cheaper than the company car park",
+          "It has little space late in the morning",
+          "It is open only during the week of repairs",
+          "It is next to the main entrance"
+        ],
+        "answerIndex": 1,
+        "explanation": "The notice says it becomes full quickly after 8:30, so there is little space later in the morning."
+      }
+    ]
+  },
+  {
+    "id": "p7-428",
+    "documents": [
+      {
+        "type": "email",
+        "title": "Team meeting moved",
+        "text": "To: Sales team\nFrom: Karen Wu\nSubject: Team meeting moved\n\nDear all,\n\nOur weekly team meeting normally takes place on Monday at 9:00. This week, however, it will be held on Tuesday at 14:00, because Mr. Davis, our regional director, is visiting the head office on Monday. He would like to speak to everyone about next year's sales targets, so please make sure that you are free. He will also answer questions at the end, and coffee and cakes will be served.\n\nThe meeting will be in Conference Room B on the second floor instead of our usual room, because we expect more people than usual. Mr. Davis's assistant will also join us and bring copies of the new price list. Please bring your laptop, as we shall look at some figures together.\n\nIf you cannot come, please tell me before Friday so that I can send you the notes afterwards.\n\nThank you,\nKaren"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why has the meeting been moved?",
+        "category": "detail",
+        "choices": [
+          "The usual meeting room is being repaired",
+          "A senior manager will be at the head office on Monday",
+          "The sales targets have not been decided yet",
+          "Many employees are away on holiday this week"
+        ],
+        "answerIndex": 1,
+        "explanation": "Mr. Davis, the regional director, visits the head office on Monday, so the meeting is moved to Tuesday."
+      },
+      {
+        "prompt": "What can be inferred about Conference Room B?",
+        "category": "inference",
+        "choices": [
+          "It is on the same floor as the regional director's office",
+          "It is larger than the room that the team usually uses",
+          "It is equipped with laptops for the staff",
+          "It is used only for meetings with visitors"
+        ],
+        "answerIndex": 1,
+        "explanation": "The meeting is held there because more people than usual are expected, which suggests that it is bigger than the usual room."
+      }
+    ]
+  },
+  {
+    "id": "p7-429",
+    "documents": [
+      {
+        "type": "advertisement",
+        "title": "Greenway Language School",
+        "text": "SPEAK ENGLISH WITH CONFIDENCE!\n\nGreenway Language School offers evening courses for adults who want to improve their English at work. Classes are held on Tuesday and Thursday from 18:30 to 20:00 at our centre near the railway station. Each class has no more than twelve students, so everyone has plenty of time to speak. Our school has been teaching adults for more than fifteen years, and many of our students now work abroad. All our teachers are native speakers with experience in business.\n\nThere are three levels: beginner, intermediate and advanced. New students take a short free test on the first evening to find the right group. The course lasts ten weeks and costs 240 euros, books included. Students who register before 15 September receive a 10 percent reduction.\n\nTo register, visit our website or come to the school office, which is open from Monday to Friday between 9:00 and 17:00. Free parking is available behind the building."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is the purpose of the advertisement?",
+        "category": "purpose",
+        "choices": [
+          "To announce a change in a train timetable",
+          "To attract adults to a course in English",
+          "To recruit teachers for a language school",
+          "To sell books about business English"
+        ],
+        "answerIndex": 1,
+        "explanation": "The advertisement presents evening English courses for working adults and explains how to register."
+      },
+      {
+        "prompt": "How can new students find the right group?",
+        "category": "detail",
+        "choices": [
+          "By attending a free class on Saturday",
+          "By asking a teacher at the school office",
+          "By choosing a level on the website",
+          "By taking a short test on the first evening"
+        ],
+        "answerIndex": 3,
+        "explanation": "The advertisement says that new students take a short free test on the first evening."
+      },
+      {
+        "prompt": "What is suggested about the classes?",
+        "category": "inference",
+        "choices": [
+          "Most students come to the school by car",
+          "Students must already work in an office",
+          "Students have many chances to talk during the lessons",
+          "The lessons are mainly about grammar rules"
+        ],
+        "answerIndex": 2,
+        "explanation": "With no more than twelve students per class, everyone has plenty of time to speak."
+      }
+    ]
+  },
+  {
+    "id": "p7-430",
+    "documents": [
+      {
+        "type": "email",
+        "title": "Your order 4471",
+        "text": "To: Rui Silva\nFrom: Alice Moreno, Customer Service\nSubject: Your order 4471\n\nDear Mr. Silva,\n\nThank you for your e-mail about order number 4471, a desk lamp and two notebooks. We are sorry that your order has not arrived. Because of heavy snow last week, our delivery company could not collect packages from our warehouse for three days. Your order left the warehouse yesterday and should reach you by Friday. You can follow its journey with the tracking number below. All our packages are now being collected as usual.\n\nAs we are sorry for the delay, we have added a 10-euro discount to your account, which you can use for your next purchase. If the order has not arrived by Saturday, please contact us again and we will send a new one at no cost. Thank you for your patience, and we hope that you enjoy your lamp and notebooks.\n\nTracking number: ZX 88 41 20\n\nBest regards,\nAlice Moreno\nCustomer Service"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why was the order late?",
+        "category": "detail",
+        "choices": [
+          "Mr. Silva gave an incorrect delivery address",
+          "The wrong lamp was sent from the warehouse",
+          "The tracking number was not working properly",
+          "The delivery firm could not collect it for days"
+        ],
+        "answerIndex": 3,
+        "explanation": "Because of heavy snow, the delivery company could not collect packages for three days."
+      },
+      {
+        "prompt": "Why has a discount been added to Mr. Silva's account?",
+        "category": "inference",
+        "choices": [
+          "To apologise to him for the delay",
+          "To thank him for buying two notebooks",
+          "To pay for a new delivery company",
+          "To encourage him to write a review"
+        ],
+        "answerIndex": 0,
+        "explanation": "The e-mail says that the company is sorry for the delay and adds the discount."
+      }
+    ]
+  },
+  {
+    "id": "p7-431",
+    "documents": [
+      {
+        "type": "job_ad",
+        "title": "Café assistant wanted",
+        "text": "BLUE DOOR CAFÉ: PART-TIME CAFÉ ASSISTANT\n\nBlue Door Café is looking for a friendly person to join our team. You will serve customers, prepare coffee and sandwiches, and keep the café clean. No experience is necessary, because we offer paid training during your first week. We are looking for someone who can work at weekends and who enjoys working with other people. Our customers like our home-made cakes and our quiet garden, so the work is pleasant.\n\nYou will work 20 hours a week, mostly from Friday to Sunday, between 8:00 and 16:00. The pay is 12 euros an hour, and staff receive a free lunch on every shift. The café is two minutes from Central Station, so it is easy to reach by train.\n\nTo apply, send your CV and a short letter to Ms. Janet Fox at jobs@bluedoor.example before 30 June. Interviews will take place in the first week of July."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is NOT required of applicants?",
+        "category": "not_true",
+        "choices": [
+          "Availability at weekends",
+          "Earlier work in a café",
+          "A liking for teamwork",
+          "A letter sent with the CV"
+        ],
+        "answerIndex": 1,
+        "explanation": "The advertisement says that no experience is necessary because paid training is offered."
+      },
+      {
+        "prompt": "What do employees receive on every shift?",
+        "category": "detail",
+        "choices": [
+          "A free lunch",
+          "A weekly bonus",
+          "A travel pass",
+          "Free training"
+        ],
+        "answerIndex": 0,
+        "explanation": "Staff receive a free lunch on every shift."
+      },
+      {
+        "prompt": "What can be inferred about the training?",
+        "category": "inference",
+        "choices": [
+          "It is organised by the railway company",
+          "It lasts for several months",
+          "Someone new to the work can still apply",
+          "It is given only to experienced staff"
+        ],
+        "answerIndex": 2,
+        "explanation": "No experience is necessary because training is offered, so a beginner can apply."
+      }
+    ]
+  },
+  {
+    "id": "p7-432",
+    "documents": [
+      {
+        "type": "text_message",
+        "title": "Messages between Mark and Lena",
+        "text": "Mark [9:05]: Hi Lena, I'm at the airport but my flight to Berlin is delayed by two hours.\n\nLena [9:07]: Oh no! Will you still arrive in time for the client meeting?\n\nMark [9:09]: The meeting is at 16:00 and the flight now lands at 13:30, so I think yes. But I need the documents from the printer. Can you print the contract and the price list?\n\nLena [9:11]: Sure. How many copies?\n\nMark [9:12]: Four of each, please. Actually, could you bring them to my hotel instead of leaving them on my desk? I'll check in at about 14:30.\n\nLena [9:14]: No problem. I'll leave the office at 14:00. Which hotel?\n\nMark [9:15]: The Grand Plaza, near the station. Thanks, you're a great help!\n\nLena [9:16]: Safe travels!"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why does Mark write to Lena?",
+        "category": "purpose",
+        "choices": [
+          "To cancel a meeting with a client",
+          "To ask her to prepare some papers",
+          "To report that he has lost his ticket",
+          "To invite her to join him in Berlin"
+        ],
+        "answerIndex": 1,
+        "explanation": "Mark asks Lena to print the contract and the price list."
+      },
+      {
+        "prompt": "What can be inferred about Mark's trip?",
+        "category": "inference",
+        "choices": [
+          "He will stay at the airport until 16:00",
+          "He will miss his flight to Berlin",
+          "He has already met the client",
+          "He expects to reach the meeting on time"
+        ],
+        "answerIndex": 3,
+        "explanation": "The flight lands at 13:30 and the meeting is at 16:00, so Mark thinks that he will be there in time."
+      },
+      {
+        "prompt": "Where will Lena take the documents?",
+        "category": "detail",
+        "choices": [
+          "To the airport terminal",
+          "To the client's main office",
+          "To his hotel in the city",
+          "To the head office in Berlin"
+        ],
+        "answerIndex": 2,
+        "explanation": "Mark asks her to bring them to the Grand Plaza hotel, near the station."
+      }
+    ]
+  },
+  {
+    "id": "p7-433",
+    "documents": [
+      {
+        "type": "schedule",
+        "title": "Welcome day for new staff",
+        "text": "HARBOUR HOTEL: WELCOME DAY FOR NEW STAFF\nMonday 3 June\n\n8:30 Arrival and registration at the reception desk\n9:00 Welcome talk by the general manager, Ms. Carter (Room 1)\n9:45 Tour of the hotel with the head of housekeeping\n10:30 Coffee break\n10:45 Safety training: fire exits and first aid (Room 2)\n12:00 Lunch in the staff restaurant (free for new staff)\n13:00 Computer training: the booking system (Room 3). Please bring your username and password.\n15:00 Meeting with your team leader. Your uniform will be given to you at this meeting.\n16:00 End of the day\n\nPlease wear comfortable shoes for the tour.\nIf you cannot attend, please call Mr. Ellis in Human Resources on 0121 555 0148 before Friday."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What will new staff do just after lunch?",
+        "category": "detail",
+        "choices": [
+          "Learn to use the booking system",
+          "Listen to a talk by the manager",
+          "Practise first aid in Room 2",
+          "Meet their team leader"
+        ],
+        "answerIndex": 0,
+        "explanation": "The schedule shows computer training on the booking system at 13:00, after lunch at 12:00."
+      },
+      {
+        "prompt": "Why are new staff advised to wear comfortable shoes?",
+        "category": "inference",
+        "choices": [
+          "They will collect their uniforms in the morning",
+          "They will stand at the reception desk all day",
+          "They will walk around the building",
+          "They will attend the safety training outside"
+        ],
+        "answerIndex": 2,
+        "explanation": "There is a tour of the hotel in the morning, so staff will do a lot of walking."
+      }
+    ]
+  },
+  {
+    "id": "p7-434",
+    "documents": [
+      {
+        "type": "invoice",
+        "title": "Invoice 20418",
+        "text": "CLEARVIEW OFFICE SUPPLIES\nInvoice no. 20418, date: 14 March\nCustomer: Dalton Dental Clinic, 22 Park Road\n\nItem / Quantity / Price per item / Total\nPrinter paper (box of 5) / 4 / 18.00 euros / 72.00 euros\nBlack ink cartridges / 2 / 25.00 euros / 50.00 euros\nStapler / 1 / 9.00 euros / 9.00 euros\nDelivery: free for orders over 100 euros\n\nTotal to pay: 131.00 euros\n\nPayment is due within 30 days of the invoice date. You can pay by bank transfer or by card on our website. A 2 percent discount applies if payment is received within 10 days. Please write the invoice number on your payment. If you have any questions, contact accounts@clearview.example."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why is there no charge for delivery?",
+        "category": "inference",
+        "choices": [
+          "The order is larger than the free-delivery limit",
+          "The clinic is close to the supplier's office",
+          "The invoice was paid within ten days",
+          "The customer collected the goods himself"
+        ],
+        "answerIndex": 0,
+        "explanation": "Delivery is free for orders over 100 euros, and this order totals 131 euros."
+      },
+      {
+        "prompt": "How can the clinic pay less than the total shown?",
+        "category": "detail",
+        "choices": [
+          "By paying within ten days",
+          "By ordering more printer paper",
+          "By paying in cash at the office",
+          "By returning one box of paper"
+        ],
+        "answerIndex": 0,
+        "explanation": "A 2 percent discount applies if payment is received within 10 days of the invoice."
+      }
+    ]
+  },
+  {
+    "id": "p7-435",
+    "documents": [
+      {
+        "type": "email",
+        "title": "Mr. Cole's retirement party",
+        "text": "To: All staff\nFrom: Paula Grant, Human Resources\nSubject: Mr. Cole's retirement party\n\nDear colleagues,\n\nAfter thirty years with the company, Mr. Henry Cole will retire at the end of this month. To thank him, we are organising a small party on Friday 28 June at 17:00 in the staff cafeteria. There will be sandwiches, cake and drinks, and Ms. Rossi from the marketing department will give a short speech.\n\nInstead of buying separate gifts, we are collecting money for one large present: a weekend trip for two, which Mr. Cole has often talked about. If you would like to give something, please put it in the envelope on my desk before Wednesday 26 June.\n\nPlease tell me by Monday if you plan to come, so that we can order enough food. Mr. Cole does not know about the party, so please do not mention it to him. Parking will be available behind the building.\n\nBest wishes,\nPaula Grant"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is the e-mail mainly about?",
+        "category": "main_idea",
+        "choices": [
+          "A speech given by Ms. Rossi",
+          "A change to the cafeteria menu",
+          "A new trip for the marketing department",
+          "A farewell event for a colleague"
+        ],
+        "answerIndex": 3,
+        "explanation": "The e-mail invites staff to a party for Mr. Cole, who is about to retire."
+      },
+      {
+        "prompt": "How can employees help to buy the present?",
+        "category": "detail",
+        "choices": [
+          "By writing a speech for the party",
+          "By choosing a gift from a list",
+          "By telling Mr. Cole about the party",
+          "By leaving money in an envelope"
+        ],
+        "answerIndex": 3,
+        "explanation": "They are asked to put money in the envelope on Ms. Grant's desk before 26 June."
+      },
+      {
+        "prompt": "What can be inferred about the party?",
+        "category": "inference",
+        "choices": [
+          "It will last for the whole weekend",
+          "It will take place in a restaurant",
+          "It is meant to be a surprise for Mr. Cole",
+          "It is open only to the marketing department"
+        ],
+        "answerIndex": 2,
+        "explanation": "Mr. Cole does not know about the party and employees must not mention it to him."
+      }
+    ]
+  },
+  {
+    "id": "p7-436",
+    "documents": [
+      {
+        "type": "web_page",
+        "title": "FitLife Gym: membership",
+        "text": "FITLIFE GYM | Membership options\n\nStandard membership: 35 euros per month. You can use the gym every day between 6:00 and 22:00, and the swimming pool on weekdays.\n\nPremium membership: 55 euros per month. You can also use the sauna, join any group class and bring a guest once a week.\n\nStudent membership: 25 euros per month for students under 26. Please show a valid student card at the front desk.\n\nAll members pay a one-time joining fee of 20 euros, but the fee is free for anyone who joins this month. You can cancel at any time by giving 30 days' notice at the front desk. Members who invite a friend who then joins also receive one free personal training session.\n\nNew visitors are welcome to take a free tour of the gym on any Saturday morning. Our staff will answer your questions and show you the equipment. Towels are provided free of charge for all members."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What should a student show to get the student price?",
+        "category": "detail",
+        "choices": [
+          "A recent bank statement",
+          "A letter from the university",
+          "A valid student card",
+          "A passport photograph"
+        ],
+        "answerIndex": 2,
+        "explanation": "The page asks students to show a valid student card at the front desk."
+      },
+      {
+        "prompt": "Why might a person decide to join this month?",
+        "category": "inference",
+        "choices": [
+          "To avoid paying the joining fee",
+          "To receive a free guest pass",
+          "To use the pool at weekends",
+          "To get a lower monthly price"
+        ],
+        "answerIndex": 0,
+        "explanation": "The joining fee is free for anyone who joins this month."
+      },
+      {
+        "prompt": "What is NOT included in the Standard membership?",
+        "category": "not_true",
+        "choices": [
+          "Access to the sauna",
+          "Daily use of the gym",
+          "Use of the pool on weekdays",
+          "Entry from 6:00 each day"
+        ],
+        "answerIndex": 0,
+        "explanation": "The sauna is listed only under the Premium membership."
+      }
+    ]
+  },
+  {
+    "id": "p7-437",
+    "documents": [
+      {
+        "type": "memo",
+        "title": "New recycling bins",
+        "text": "MEMO\n\nTo: All employees\nFrom: Office manager\nDate: 2 October\nSubject: New recycling bins\n\nStarting next Monday, there will be three new recycling bins on every floor, next to the coffee machine. Please remember to empty your own coffee cups before putting them in the bin. The blue bin is for paper, the green bin is for plastic bottles and cans, and the grey bin is for all other waste. We have also removed the small bins under each desk to reduce the number of plastic bags that we use.\n\nIf you need help, Mr. Okafor from the Facilities Department will visit each department next Tuesday and Wednesday to explain how the system works.\n\nUntil now, the company has thrown away more than forty kilos of paper every week, and we hope to reduce that amount by half. We shall check the results at the end of the year.\n\nThank you for helping us to protect the environment."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is the purpose of the memo?",
+        "category": "purpose",
+        "choices": [
+          "To ask staff to buy their own bins",
+          "To explain a new way of sorting waste",
+          "To announce a visit from a recycling company",
+          "To warn employees about a coffee machine"
+        ],
+        "answerIndex": 1,
+        "explanation": "The memo describes the new bins and explains what goes into each one."
+      },
+      {
+        "prompt": "What will happen next Tuesday and Wednesday?",
+        "category": "detail",
+        "choices": [
+          "A colleague will explain the new system",
+          "The results will be checked in each office",
+          "New bins will be delivered to every floor",
+          "The small desk bins will be collected"
+        ],
+        "answerIndex": 0,
+        "explanation": "Mr. Okafor will visit each department to explain how the system works."
+      },
+      {
+        "prompt": "What can be inferred about the company's waste in the past?",
+        "category": "inference",
+        "choices": [
+          "It was sold to other firms",
+          "It was collected every day",
+          "It was sorted by the staff",
+          "It included a lot of paper"
+        ],
+        "answerIndex": 3,
+        "explanation": "The company threw away more than forty kilos of paper every week."
+      }
+    ]
+  },
+  {
+    "id": "p7-438",
+    "documents": [
+      {
+        "type": "review",
+        "title": "Review: Rosa's Kitchen",
+        "text": "Rosa's Kitchen: four stars out of five\n\nWe booked a table for Saturday evening for a business dinner with two clients. The restaurant is in a quiet street, five minutes from the station, and the staff welcomed us warmly. Unfortunately, our table was not ready, so we waited for twenty minutes at the bar. The waiter apologised and offered us a free drink, which was kind. The restaurant also has a small garden, which is open in summer.\n\nThe menu is not long, but there is something for everyone, including several dishes for vegetarians. I had the fish, which was excellent, and my clients enjoyed their pasta. Prices are fair: a main course costs between 14 and 22 euros.\n\nThe only disadvantage is that the room gets noisy after 20:00, which makes conversation difficult. I would recommend Rosa's Kitchen for a lunch meeting, but perhaps not for an important evening discussion."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why did the reviewer wait at the bar?",
+        "category": "detail",
+        "choices": [
+          "The reviewer wanted to order a drink first",
+          "The restaurant was closed for a private party",
+          "The clients arrived twenty minutes late",
+          "The table was not available on time"
+        ],
+        "answerIndex": 3,
+        "explanation": "The review says that the table was not ready, so the group waited for twenty minutes."
+      },
+      {
+        "prompt": "When would the reviewer prefer to hold a business meeting at this restaurant?",
+        "category": "inference",
+        "choices": [
+          "At breakfast, before the staff arrive",
+          "On Saturday evening, when it is full",
+          "Late at night, after the kitchen closes",
+          "At lunchtime, when it is quieter"
+        ],
+        "answerIndex": 3,
+        "explanation": "The room is noisy after 20:00, so the reviewer recommends the restaurant for a lunch meeting rather than an evening discussion."
+      }
+    ]
+  }
+]

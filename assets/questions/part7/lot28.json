@@ -10,18 +10,6 @@
     ],
     "questions": [
       {
-        "prompt": "What is the main idea of the article?",
-        "category": "main_idea",
-        "choices": [
-          "The city's lanes have been judged a failure by neighbors",
-          "Most residents have returned to driving their cars",
-          "Cycling growth has stalled, partly by council choices",
-          "Cyclists are mostly blamed for the recent collisions"
-        ],
-        "answerIndex": 2,
-        "explanation": "The article lists causes of the stall, including safety and maintenance."
-      },
-      {
         "prompt": "According to the article, where do the lanes become unsafe?",
         "category": "detail",
         "choices": [
@@ -44,18 +32,6 @@
         ],
         "answerIndex": 3,
         "explanation": "People give up because 'the route got a little worse every month'."
-      },
-      {
-        "prompt": "What can be inferred about the council's promise?",
-        "category": "inference",
-        "choices": [
-          "It has been rejected by transport planners",
-          "No funding plan has been announced for it",
-          "It will be paid for by a fifth of the budget",
-          "It replaces the earlier maintenance cuts"
-        ],
-        "answerIndex": 1,
-        "explanation": "The council 'has not said how it will be paid for'."
       }
     ]
   },
@@ -104,18 +80,6 @@
         ],
         "answerIndex": 0,
         "explanation": "The purpose is to identify difficulties earlier and offer help before a project falls behind."
-      },
-      {
-        "prompt": "What can be inferred about current grants?",
-        "category": "inference",
-        "choices": [
-          "They will be cancelled in the autumn",
-          "They must adopt the new rules at once",
-          "They keep their existing reporting terms",
-          "They will receive no money for six months"
-        ],
-        "answerIndex": 2,
-        "explanation": "For existing grants 'the old conditions will continue until the award expires'."
       }
     ]
   },
@@ -224,18 +188,6 @@
         ],
         "answerIndex": 1,
         "explanation": "Priya prefers to tell the clients today 'rather than let them find out on Friday'."
-      },
-      {
-        "prompt": "Why does Mr. Ferreira want to contact Marcus?",
-        "category": "inference",
-        "choices": [
-          "To ask for a larger budget now",
-          "To choose a new release date soon",
-          "To replace the audit firm",
-          "To see if a retest saves time"
-        ],
-        "answerIndex": 3,
-        "explanation": "He wants the audit firm to retest on Monday 'to save a day'."
       }
     ]
   },
@@ -404,18 +356,6 @@
         ],
         "answerIndex": 2,
         "explanation": "Desks will remain in their present locations."
-      },
-      {
-        "prompt": "What does Mr. Santangelo acknowledge?",
-        "category": "inference",
-        "choices": [
-          "Some may regret losing local ties",
-          "Several customers will be unhappy",
-          "The new units will cost more to run",
-          "Seniority is not a fair method"
-        ],
-        "answerIndex": 0,
-        "explanation": "He is aware that some value working with colleagues in their own city and that the structure will separate groups."
       }
     ]
   }

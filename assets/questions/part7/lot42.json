@@ -23,10 +23,10 @@
         "prompt": "How many quotations has Ms. Dube obtained in total?",
         "category": "detail",
         "choices": [
-          "Three",
-          "Two",
-          "Six",
-          "Eight"
+          "Three quotations",
+          "Two quotations",
+          "Six quotations",
+          "Eight quotations"
         ],
         "answerIndex": 0,
         "explanation": "She has the supplier's own offer plus two further quotations, which matches the three suppliers on the form and the memo's requirement."
@@ -59,12 +59,12 @@
         "prompt": "What is NOT stated in the memo?",
         "category": "not_true",
         "choices": [
-          "Orders placed without approval will not be paid by Finance",
           "Every purchase needs the Chief Financial Officer",
+          "Unapproved orders will not be paid by Finance",
           "Orders must not be split to avoid a threshold",
-          "Requests need ten working days' notice"
+          "Requests must be made ten working days in advance"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Only purchases above 5,000 euros need the Chief Financial Officer's approval; smaller ones go to the department head or the divisional director. The other statements appear in the memo."
       },
       {
@@ -232,7 +232,7 @@
         "choices": [
           "official discount",
           "additional fee",
-          "partial refund",
+          "small refund",
           "security deposit"
         ],
         "answerIndex": 1,
@@ -272,7 +272,7 @@
         "category": "detail",
         "choices": [
           "5 euros",
-          "17.25 euros",
+          "7.50 euros",
           "10 euros",
           "25 cents"
         ],
@@ -295,9 +295,9 @@
         "prompt": "The word \"accrue\" in the notice is closest in meaning to",
         "category": "vocabulary_in_context",
         "choices": [
-          "be removed",
+          "be waived",
           "be paid",
-          "be explained",
+          "be reduced",
           "build up"
         ],
         "answerIndex": 3,
@@ -365,12 +365,12 @@
         "prompt": "Why has Mr. Kowalczyk not been awarded the full merit scholarship?",
         "category": "inference",
         "choices": [
-          "His household income is too high",
           "His GPA is below the level required",
+          "His household income is too high",
           "His personal statement was too long",
           "His reference was not from a university"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "The full award requires a GPA of 3.5 or above, whereas his GPA is 3.4."
       },
       {
@@ -389,8 +389,8 @@
         "prompt": "What is NOT true about the Foundation's scholarship?",
         "category": "not_true",
         "choices": [
-          "Statements are limited to 500 words",
-          "Decisions are announced in June",
+          "Personal statements are limited to 500 words",
+          "Decisions are announced by the middle of June",
           "Anyone below 3.5 is ineligible for awards",
           "Some awards include an income-related supplement"
         ],
@@ -442,12 +442,12 @@
         "prompt": "What will happen to Route 14?",
         "category": "detail",
         "choices": [
-          "It will be extended through to the town centre",
           "It will be replaced by a route with a change",
+          "It will be extended through to the town centre",
           "It will run every ten minutes to the hospital",
           "It will be merged into the existing Route 7 line"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Route 14 will be abolished; passengers go on Route 41 to the town centre and change onto Route 7 for the hospital."
       },
       {
@@ -456,7 +456,7 @@
         "choices": [
           "thorough revision",
           "minor repair",
-          "temporary closure",
+          "brief closure",
           "public complaint"
         ],
         "answerIndex": 0,

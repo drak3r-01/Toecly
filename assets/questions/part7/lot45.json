@@ -24,7 +24,7 @@
           "[D]"
         ],
         "answerIndex": 2,
-        "explanation": "'This qualification' is the forklift licence, mentioned at the end of the sentence just before [C]."
+        "explanation": "'This qualification' is the forklift licence, mentioned at the end of the sentence about the experience required, so the sentence follows it and comes before the remark about warehouse software."
       },
       {
         "prompt": "The word \"desirable\" in the advertisement is closest in meaning to",
@@ -32,7 +32,7 @@
         "choices": [
           "worth having",
           "compulsory",
-          "highly attractive",
+          "very pleasant",
           "very costly"
         ],
         "answerIndex": 0,
@@ -51,16 +51,16 @@
         "explanation": "He has three years as a team leader. He earns 36,500 against 38,000 and has six years against four required."
       },
       {
-        "prompt": "What is the highest annual pay the post could offer, including the bonus?",
+        "prompt": "How much less does Mr. Kowal earn now than the salary offered for the post?",
         "category": "detail",
         "choices": [
-          "38,000 euros",
-          "41,040 euros",
-          "41,500 euros",
-          "39,520 euros"
+          "1,500 euros",
+          "2,500 euros",
+          "3,040 euros",
+          "500 euros"
         ],
-        "answerIndex": 1,
-        "explanation": "The bonus is up to 8 percent of 38,000, which is 3,040 euros; the total is 41,040 euros."
+        "answerIndex": 0,
+        "explanation": "The post offers 38,000 euros a year and Mr. Kowal currently earns 36,500 euros: the difference is 1,500 euros. The 8 percent bonus is not part of the advertised salary."
       },
       {
         "prompt": "When would Mr. Mensah receive the referral payment if Mr. Kowal started on 1 December?",
@@ -101,7 +101,7 @@
           "[D]"
         ],
         "answerIndex": 2,
-        "explanation": "The sentence follows the new shift times given just before [C] and compares them with the usual hours."
+        "explanation": "'Both shifts' and 'earlier than usual' compare the new times with the usual hours given in the sentence just before, so the sentence follows the shift times and comes before the remark about the ovens."
       },
       {
         "prompt": "The word \"appeal\" in the article is closest in meaning to",
@@ -131,12 +131,12 @@
         "prompt": "How much does Gridco pay for each megawatt-hour saved?",
         "category": "detail",
         "choices": [
-          "60 euros",
-          "20 euros",
           "90 euros",
+          "20 euros",
+          "60 euros",
           "40 euros"
         ],
-        "answerIndex": 2,
+        "answerIndex": 0,
         "explanation": "The article says companies that cut consumption by at least 20 percent receive 90 euros for each megawatt-hour saved."
       },
       {
@@ -178,7 +178,7 @@
           "[D]"
         ],
         "answerIndex": 1,
-        "explanation": "'The largest of these' refers to the three rooms and their capacities, which are listed just before [B]."
+        "explanation": "'The largest of these' needs the list of the three rooms and their capacities, so the sentence follows that list and comes before the sentence about audio-visual equipment."
       },
       {
         "prompt": "The word \"estimated\" in the web page is closest in meaning to",
@@ -187,10 +187,10 @@
           "already confirmed",
           "slightly reduced",
           "separately invoiced",
-          "approximate"
+          "roughly calculated"
         ],
         "answerIndex": 3,
-        "explanation": "A deposit of 25 percent of the 'estimated total' is based on an approximate figure agreed before the event."
+        "explanation": "A deposit of 25 percent of the 'estimated total' is based on a roughly calculated figure agreed before the event."
       },
       {
         "prompt": "What is NOT stated on the web page?",
@@ -260,13 +260,13 @@
           "[D]"
         ],
         "answerIndex": 2,
-        "explanation": "The sentence comments on the sessions that are introduced in the sentence just before [C]."
+        "explanation": "'Those sessions' are the four sessions mentioned in the sentence just before, so the sentence follows that statement and comes before the sentence about supervisors."
       },
       {
         "prompt": "The word \"alternative\" in the memo is closest in meaning to",
         "category": "vocabulary_in_context",
         "choices": [
-          "additional fee",
+          "extra payment",
           "another option",
           "written warning",
           "final deadline"
@@ -342,16 +342,16 @@
           "[D]"
         ],
         "answerIndex": 2,
-        "explanation": "'Those schools' are the three overcrowded schools mentioned in the sentence just before [C]."
+        "explanation": "'Those schools' are the three existing schools operating above capacity, and 'its places' are the places at the new school, so the sentence follows the sentence about the overcrowded schools and comes before the description of the site."
       },
       {
         "prompt": "The word \"congestion\" in the article is closest in meaning to",
         "category": "vocabulary_in_context",
         "choices": [
           "noise at night",
-          "parking charges",
+          "parking fees",
           "crowded traffic",
-          "road repairs"
+          "long road repairs"
         ],
         "answerIndex": 2,
         "explanation": "Residents fear traffic that is crowded and slow around the school at drop-off and pick-up times."
@@ -386,10 +386,10 @@
         "choices": [
           "The cost of the building work",
           "The size of the planned classes",
-          "Traffic on a narrow nearby road",
-          "The loss of the sports ground"
+          "The loss of the sports ground",
+          "Traffic on a narrow nearby road"
         ],
-        "answerIndex": 2,
+        "answerIndex": 3,
         "explanation": "She writes that her concern is the traffic on Oakfield Lane, which is narrow and where cars already park on both sides."
       }
     ]
@@ -424,7 +424,7 @@
           "[D]"
         ],
         "answerIndex": 3,
-        "explanation": "The result follows the lottery, which is described in the sentence just before [D]."
+        "explanation": "The draw is the lottery described in the sentence just before, so the sentence follows the allocation rule and comes before the rules for plot holders."
       },
       {
         "prompt": "The word \"neglected\" in the notice is closest in meaning to",
@@ -432,7 +432,7 @@
         "choices": [
           "carefully planted",
           "left uncared for",
-          "fenced off",
+          "closed to visitors",
           "recently sold"
         ],
         "answerIndex": 1,
@@ -451,16 +451,16 @@
         "explanation": "He was offered his second choice, a small plot. The other statements are on the form."
       },
       {
-        "prompt": "How much must Mr. Penn pay by 20 February?",
+        "prompt": "How much rent must Mr. Penn pay for the plot he has been offered?",
         "category": "detail",
         "choices": [
-          "56 euros",
-          "38 euros",
+          "18 euros",
           "36 euros",
-          "80 euros"
+          "38 euros",
+          "30 euros"
         ],
-        "answerIndex": 1,
-        "explanation": "He is over 65, so the small plot costs half of 36, which is 18 euros; adding the 20-euro key deposit gives 38 euros."
+        "answerIndex": 0,
+        "explanation": "He is over 65, so he pays half of the 36-euro rent for a small plot: 18 euros. The key deposit of 20 euros is a separate payment."
       },
       {
         "prompt": "Why was Mr. Penn not allocated a large plot?",

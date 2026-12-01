@@ -19,7 +19,7 @@
           "[D]"
         ],
         "answerIndex": 2,
-        "explanation": "The sentence follows the remark that paper-wrapped bread goes stale sooner and introduces the measures 'to limit waste', so it belongs at [C]."
+        "explanation": "'Therefore' and 'unsold' draw a consequence from the remark that bread in paper stays fresh for a shorter time, and the next sentence introduces measures 'to limit waste'. The sentence follows the remark about paper-wrapped bread."
       },
       {
         "prompt": "What is the article mainly about?",
@@ -44,18 +44,6 @@
         ],
         "answerIndex": 1,
         "explanation": "Paper bags cost about three times as much as plastic, and the survey implies customers may accept a small price increase."
-      },
-      {
-        "prompt": "What is NOT stated about the critics?",
-        "category": "not_true",
-        "choices": [
-          "They think the change will have limited effect",
-          "They say customers will stop buying the bread",
-          "They mention the cost of making paper",
-          "They want large supermarkets to follow"
-        ],
-        "answerIndex": 1,
-        "explanation": "The critics' points are that paper has an environmental cost and that supermarkets must follow; nothing is said about customers abandoning the bread."
       }
     ]
   },
@@ -79,7 +67,7 @@
           "[D]"
         ],
         "answerIndex": 2,
-        "explanation": "The sentence refers to the concierge and to deliveries, so it must follow the sentence that introduces the concierge's role: [C]."
+        "explanation": "The sentence about heavy loads and the concierge continues the sentence saying that the concierge will carry parcels up by hand, and it comes before the advice for residents with limited mobility."
       },
       {
         "prompt": "Why is Ms. Berg writing to the residents?",
@@ -104,18 +92,6 @@
         ],
         "answerIndex": 3,
         "explanation": "They have 'broken down four times this year', which is why the control systems are being replaced."
-      },
-      {
-        "prompt": "The word \"temporary\" in the e-mail is closest in meaning to",
-        "category": "vocabulary_in_context",
-        "choices": [
-          "short-term",
-          "inexpensive",
-          "shared",
-          "unofficial"
-        ],
-        "answerIndex": 0,
-        "explanation": "Temporary accommodation for three days is accommodation for a limited period only."
       }
     ]
   },
@@ -152,30 +128,6 @@
         ],
         "answerIndex": 2,
         "explanation": "The reviewer says that people carrying a laptop or camera equipment should look elsewhere because there is no padded pocket."
-      },
-      {
-        "prompt": "What is NOT mentioned as a weakness of the backpack?",
-        "category": "not_true",
-        "choices": [
-          "The side pocket is rather too narrow",
-          "One zip started to stick by day six",
-          "There is only one main compartment",
-          "The price is above rivals' prices"
-        ],
-        "answerIndex": 3,
-        "explanation": "The review says it is cheaper than comparable models from better-known brands. The other three points are complaints."
-      },
-      {
-        "prompt": "The word \"spared\" in the review is closest in meaning to",
-        "category": "vocabulary_in_context",
-        "choices": [
-          "offered",
-          "saved",
-          "forgiven",
-          "punished"
-        ],
-        "answerIndex": 1,
-        "explanation": "The pack 'spared me the shoulder pain', meaning it saved the reviewer from it."
       }
     ]
   },
@@ -208,7 +160,7 @@
           "Not everyone who wants to attend will be able to",
           "It will be held only for graduates of the college",
           "It must be paid for in advance by registered visitors",
-          "It is the main event of the fair"
+          "It is the most important event of the fair"
         ],
         "answerIndex": 0,
         "explanation": "It is limited to thirty places, and places are allocated by signing up at the fair."
@@ -247,7 +199,7 @@
           "[D]"
         ],
         "answerIndex": 2,
-        "explanation": "'This' refers to the coating that keeps the blades clean, so the sentence belongs right after that statement, at [C]."
+        "explanation": "'This' refers to the coating that has kept the blades clean, so the sentence follows the statement about the fear of marine growth and the special coating, before the paragraph about the fishermen."
       },
       {
         "prompt": "What is the main idea of the article?",
@@ -255,10 +207,10 @@
         "choices": [
           "Fishermen have succeeded in stopping a power project",
           "A tidal power station has failed because of marine growth",
-          "A tidal trial has met its goals and may grow",
-          "The regional government has approved fifty new turbines"
+          "The regional government has approved fifty new turbines",
+          "A tidal trial has met its goals and may grow"
         ],
-        "answerIndex": 2,
+        "answerIndex": 3,
         "explanation": "The article reports a successful first year, then the company's hopes of expansion."
       },
       {
@@ -298,16 +250,16 @@
     ],
     "questions": [
       {
-        "prompt": "How much would a student pay who makes nine pieces to be fired?",
+        "prompt": "How many pieces can be fired for the basic course fee?",
         "category": "detail",
         "choices": [
-          "160 euros",
-          "205 euros",
-          "175 euros",
-          "195 euros"
+          "Six pieces",
+          "Eight pieces",
+          "Ten pieces",
+          "Four pieces"
         ],
-        "answerIndex": 2,
-        "explanation": "The fee covers six pieces; the three additional pieces cost 3 x 5 = 15 euros, so the total is 175 euros."
+        "answerIndex": 0,
+        "explanation": "The course fee of 160 euros includes the firing of up to six pieces. Eight is the number of evenings and ten the maximum number of students."
       },
       {
         "prompt": "What can be inferred about the studio's courses?",
@@ -320,18 +272,6 @@
         ],
         "answerIndex": 0,
         "explanation": "The last two courses were full a month before they started, which suggests strong demand."
-      },
-      {
-        "prompt": "What happens to pieces that are not collected?",
-        "category": "detail",
-        "choices": [
-          "They are sold at the studio's shop",
-          "They are kept for a year",
-          "They are destroyed after two weeks",
-          "They go to local schools"
-        ],
-        "answerIndex": 3,
-        "explanation": "The advertisement says that pieces not collected within three months will be donated to local schools."
       }
     ]
   }

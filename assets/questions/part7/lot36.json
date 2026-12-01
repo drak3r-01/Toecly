@@ -10,18 +10,6 @@
     ],
     "questions": [
       {
-        "prompt": "What is the central idea of the article?",
-        "category": "main_idea",
-        "choices": [
-          "Light pollution has become a major health risk",
-          "Stars are disappearing from the northern sky",
-          "Dark skies can benefit remote communities",
-          "Villages are abandoning their traditions"
-        ],
-        "answerIndex": 2,
-        "explanation": "The article shows tourism, research and savings from dark-sky policies."
-      },
-      {
         "prompt": "What did the council do about icy paths?",
         "category": "detail",
         "choices": [
@@ -38,24 +26,12 @@
         "category": "inference",
         "choices": [
           "They have been removed permanently",
-          "They shine brighter than before",
+          "They are switched off late at night",
           "They were replaced with white bulbs",
-          "They are switched off late at night"
-        ],
-        "answerIndex": 3,
-        "explanation": "Lamps at the sports ground go off after ten o'clock."
-      },
-      {
-        "prompt": "What does the final paragraph suggest?",
-        "category": "inference",
-        "choices": [
-          "Dark skies will soon be common elsewhere",
-          "The strategy may lose value if copied",
-          "The village may lose its official status",
-          "Tourism in the highlands has now ended"
+          "They shine brighter than before"
         ],
         "answerIndex": 1,
-        "explanation": "As more villages seek the title, visitors may become harder to attract."
+        "explanation": "Lamps at the sports ground go off after ten o'clock."
       }
     ]
   },
@@ -69,18 +45,6 @@
       }
     ],
     "questions": [
-      {
-        "prompt": "What is the main purpose of the email?",
-        "category": "purpose",
-        "choices": [
-          "To end the chat service without delay",
-          "To propose extending the trial widely",
-          "To ask for more telephone staff now",
-          "To report that the pilot fully succeeded"
-        ],
-        "answerIndex": 1,
-        "explanation": "She recommends extending the pilot company-wide for six months."
-      },
       {
         "prompt": "What was the average time to resolve a problem by chat?",
         "category": "detail",
@@ -104,18 +68,6 @@
         ],
         "answerIndex": 0,
         "explanation": "Chat users were younger and more comfortable with technology."
-      },
-      {
-        "prompt": "What concern does she mention about the telephone team?",
-        "category": "inference",
-        "choices": [
-          "Staff want to leave for other firms",
-          "Staff have refused to work with chat",
-          "Staff fear for their job security",
-          "Staff were paid less during the pilot"
-        ],
-        "answerIndex": 2,
-        "explanation": "The telephone staff have expressed concern about the future of their jobs."
       }
     ]
   },
@@ -164,78 +116,6 @@
         ],
         "answerIndex": 2,
         "explanation": "They may apply for weekly collection before 28 February."
-      },
-      {
-        "prompt": "Which statement is true?",
-        "category": "not_true",
-        "choices": [
-          "Recycling will be collected fortnightly",
-          "The recycling center is now open daily",
-          "The garden subscription will be extended",
-          "Recycling uses the Mill Lane crossing"
-        ],
-        "answerIndex": 0,
-        "explanation": "Recycling collection continues weekly."
-      }
-    ]
-  },
-  {
-    "id": "p7-362",
-    "documents": [
-      {
-        "type": "job_ad",
-        "title": "Quality Assurance Manager, Hollis Foods",
-        "text": "Hollis Foods, a family-owned producer of frozen meals supplying supermarkets across the region, is seeking a Quality Assurance Manager to lead its three-person quality team at the Rotherby plant.\n\nThe role carries responsibility for ensuring that every product leaving the factory complies with food-safety law and with the specifications of our retail customers. You will manage the system of inspections and audits, investigate complaints and, when something goes wrong, lead the response, which may include recalling products. You will also act as the contact for external auditors and for the local authority's inspectors.\n\nThe ideal candidate will have a degree in food science or a related subject and at least six years' experience in food manufacturing, of which at least two should be in a supervisory role. A thorough knowledge of the hazard-analysis system that underpins the industry is essential. We value, however, the ability to speak plainly to production staff over a collection of certificates, since the quality manager's greatest influence comes from persuading people to follow procedures even when under pressure to produce more.\n\nWe offer a salary of 52,000 to 58,000 dollars, depending on experience, and a bonus linked to audit results. The position requires flexibility, as occasional weekend work may be needed during peak periods. Applications should be sent by 10 October, and interviews will include a short exercise in analyzing a complaint."
-      }
-    ],
-    "questions": [
-      {
-        "prompt": "What is the main responsibility of the post?",
-        "category": "main_idea",
-        "choices": [
-          "Ensuring products meet safety standards",
-          "Marketing frozen meals to supermarkets",
-          "Designing new recipes for the plant",
-          "Buying raw ingredients at low prices"
-        ],
-        "answerIndex": 0,
-        "explanation": "The role covers compliance, inspections, complaints and recalls."
-      },
-      {
-        "prompt": "What does the ad say about certificates?",
-        "category": "inference",
-        "choices": [
-          "Candidates must have many certificates",
-          "Certificates are forbidden by the employer",
-          "Staff communication matters more to it",
-          "Certificates are required for weekend work"
-        ],
-        "answerIndex": 2,
-        "explanation": "The firm values speaking plainly to production staff over a collection of certificates."
-      },
-      {
-        "prompt": "What is the bonus linked to?",
-        "category": "detail",
-        "choices": [
-          "The number of products recalled",
-          "The results of the plant audits",
-          "The speed of the production line",
-          "The number of staff complaints"
-        ],
-        "answerIndex": 1,
-        "explanation": "A bonus linked to audit results."
-      },
-      {
-        "prompt": "What will candidates do during the interview?",
-        "category": "detail",
-        "choices": [
-          "Lead an audit at the plant for a day",
-          "Present a recall plan to inspectors",
-          "Taste several frozen meals in a lab",
-          "Analyze a complaint in a short task"
-        ],
-        "answerIndex": 3,
-        "explanation": "Interviews will include a short exercise in analyzing a complaint."
       }
     ]
   },
@@ -334,18 +214,6 @@
         "explanation": "The image shows the arrangement of the old quay with unusual clarity."
       },
       {
-        "prompt": "What does the Society offer in return?",
-        "category": "detail",
-        "choices": [
-          "Free copies and a high-quality scan",
-          "A fee of ten percent of the sales",
-          "A place on the Society's board",
-          "A portrait of Mr. Lindholm's father"
-        ],
-        "answerIndex": 0,
-        "explanation": "Ten free copies and the use of a scan, but no fee."
-      },
-      {
         "prompt": "What does the deadline suggest?",
         "category": "inference",
         "choices": [
@@ -404,78 +272,6 @@
         ],
         "answerIndex": 2,
         "explanation": "A core of statistical reasoning for all, with calculus optional for science."
-      },
-      {
-        "prompt": "What does the last paragraph imply about reform?",
-        "category": "inference",
-        "choices": [
-          "It requires patient teacher training",
-          "It has failed in every pilot region",
-          "It can be completed within weeks",
-          "It is unpopular with most students"
-        ],
-        "answerIndex": 0,
-        "explanation": "A new curriculum needs long preparation; regions report it took longer than planned."
-      }
-    ]
-  },
-  {
-    "id": "p7-366",
-    "documents": [
-      {
-        "type": "invoice",
-        "title": "Statement for conference registration, Meridian Events",
-        "text": "MERIDIAN EVENTS — REGISTRATION STATEMENT\nDelegate: Dr. Paulo Ferreira, Corvane University\nEvent: Annual Marine Science Symposium, 3–5 June, Lisbon\n\nRegistration fee, early rate (paid by 15 March): 480.00\nWorkshop: Remote sensing methods (4 June): 90.00\nConference dinner, 4 June: 65.00\nProceedings (printed volume): 35.00\nSubtotal: 670.00\nLess: member discount (10% of registration fee): −48.00\nTotal due: 622.00\nPayment received on 12 March: 480.00\nBalance due by 20 May: 142.00\n\nNotes: The early rate applies only when payment is received before 15 March; the standard rate is 560.00. Cancellations received before 1 May will be refunded in full, less an administrative charge of 40.00; after that date, no refund can be given, although the registration may be transferred to a colleague at no cost. Dietary requirements for the conference dinner should be submitted by 20 May. Meridian Events cannot accept responsibility for travel or accommodation arrangements, which must be made by delegates directly."
-      }
-    ],
-    "questions": [
-      {
-        "prompt": "What is the purpose of the document?",
-        "category": "purpose",
-        "choices": [
-          "To set out a delegate's costs and terms",
-          "To advertise a symposium to the public",
-          "To confirm travel and hotel bookings",
-          "To announce a new conference venue"
-        ],
-        "answerIndex": 0,
-        "explanation": "It is a statement of fees, payments and conditions."
-      },
-      {
-        "prompt": "How much is the balance due?",
-        "category": "detail",
-        "choices": [
-          "480.00",
-          "622.00",
-          "142.00",
-          "48.00"
-        ],
-        "answerIndex": 2,
-        "explanation": "The balance is 622.00 minus the 480.00 already paid."
-      },
-      {
-        "prompt": "What can be inferred about the early rate?",
-        "category": "inference",
-        "choices": [
-          "The standard rate was charged to him",
-          "Dr. Ferreira saved by paying early",
-          "The rate was not available to members",
-          "It applies only to the workshop fee"
-        ],
-        "answerIndex": 1,
-        "explanation": "His payment was received on 12 March, before 15 March; the standard rate is higher."
-      },
-      {
-        "prompt": "What is true about cancellation?",
-        "category": "not_true",
-        "choices": [
-          "A transfer to a colleague is free",
-          "A fee applies before 1 May",
-          "No refund is possible after 1 May",
-          "A refund is available at any time"
-        ],
-        "answerIndex": 3,
-        "explanation": "After 1 May no refund can be given."
       }
     ]
   },
@@ -489,18 +285,6 @@
       }
     ],
     "questions": [
-      {
-        "prompt": "What is the main purpose of the manager's check-in?",
-        "category": "main_idea",
-        "choices": [
-          "To warn him of a very serious mistake",
-          "To announce a new reporting system",
-          "To learn how he is coping and what helps",
-          "To ask him to leave the team soon"
-        ],
-        "answerIndex": 2,
-        "explanation": "She asks how he is doing and explores causes of difficulty."
-      },
       {
         "prompt": "What was the cause of the error?",
         "category": "detail",
@@ -524,18 +308,6 @@
         ],
         "answerIndex": 3,
         "explanation": "She thanks him, notes the review works, and asks why it happened."
-      },
-      {
-        "prompt": "What has the company overlooked?",
-        "category": "inference",
-        "choices": [
-          "Training him in the reporting system",
-          "Telling him how to reach the database",
-          "Giving him a formal first-week review",
-          "Providing him with a colored report"
-        ],
-        "answerIndex": 1,
-        "explanation": "He hasn't been shown how to request database access, which should have been on the list."
       }
     ]
   },
@@ -549,18 +321,6 @@
       }
     ],
     "questions": [
-      {
-        "prompt": "What is the reviewer's overall opinion of the new wing?",
-        "category": "main_idea",
-        "choices": [
-          "Cheap and badly constructed overall",
-          "Impressive but lacking in warmth",
-          "Crowded and confusing to visit",
-          "Flawless in every single respect"
-        ],
-        "answerIndex": 1,
-        "explanation": "It is handsome and grand but cold."
-      },
       {
         "prompt": "What does the reviewer say about the benches?",
         "category": "detail",
@@ -584,18 +344,6 @@
         ],
         "answerIndex": 0,
         "explanation": "Objects look like laboratory exhibits, and displays lack explanations."
-      },
-      {
-        "prompt": "What does the reviewer hope for?",
-        "category": "inference",
-        "choices": [
-          "That the architects will be replaced",
-          "That the museum will be demolished",
-          "That explanations will be added later",
-          "That the benches will be removed"
-        ],
-        "answerIndex": 2,
-        "explanation": "The next stage should provide the explanations and context that are lacking."
       }
     ]
   },
@@ -609,18 +357,6 @@
       }
     ],
     "questions": [
-      {
-        "prompt": "What is the purpose of the memo?",
-        "category": "purpose",
-        "choices": [
-          "To ban personal devices from work",
-          "To announce a new telephone policy",
-          "To request that old devices be returned",
-          "To remind staff of device-use rules"
-        ],
-        "answerIndex": 3,
-        "explanation": "The memo restates conditions for using personal devices."
-      },
       {
         "prompt": "What can the security software do?",
         "category": "detail",
@@ -644,18 +380,6 @@
         ],
         "answerIndex": 2,
         "explanation": "Devices more than four years old may not be used."
-      },
-      {
-        "prompt": "Why does Mr. Oyelaran mention the delayed report?",
-        "category": "inference",
-        "choices": [
-          "To show quick reporting limits risk",
-          "To blame the employee who was late",
-          "To announce a disciplinary hearing",
-          "To explain a new insurance policy"
-        ],
-        "answerIndex": 0,
-        "explanation": "A delay greatly increases the risk, so staff should report at once."
       }
     ]
   },
@@ -704,18 +428,6 @@
         ],
         "answerIndex": 1,
         "explanation": "They tell clients it will cost money at the outset but invite comparison over a decade."
-      },
-      {
-        "prompt": "What does the firm not promise?",
-        "category": "detail",
-        "choices": [
-          "Independent advice on investments",
-          "Transparent fees for every client",
-          "A free first meeting for newcomers",
-          "Better returns than competitors"
-        ],
-        "answerIndex": 3,
-        "explanation": "'We do not claim to offer higher returns.'"
       }
     ]
   }

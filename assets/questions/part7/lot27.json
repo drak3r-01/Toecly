@@ -10,18 +10,6 @@
     ],
     "questions": [
       {
-        "prompt": "What is the article mainly about?",
-        "category": "main_idea",
-        "choices": [
-          "The rise of venture investors in software",
-          "A decline in profits among small firms",
-          "Founders who prefer independence to growth",
-          "The difficulty of hiring for new companies"
-        ],
-        "answerIndex": 2,
-        "explanation": "It describes founders rejecting investment to keep firms small and independent."
-      },
-      {
         "prompt": "Why did Ms. Okafor refuse the investment offers?",
         "category": "detail",
         "choices": [
@@ -44,18 +32,6 @@
         ],
         "answerIndex": 3,
         "explanation": "Such businesses thrive where customers value reliability over novelty."
-      },
-      {
-        "prompt": "What does the final paragraph suggest about these founders?",
-        "category": "inference",
-        "choices": [
-          "They hope to be bought by a larger rival",
-          "They judge success by lifestyle, not price",
-          "They distrust all forms of software",
-          "They are less ambitious than other founders"
-        ],
-        "answerIndex": 1,
-        "explanation": "Success is measured by 'the quality of the working life', not the size of a sale."
       }
     ]
   },
@@ -69,18 +45,6 @@
       }
     ],
     "questions": [
-      {
-        "prompt": "What is the main purpose of the email?",
-        "category": "purpose",
-        "choices": [
-          "To announce the closure of the bakery",
-          "To seek explanations before renewing",
-          "To complain about a leaking roof only",
-          "To propose a lower rent for the premises"
-        ],
-        "answerIndex": 1,
-        "explanation": "He asks for clarification of three points before signing."
-      },
       {
         "prompt": "What concern does he raise about clause 7?",
         "category": "detail",
@@ -104,18 +68,6 @@
         ],
         "answerIndex": 0,
         "explanation": "'All repairs to the structure' could be read to include the roof."
-      },
-      {
-        "prompt": "What does Mr. Wren suggest about the missing sign clause?",
-        "category": "inference",
-        "choices": [
-          "He plans to remove the sign next year",
-          "He thinks the landlord wants the sign removed",
-          "He believes the omission was accidental",
-          "He will refuse to sign the lease"
-        ],
-        "answerIndex": 2,
-        "explanation": "He writes, 'I assume this is an oversight.'"
       }
     ]
   },
@@ -164,18 +116,6 @@
         ],
         "answerIndex": 2,
         "explanation": "The bus runs every ten minutes from 6 a.m. to 10 p.m., not only at peak times."
-      },
-      {
-        "prompt": "What is offered to businesses on Pier Road?",
-        "category": "detail",
-        "choices": [
-          "News of compensation for lost sales",
-          "A free shuttle straight to their doors",
-          "A discount on their city taxes",
-          "Space for stalls on the Eastgate bridge"
-        ],
-        "answerIndex": 0,
-        "explanation": "They are invited to a briefing outlining compensation for those who show a loss of trade."
       }
     ]
   },
@@ -189,18 +129,6 @@
       }
     ],
     "questions": [
-      {
-        "prompt": "What is the main goal of the advertisement?",
-        "category": "purpose",
-        "choices": [
-          "To recruit someone to manage a collection",
-          "To sell historical documents to the public",
-          "To announce a grant for photographers",
-          "To invite volunteers to a training course"
-        ],
-        "answerIndex": 0,
-        "explanation": "The job combines care of the collection with bringing it to audiences."
-      },
       {
         "prompt": "What will the new archivist supervise?",
         "category": "detail",
@@ -224,18 +152,6 @@
         ],
         "answerIndex": 1,
         "explanation": "It wants experience where 'one person is expected to do the work of three'."
-      },
-      {
-        "prompt": "What does the ad imply about the volunteers?",
-        "category": "inference",
-        "choices": [
-          "They are paid by the Director each month",
-          "They will conduct the interviews in March",
-          "They oppose the digitizing project outright",
-          "Some know the collection better than staff"
-        ],
-        "answerIndex": 3,
-        "explanation": "Many have known the collection 'far longer than any employee'."
       }
     ]
   },
@@ -278,24 +194,12 @@
         "category": "inference",
         "choices": [
           "The manufacturer has refused to help us",
-          "The broker cannot send the declaration",
+          "The usual route may be too slow to help",
           "Customs demanded the sheet by hand today",
-          "The usual route may be too slow to help"
-        ],
-        "answerIndex": 3,
-        "explanation": "The manufacturer has been slow before and the hotel date is at risk."
-      },
-      {
-        "prompt": "What does she tell Mr. Qureshi about the hotel?",
-        "category": "inference",
-        "choices": [
-          "To cancel the order with Hendricks now",
-          "To warn them, but promise no new date",
-          "To promise delivery on the 14th",
-          "To transfer the order to another client"
+          "The broker cannot send the declaration"
         ],
         "answerIndex": 1,
-        "explanation": "'Do that, but don't promise a new one until the sheet arrives.'"
+        "explanation": "The manufacturer has been slow before and the hotel date is at risk."
       }
     ]
   },
@@ -309,18 +213,6 @@
       }
     ],
     "questions": [
-      {
-        "prompt": "What is the main finding of the survey?",
-        "category": "main_idea",
-        "choices": [
-          "Long hours are the main cause of exhaustion",
-          "Control over work matters more than hours",
-          "Managers should reduce the number of tasks",
-          "Interruptions have no effect on stress"
-        ],
-        "answerIndex": 1,
-        "explanation": "The article says hours matter less than the control workers have."
-      },
       {
         "prompt": "What was the strongest predictor of burnout?",
         "category": "detail",
@@ -344,18 +236,6 @@
         ],
         "answerIndex": 0,
         "explanation": "The most satisfied workers set their own methods 'within clear goals'."
-      },
-      {
-        "prompt": "Why is the implication 'uncomfortable' for managers?",
-        "category": "inference",
-        "choices": [
-          "It requires them to cut their own hours",
-          "It shows their departments are failing",
-          "It asks them to give up some authority",
-          "It means hiring many more supervisors"
-        ],
-        "answerIndex": 2,
-        "explanation": "Reducing hours is easier than relinquishing control, which makes the greater difference."
       }
     ]
   },
@@ -404,18 +284,6 @@
         ],
         "answerIndex": 2,
         "explanation": "Their experience 'would complete my account in a way that I cannot'."
-      },
-      {
-        "prompt": "What does the last paragraph suggest about his attitude?",
-        "category": "inference",
-        "choices": [
-          "He is flexible and will still attend",
-          "He will withdraw if refused outright",
-          "He expects a very prompt reply from you",
-          "He considers the conference unimportant"
-        ],
-        "answerIndex": 0,
-        "explanation": "If the requests prove impossible he 'shall still be glad to attend'."
       }
     ]
   }
