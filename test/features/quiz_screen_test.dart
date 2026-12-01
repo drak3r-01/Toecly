@@ -116,6 +116,33 @@ void main() {
     expect(tester.widget<FilledButton>(find.byType(FilledButton)).onPressed, isNotNull);
   });
 
+  testWidgets('shows an elapsed chrono and lets the user mark a question to redo', (tester) async {
+    final flagged = <String>[];
+    tester.view.physicalSize = const Size(400, 900);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    await tester.pumpWidget(
+      MaterialApp(
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        supportedLocales: AppLocalizations.supportedLocales,
+        locale: const Locale('en'),
+        home: Scaffold(
+          body: QuizView(exercises: [_p5], onLeave: () {}, onFlag: (q) => flagged.add(q.id)),
+        ),
+      ),
+    );
+    expect(find.text('00:00'), findsOneWidget);
+    await tester.pump(const Duration(seconds: 1));
+    expect(find.byIcon(Icons.timer_outlined), findsOneWidget); // the real Stopwatch is not faked
+
+    await tester.tap(find.byTooltip('Mark for review'));
+    await tester.pump();
+    expect(flagged, [_p5.questions.first.id]);
+    expect(find.byTooltip('Remove the mark'), findsOneWidget);
+    // Marking does not answer nor move on: the user keeps the time they need.
+    expect(tester.widget<FilledButton>(find.byType(FilledButton)).onPressed, isNull);
+  });
+
   testWidgets('the answer is locked after the first tap', (tester) async {
     await pumpQuiz(tester, [_p5]);
     await tester.tap(find.text('postponed'));

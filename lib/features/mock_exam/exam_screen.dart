@@ -11,6 +11,7 @@ import '../../data/exercises/mock_exam_blueprint.dart';
 import '../../data/exercises/models.dart';
 import '../../data/quiz/exam_session.dart';
 import '../../data/quiz/exam_snapshot.dart';
+import '../../core/format_clock.dart';
 import '../../core/widgets/animated_progress_bar.dart';
 import '../../core/widgets/skeleton.dart';
 import '../../l10n/app_localizations.dart';
@@ -102,6 +103,7 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
           answers: session.answers,
           correctAnswers: session.correctCount,
           duration: used,
+          flagged: session.flagged,
         );
   }
 }
@@ -158,7 +160,10 @@ class _ExamViewState extends State<ExamView> {
     super.initState();
     final saved = widget.resumeFrom;
     if (saved != null) {
-      _session.restore(answers: saved.answers, currentIndex: saved.currentIndex);
+      _session.restore(
+        answers: saved.answers, currentIndex: saved.currentIndex,
+        flagged: saved.flagged,
+      );
     }
     _saveProgress();
     _timer = Timer.periodic(const Duration(seconds: 1), (_) {
@@ -216,9 +221,14 @@ class _ExamViewState extends State<ExamView> {
   Future<void> _askSubmit() async {
     final l10n = AppLocalizations.of(context);
     final unanswered = _session.unansweredCount;
+    final flagged = _session.flagged.length;
+    final message = [
+      if (unanswered > 0) l10n.examUnanswered(unanswered),
+      if (flagged > 0) l10n.examFlagged(flagged),
+    ].join('\n');
     final ok = await _confirm(
       title: l10n.examSubmitTitle,
-      message: unanswered == 0 ? null : l10n.examUnanswered(unanswered),
+      message: message.isEmpty ? null : message,
       action: l10n.examSubmit,
     );
     if (ok) _submit();
@@ -256,6 +266,7 @@ class _ExamViewState extends State<ExamView> {
                 _GridCell(
                   number: i + 1,
                   answered: _session.answerFor(_session.entries[i].question) != null,
+                  flagged: _session.isFlagged(_session.entries[i].question),
                   current: i == _session.currentIndex,
                   onTap: () {
                     Navigator.pop(context);
@@ -321,7 +332,7 @@ class _ExamViewState extends State<ExamView> {
                 Icon(Icons.timer_outlined, color: urgent ? scheme.error : null),
                 const SizedBox(width: 6),
                 Text(
-                  _format(remaining),
+                  formatClock(remaining),
                   style: TextStyle(
                     fontFeatures: const [FontFeature.tabularFigures()],
                     color: urgent ? scheme.error : null,
@@ -339,7 +350,6 @@ class _ExamViewState extends State<ExamView> {
             ),
             onPressed: _openGrid,
           ),
-          const SizedBox(width: 4),
           FilledButton(onPressed: _askSubmit, child: Text(l10n.examSubmit)),
           const SizedBox(width: 12),
         ],
@@ -378,7 +388,13 @@ class _ExamViewState extends State<ExamView> {
                       onPressed: _session.currentIndex == 0 ? null : () => _move(_session.previous),
                     ),
                   ),
-                  const SizedBox(width: 12),
+                  IconButton(
+                    icon: Icon(
+                      _session.isFlagged(entry.question) ? Icons.flag : Icons.flag_outlined,
+                    ),
+                    tooltip: _session.isFlagged(entry.question) ? l10n.examUnflag : l10n.examFlag,
+                    onPressed: () => _move(_session.toggleFlag),
+                  ),
                   Expanded(
                     child: FilledButton.icon(
                       icon: const Icon(Icons.chevron_right),
@@ -396,26 +412,20 @@ class _ExamViewState extends State<ExamView> {
       ),
     );
   }
-
-  static String _format(Duration d) {
-    final total = d < Duration.zero ? Duration.zero : d;
-    final hours = total.inHours;
-    final minutes = (total.inMinutes % 60).toString().padLeft(2, '0');
-    final seconds = (total.inSeconds % 60).toString().padLeft(2, '0');
-    return hours > 0 ? '$hours:$minutes:$seconds' : '$minutes:$seconds';
-  }
 }
 
 class _GridCell extends StatelessWidget {
   const _GridCell({
     required this.number,
     required this.answered,
+    required this.flagged,
     required this.current,
     required this.onTap,
   });
 
   final int number;
   final bool answered;
+  final bool flagged;
   final bool current;
   final VoidCallback onTap;
 
@@ -434,7 +444,7 @@ class _GridCell extends StatelessWidget {
         child: InkWell(
           borderRadius: BorderRadius.circular(12),
           onTap: onTap,
-          child: Center(child: Text('$number')),
+          child: Center(child: Text(flagged ? '$number \u2691' : '$number')),
         ),
       ),
     );
