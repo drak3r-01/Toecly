@@ -42,14 +42,14 @@
     "id": "p5-3134",
     "sentence": "The firm is keen to ___ a partnership with a local distributor.",
     "choices": [
-      "forgo",
-      "forge",
-      "forfeit",
-      "forecast"
+      "break into",
+      "enter into",
+      "run into",
+      "bring up"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "'Forge a partnership' means 'create one'. 'Forget', 'forgo' and 'forfeit' would mean giving something up, which does not fit 'keen to'."
+    "explanation": "'Enter into a partnership' means 'start one formally'. The other phrasal verbs have different meanings."
   },
   {
     "id": "p5-3135",
@@ -183,16 +183,16 @@
   },
   {
     "id": "p5-3138",
-    "sentence": "Rarely ___ such a detailed proposal been submitted to the board.",
+    "sentence": "The board approved the plan ___ any changes to the budget.",
     "choices": [
-      "have",
-      "did",
-      "has",
-      "is"
+      "unless",
+      "instead",
+      "without",
+      "along"
     ],
     "answerIndex": 2,
     "category": "grammar",
-    "explanation": "After 'Rarely' the auxiliary comes before the subject. 'Proposal' is singular, so the present perfect 'has been' is needed."
+    "explanation": "'Without' is followed by a noun phrase and means 'with no'. 'Unless' needs a clause, and the other two do not fit."
   },
   {
     "id": "p5-3139",
@@ -213,12 +213,12 @@
     "choices": [
       "compose",
       "confine",
-      "commence",
+      "withdraw",
       "combine"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "'Combine efforts' means 'work together'. You cannot compose, confine or commence efforts in this sense."
+    "explanation": "'Combine efforts' means 'work together'. You cannot compose, confine or withdraw efforts to develop something."
   },
   {
     "id": "p5-2653",
@@ -289,10 +289,10 @@
     "id": "p5-3142",
     "sentence": "The airline agreed to ___ passengers for the lost baggage.",
     "choices": [
-      "compose",
+      "thank",
       "compensate",
-      "compare",
-      "compile"
+      "warn",
+      "accommodate"
     ],
     "answerIndex": 1,
     "category": "vocabulary",

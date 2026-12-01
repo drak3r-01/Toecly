@@ -72,4 +72,4 @@ Check the mix by reading the bank, then write the estimate in the recap (`docs/q
 
 ## 9. Recent state (2026-12-01)
 
-Part 5 was evaluated against this guide, then rebalanced: 249 easy A1/A2 items were replaced by B2 items (a few C1). The bank has 510 items (285 grammar, 225 vocabulary). Reading estimate, not a measured count: A2/B1 about 25%, B2 about 58%, C1 about 17%. Answers are A 128, B 127, C 129, D 126. No explanation names a position. The next pass should check the mix with an independent audit before adding more items. Do the same level check on Parts 6 and 7 and the word cards.
+Part 5 was evaluated against this guide, then rebalanced: 249 easy A1/A2 items were replaced by B2 items (a few C1). The bank has 510 items (285 grammar, 225 vocabulary). Reading estimate, not a measured count: A2/B1 about 25%, B2 about 62%, C1 about 13%. Answers are A 128, B 127, C 129, D 126. No explanation names a position. The next pass should check the mix with an independent audit before adding more items. Do the same level check on Parts 6 and 7 and the word cards.

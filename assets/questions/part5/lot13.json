@@ -31,12 +31,12 @@
     "choices": [
       "sparse",
       "scarce",
-      "slight",
+      "insufficient",
       "surplus"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "'Surplus stock' means 'more than needed'. The other adjectives mean 'little' or 'small', which would not be sold abroad."
+    "explanation": "'Surplus stock' means 'more than needed'. The other adjectives mean 'not enough' or 'small', which would not be sold abroad."
   },
   {
     "id": "p5-3232",
@@ -134,8 +134,8 @@
     "sentence": "One ___ of the plan is its high initial cost.",
     "choices": [
       "drawer",
-      "drawing",
-      "draught",
+      "reward",
+      "improvement",
       "drawback"
     ],
     "answerIndex": 3,
@@ -213,8 +213,8 @@
     "choices": [
       "transported",
       "transferred",
-      "translated",
-      "transformed"
+      "terminated",
+      "dismissed"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
@@ -252,8 +252,8 @@
     "choices": [
       "disposal",
       "disruption",
-      "display",
-      "discount"
+      "benefit",
+      "explanation"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
@@ -274,16 +274,16 @@
   },
   {
     "id": "p5-3243",
-    "sentence": "Seldom ___ a client so patient with delays.",
+    "sentence": "I have never met a client ___ patient with delays.",
     "choices": [
-      "I had seen",
-      "I did see",
-      "I saw",
-      "have I seen"
+      "such",
+      "very",
+      "too",
+      "so"
     ],
     "answerIndex": 3,
     "category": "grammar",
-    "explanation": "A negative adverb at the start needs inversion: auxiliary before the subject. 'I have seen' keeps the normal word order."
+    "explanation": "'So' goes before an adjective in this pattern: 'so patient'. 'Such' needs a noun phrase, and 'very' and 'too' do not fit with 'never met'."
   },
   {
     "id": "p5-3244",
@@ -303,13 +303,13 @@
     "sentence": "The firm offers an ___ to employees who suggest cost-saving ideas.",
     "choices": [
       "incentive",
-      "incident",
-      "increment",
-      "income"
+      "accident",
+      "invoice",
+      "installment"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "An 'incentive' is a reward for good work. An incident is an event, and an increment is a small rise in pay."
+    "explanation": "An 'incentive' is a reward for good work. An accident is an unplanned event, an invoice is a bill, and an installment is one payment of several."
   },
   {
     "id": "p5-3246",
@@ -330,7 +330,7 @@
     "choices": [
       "consumption",
       "construction",
-      "donation",
+      "administration",
       "reduction"
     ],
     "answerIndex": 1,

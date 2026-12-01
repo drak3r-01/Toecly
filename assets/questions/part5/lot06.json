@@ -263,9 +263,9 @@
     "id": "p5-3100",
     "sentence": "Government ___ on education rose by six percent last year.",
     "choices": [
-      "expedition",
-      "exposition",
       "exhibition",
+      "legislation",
+      "inflation",
       "expenditure"
     ],
     "answerIndex": 3,
@@ -330,12 +330,12 @@
     "choices": [
       "outlet",
       "output",
-      "outlook",
-      "outcome"
+      "budget",
+      "shortage"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "'Output' is the amount produced. An outlet is a shop or exit, an outlook is a forecast, and an outcome is a result."
+    "explanation": "'Output' is the amount produced. An outlet is a shop or exit, a budget is planned spending, and a shortage is a lack of something."
   },
   {
     "id": "p5-3103",
@@ -459,13 +459,13 @@
     "sentence": "The support team is working overtime to clear a ___ of unanswered requests.",
     "choices": [
       "backdrop",
-      "backbone",
-      "backup",
+      "shortage",
+      "summary",
       "backlog"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "A 'backlog' is a pile of work not yet done. A backdrop is a setting, a backbone is the main support, and a backup is a spare copy."
+    "explanation": "A 'backlog' is a pile of work not yet done. A backdrop is a setting, a shortage is a lack, and a summary is a short report."
   },
   {
     "id": "p5-2505",

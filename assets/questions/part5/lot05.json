@@ -44,8 +44,8 @@
     "choices": [
       "response",
       "resource",
-      "respect",
-      "responsibility"
+      "payment",
+      "reduction"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
@@ -83,12 +83,12 @@
     "choices": [
       "contain",
       "expand",
-      "borrow",
+      "overspend",
       "widen"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Contain costs' means 'keep them under control'. 'Expand' and 'widen' would increase them, and 'borrow' does not fit."
+    "explanation": "'Contain costs' means 'keep them under control'. 'Expand' would increase them, and 'overspend' and 'widen' do not fit."
   },
   {
     "id": "p5-2869",
@@ -187,7 +187,7 @@
     "choices": [
       "modifications",
       "motivations",
-      "migrations",
+      "qualifications",
       "mortgages"
     ],
     "answerIndex": 0,
@@ -209,16 +209,16 @@
   },
   {
     "id": "p5-3082",
-    "sentence": "Customers who cancel late will ___ a penalty fee.",
+    "sentence": "Because of the circumstances, the hotel agreed to ___ the late-cancellation fee.",
     "choices": [
-      "induce",
-      "insure",
-      "inhabit",
-      "incur"
+      "double",
+      "dispute",
+      "itemise",
+      "waive"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "'Incur a fee' means 'become liable to pay it'. The other verbs do not take 'fee' as an object."
+    "explanation": "'Waive a fee' means 'agree not to charge it'. The other verbs do not fit with an agreement made because of the circumstances."
   },
   {
     "id": "p5-2992",
@@ -263,14 +263,14 @@
     "id": "p5-3083",
     "sentence": "The new role will ___ some travel abroad.",
     "choices": [
-      "entail",
-      "enrol",
-      "entrust",
-      "enlarge"
+      "require",
+      "resign",
+      "remind",
+      "disappoint"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Entail' means 'involve as a necessary part'. The other verbs do not take 'travel' as an object in this sense."
+    "explanation": "'Require' means 'make necessary'. The other verbs do not take 'travel' as an object in this sense."
   },
   {
     "id": "p5-3084",
@@ -317,12 +317,12 @@
     "choices": [
       "permanent",
       "perpetual",
-      "persistent",
-      "perennial"
+      "medical",
+      "verbal"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "A 'permanent position' is a job with no end date. The other adjectives do not describe a job."
+    "explanation": "A 'permanent position' is a job with no end date. 'Perpetual', 'medical' and 'verbal' do not describe a job offer."
   },
   {
     "id": "p5-2855",
@@ -343,8 +343,8 @@
     "choices": [
       "enlarge",
       "enforce",
-      "entertain",
-      "enclose"
+      "restore",
+      "entertain"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
@@ -367,9 +367,9 @@
     "id": "p5-3087",
     "sentence": "Every meeting room is ___ with a projector and a video-conferencing system.",
     "choices": [
-      "equalled",
+      "covered",
+      "assigned",
       "enrolled",
-      "enclosed",
       "equipped"
     ],
     "answerIndex": 3,
@@ -420,13 +420,13 @@
     "sentence": "The company's ___ to quality has earned it several industry awards.",
     "choices": [
       "commission",
-      "committee",
-      "commodity",
+      "reaction",
+      "reputation",
       "commitment"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "'Commitment to quality' means 'dedication to it'. A commission is a fee or an official task, a committee is a group, and a commodity is a product."
+    "explanation": "'Commitment to quality' means 'dedication to it'. A commission is a fee or an official task, and a reputation or a reaction does not take 'to quality'."
   },
   {
     "id": "p5-2908",
@@ -447,12 +447,12 @@
     "choices": [
       "devise",
       "devote",
-      "deviate",
-      "devour"
+      "abandon",
+      "inherit"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Devise a plan' means 'invent one'. 'Devote' needs 'to', 'deviate' is intransitive, and 'devour' means to eat quickly."
+    "explanation": "'Devise a plan' means 'invent one'. 'Devote' needs 'to', and 'abandon' and 'inherit' do not fit a plan made in case of a problem."
   },
   {
     "id": "p5-2693",

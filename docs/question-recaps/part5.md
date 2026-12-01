@@ -66,3 +66,12 @@
 - Reading estimate of the level mix (not a measured count): A2/B1 about 25%, B2 about 58%, C1 about 17%. Answer positions A 128, B 127, C 129, D 126.
 - Every new item was solved blind by an independent reader; items with a second defensible answer were fixed.
 - Next free id: p5-3249.
+
+## Audit follow-up (2026-12-01, third pass)
+- Haiku evaluation of the rebalanced bank asked for: fewer shared-prefix distractors, C1 closer to 10 to 15%, a re-check of p5-3006 and a lower longest-answer rate.
+- Rewrote the distractors of about 50 new vocabulary items so that at most two choices share a prefix without a meaning link (for example upgrade, enforcement, equipped, setback). Where the distractor set made a second answer defensible, the set was changed again.
+- Replaced 11 niche C1 items (consignment, entail, endorse, undertake, undercut, forge, incur and the inversions `Only after`, `Seldom`, `Rarely`, `whoever`) with common B2 items.
+- p5-3006: the distractors now describe actions a survey cannot do (admires, assumes, recommends).
+- Strictly longest correct answer: 21.6% before, 15.9% after. Strictly shortest: 8.6%.
+- Reading estimate of the level mix, not a measured count: A2/B1 about 25%, B2 about 62%, C1 about 13%.
+- Every modified item was solved blind again by an independent reader.

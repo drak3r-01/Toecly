@@ -4,13 +4,13 @@
     "sentence": "A recent ___ shows that most commuters prefer to travel by train.",
     "choices": [
       "surge",
-      "survival",
-      "surplus",
+      "insurance",
+      "slogan",
       "survey"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "A 'survey' collects people's opinions. A surge is a sudden rise, survival is staying alive, and a surplus is an excess."
+    "explanation": "A 'survey' collects people's opinions. A surge is a sudden rise, insurance is cover against loss, and a slogan is a short advertising phrase."
   },
   {
     "id": "p5-2440",
@@ -42,14 +42,14 @@
     "id": "p5-3113",
     "sentence": "A famous athlete agreed to ___ the new line of sports shoes.",
     "choices": [
-      "enclose",
-      "endorse",
-      "entitle",
-      "enroll"
+      "prevent",
+      "promote",
+      "postpone",
+      "withdraw"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "To 'endorse' a product is to publicly support it. The other verbs do not fit."
+    "explanation": "'Promote a product' means 'advertise it'. The other verbs do not fit with a product line."
   },
   {
     "id": "p5-1209",
@@ -96,12 +96,12 @@
     "choices": [
       "incoming",
       "incomplete",
-      "inclusive",
-      "incidental"
+      "reliable",
+      "enthusiastic"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "'Incomplete' means 'missing some parts'. 'Incoming' means arriving, 'inclusive' means including everything, and 'incidental' means minor."
+    "explanation": "'Incomplete' means 'missing some parts'. 'Incoming' means arriving, 'reliable' would not explain a delay, and 'enthusiastic' describes people."
   },
   {
     "id": "p5-3116",
@@ -121,13 +121,13 @@
     "sentence": "The agency is responsible for the ___ of safety standards in factories.",
     "choices": [
       "enforcement",
-      "enrolment",
-      "engagement",
-      "entitlement"
+      "employment",
+      "attendance",
+      "enrolment"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Enforcement' means making sure rules are followed. Enrolment, engagement and entitlement do not describe applying safety standards."
+    "explanation": "'Enforcement' means making sure rules are followed. Employment, attendance and enrolment do not describe applying safety standards."
   },
   {
     "id": "p5-2786",
@@ -212,13 +212,13 @@
     "sentence": "Staff are asked to ___ to the latest version of the software by Friday.",
     "choices": [
       "uphold",
-      "upset",
-      "upload",
+      "relocate",
+      "apply",
       "upgrade"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "'Upgrade to' means 'switch to a newer version'. 'Upload' means to send a file to a server, and the others do not fit."
+    "explanation": "'Upgrade to' means 'switch to a newer version'. 'Uphold' means to support, 'relocate' means to move, and 'apply' does not take 'to the latest version' here."
   },
   {
     "id": "p5-2856",

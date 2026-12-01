@@ -95,13 +95,13 @@
     "sentence": "The head of HR will ___ the training of all new employees.",
     "choices": [
       "overlook",
-      "overtake",
-      "overcome",
+      "retire",
+      "withdraw",
       "oversee"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "'Oversee' means 'supervise'. 'Overlook' means to fail to notice, 'overtake' means to pass, and 'overcome' means to defeat."
+    "explanation": "'Oversee' means 'supervise'. 'Overlook' means to fail to notice, 'retire' means to stop working, and 'withdraw' means to take back."
   },
   {
     "id": "p5-2934",
@@ -148,12 +148,12 @@
     "choices": [
       "exceeded",
       "excluded",
-      "exempted",
+      "reached",
       "expanded"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Exceed a target' means 'go beyond it'. 'Excluded' and 'exempted' mean leave out, and 'expanded' does not fit with 'target'."
+    "explanation": "'Exceed a target' means 'go beyond it'. 'Excluded' means left out, 'reached' would not allow 'by fifteen percent', and 'expanded' does not fit with 'target'."
   },
   {
     "id": "p5-2776",
@@ -185,14 +185,14 @@
     "id": "p5-3006",
     "sentence": "A recent survey ___ that most customers prefer to book online.",
     "choices": [
-      "proposes",
-      "pretends",
+      "admires",
       "assumes",
+      "recommends",
       "indicates"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "'Indicates' means 'shows'. A survey cannot propose or pretend, and 'assumes' would mean it did not check the facts."
+    "explanation": "'Indicates' means 'shows'. A survey shows what customers prefer; it cannot admire or recommend a preference, and 'assumes' would mean it did not check the facts."
   },
   {
     "id": "p5-1273",
@@ -264,26 +264,26 @@
     "sentence": "After a long debate, the committee finally reached a ___.",
     "choices": [
       "consequence",
-      "consent",
-      "construction",
+      "majority",
+      "timetable",
       "consensus"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "A 'consensus' is a general agreement. You 'reach' a consensus, but not a consequence or a construction."
+    "explanation": "A 'consensus' is a general agreement. You reach a consensus, but not a consequence, a majority or a timetable."
   },
   {
     "id": "p5-3010",
     "sentence": "Every employee receives a performance ___ twice a year.",
     "choices": [
       "approval",
-      "appliance",
+      "assignment",
       "appraisal",
-      "appointment"
+      "vacancy"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "A 'performance appraisal' is a formal evaluation of work. The other nouns do not collocate with 'performance'."
+    "explanation": "A 'performance appraisal' is a formal evaluation of work. The other nouns do not collocate with 'performance' in this sense."
   },
   {
     "id": "p5-3011",
@@ -380,10 +380,10 @@
     "id": "p5-3014",
     "sentence": "A good manager knows when to ___ tasks to members of the team.",
     "choices": [
-      "delight",
-      "deliver",
+      "decorate",
+      "release",
       "delegate",
-      "delay"
+      "withdraw"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
@@ -421,12 +421,12 @@
     "choices": [
       "prototype",
       "protocol",
-      "prospect",
-      "provision"
+      "warranty",
+      "prescription"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "A 'prototype' is a first model of a product. A protocol is a set of rules, and the others do not fit."
+    "explanation": "A 'prototype' is a first model of a product. A protocol is a set of rules, a warranty is a guarantee, and a prescription is a medical document."
   },
   {
     "id": "p5-2329",
@@ -487,7 +487,7 @@
       "furnish",
       "accommodate",
       "supervise",
-      "nominate"
+      "congratulate"
     ],
     "answerIndex": 1,
     "category": "vocabulary",

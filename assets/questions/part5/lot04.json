@@ -107,14 +107,14 @@
     "id": "p5-3058",
     "sentence": "The first ___ of spare parts will leave the warehouse on Monday.",
     "choices": [
-      "consignment",
-      "conversion",
-      "constraint",
-      "consequence"
+      "shipment",
+      "invoice",
+      "contract",
+      "vacancy"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "A 'consignment' is a batch of goods being sent. The other nouns do not describe goods."
+    "explanation": "A 'shipment' is a batch of goods being sent. An invoice, a contract and a vacancy cannot leave a warehouse."
   },
   {
     "id": "p5-1330",
@@ -173,9 +173,9 @@
     "sentence": "Retailers often work on a small profit ___, sometimes less than five percent.",
     "choices": [
       "marker",
-      "mark",
+      "budget",
       "margin",
-      "march"
+      "salary"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
@@ -188,11 +188,11 @@
       "substitute",
       "succeed",
       "suggest",
-      "surrender"
+      "participate"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Substitute for' means 'take someone's place'. 'Succeed' takes a direct object, and the others do not fit."
+    "explanation": "'Substitute for' means 'take someone's place'. The other verbs do not take 'for' with this meaning."
   },
   {
     "id": "p5-3062",
@@ -498,13 +498,13 @@
     "sentence": "Thanks to the new software, errors have fallen by a ___ amount.",
     "choices": [
       "conscious",
-      "continuous",
+      "cautious",
       "considerable",
-      "content"
+      "fortunate"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "'Considerable' means 'large'. 'Considerate' means thoughtful toward others, and the other adjectives do not describe a size."
+    "explanation": "'Considerable' means 'large'. 'Conscious' means aware, 'cautious' means careful, and 'fortunate' means lucky, so none describes a size."
   },
   {
     "id": "p5-2407",

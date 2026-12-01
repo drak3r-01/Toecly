@@ -30,13 +30,13 @@
     "sentence": "The flight was ___, so several passengers were offered a later departure.",
     "choices": [
       "overdrawn",
-      "overruled",
+      "outdated",
       "overbooked",
-      "overdone"
+      "insured"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "'Overbooked' means 'more tickets were sold than seats'. 'Overdrawn' refers to a bank account, and the others do not fit."
+    "explanation": "'Overbooked' means 'more tickets were sold than seats'. 'Overdrawn' refers to a bank account, and 'outdated' and 'insured' do not fit."
   },
   {
     "id": "p5-3210",
@@ -70,8 +70,8 @@
     "choices": [
       "subscriber",
       "subsidiary",
-      "substitute",
-      "subordinate"
+      "pension",
+      "slogan"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
@@ -264,9 +264,9 @@
     "sentence": "The ___ line was shut down for two days after the power failure.",
     "choices": [
       "assistance",
-      "assessment",
+      "allowance",
       "assembly",
-      "assumption"
+      "pension"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
@@ -380,10 +380,10 @@
     "id": "p5-3224",
     "sentence": "Only ___ staff are allowed to enter the laboratory.",
     "choices": [
-      "authentic",
+      "genuine",
       "authorised",
-      "automatic",
-      "accurate"
+      "ambitious",
+      "unqualified"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
@@ -420,9 +420,9 @@
     "sentence": "The seminar will ___ with a question-and-answer session.",
     "choices": [
       "conduct",
-      "confirm",
+      "depart",
       "conclude",
-      "contain"
+      "participate"
     ],
     "answerIndex": 2,
     "category": "vocabulary",

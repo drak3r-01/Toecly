@@ -105,16 +105,16 @@
   },
   {
     "id": "p5-3154",
-    "sentence": "The firm's strategy is to ___ its competitors by offering lower prices.",
+    "sentence": "The firm's strategy is to ___ customers by offering lower prices.",
     "choices": [
-      "undercut",
-      "undergo",
-      "undertake",
-      "underline"
+      "attract",
+      "distract",
+      "evaluate",
+      "involve"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Undercut' means 'sell at a lower price than rivals'. The other verbs do not take 'competitors' in this sense."
+    "explanation": "'Attract customers' means 'make them want to buy'. The other verbs do not fit with lower prices."
   },
   {
     "id": "p5-1334",
@@ -147,9 +147,9 @@
     "sentence": "Thank you for your ___ response to my inquiry.",
     "choices": [
       "timid",
-      "tiring",
+      "passive",
       "timely",
-      "timeless"
+      "scarce"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
@@ -277,13 +277,13 @@
     "sentence": "The store closes for a day each year to count its ___.",
     "choices": [
       "debts",
-      "holidays",
+      "anniversaries",
       "inventory",
       "routes"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "'Inventory' is the stock of goods a business holds. You do not count debts, holidays or routes in a store this way."
+    "explanation": "'Inventory' is the stock of goods a business holds. You do not count debts, anniversaries or routes in a store this way."
   },
   {
     "id": "p5-2272",
@@ -407,13 +407,13 @@
     "sentence": "Please ___ the brochure carefully for spelling mistakes before it goes to print.",
     "choices": [
       "rehearse",
-      "reorder",
+      "reconfigure",
       "reload",
       "proofread"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "'Proofread' means 'check a text for errors'. You rehearse a speech, reorder goods, and reload software."
+    "explanation": "'Proofread' means 'check a text for errors'. You rehearse a speech, reconfigure a system, and reload software."
   },
   {
     "id": "p5-2551",
@@ -447,8 +447,8 @@
     "choices": [
       "protective",
       "protected",
-      "protracted",
-      "prospective"
+      "stylish",
+      "fashionable"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
@@ -459,9 +459,9 @@
     "sentence": "The ___ department makes sure everyone is paid on the last working day of the month.",
     "choices": [
       "payoff",
-      "paycheck",
+      "sales",
       "payroll",
-      "payback"
+      "marketing"
     ],
     "answerIndex": 2,
     "category": "vocabulary",

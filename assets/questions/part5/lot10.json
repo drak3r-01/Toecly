@@ -43,13 +43,13 @@
     "sentence": "The sudden ___ in oil prices surprised even experienced analysts.",
     "choices": [
       "surplus",
-      "surface",
+      "scale",
       "surge",
-      "scale"
+      "shipment"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "A 'surge' is a sudden increase. A surplus is an excess, and 'surface' and 'surgery' do not fit with prices."
+    "explanation": "A 'surge' is a sudden increase. A surplus is an excess, a scale is a range, and a shipment is a delivery of goods, so none describes a change in prices."
   },
   {
     "id": "p5-2475",
@@ -162,7 +162,7 @@
       "goal",
       "aim",
       "target",
-      "mark"
+      "objective"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
@@ -199,13 +199,13 @@
     "sentence": "The presentation was ___ by a fire drill.",
     "choices": [
       "introduced",
-      "intended",
-      "invited",
+      "approved",
+      "reconsidered",
       "interrupted"
     ],
     "answerIndex": 3,
     "category": "vocabulary",
-    "explanation": "'Interrupted' means 'stopped for a time'. A presentation interpreted or introduced by a drill does not make sense."
+    "explanation": "'Interrupted' means 'stopped for a time'. A presentation cannot be introduced, approved or reconsidered by a fire drill."
   },
   {
     "id": "p5-2918",
@@ -420,9 +420,9 @@
     "sentence": "Her ___ in international logistics made her the obvious choice to lead the team.",
     "choices": [
       "expense",
-      "exposure",
+      "pressure",
       "expertise",
-      "expectation"
+      "distance"
     ],
     "answerIndex": 2,
     "category": "vocabulary",

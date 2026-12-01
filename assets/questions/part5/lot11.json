@@ -5,12 +5,12 @@
     "choices": [
       "distribute",
       "describe",
-      "depart",
+      "demonstrate",
       "delegate"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Distribute' means 'give out to many people'. 'Describe' and 'delegate' do not take 'leaflets' in this sense, and 'depart' does not take an object."
+    "explanation": "'Distribute' means 'give out to many people'. 'Describe', 'delegate' and 'demonstrate' do not take 'leaflets to every household' in this sense."
   },
   {
     "id": "p5-3189",
@@ -18,8 +18,8 @@
     "choices": [
       "streamline",
       "stretch",
-      "strengthen",
-      "straighten"
+      "reverse",
+      "duplicate"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
@@ -43,13 +43,13 @@
     "sentence": "The printer promises a two-day ___ on all standard orders.",
     "choices": [
       "turnover",
-      "turnout",
+      "brochure",
       "turnaround",
-      "turning"
+      "specification"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "'Turnaround' is the time needed to complete an order. Turnover is sales or staff leaving, and turnout is attendance."
+    "explanation": "'Turnaround' is the time needed to complete an order. Turnover is sales or staff leaving, a brochure is a leaflet, and a specification is a detailed description."
   },
   {
     "id": "p5-1357",
@@ -174,12 +174,12 @@
     "choices": [
       "rumour",
       "malfunction",
-      "shortage",
-      "complaint"
+      "anniversary",
+      "disagreement"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "A 'malfunction' is a failure of a machine. A rumour, a shortage or a complaint is not something that happens in a printer."
+    "explanation": "A 'malfunction' is a failure of a machine. A rumour, an anniversary or a disagreement is not something that happens in a printer."
   },
   {
     "id": "p5-2492",
@@ -265,12 +265,12 @@
     "choices": [
       "impeccable",
       "impartial",
-      "impatient",
-      "imperative"
+      "ordinary",
+      "unprofessional"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Impeccable' means 'perfect'. The other adjectives do not describe good service."
+    "explanation": "'Impeccable' means 'perfect'. The other adjectives do not describe praiseworthy service."
   },
   {
     "id": "p5-2207",
@@ -341,7 +341,7 @@
     "id": "p5-3199",
     "sentence": "Passengers with ___ tickets can change their flight at no extra charge.",
     "choices": [
-      "elastic",
+      "adjustable",
       "flexible",
       "fluid",
       "soft"
@@ -485,9 +485,9 @@
     "sentence": "All new staff sign a ___ agreement to protect client information.",
     "choices": [
       "confidentiality",
-      "confrontation",
-      "confidence",
-      "conference"
+      "negotiation",
+      "conference",
+      "insurance"
     ],
     "answerIndex": 0,
     "category": "vocabulary",

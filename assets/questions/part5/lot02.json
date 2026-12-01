@@ -118,16 +118,16 @@
   },
   {
     "id": "p5-3023",
-    "sentence": "A copy of the minutes will be sent to ___ attended the meeting.",
+    "sentence": "The firm is accustomed ___ tight deadlines from its largest clients.",
     "choices": [
-      "whomever",
-      "whoever",
-      "who",
-      "which"
+      "with",
+      "for",
+      "to",
+      "at"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "category": "grammar",
-    "explanation": "'Whoever' works as both the object of 'to' and the subject of 'attended'. 'Whomever' is the wrong case, and 'who' needs a noun before it."
+    "explanation": "'Be accustomed to' is the fixed phrase meaning 'used to'. The other prepositions do not form it."
   },
   {
     "id": "p5-2639",
@@ -211,27 +211,27 @@
     "id": "p5-3027",
     "sentence": "The project suffered a serious ___ when the main supplier went bankrupt.",
     "choices": [
-      "setting",
-      "setback",
       "settlement",
-      "setup"
+      "setback",
+      "upturn",
+      "landmark"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "A 'setback' is a problem that delays progress. A settlement is an agreement, and the other nouns do not fit."
+    "explanation": "A 'setback' is a problem that delays progress. A settlement is an agreement, an upturn is an improvement, and a landmark is a notable place."
   },
   {
     "id": "p5-3028",
     "sentence": "Several firms have ___ their head offices to cheaper cities.",
     "choices": [
       "recalled",
-      "retired",
+      "redecorated",
       "relocated",
       "reserved"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "'Relocate' means 'move to a new place'. 'Recalled', 'retired' and 'reserved' do not describe moving an office."
+    "explanation": "'Relocate' means 'move to a new place'. 'Recalled', 'redecorated' and 'reserved' do not describe moving an office."
   },
   {
     "id": "p5-1749",
@@ -292,11 +292,11 @@
       "unavailable",
       "unreliable",
       "unable",
-      "unlimited"
+      "expensive"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
-    "explanation": "'Unavailable' means 'not in stock'. 'Unreliable' and 'unlimited' do not fit, and 'unable' describes people."
+    "explanation": "'Unavailable' means 'not in stock'. 'Unreliable' and 'expensive' do not fit an apology about an order, and 'unable' describes people."
   },
   {
     "id": "p5-2510",
@@ -316,8 +316,8 @@
     "sentence": "Many firms ___ their customer support to overseas call centres.",
     "choices": [
       "outweigh",
-      "outlast",
-      "outsmart",
+      "reduce",
+      "undervalue",
       "outsource"
     ],
     "answerIndex": 3,

@@ -329,26 +329,26 @@
     "sentence": "Customers may return any item with a manufacturing ___ within a year.",
     "choices": [
       "deficit",
-      "default",
+      "label",
       "defect",
-      "debt"
+      "invoice"
     ],
     "answerIndex": 2,
     "category": "vocabulary",
-    "explanation": "A 'manufacturing defect' is a fault in a product. A deficit and a debt are financial terms, and a default is a failure to pay."
+    "explanation": "A 'manufacturing defect' is a fault in a product. A deficit is a shortfall of money, and a label and an invoice are not faults."
   },
   {
     "id": "p5-3048",
-    "sentence": "Only after the figures were checked ___ the report released.",
+    "sentence": "The report will be released ___ the figures have been checked.",
     "choices": [
-      "was",
-      "did",
-      "has",
-      "were"
+      "once",
+      "unless",
+      "although",
+      "whereas"
     ],
     "answerIndex": 0,
     "category": "grammar",
-    "explanation": "'Only after' at the start of the sentence requires inversion, and the passive past needs 'was' with a singular subject."
+    "explanation": "'Once' means 'as soon as' and takes a present perfect for a future event. The other connectors express condition or contrast."
   },
   {
     "id": "p5-3049",
@@ -393,14 +393,14 @@
     "id": "p5-3050",
     "sentence": "The firm will ___ a full review of its safety procedures.",
     "choices": [
-      "underline",
-      "undertake",
-      "undermine",
-      "underwrite"
+      "entertain",
+      "conduct",
+      "reside",
+      "exhibit"
     ],
     "answerIndex": 1,
     "category": "vocabulary",
-    "explanation": "'Undertake a review' means 'carry one out'. The other verbs do not collocate with 'review'."
+    "explanation": "'Conduct a review' means 'carry one out'. The other verbs do not collocate with 'review'."
   },
   {
     "id": "p5-3051",
@@ -433,9 +433,9 @@
     "sentence": "The order was ___ from the warehouse on Tuesday and should arrive by Friday.",
     "choices": [
       "dispatched",
-      "dismissed",
-      "distracted",
-      "declared"
+      "promoted",
+      "disappointed",
+      "recruited"
     ],
     "answerIndex": 0,
     "category": "vocabulary",
