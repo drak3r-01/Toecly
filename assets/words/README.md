@@ -28,14 +28,14 @@ file to this folder is enough, no need to touch `pubspec.yaml`.
 
 ## Generation guidelines
 
-- TOEIC level: business and workplace vocabulary (finance, contracts, HR, logistics, meetings),
-  upper-intermediate to C1. No everyday basics.
+- TOEIC level: frequent business and workplace vocabulary (office, HR, orders, travel, meetings,
+  finance basics), mostly B1/B2. No rare, legal or niche jargon: prefer words seen often in
+  Parts 5 to 7 (and common phrases and connectors) over uncommon ones.
 - Each word is useful in Parts 5 to 7 (collocations, word families, connectors).
 - Do not reuse an existing `id` or an existing `word`.
 - The `definition` never contains the word itself, not even in brackets or in another form
   (no "comply ... (comply with)"). Explain the meaning with other words.
 - Spelling is British (`fulfil`, `authorise`, `licence`, `endeavour`), in words and examples.
-- Avoid words too basic for C1 (`invoice`, `pending`, `premises`, `redundant` were replaced).
 - Include connectors, phrases and word forms that appear in Parts 5 to 7, not only nouns.
 
 Validate with `dart run tool/validate_words.dart` (also run by the CI).
