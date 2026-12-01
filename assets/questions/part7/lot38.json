@@ -109,16 +109,16 @@
         "explanation": "Ms. Okonkwo begins by saying she is claiming 'the reduction announced in your notice'."
       },
       {
-        "prompt": "How much rent reduction should Ms. Okonkwo receive?",
+        "prompt": "For how many weeks can Ms. Okonkwo claim a reduction?",
         "category": "detail",
         "choices": [
-          "144 euros",
-          "48 euros",
-          "96 euros",
-          "288 euros"
+          "One week",
+          "Three weeks",
+          "Two weeks",
+          "Four weeks"
         ],
         "answerIndex": 2,
-        "explanation": "The works lasted three full weeks (6-10, 13-17 and 20-24 October). She was away for the second, so two weeks qualify: 2 x 5 percent of 960 = 96 euros."
+        "explanation": "The works covered three full weeks, but she was away from 13 to 19 October, and tenants away for a full week are not eligible for that week. Two weeks remain."
       },
       {
         "prompt": "Why does Ms. Okonkwo mention her holiday?",
@@ -227,16 +227,16 @@
         "explanation": "To subsidise a transport pass is to help pay for it."
       },
       {
-        "prompt": "How much extra pay would Ms. Gil receive in the first year if she transferred?",
+        "prompt": "For how long would Ms. Gil receive the location premium if she transferred?",
         "category": "detail",
         "choices": [
-          "156 euros",
-          "1,872 euros",
-          "936 euros",
-          "3,744 euros"
+          "For the first six months",
+          "For the first twelve months",
+          "Until she receives a raise",
+          "For as long as she stays"
         ],
         "answerIndex": 1,
-        "explanation": "The premium is 6 percent of 2,600 = 156 euros per month, for twelve months: 156 x 12 = 1,872 euros."
+        "explanation": "The memo says staff who transfer receive the premium 'for twelve months'."
       }
     ]
   },
@@ -350,16 +350,16 @@
         "explanation": "She expects fourteen participants; Room 2 takes up to 12, whereas Room 3 takes up to 20."
       },
       {
-        "prompt": "How much must Ms. Santos pay on the day of booking?",
+        "prompt": "What is the hourly rate of Room 3 for someone who is not a library member?",
         "category": "detail",
         "choices": [
-          "156 euros",
-          "245 euros",
-          "195 euros",
-          "206 euros"
+          "52 euros",
+          "65 euros",
+          "40 euros",
+          "50 euros"
         ],
-        "answerIndex": 3,
-        "explanation": "Three hours at 65 euros = 195 euros, less the 20 percent member discount = 156 euros. Adding the 50-euro deposit gives 206 euros."
+        "answerIndex": 1,
+        "explanation": "The notice lists Room 3 at 65 euros per hour; the 20 percent discount is for library members only."
       },
       {
         "prompt": "What is implied about the 50-euro deposit?",

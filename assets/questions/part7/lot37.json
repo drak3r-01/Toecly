@@ -191,16 +191,16 @@
         "explanation": "She praises the lunch but says the invoice charges for 60 guests although 48 attended, and asks for it to be corrected."
       },
       {
-        "prompt": "What is the balance that Lindqvist Consulting must now pay?",
+        "prompt": "What share of the buffet price is credited for each absent guest?",
         "category": "detail",
         "choices": [
-          "1,408.50 euros",
-          "1,566.90 euros",
-          "1,422.90 euros",
-          "1,250.10 euros"
+          "The full price",
+          "Half of it",
+          "A quarter of it",
+          "Nothing at all"
         ],
-        "answerIndex": 0,
-        "explanation": "Credit: 12 x 24.00 x 0.5 = 144.00, so the new subtotal is 1,735.00. Service charge: 173.50. Total: 1,908.50. Less the 500.00 deposit: 1,408.50. 1,566.90 is the original balance; 1,422.90 forgets to recalculate the service charge; 1,250.10 would be a full credit."
+        "answerIndex": 1,
+        "explanation": "Mr. Menon says reductions notified three to six days before the event are credited 'at half the buffet price', and the call came four days before."
       },
       {
         "prompt": "Why does Ms. Aalto not receive a full credit for the absent guests?",
@@ -280,16 +280,16 @@
         "explanation": "The page responds point by point to Ms. W.'s review, apologises, and describes a refund."
       },
       {
-        "prompt": "How much will Ms. W. be refunded?",
+        "prompt": "What does the hotel admit it should have done during the stay?",
         "category": "detail",
         "choices": [
-          "108 euros",
-          "216 euros",
-          "162 euros",
-          "54 euros"
+          "Repaired the compressor on the same day",
+          "Offered the guest a free breakfast",
+          "Moved the guest to another room",
+          "Contacted the engineer from Germany"
         ],
         "answerIndex": 2,
-        "explanation": "The fault began on the second night and was not repaired until the morning of departure, so three nights (2, 3 and 4) were affected: 3 x 180 x 0.30 = 162 euros."
+        "explanation": "The response says 'we should have moved you to another room', as three rooms were vacant. The compressor had to be shipped from Germany, so it could not be repaired at once."
       },
       {
         "prompt": "What does the response suggest about Ms. W.'s stay?",

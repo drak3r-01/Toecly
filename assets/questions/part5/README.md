@@ -31,9 +31,9 @@ verb tense, meaning of a word.
 Shared rules: [docs/QUESTION_FORMAT.md](../../../docs/QUESTION_FORMAT.md).
 Validate with `dart run tool/validate_questions.dart`.
 
-## Generation guidelines (C1 level, no bias)
+## Generation guidelines (realistic TOEIC level mix, no bias)
 
-Target: **C1**, the real TOEIC level. No B1 or B2 basics (e.g. `their`/`them`, common prepositions, simple passive).
+Target: a realistic TOEIC mix, **A2 to C1, mostly B1 and B2**; at most about 15% C1. Use everyday workplace sentences and common vocabulary. No niche words, no convoluted sentence structures.
 
 **What to test**: subjunctive after verbs of request, inversion, participles and reduced clauses, complex connectors (*notwithstanding*, *provided that*, *in lieu of*, *given that*), word forms (noun / adjective / adverb derivation), business collocations, fixed phrasal verbs and prepositions.
 

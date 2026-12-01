@@ -20,16 +20,16 @@
     ],
     "questions": [
       {
-        "prompt": "What is the total price of the order from the preferred supplier?",
+        "prompt": "How many quotations has Ms. Dube obtained in total?",
         "category": "detail",
         "choices": [
-          "6,348 euros",
-          "6,900 euros",
-          "7,140 euros",
-          "1,058 euros"
+          "Three",
+          "Two",
+          "Six",
+          "Eight"
         ],
         "answerIndex": 0,
-        "explanation": "Six laptops at 1,150 euros = 6,900; less 8 percent (552) = 6,348 euros. The other figures are the undiscounted price, the total from Computa, and the price of a single discounted laptop."
+        "explanation": "She has the supplier's own offer plus two further quotations, which matches the three suppliers on the form and the memo's requirement."
       },
       {
         "prompt": "Whose approval does the purchase require?",
@@ -179,16 +179,16 @@
     ],
     "questions": [
       {
-        "prompt": "How many extra kilometres will Ms. Brandt be charged for?",
-        "category": "detail",
+        "prompt": "For how many days will Ms. Brandt be charged?",
+        "category": "inference",
         "choices": [
-          "260 kilometres",
-          "200 kilometres",
-          "860 kilometres",
-          "60 kilometres"
+          "Two days",
+          "Three days",
+          "Five days",
+          "Four days"
         ],
         "answerIndex": 3,
-        "explanation": "Four days are charged (three days plus the late day), giving an allowance of 4 x 200 = 800 kilometres; she drove 860, so 60 extra kilometres are charged."
+        "explanation": "She keeps the car three days, but returns it at 10:40 instead of 9:00, more than an hour late, so a full extra day is charged."
       },
       {
         "prompt": "Why will Ms. Brandt pay a late return charge?",
@@ -203,16 +203,16 @@
         "explanation": "The car was due back at 9:00 and returned at 10:40, which is more than one hour late, so an extra day is charged."
       },
       {
-        "prompt": "What is the total amount on the final invoice?",
+        "prompt": "Which charge on the invoice applies because Ms. Brandt's husband is 23?",
         "category": "detail",
         "choices": [
-          "393.00 euros",
-          "343.00 euros",
-          "311.00 euros",
-          "283.00 euros"
+          "The additional driver charge",
+          "The young driver surcharge",
+          "The cross-border fee",
+          "The refuelling charge"
         ],
         "answerIndex": 1,
-        "explanation": "Four days are charged (three plus one late day): car 4 x 42 = 168; insurance 4 x 12 = 48; additional driver 4 x 8 = 32; child seat 4 x 5 = 20; young driver surcharge 4 x 15 = 60; extra kilometres 60 x 0.25 = 15. Total: 343.00 euros."
+        "explanation": "Drivers under 25 pay the young driver surcharge. The additional driver charge applies to him too, but it does not depend on his age."
       },
       {
         "prompt": "What is NOT true of the rental terms?",
@@ -268,16 +268,16 @@
         "explanation": "He says the fines on his account are 'incorrect' and asks the library to check and adjust them."
       },
       {
-        "prompt": "How much should Mr. Lindqvist pay for each book?",
+        "prompt": "What is the maximum fine for one overdue book?",
         "category": "detail",
         "choices": [
-          "5.75 euros",
-          "3.50 euros",
-          "2.25 euros",
-          "10 euros"
+          "5 euros",
+          "17.25 euros",
+          "10 euros",
+          "25 cents"
         ],
         "answerIndex": 2,
-        "explanation": "The books were due on 20 February and returned on 15 March, 23 days later. 14 of those days (1 to 14 March) were closure days, leaving 9 days of fines: 9 x 0.25 = 2.25 euros."
+        "explanation": "The notice says fines are charged at 25 cents per day, up to a maximum of 10 euros per item."
       },
       {
         "prompt": "How were the fines on his account apparently calculated?",

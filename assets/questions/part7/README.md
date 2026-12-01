@@ -46,9 +46,9 @@ use `"choices": ["[A]", "[B]", "[C]", "[D]"]` and `"category": "sentence_inserti
 Shared rules: [docs/QUESTION_FORMAT.md](../../../docs/QUESTION_FORMAT.md).
 Validate with `dart run tool/validate_questions.dart`.
 
-## Generation guidelines (C1 level, no bias)
+## Generation guidelines (realistic TOEIC level mix, no bias)
 
-Target: **C1**, the real TOEIC level. Dense, realistic texts (articles, notices, e-mails, reports, reviews, product sheets).
+Target: a realistic TOEIC mix, **A2 to C1, mostly B1 and B2**; at most about 15% C1. Realistic texts (articles, notices, e-mails, reports, reviews, product sheets).
 
 **Text length**: single document 150 to 250 words; multiple documents 300 to 400 words in total. Single document: 2 to 4 questions. Multiple documents: exactly 5 questions, at least one requiring all the documents and at least two requiring a cross-reference between two documents.
 
@@ -62,7 +62,7 @@ Target: **C1**, the real TOEIC level. Dense, realistic texts (articles, notices,
 5. For main idea: distractors are partial topics of the text; the correct answer covers the whole.
 6. Position: spread A, B, C, D at about 25% in each lot.
 
-**Calculations**: give every amount and detail needed in the text, and check each result.
+**Calculations**: keep them simple. Finding a figure across several documents is fine; heavy arithmetic is not. At most one operation (one addition, one subtraction, or one simple percentage of a round number), with every amount given in the text. No chained percentages, no multi-step totals, no percentage differences. Prefer asking for the amount, rule, date or condition itself.
 
 **Explanation** (English): quote the sentence or documents that justify the answer, and say why the others fail.
 

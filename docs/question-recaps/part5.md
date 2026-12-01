@@ -1,7 +1,7 @@
 # Recap: corrections and level for Part 5 (Incomplete Sentences)
 
 ## Target level
-- B2+ to C1, the real TOEIC level. No B1 items and no simple sentences.
+- Realistic TOEIC mix, A2 to C1 (mostly B1/B2), no niche words or convoluted sentences (guideline updated 2026-12-01; the existing bank was written to a higher target).
 - No item should be solvable by memorizing a basic rule.
 
 ## Problems in the previous B1 corpus

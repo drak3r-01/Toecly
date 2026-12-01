@@ -32,16 +32,16 @@
         "explanation": "She wants to register herself and Pedro Vidal for the Standard Spanish course and asks the school to confirm what each of them will pay."
       },
       {
-        "prompt": "How much will Mr. Vidal pay in total?",
+        "prompt": "What must students who have studied the language before take?",
         "category": "detail",
         "choices": [
-          "413 euros",
-          "434 euros",
-          "455 euros",
-          "378 euros"
+          "A written entrance exam",
+          "A free placement test",
+          "A materials workshop",
+          "An intensive weekend"
         ],
         "answerIndex": 1,
-        "explanation": "He pays after 31 August, so only the group discount (5 percent) applies: 420 x 0.95 = 399, plus the 35-euro materials fee = 434 euros."
+        "explanation": "The ad says a free placement test is required for all students who have studied the language before."
       },
       {
         "prompt": "Why does Mr. Vidal not receive the larger reduction that Ms. Almeida obtains?",
@@ -415,16 +415,16 @@
     ],
     "questions": [
       {
-        "prompt": "How much will Mr. Lindgren receive from the insurer?",
+        "prompt": "When will the payment be made?",
         "category": "detail",
         "choices": [
-          "2,350 euros",
-          "2,100 euros",
-          "2,277 euros",
-          "2,280 euros"
+          "Within thirty working days",
+          "Within ten working days",
+          "Within three working days",
+          "Before the survey visit"
         ],
         "answerIndex": 1,
-        "explanation": "Eligible costs are 2,530 - 180 (cleaning) = 2,350 euros. The excess is the greater of 250 and 10 percent (235), so 250. The payment is 2,350 - 250 = 2,100 euros."
+        "explanation": "The letter says payment will be made within ten working days of the date of the letter."
       },
       {
         "prompt": "Why is the cleaning cost not reimbursed?",
