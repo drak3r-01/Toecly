@@ -1,0 +1,48 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/bricolage-grotesque';
+@import '@fontsource-variable/figtree';
+
+/* Same palette as the app (lib/app/theme/brand_colors.dart). */
+@theme {
+	--color-cream: #fff8ee;
+	--color-peach: #ffe3c4;
+	--color-cocoa: #241810;
+	--color-cocoa-raised: #33241a;
+	--color-sun: #ffc53d;
+	--color-amber: #ffa62b;
+	--color-orange: #f2780c;
+	--color-coral: #ff6b5e;
+	--color-teal: #2bb5a0;
+
+	--font-display: 'Bricolage Grotesque Variable', ui-sans-serif, system-ui, sans-serif;
+	--font-body: 'Figtree Variable', ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+	background-color: var(--color-cream);
+	color: var(--color-cocoa);
+	font-family: var(--font-body);
+	scroll-behavior: auto;
+}
+
+/* Lenis needs these rules to take over the scroll. */
+html.lenis,
+html.lenis body {
+	height: auto;
+}
+.lenis.lenis-smooth {
+	scroll-behavior: auto !important;
+}
+
+h1,
+h2,
+h3 {
+	font-family: var(--font-display);
+	letter-spacing: -0.02em;
+}
+
+:focus-visible {
+	outline: 3px solid var(--color-orange);
+	outline-offset: 3px;
+	border-radius: 0.5rem;
+}
