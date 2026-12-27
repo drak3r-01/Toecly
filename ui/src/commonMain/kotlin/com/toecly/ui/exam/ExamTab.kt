@@ -30,6 +30,7 @@ import com.toecly.ui.components.LeafButton
 import com.toecly.ui.components.LeafCard
 import com.toecly.ui.components.ResultBranch
 import com.toecly.ui.components.skin
+import com.toecly.ui.components.sprout
 import com.toecly.ui.designsystem.ChameleonSkin
 import com.toecly.ui.designsystem.ToeclyTheme
 import com.toecly.ui.strings.LocalStrings
@@ -67,7 +68,7 @@ fun ExamTab(
             ResultBranch(isGood = false, mascot, Modifier.padding(bottom = 42.dp))
         }
         val content = Modifier.widthIn(max = 640.dp).fillMaxWidth().padding(horizontal = 16.dp)
-        LeafCard(content, gap = 12.dp) {
+        LeafCard(Modifier.sprout(2).then(content), gap = 12.dp) {
             for (part in ToeicPart.entries) {
                 Row(horizontalArrangement = Arrangement.spacedBy(14.dp), verticalAlignment = Alignment.CenterVertically) {
                     ChameleonTile(part.skin)
@@ -79,7 +80,7 @@ fun ExamTab(
                 }
             }
         }
-        Column(content.padding(bottom = 16.dp), Arrangement.spacedBy(4.dp)) {
+        Column(Modifier.sprout(4).then(content).padding(bottom = 16.dp), Arrangement.spacedBy(4.dp)) {
             LeafButton(if (hasSavedExam) strings.resumeExam else strings.startExam, if (hasSavedExam) onResume else onStart, Modifier.fillMaxWidth())
             if (hasSavedExam) LeafButton(strings.abandon, { askToDiscard = true }, Modifier.fillMaxWidth(), ButtonKind.Destructive)
         }

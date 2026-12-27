@@ -66,7 +66,7 @@ fun QuizScreen(
             onLeave,
         )
         is QuizState.Running ->
-            if (state.session.isFinished) QuizSummary(state.session, onLeave)
+            if (state.session.isFinished) QuizSummary(state.session, remember { core.progress.overview() }, onLeave)
             else RunningQuiz(model, state.session, settings, feedback, onLeave)
     }
 }
@@ -87,7 +87,7 @@ private fun RunningQuiz(model: QuizViewModel, session: QuizSession, settings: Se
             session.questionCount,
             close,
             sessionSkin(session.exercise.part, settings.mascot.skin),
-            mood = if (session.isAnswered && isRight) ChameleonMood.Happy else ChameleonMood.Calm,
+            mood = if (!session.isAnswered) ChameleonMood.Calm else if (isRight) ChameleonMood.Happy else ChameleonMood.Sad,
         ) { if (settings.practiceTimer) ElapsedTime(model.start) }
 
         ExercisePane(
@@ -97,6 +97,7 @@ private fun RunningQuiz(model: QuizViewModel, session: QuizSession, settings: Se
             settings.mascot.skin,
             isRevealed = { it.id in session.answers },
             answer,
+            rightInARow = session.rightInARow,
         ) { isAttached ->
             AnimatedVisibility(session.isAnswered, enter = expandVertically(ToeclyMotion.enter()), exit = ExitTransition.None) {
                 FeedbackPanel(
@@ -106,6 +107,7 @@ private fun RunningQuiz(model: QuizViewModel, session: QuizSession, settings: Se
                     // As a card it stands off the edges, except beside a document where the column has its own margins.
                     if (isAttached || session.exercise.documents.isNotEmpty()) Modifier
                     else Modifier.navigationBarsPadding().padding(start = 16.dp, end = 16.dp, bottom = 24.dp),
+                    session.rightInARow,
                     model.isFlagged,
                     model::toggleFlag,
                 ) {

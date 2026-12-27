@@ -1,5 +1,9 @@
 package com.toecly.ui.exercise
 
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.ScrollState
 import androidx.compose.foundation.background
 import androidx.compose.foundation.gestures.Orientation
 import androidx.compose.foundation.gestures.draggable
@@ -31,12 +35,18 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.layout.LayoutCoordinates
+import androidx.compose.ui.layout.onPlaced
 import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.layout.positionInRoot
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
@@ -50,15 +60,23 @@ import com.toecly.core.exercise.PART5_BLANK
 import com.toecly.core.exercise.Question
 import com.toecly.core.exercise.ToeicPart
 import com.toecly.ui.components.skin
+import com.toecly.ui.components.sprout
+import com.toecly.ui.designsystem.CANVAS_HEIGHT
+import com.toecly.ui.designsystem.CANVAS_WIDTH
+import com.toecly.ui.designsystem.CanvasPlace
 import com.toecly.ui.designsystem.Chameleon
 import com.toecly.ui.designsystem.ChameleonDefaults
 import com.toecly.ui.designsystem.ChameleonMood
+import com.toecly.ui.designsystem.ChameleonPose
 import com.toecly.ui.designsystem.ChameleonSkin
 import com.toecly.ui.designsystem.LeafShapes
+import com.toecly.ui.designsystem.LocalIsLively
+import com.toecly.ui.designsystem.MOUTH
 import com.toecly.ui.designsystem.ToeclyTheme
 import com.toecly.ui.platform.LocalPlatform
 import com.toecly.ui.strings.LocalStrings
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
 
 /** Skin of the chameleon during a session: the user's in Part 5, the part's otherwise. */
 internal fun sessionSkin(part: ToeicPart, mascot: ChameleonSkin) = if (part == ToeicPart.Part5) mascot else part.skin
@@ -70,6 +88,7 @@ private val SPLIT_WIDTH = 960.dp
  * with their question under them on a phone and beside them on a wide window.
  *
  * @param isRevealed whether the right answer of a question may be shown.
+ * @param rightInARow how good the last answers were, for the chameleon to show it.
  * @param panel what comes under the answers: the correction, or the exam buttons. Its parameter tells
  * whether it is attached to the bottom of the screen.
  */
@@ -82,10 +101,12 @@ internal fun ExercisePane(
     isRevealed: (Question) -> Boolean,
     onAnswer: (Int) -> Unit,
     modifier: Modifier = Modifier,
+    rightInARow: Int = 0,
     panel: @Composable (isAttached: Boolean) -> Unit,
 ) {
     val question = exercise.questions[questionIndex]
-    val view = QuestionView(question, answers[question.id], isRevealed(question), sessionSkin(exercise.part, mascot), onAnswer)
+    val places = remember(question.id) { arrayOfNulls<LayoutCoordinates>(question.choices.size) }
+    val view = QuestionView(question, answers[question.id], isRevealed(question), sessionSkin(exercise.part, mascot), rightInARow, places, onAnswer)
     BoxWithConstraints(modifier.fillMaxSize()) {
         val isLowScreen = maxWidth >= 600.dp && maxHeight < 480.dp // a phone on its side
         val documents: @Composable (PaddingValues, Modifier) -> Unit = { padding, paneModifier ->
@@ -105,6 +126,9 @@ private class QuestionView(
     val picked: Int?,
     val isCorrected: Boolean,
     val skin: ChameleonSkin,
+    val rightInARow: Int,
+    /** Where each answer is on screen, for the tongue to reach it. */
+    val places: Array<LayoutCoordinates?>,
     val onAnswer: (Int) -> Unit,
 ) {
     val isRight = picked == question.answerIndex
@@ -118,13 +142,13 @@ private fun SentenceLayout(view: QuestionView, isAttached: Boolean, panel: @Comp
     Column(Modifier.fillMaxSize(), horizontalAlignment = Alignment.CenterHorizontally) {
         BoxWithConstraints(Modifier.weight(1f).then(width)) {
             val height = maxHeight
-            key(view.question.id) {
-                Column(Modifier.verticalScroll(rememberScrollState()).heightIn(min = height)) {
-                    Sentence(view, Modifier.padding(start = 24.dp, end = 24.dp, top = 18.dp, bottom = 8.dp))
-                    ChameleonStage(view, Modifier.weight(1f).fillMaxWidth().offset(y = 6.dp).zIndex(1f), Alignment.BottomCenter)
-                    AnswerList(view.question, view.picked, view.isCorrected, view.onAnswer, Modifier.padding(horizontal = 16.dp))
-                    Spacer(Modifier.height(16.dp))
+            Column(Modifier.verticalScroll(rememberQuestionScroll(view)).heightIn(min = height)) {
+                key(view.question.id) { Sentence(view, Modifier.sprout().padding(start = 24.dp, end = 24.dp, top = 18.dp, bottom = 8.dp)) }
+                ChameleonStage(view, Modifier.weight(1f).fillMaxWidth().offset(y = 6.dp).zIndex(1f), Alignment.BottomCenter)
+                key(view.question.id) {
+                    AnswerList(view.question, view.picked, view.isCorrected, view.onAnswer, Modifier.padding(horizontal = 16.dp), onPlaced = view.places::set)
                 }
+                Spacer(Modifier.height(16.dp))
             }
         }
         Box(width) { panel(isAttached) }
@@ -147,29 +171,83 @@ private fun Sentence(view: QuestionView, modifier: Modifier) {
     }
 }
 
-/** The chameleon reacts to the answer. It leaves when there is no room, before any text is cut. */
+/** Each question starts at the top. */
+@Composable
+private fun rememberQuestionScroll(view: QuestionView) = remember(view.question.id) { ScrollState(0) }
+
+/**
+ * The chameleon walks in with the first question, and stays. It catches the right answer with its
+ * tongue, before it turns lime. It leaves when there is no room, before any text is cut.
+ */
 @Composable
 private fun ChameleonStage(view: QuestionView, modifier: Modifier, alignment: Alignment) {
-    var tongue by remember { mutableFloatStateOf(0f) }
-    LaunchedEffect(view.isCorrected) {
-        if (view.isCorrected && view.isRight) {
-            tongue = 1f
-            delay(280)
-            tongue = 0f
+    val isLively = LocalIsLively.current
+    val pose = remember { ChameleonPose() }
+    val place = remember { CanvasPlace(CANVAS_WIDTH) }
+    val entrance = remember { Animatable(if (isLively) 0f else 1f) }
+    // What the chameleon knows: it reacts once the tongue is back.
+    var seesResult by remember { mutableStateOf(view.isCorrected) }
+    val wasCorrected = remember { booleanArrayOf(view.isCorrected) }
+
+    LaunchedEffect(Unit) {
+        launch { pose.walk(3, ENTRANCE_MILLIS) }
+        entrance.animateTo(1f, tween(ENTRANCE_MILLIS, easing = FastOutSlowInEasing))
+    }
+    LaunchedEffect(view.question.id, view.isCorrected) {
+        val isNews = view.isCorrected && !wasCorrected[0]
+        val isNext = !view.isCorrected && wasCorrected[0]
+        wasCorrected[0] = view.isCorrected
+        if (!isLively || !(isNews || isNext)) {
+            seesResult = view.isCorrected
+            return@LaunchedEffect
+        }
+        when {
+            isNext -> {
+                seesResult = false
+                pose.hop(height = 18f)
+            }
+            view.isRight -> {
+                val answer = view.picked?.let(view.places::getOrNull)?.takeIf { it.isAttached }
+                launch {
+                    delay(CATCH_MILLIS)
+                    seesResult = true
+                }
+                val target = answer?.let { place.toCanvas(it.positionInRoot() + Offset(it.size.width * 0.5f, it.size.height * 0.5f)) }
+                // Straight at its height, but not further than the end of the row.
+                pose.catch(target?.let { Offset(maxOf(it.x, MOUTH.x), it.y) } ?: ChameleonDefaults.TongueAhead)
+                if (view.rightInARow >= STREAK_START) pose.dance()
+            }
+            else -> {
+                seesResult = true
+                pose.droop()
+            }
         }
     }
     BoxWithConstraints(modifier, contentAlignment = alignment) {
         val height = min(maxHeight, 181.dp)
         if (height < 80.dp) return@BoxWithConstraints
         Chameleon(
-            Modifier.width(height * 400 / 270),
-            skin = if (!view.isCorrected) view.skin else if (view.isRight) ChameleonSkin.Lime else ChameleonSkin.Coral,
-            mood = if (!view.isCorrected) ChameleonMood.Calm else if (view.isRight) ChameleonMood.Happy else ChameleonMood.Sad,
+            Modifier.onPlaced { place.coordinates = it }
+                .graphicsLayer {
+                    val left = 1f - entrance.value
+                    translationX = -left * size.width * 0.8f
+                    alpha = (entrance.value * 2f).coerceAtMost(1f)
+                }
+                .width(height * CANVAS_WIDTH / CANVAS_HEIGHT),
+            skin = if (!seesResult) view.skin else if (view.isRight) ChameleonSkin.Lime else ChameleonSkin.Coral,
+            mood = if (!seesResult) ChameleonMood.Calm else if (view.isRight) ChameleonMood.Happy else ChameleonMood.Sad,
             gaze = if (view.picked == null) ChameleonDefaults.GazeUp else ChameleonDefaults.GazeDown,
-            tongue = tongue,
+            pose = pose,
+            canSleep = false, // the user may be thinking
+            isPettable = true,
         )
     }
 }
+
+private const val ENTRANCE_MILLIS = 620
+
+/** From the tap to the tongue being back in the mouth. */
+private const val CATCH_MILLIS = 330L
 
 // ---- Parts 6 and 7 ----
 
@@ -183,22 +261,22 @@ private fun SplitLayout(
         documents(PaddingValues(start = 16.dp, end = 16.dp, bottom = 24.dp), Modifier.weight(1.1f).fillMaxHeight())
         BoxWithConstraints(Modifier.weight(1f).fillMaxHeight()) {
             val height = maxHeight
-            key(view.question.id) {
-                Column(Modifier.verticalScroll(rememberScrollState()).heightIn(min = height).padding(horizontal = 16.dp)) {
-                    Prompt(view.question, Modifier.padding(top = 8.dp, bottom = 16.dp), large = true)
-                    AnswerList(view.question, view.picked, view.isCorrected, view.onAnswer)
+            Column(Modifier.verticalScroll(rememberQuestionScroll(view)).heightIn(min = height).padding(horizontal = 16.dp)) {
+                key(view.question.id) {
+                    Prompt(view.question, Modifier.sprout().padding(top = 8.dp, bottom = 16.dp), large = true)
+                    AnswerList(view.question, view.picked, view.isCorrected, view.onAnswer, onPlaced = view.places::set)
                     Spacer(Modifier.height(16.dp))
                     panel(false)
-                    if (LocalPlatform.current.hasKeyboard && !view.isCorrected) {
-                        Text(
-                            LocalStrings.current.answerKeys,
-                            Modifier.align(Alignment.CenterHorizontally).padding(top = 14.dp),
-                            ToeclyTheme.colors.soft,
-                            style = ToeclyTheme.typography.caption,
-                        )
-                    }
-                    ChameleonStage(view, Modifier.weight(1f).fillMaxWidth().padding(top = 16.dp), Alignment.BottomEnd)
                 }
+                if (LocalPlatform.current.hasKeyboard && !view.isCorrected) {
+                    Text(
+                        LocalStrings.current.answerKeys,
+                        Modifier.align(Alignment.CenterHorizontally).padding(top = 14.dp),
+                        ToeclyTheme.colors.soft,
+                        style = ToeclyTheme.typography.caption,
+                    )
+                }
+                ChameleonStage(view, Modifier.weight(1f).fillMaxWidth().padding(top = 16.dp), Alignment.BottomEnd)
             }
         }
     }
@@ -253,7 +331,7 @@ private fun Handle(modifier: Modifier) {
 @Composable
 private fun ColumnScope.SheetContent(view: QuestionView) {
     Column(Modifier.weight(1f, fill = false).verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)) {
-        Prompt(view.question, Modifier.padding(start = 6.dp, end = 6.dp, bottom = 10.dp))
+        Prompt(view.question, Modifier.sprout().padding(start = 6.dp, end = 6.dp, bottom = 10.dp))
         AnswerList(view.question, view.picked, view.isCorrected, view.onAnswer, compact = true)
         Spacer(Modifier.height(12.dp))
     }

@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -25,6 +26,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -42,7 +44,9 @@ import com.toecly.core.progress.ProgressOverview
 import com.toecly.ui.components.ChameleonTile
 import com.toecly.ui.components.LeafCard
 import com.toecly.ui.components.ProgressPill
+import com.toecly.ui.components.TodayCard
 import com.toecly.ui.components.pressable
+import com.toecly.ui.components.rememberGain
 import com.toecly.ui.components.skin
 import com.toecly.ui.designsystem.LeafShapes
 import com.toecly.ui.designsystem.ToeclyIcons
@@ -57,23 +61,7 @@ internal class HomeCards(
     private val actions: HomeActions,
 ) {
     @Composable
-    fun DailyGoal(modifier: Modifier) {
-        val strings = LocalStrings.current
-        val type = ToeclyTheme.typography
-        val isReached = overview.answeredToday >= overview.dailyTarget
-        LeafCard(modifier) {
-            Row {
-                CardTitle(strings.dailyGoal, Modifier.weight(1f))
-                Text("${overview.answeredToday}/${overview.dailyTarget}", style = type.cardTitle)
-            }
-            ProgressPill(overview.answeredToday.toFloat() / overview.dailyTarget, Modifier.padding(vertical = 8.dp))
-            Row(horizontalArrangement = Arrangement.spacedBy(5.dp), verticalAlignment = Alignment.CenterVertically) {
-                Icon(ToeclyIcons.Flame, null, Modifier.size(20.dp), ToeclyTheme.colors.soft)
-                val streak = strings.streak(overview.streak)
-                Text(if (isReached) "$streak. ${strings.dailyGoalReached}" else streak, color = ToeclyTheme.colors.soft)
-            }
-        }
-    }
+    fun DailyGoal(modifier: Modifier) = TodayCard(overview, modifier)
 
     @Composable
     fun Parts(modifier: Modifier) = LeafCard(modifier, padding = PaddingValues(vertical = 9.dp)) {
@@ -227,20 +215,25 @@ private fun TrendBars(days: List<DayScore>, modifier: Modifier) {
     val lowest = days.minOf { it.score }
     val spread = (days.maxOf { it.score } - lowest).coerceAtLeast(1)
     val dpPerPoint = minOf(MAX_DP_PER_POINT, (HIGHEST_BAR - LOWEST_BAR) / spread)
+    val growth by rememberGain(1f)
     Row(modifier, Arrangement.spacedBy(8.dp), Alignment.Bottom) {
         days.forEachIndexed { index, day ->
             val previous = days.getOrNull(index - 1)
             // The month is only written when it changes.
             val label = if (previous?.day?.month == day.day.month) "${day.day.day}" else strings.dayAndMonth(day.day)
-            TrendBar(day.score, label, (LOWEST_BAR + (day.score - lowest) * dpPerPoint).dp, if (index == days.lastIndex) colors.ink else colors.fill)
+            // One bar after the other, from the oldest to today.
+            val grown = (growth * 2f - index.toFloat() / days.size).coerceIn(0f, 1f)
+            TrendBar(day.score, label, (LOWEST_BAR + (day.score - lowest) * dpPerPoint).dp, grown, if (index == days.lastIndex) colors.ink else colors.fill)
         }
     }
 }
 
 @Composable
-private fun RowScope.TrendBar(score: Int, label: String, height: Dp, color: Color) =
+private fun RowScope.TrendBar(score: Int, label: String, height: Dp, grown: Float, color: Color) =
     Column(Modifier.weight(1f).semantics(mergeDescendants = true) {}, horizontalAlignment = Alignment.CenterHorizontally) {
-        Text("$score", style = ToeclyTheme.typography.rowTitle.copy(fontSize = 15.sp), maxLines = 1, softWrap = false)
-        Box(Modifier.padding(top = 2.dp).fillMaxWidth().height(height).background(color, RoundedCornerShape(topStart = 18.dp, topEnd = 6.dp)))
+        Text("$score", Modifier.offset(y = height * (1f - grown)).alpha(grown), style = ToeclyTheme.typography.rowTitle.copy(fontSize = 15.sp), maxLines = 1, softWrap = false)
+        Box(Modifier.padding(top = 2.dp).fillMaxWidth().height(height), Alignment.BottomCenter) {
+            Box(Modifier.fillMaxWidth().height(height * grown).background(color, RoundedCornerShape(topStart = 18.dp, topEnd = 6.dp)))
+        }
         Text(label, Modifier.padding(top = 2.dp), ToeclyTheme.colors.soft, style = ToeclyTheme.typography.caption.copy(fontSize = 13.sp), maxLines = 1, softWrap = false, overflow = TextOverflow.Visible)
     }

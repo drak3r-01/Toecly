@@ -42,6 +42,17 @@ class SessionTest {
     }
 
     @Test
+    fun `right answers in a row are counted from the last mistake`() {
+        var session = QuizSession(bank)
+        val counts = listOf(0, 0, 1, 0, 0).map { choice ->
+            session = session.answer(choice)
+            session.rightInARow.also { session = session.advance() }
+        }
+        assertEquals(listOf(1, 2, 0, 1, 2), counts)
+        assertEquals(0, QuizSession(bank).rightInARow)
+    }
+
+    @Test
     fun `exam answers can change and questions can be flagged`() {
         val session = ExamSession(bank).answer(1).answer(0).toggleFlag().goTo(3).answer(2).goTo(99)
         assertEquals(3, session.currentIndex)

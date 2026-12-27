@@ -28,6 +28,7 @@ import com.toecly.ui.components.SettingSwitch
 import com.toecly.ui.components.TabPage
 import com.toecly.ui.components.pressable
 import com.toecly.ui.components.skin
+import com.toecly.ui.components.sprout
 import com.toecly.ui.designsystem.LeafShapes
 import com.toecly.ui.designsystem.ToeclyIcons
 import com.toecly.ui.designsystem.ToeclyTheme
@@ -55,16 +56,16 @@ fun PracticeTab(
         strings.practice,
         actions = { LeafButton(strings.start, { onStart(SessionPlan.Practice(parts, count)) }, Modifier.fillMaxWidth(), enabled = parts.isNotEmpty()) },
     ) {
-        LeafCard(Modifier.fillMaxWidth(), padding = PaddingValues(vertical = 9.dp)) {
+        LeafCard(Modifier.sprout(1).fillMaxWidth(), padding = PaddingValues(vertical = 9.dp)) {
             for (part in ToeicPart.entries) {
                 PartOption(part, questionCounts?.get(part), part in parts) { parts = if (part in parts) parts - part else parts + part }
             }
         }
-        QuestionCountPicker(count) { count = it }
-        LeafCard(Modifier.fillMaxWidth(), padding = PaddingValues(vertical = 7.dp)) {
+        QuestionCountPicker(count, Modifier.sprout(2)) { count = it }
+        LeafCard(Modifier.sprout(3).fillMaxWidth(), padding = PaddingValues(vertical = 7.dp)) {
             SettingSwitch(strings.stopwatch, strings.stopwatchHint, hasTimer, onTimerChange)
         }
-        LinkCard(ToeclyIcons.Cards, strings.wordCards, wordCount?.let { strings.wordsKnown(knownWords, it) }, onOpenWords, Modifier.fillMaxWidth(), isTip = true)
+        LinkCard(ToeclyIcons.Cards, strings.wordCards, wordCount?.let { strings.wordsKnown(knownWords, it) }, onOpenWords, Modifier.sprout(4).fillMaxWidth(), isTip = true)
     }
 }
 

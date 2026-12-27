@@ -21,11 +21,14 @@ import com.toecly.ui.components.LeafButton
 import com.toecly.ui.components.LeafCard
 import com.toecly.ui.components.ScreenTitle
 import com.toecly.ui.components.TabPage
+import com.toecly.ui.components.rememberGain
+import com.toecly.ui.components.sprout
 import com.toecly.ui.designsystem.ChameleonMood
 import com.toecly.ui.designsystem.ChameleonSkin
 import com.toecly.ui.designsystem.ToeclyTheme
 import com.toecly.ui.practice.QuestionCountPicker
 import com.toecly.ui.strings.LocalStrings
+import kotlin.math.roundToInt
 
 /** The questions missed so far. [missedCount] is null while the questions load. */
 @Composable
@@ -42,12 +45,13 @@ fun ReviewTab(missedCount: Int?, mascot: ChameleonSkin, onStart: (SessionPlan.Re
         return
     }
     TabPage(strings.review, actions = { LeafButton(strings.start, { onStart(SessionPlan.Review(count)) }, Modifier.fillMaxWidth()) }) {
-        LeafCard(Modifier.fillMaxWidth()) {
-            Text("$missedCount", style = ToeclyTheme.typography.word)
+        LeafCard(Modifier.sprout(1).fillMaxWidth()) {
+            val shown by rememberGain(missedCount.toFloat())
+            Text("${shown.roundToInt()}", style = ToeclyTheme.typography.word)
             Text(strings.questionsToReview(missedCount), style = ToeclyTheme.typography.cardTitle)
             Text(strings.reviewHint, color = ToeclyTheme.colors.soft)
             ChameleonOnBranch(mascot, ChameleonMood.Calm, 190.dp, Modifier.align(Alignment.End).padding(top = 6.dp))
         }
-        QuestionCountPicker(count) { count = it }
+        QuestionCountPicker(count, Modifier.sprout(2)) { count = it }
     }
 }

@@ -18,6 +18,9 @@ data class QuizSession(
     val questionCount: Int get() = exercises.sumOf { it.questions.size }
     val correctCount: Int get() = questions.count { answers[it.id] == it.answerIndex }
 
+    /** Right answers given one after the other, up to the last one. */
+    val rightInARow: Int get() = questions.takeWhile { it.id in answers }.takeLastWhile { answers[it.id] == it.answerIndex }.size
+
     val isFinished: Boolean get() = exerciseIndex >= exercises.size
 
     /** The current exercise and question. Not available once the session [isFinished]. */

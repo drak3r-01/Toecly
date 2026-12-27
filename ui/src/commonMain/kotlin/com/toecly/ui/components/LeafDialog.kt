@@ -23,7 +23,7 @@ import com.toecly.ui.designsystem.ToeclyTheme
 @Composable
 fun LeafDialog(title: String, onDismiss: () -> Unit, text: String? = null, content: @Composable ColumnScope.() -> Unit) {
     Dialog(onDismiss, DialogProperties()) {
-        LeafCard(Modifier.widthIn(max = 380.dp).fillMaxWidth(), padding = PaddingValues(start = 22.dp, end = 22.dp, top = 22.dp, bottom = 18.dp)) {
+        LeafCard(Modifier.sprout(y = 60.dp, scale = 0.8f).widthIn(max = 380.dp).fillMaxWidth(), padding = PaddingValues(start = 22.dp, end = 22.dp, top = 22.dp, bottom = 18.dp)) {
             Column(Modifier.verticalScroll(rememberScrollState())) {
                 Text(title, Modifier.semantics { heading() }, style = ToeclyTheme.typography.panelTitle)
                 if (text != null) Text(text, Modifier.padding(top = 6.dp), ToeclyTheme.colors.soft)

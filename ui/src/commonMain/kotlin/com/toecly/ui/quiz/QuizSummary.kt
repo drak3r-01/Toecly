@@ -16,13 +16,17 @@ import androidx.compose.ui.input.key.Key
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.toecly.core.exercise.ToeicPart
+import com.toecly.core.progress.ProgressOverview
 import com.toecly.core.session.QuizSession
 import com.toecly.ui.components.BigScore
 import com.toecly.ui.components.JungleHeader
 import com.toecly.ui.components.LeafButton
 import com.toecly.ui.components.LeafCard
+import com.toecly.ui.components.LeafRain
 import com.toecly.ui.components.PartResult
 import com.toecly.ui.components.ResultBranch
+import com.toecly.ui.components.TodayCard
+import com.toecly.ui.components.sprout
 import com.toecly.ui.designsystem.ChameleonSkin
 import com.toecly.ui.designsystem.ToeclyTheme
 import com.toecly.ui.exercise.shortcuts
@@ -32,9 +36,10 @@ import com.toecly.ui.strings.LocalStrings
 internal const val GOOD_RATE = 0.7
 
 @Composable
-internal fun QuizSummary(session: QuizSession, onLeave: () -> Unit) {
+internal fun QuizSummary(session: QuizSession, overview: ProgressOverview, onLeave: () -> Unit) {
     val strings = LocalStrings.current
     val rate = session.correctCount.toDouble() / session.questionCount
+    val isGood = rate >= GOOD_RATE
     Column(
         Modifier.fillMaxSize().shortcuts { _, key -> (key == Key.Enter).also { if (it) onLeave() } },
         horizontalAlignment = Alignment.CenterHorizontally,
@@ -43,12 +48,14 @@ internal fun QuizSummary(session: QuizSession, onLeave: () -> Unit) {
             JungleHeader {
                 Column(Modifier.padding(start = 24.dp, end = 24.dp, top = 14.dp)) {
                     Text(strings.sessionDone, color = ToeclyTheme.colors.onJungleSoft, style = ToeclyTheme.typography.body)
-                    BigScore("${session.correctCount}", strings.outOf(session.questionCount), size = 124)
+                    BigScore(session.correctCount, strings.outOf(session.questionCount), size = 124)
                     Text(strings.resultMessage(rate), color = ToeclyTheme.colors.onJungleSoft, style = ToeclyTheme.typography.body.copy(fontSize = 18.sp))
                 }
-                ResultBranch(rate >= GOOD_RATE, ChameleonSkin.Green, Modifier.padding(bottom = 42.dp))
+                ResultBranch(isGood, ChameleonSkin.Green, Modifier.padding(bottom = 42.dp))
             }
-            LeafCard(Modifier.widthIn(max = 640.dp).fillMaxWidth().padding(16.dp), gap = 12.dp) {
+            val width = Modifier.widthIn(max = 640.dp).fillMaxWidth().padding(horizontal = 16.dp)
+            TodayCard(overview, Modifier.sprout(RESULT_ORDER).then(width).padding(top = 16.dp), before = (overview.answeredToday - session.questionCount).coerceAtLeast(0))
+            LeafCard(Modifier.sprout(RESULT_ORDER + 3).then(width).padding(vertical = 12.dp), gap = 12.dp) {
                 for (part in ToeicPart.entries) {
                     val questions = session.exercises.filter { it.part == part }.flatMap { it.questions }
                     if (questions.isNotEmpty()) PartResult(part, questions.count { session.answers[it.id] == it.answerIndex }, questions.size)
@@ -58,8 +65,12 @@ internal fun QuizSummary(session: QuizSession, onLeave: () -> Unit) {
         LeafButton(
             strings.finish,
             onLeave,
-            Modifier.widthIn(max = 640.dp).fillMaxWidth().padding(horizontal = 16.dp).padding(top = 12.dp, bottom = 26.dp).navigationBarsPadding(),
+            Modifier.sprout(RESULT_ORDER + 6).widthIn(max = 640.dp).fillMaxWidth().padding(horizontal = 16.dp).padding(top = 12.dp, bottom = 26.dp).navigationBarsPadding(),
             enterKey = true,
         )
     }
+    if (isGood) LeafRain(Modifier.fillMaxSize())
 }
+
+/** The cards of a result come after the score has been read, one after the other. */
+internal const val RESULT_ORDER = 10

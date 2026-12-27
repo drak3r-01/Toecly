@@ -101,6 +101,7 @@ object FrenchStrings : Strings {
 
     override fun questionPosition(position: Int, total: Int) = "Question $position sur $total"
     override val right = "Bien attrapé !"
+    override fun rightInARow(count: Int) = "$count d’affilée"
     override fun wrong(answer: String) = "Raté, c’était « $answer »"
     override fun wrongLetter(letter: Char) = "Raté, c’était la réponse $letter"
     override fun unanswered(answer: String) = "Sans réponse, c’était « $answer »"
@@ -255,6 +256,8 @@ object FrenchStrings : Strings {
     override val vibrationsHint = "Quand tu réponds à une question"
     override val sounds = "Sons"
     override val soundsHint = "Un petit son après chaque réponse"
+    override val animations = "Animations"
+    override val animationsHint = "Le caméléon et les écrans bougent"
     override val reminder = "Rappel de série"
     override val reminderHint = "Une notification les jours où ton objectif n’est pas atteint"
     override val reminderTime = "Heure du rappel"

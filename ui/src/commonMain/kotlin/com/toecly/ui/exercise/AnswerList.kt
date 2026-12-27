@@ -1,6 +1,7 @@
 package com.toecly.ui.exercise
 
 import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
@@ -15,17 +16,31 @@ import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.graphics.lerp
+import androidx.compose.ui.layout.LayoutCoordinates
+import androidx.compose.ui.layout.onPlaced
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.zIndex
 import com.toecly.core.exercise.Question
+import com.toecly.ui.components.LeafBurst
+import com.toecly.ui.components.bounceOn
+import com.toecly.ui.components.edge
+import com.toecly.ui.components.leafBurst
+import com.toecly.ui.components.popUp
 import com.toecly.ui.components.pressable
+import com.toecly.ui.components.sprout
 import com.toecly.ui.designsystem.LeafShapes
+import com.toecly.ui.designsystem.LocalIsLively
 import com.toecly.ui.designsystem.ToeclyIcons
 import com.toecly.ui.designsystem.ToeclyMotion
 import com.toecly.ui.designsystem.ToeclyTheme
@@ -35,7 +50,10 @@ private enum class AnswerState { Open, Picked, Right, Wrong, Other }
 
 internal fun answerLetter(index: Int): Char = 'A' + index
 
-/** @param isCorrected shows the right answer and what was picked; the answers cannot be touched any more. */
+/**
+ * @param isCorrected shows the right answer and what was picked; the answers cannot be touched any more.
+ * @param onPlaced gives the place of each answer on screen.
+ */
 @Composable
 fun AnswerList(
     question: Question,
@@ -44,6 +62,7 @@ fun AnswerList(
     onAnswer: (Int) -> Unit,
     modifier: Modifier = Modifier,
     compact: Boolean = false,
+    onPlaced: (Int, LayoutCoordinates) -> Unit = { _, _ -> },
 ) {
     Column(modifier.selectableGroup(), Arrangement.spacedBy(9.dp)) {
         question.choices.forEachIndexed { index, choice ->
@@ -53,13 +72,21 @@ fun AnswerList(
                 index == picked -> AnswerState.Wrong
                 else -> AnswerState.Other
             }
-            Answer(answerLetter(index), choice, state, compact) { onAnswer(index) }
+            Answer(
+                answerLetter(index),
+                choice,
+                state,
+                compact,
+                // The leaves thrown by the right answer fly over the other ones.
+                Modifier.zIndex(if (state == AnswerState.Right) 1f else 0f).onPlaced { onPlaced(index, it) }.sprout(index + 1, x = 44.dp, y = 0.dp),
+                isCaught = state == AnswerState.Right && index == picked,
+            ) { onAnswer(index) }
         }
     }
 }
 
 @Composable
-private fun Answer(letter: Char, text: String, state: AnswerState, compact: Boolean, onClick: () -> Unit) {
+private fun Answer(letter: Char, text: String, state: AnswerState, compact: Boolean, modifier: Modifier, isCaught: Boolean, onClick: () -> Unit) {
     val colors = ToeclyTheme.colors
     val type = ToeclyTheme.typography
     val background by animateColorAsState(
@@ -77,10 +104,21 @@ private fun Answer(letter: Char, text: String, state: AnswerState, compact: Bool
         AnswerState.Wrong -> colors.onBad
         AnswerState.Other -> colors.soft
     }
+    val burst = remember { LeafBurst() }
+    val wasOpen = remember { state == AnswerState.Open || state == AnswerState.Picked }
+    val isLively = LocalIsLively.current
+    LaunchedEffect(isCaught) { if (isCaught && wasOpen && isLively) burst.play() }
+    // The other answers step back once the right one is known.
+    val presence by animateFloatAsState(if (state == AnswerState.Other) 0.96f else 1f, ToeclyMotion.enter())
     val isOpen = state == AnswerState.Open || state == AnswerState.Picked
     val outline = if (state == AnswerState.Picked) Modifier.border(3.dp, colors.ink, LeafShapes.medium) else Modifier
     Row(
-        Modifier.fillMaxWidth()
+        modifier.leafBurst(burst, x = 0.12f).bounceOn(state == AnswerState.Right, strength = 1.4f)
+            .graphicsLayer {
+                scaleX = presence
+                scaleY = presence
+            }
+            .fillMaxWidth()
             .pressable(
                 LeafShapes.medium,
                 onClick,
@@ -88,10 +126,11 @@ private fun Answer(letter: Char, text: String, state: AnswerState, compact: Bool
                 role = Role.RadioButton,
                 selected = state == AnswerState.Picked || state == AnswerState.Wrong,
                 color = background,
-                hoverColor = if (state == AnswerState.Open) colors.muted else background,
+                hoverColor = if (state == AnswerState.Open) lerp(colors.card, colors.muted, 0.5f) else background,
+                edge = if (state == AnswerState.Other) Color.Transparent else if (isOpen) colors.line else background.edge(),
             )
             .then(outline)
-            .heightIn(min = if (compact) 53.dp else if (state == AnswerState.Other) 52.dp else 62.dp)
+            .heightIn(min = if (compact) 50.dp else if (state == AnswerState.Other) 52.dp else 60.dp)
             .padding(start = if (compact) 6.dp else 9.dp, end = 16.dp, top = 5.dp, bottom = 5.dp),
         Arrangement.spacedBy(14.dp),
         Alignment.CenterVertically,
@@ -117,12 +156,12 @@ private fun LetterTile(letter: Char, state: AnswerState, compact: Boolean) {
         AnswerState.Wrong -> colors.badStrong to colors.card
     }
     Box(
-        Modifier.size(if (compact) 42.dp else 44.dp).clip(leafShape(22.dp, 7.dp)).background(background),
+        Modifier.bounceOn(state, strength = 6f).size(if (compact) 40.dp else 44.dp).clip(leafShape(22.dp, 7.dp)).background(background),
         contentAlignment = Alignment.Center,
     ) {
         when (state) {
-            AnswerState.Right -> Icon(ToeclyIcons.Check, null, Modifier.size(26.dp), content)
-            AnswerState.Wrong -> Icon(ToeclyIcons.Close, null, Modifier.size(26.dp), content)
+            AnswerState.Right -> Icon(ToeclyIcons.Check, null, Modifier.popUp(80).size(26.dp), content)
+            AnswerState.Wrong -> Icon(ToeclyIcons.Close, null, Modifier.popUp(80).size(26.dp), content)
             else -> Text(letter.toString(), color = content, style = ToeclyTheme.typography.cardTitle)
         }
     }

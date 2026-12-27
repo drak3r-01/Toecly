@@ -1,8 +1,10 @@
 package com.toecly.ui.words
 
 import androidx.compose.animation.core.Animatable
-import androidx.compose.animation.core.VectorConverter
+import androidx.compose.animation.core.FastOutLinearInEasing
 import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.background
 import androidx.compose.foundation.gestures.detectHorizontalDragGestures
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -26,6 +28,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
+import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -33,9 +36,11 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.TransformOrigin
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.key.Key
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
@@ -58,6 +63,7 @@ import com.toecly.ui.components.LeafButton
 import com.toecly.ui.components.LeafCard
 import com.toecly.ui.components.pressable
 import com.toecly.ui.components.skin
+import com.toecly.ui.components.sprout
 import com.toecly.ui.designsystem.Chameleon
 import com.toecly.ui.designsystem.ChameleonDefaults
 import com.toecly.ui.designsystem.ChameleonMood
@@ -68,8 +74,10 @@ import com.toecly.ui.designsystem.ToeclyTheme
 import com.toecly.ui.exercise.SessionTopBar
 import com.toecly.ui.exercise.shortcuts
 import com.toecly.ui.strings.LocalStrings
-import kotlinx.coroutines.launch
+import kotlin.math.PI
 import kotlin.math.abs
+import kotlin.math.sin
+import kotlinx.coroutines.launch
 
 /** Flash cards: tap to turn, swipe right when the word is known, left to see it again later. */
 @Composable
@@ -109,88 +117,131 @@ private fun Deck(deck: WordDeck, direction: WordDirection, onDirection: (WordDir
     val strings = LocalStrings.current
     val card = deck.current ?: return
     var isTurned by remember(deck.step, deck.frenchFirst) { mutableStateOf(false) }
+    val scope = rememberCoroutineScope()
+    val swipe = remember(deck.step) { CardSwipe(onNext) }
+    val throwTo = { toRight: Boolean -> val _ = scope.launch { swipe.throwAway(toRight) } }
     Column(
         modifier.widthIn(max = 560.dp).fillMaxWidth().shortcuts { _, key ->
             when (key) {
                 Key.Spacebar, Key.Enter -> isTurned = !isTurned
-                Key.DirectionRight -> onNext(true)
-                Key.DirectionLeft -> onNext(false)
+                Key.DirectionRight -> throwTo(true)
+                Key.DirectionLeft -> throwTo(false)
                 else -> return@shortcuts false
             }
             true
         },
     ) {
         ChoiceChips(WordDirection.entries, direction, onDirection, strings::wordDirection, Modifier.padding(horizontal = 16.dp, vertical = 8.dp), height = 48.dp)
-        key(deck.step) {
-            SwipeCard(Modifier.weight(1f).padding(horizontal = 16.dp), onSwiped = onNext) { swipe ->
-                BoxWithConstraints {
-                    // On a phone on its side the word needs all the room.
-                    val hasMascot = maxHeight >= 380.dp
-                    TurningCard(isTurned, { isTurned = !isTurned }, front = {
-                        if (deck.frenchFirst) FrenchQuestion(card, hasMascot) else EnglishQuestion(card, hasMascot)
-                    }, back = {
-                        if (deck.frenchFirst) EnglishAnswer(card) else FrenchAnswer(card)
-                    })
+        Box(Modifier.weight(1f).padding(horizontal = 16.dp).sprout(1, scale = 0.8f)) {
+            if (deck.totalCount - deck.knownCount > 1) NextCard(swipe)
+            key(deck.step) {
+                SwipeCard(swipe) {
+                    BoxWithConstraints {
+                        // On a phone on its side the word needs all the room.
+                        val hasMascot = maxHeight >= 380.dp
+                        TurningCard(isTurned, { isTurned = !isTurned }, front = {
+                            if (deck.frenchFirst) FrenchQuestion(card, hasMascot) else EnglishQuestion(card, hasMascot)
+                        }, back = {
+                            if (deck.frenchFirst) EnglishAnswer(card) else FrenchAnswer(card)
+                        })
+                    }
+                    SwipeStamp(swipe)
                 }
-                SwipeStamp(swipe)
             }
         }
         Row(Modifier.padding(start = 16.dp, end = 16.dp, top = 12.dp, bottom = 20.dp), Arrangement.spacedBy(10.dp)) {
-            LeafButton(strings.againWord, { onNext(false) }, Modifier.weight(1f), ButtonKind.Secondary)
-            LeafButton(strings.knownWord, { onNext(true) }, Modifier.weight(1f))
+            LeafButton(strings.againWord, { throwTo(false) }, Modifier.weight(1f), ButtonKind.Secondary)
+            LeafButton(strings.knownWord, { throwTo(true) }, Modifier.weight(1f))
         }
     }
+}
+
+/** The back of the card under the current one. It comes up as the current one goes away. */
+@Composable
+private fun NextCard(swipe: CardSwipe) {
+    val color = ToeclyTheme.colors.tip
+    Box(
+        Modifier.fillMaxSize().graphicsLayer {
+            val closeness = abs(swipe.progress)
+            scaleX = 0.92f + 0.08f * closeness
+            scaleY = scaleX
+            translationY = (1f - closeness) * 14.dp.toPx()
+            alpha = 0.55f + 0.45f * closeness
+            transformOrigin = TransformOrigin(0.5f, 1f)
+        }.background(color, LeafShapes.hero),
+    )
 }
 
 /** Share of the width to drag before the card leaves. */
 private const val SWIPE_THRESHOLD = 0.28f
 
-/** Lets its content be thrown to the right or to the left. [content] gets how far it is: -1 to 1 at the threshold. */
-@Composable
-private fun SwipeCard(modifier: Modifier, onSwiped: (toRight: Boolean) -> Unit, content: @Composable (swipe: () -> Float) -> Unit) {
-    val scope = rememberCoroutineScope()
-    val offset = remember { Animatable(0f, Float.VectorConverter) }
-    BoxWithConstraints(modifier) {
-        val width = constraints.maxWidth.toFloat()
-        Box(
-            Modifier.fillMaxSize()
-                .graphicsLayer {
-                    translationX = offset.value
-                    rotationZ = offset.value / width * 12f
-                }
-                .pointerInput(width) {
-                    detectHorizontalDragGestures(
-                        onDragEnd = {
-                            scope.launch {
-                                if (abs(offset.value) > width * SWIPE_THRESHOLD) {
-                                    val toRight = offset.value > 0
-                                    offset.animateTo(if (toRight) width * 1.3f else -width * 1.3f, ToeclyMotion.enter())
-                                    onSwiped(toRight)
-                                } else {
-                                    offset.animateTo(0f, ToeclyMotion.enter())
-                                }
-                            }
-                        },
-                        onDragCancel = { scope.launch { offset.animateTo(0f, ToeclyMotion.enter()) } },
-                    ) { change, amount ->
-                        change.consume()
-                        scope.launch { offset.snapTo(offset.value + amount) }
-                    }
-                },
-        ) { content { (offset.value / (width * SWIPE_THRESHOLD)).coerceIn(-1f, 1f) } }
+/** The move of the current card. [onGone] gets its side once it has left the screen: true for the right. */
+private class CardSwipe(private val onGone: (toRight: Boolean) -> Unit) {
+    val offset = Animatable(0f)
+    var width by mutableFloatStateOf(1f)
+    private var isLeaving = false
+
+    /** From -1 to 1, where letting go throws the card. */
+    val progress: Float get() = (offset.value / (width * SWIPE_THRESHOLD)).coerceIn(-1f, 1f)
+
+    suspend fun throwAway(toRight: Boolean) {
+        // A second tap while it leaves must not count for the next card.
+        if (isLeaving) return
+        isLeaving = true
+        offset.animateTo(if (toRight) width * 1.3f else -width * 1.3f, tween(THROW_MILLIS, easing = FastOutLinearInEasing))
+        onGone(toRight)
     }
+
+    suspend fun drag(amount: Float) {
+        if (!isLeaving) offset.snapTo(offset.value + amount)
+    }
+
+    suspend fun letGo() = if (abs(offset.value) > width * SWIPE_THRESHOLD) throwAway(toRight = offset.value > 0) else putBack()
+
+    suspend fun putBack() {
+        if (!isLeaving) offset.animateTo(0f, ToeclyMotion.settle())
+    }
+}
+
+private const val THROW_MILLIS = 220
+
+/** Lets its content be thrown to the right or to the left. */
+@Composable
+private fun SwipeCard(swipe: CardSwipe, content: @Composable () -> Unit) {
+    val scope = rememberCoroutineScope()
+    Box(
+        Modifier.fillMaxSize()
+            .onSizeChanged { swipe.width = it.width.toFloat() }
+            .graphicsLayer {
+                translationX = swipe.offset.value
+                rotationZ = swipe.offset.value / size.width * 12f
+                translationY = abs(swipe.offset.value) / size.width * 40.dp.toPx()
+            }
+            .pointerInput(swipe) {
+                detectHorizontalDragGestures(
+                    onDragEnd = { scope.launch { swipe.letGo() } },
+                    onDragCancel = { scope.launch { swipe.putBack() } },
+                ) { change, amount ->
+                    change.consume()
+                    scope.launch { swipe.drag(amount) }
+                }
+            },
+    ) { content() }
 }
 
 /** Tells what letting go will do. */
 @Composable
-private fun SwipeStamp(swipe: () -> Float) {
+private fun SwipeStamp(swipe: CardSwipe) {
     val strings = LocalStrings.current
     val colors = ToeclyTheme.colors
     Box(Modifier.fillMaxSize().padding(24.dp).clearAndSetSemantics {}) { // the buttons say the same
         for (isKnown in listOf(true, false)) {
             Box(
                 Modifier.align(if (isKnown) Alignment.TopStart else Alignment.TopEnd).graphicsLayer {
-                    alpha = (if (isKnown) swipe() else -swipe()).coerceAtLeast(0f)
+                    alpha = (if (isKnown) swipe.progress else -swipe.progress).coerceAtLeast(0f)
+                    // Pressed onto the card like a rubber stamp.
+                    scaleX = 1.5f - 0.5f * alpha
+                    scaleY = scaleX
                     rotationZ = if (isKnown) -8f else 8f
                 },
             ) {
@@ -212,11 +263,14 @@ private fun TurningCard(isTurned: Boolean, onTurn: () -> Unit, front: @Composabl
     Box(
         Modifier.fillMaxSize().graphicsLayer {
             rotationY = angle
+            // Comes closer while it turns.
+            scaleX = 1f - 0.08f * sin(angle * PI.toFloat() / 180f)
+            scaleY = scaleX
             cameraDistance = 16f * density
         }.pressable(LeafShapes.hero, onTurn, color = color),
     ) {
         LeafCard(
-            Modifier.fillMaxSize().graphicsLayer { if (showsBack) rotationY = 180f },
+            Modifier.fillMaxSize().graphicsLayer { if (showsBack) rotationY = 180f }.sprout(),
             color = Color.Transparent,
             contentColor = if (showsBack) colors.ink else colors.onTip,
             shape = LeafShapes.hero,

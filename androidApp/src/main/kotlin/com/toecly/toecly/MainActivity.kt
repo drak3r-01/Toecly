@@ -28,7 +28,7 @@ class MainActivity : ComponentActivity() {
         sounds = AnswerSounds(assets)
         val core = (application as ToeclyApplication).core
         setContent {
-            ToeclyApp(core, platform, playOpening = ValueAnimator.areAnimatorsEnabled())
+            ToeclyApp(core, platform)
         }
     }
 
@@ -40,6 +40,7 @@ class MainActivity : ComponentActivity() {
     private val platform = object : Platform {
         override val versionName = BuildConfig.VERSION_NAME
         override val hasKeyboard = false
+        override val hasAnimations get() = ValueAnimator.areAnimatorsEnabled()
         override val reminders = object : ReminderScheduler {
             override suspend fun requestPermission(): Boolean {
                 if (Build.VERSION.SDK_INT >= 33) {

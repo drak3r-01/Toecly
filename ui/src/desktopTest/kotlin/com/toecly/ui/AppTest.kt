@@ -1,8 +1,6 @@
 package com.toecly.ui
 
-import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.graphics.toAwtImage
-import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.test.ComposeUiTest
 import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.SkikoComposeUiTest
@@ -74,6 +72,10 @@ class AppUnderTest(
     /** Saves what is on screen in `ui/build/screenshots`. */
     fun screenshot(name: String) {
         waitForIdle()
+        shot(name)
+    }
+
+    fun shot(name: String) {
         val file = File(System.getProperty("toecly.screenshots"), "$name.png").apply { parentFile.mkdirs() }
         ImageIO.write(test.captureToImage().toAwtImage(), "png", file)
     }
