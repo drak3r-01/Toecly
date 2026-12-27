@@ -14,11 +14,11 @@ import androidx.test.uiautomator.UiObject2
 import androidx.test.uiautomator.Until
 import org.junit.BeforeClass
 import org.junit.runner.RunWith
+import java.io.ByteArrayOutputStream
 import java.io.File
-import java.util.regex.Pattern
 import kotlin.test.Test
-import kotlin.test.assertNotNull
 import kotlin.test.assertTrue
+import kotlin.test.fail
 
 /** The app on a real Android, with the data that the Flutter version (1.x) left on the phone. */
 @RunWith(AndroidJUnit4::class)
@@ -26,10 +26,12 @@ class UpdateFromFlutterTest {
     private val device = UiDevice.getInstance(InstrumentationRegistry.getInstrumentation())
 
     private fun waitFor(selector: BySelector): UiObject2 =
-        assertNotNull(device.wait(Until.findObject(selector), 20_000), "$selector is not on screen, which shows ${textsOnScreen()}")
+        device.wait(Until.findObject(selector), 20_000) ?: fail("$selector is not on screen, which shows ${textsOnScreen()}")
 
-    private fun textsOnScreen(): List<String> =
-        device.findObjects(By.pkg(Pattern.compile(".*"))).mapNotNull { it.text ?: it.contentDescription }.filter { it.isNotEmpty() }
+    private fun textsOnScreen(): List<String> {
+        val hierarchy = ByteArrayOutputStream().also(device::dumpWindowHierarchy).toString()
+        return Regex("(?:text|content-desc)=\"([^\"]+)\"").findAll(hierarchy).map { it.groupValues[1] }.toList()
+    }
 
     private fun screenshot(name: String) {
         val folder = InstrumentationRegistry.getArguments().getString("additionalTestOutputDir") ?: return
@@ -40,6 +42,8 @@ class UpdateFromFlutterTest {
     @Test
     fun keepsTheProgressAndRunsASession() {
         context.startActivity(Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK))
+        // The old answers already deserve an achievement, which the app announces first.
+        waitFor(By.text("Super")).click()
         waitFor(By.desc("420 sur 495"))
         screenshot("home")
         waitFor(By.text("S’entraîner")).click()
