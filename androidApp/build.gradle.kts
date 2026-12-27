@@ -38,7 +38,7 @@ android {
 
     // Question lots, word cards and sounds, shared with Windows. Documentation and samples stay out.
     sourceSets.getByName("main").assets.directories += rootDir.resolve("assets").path
-    androidResources.ignoreAssetsPatterns += listOf("!README.md", "!sample*.json")
+    androidResources.ignoreAssetsPatterns += listOf("!README.md", "!sample*")
 
     signingConfigs {
         if (hasReleaseKey) {
@@ -66,4 +66,9 @@ dependencies {
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.core)
     implementation(libs.androidx.core.splashscreen)
+    testImplementation(kotlin("test-junit"))
+    androidTestImplementation(kotlin("test-junit"))
+    androidTestImplementation(libs.androidx.test.junit)
+    androidTestImplementation(libs.androidx.test.runner)
+    androidTestImplementation(libs.androidx.test.uiautomator)
 }
