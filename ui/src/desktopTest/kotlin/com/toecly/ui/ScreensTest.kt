@@ -5,6 +5,7 @@ import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performMouseInput
 import androidx.compose.ui.test.performScrollTo
 import com.toecly.core.exercise.ToeicPart
 import com.toecly.core.session.SessionPlan
@@ -16,6 +17,7 @@ import com.toecly.ui.app.Tab
 import com.toecly.ui.strings.EnglishStrings
 import kotlin.test.Test
 import kotlin.test.assertEquals
+import kotlin.test.assertTrue
 
 /** Every screen shows up on every device and in both themes. The pictures land in `ui/build/screenshots`. */
 @OptIn(ExperimentalTestApi::class)
@@ -55,6 +57,21 @@ class ScreensTest {
             onAllNodes(isAnswer)[0].performScrollTo().performClick()
             screenshot("$device/quiz-$part-huge")
             runOnIdle { navigator.back() }
+        }
+    }
+
+    /** Otherwise it is cut, and `performScrollTo` tries to bring it back for ever. */
+    @Test
+    fun theFirstAnswerHasRoomToRiseUnderTheMouse() {
+        for (device in listOf(Device.SmallPhone, Device.Computer)) runApp(device) {
+            runOnIdle { navigator.open(Route.Quiz(SessionPlan.Practice(setOf(ToeicPart.Part6), 4))) }
+            waitUntil("answers", 10_000) { onAllNodes(isAnswer).fetchSemanticsNodes().size == 4 }
+            val answer = onAllNodes(isAnswer)[0]
+            val restingTop = answer.fetchSemanticsNode().positionInRoot.y
+            answer.performMouseInput { moveTo(center) }
+            val risen = answer.fetchSemanticsNode()
+            assertTrue(risen.positionInRoot.y < restingTop, "the answer does not rise")
+            assertEquals(risen.positionInRoot.y, risen.boundsInRoot.top, "the top of the answer is cut")
         }
     }
 

@@ -251,6 +251,9 @@ private const val CATCH_MILLIS = 330L
 
 // ---- Parts 6 and 7 ----
 
+/** Room for the first answer to rise under the mouse without being cut. */
+private val ANSWER_RISE = 2.dp
+
 @Composable
 private fun SplitLayout(
     view: QuestionView,
@@ -262,6 +265,7 @@ private fun SplitLayout(
         BoxWithConstraints(Modifier.weight(1f).fillMaxHeight()) {
             val height = maxHeight
             Column(Modifier.verticalScroll(rememberQuestionScroll(view)).heightIn(min = height).padding(horizontal = 16.dp)) {
+                Spacer(Modifier.height(ANSWER_RISE))
                 key(view.question.id) {
                     Prompt(view.question, Modifier.sprout().padding(top = 8.dp, bottom = 16.dp), large = true)
                     AnswerList(view.question, view.picked, view.isCorrected, view.onAnswer, onPlaced = view.places::set)
@@ -331,6 +335,7 @@ private fun Handle(modifier: Modifier) {
 @Composable
 private fun ColumnScope.SheetContent(view: QuestionView) {
     Column(Modifier.weight(1f, fill = false).verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)) {
+        Spacer(Modifier.height(ANSWER_RISE))
         Prompt(view.question, Modifier.sprout().padding(start = 6.dp, end = 6.dp, bottom = 10.dp))
         AnswerList(view.question, view.picked, view.isCorrected, view.onAnswer, compact = true)
         Spacer(Modifier.height(12.dp))
