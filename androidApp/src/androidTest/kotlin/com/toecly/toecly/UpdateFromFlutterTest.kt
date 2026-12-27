@@ -24,7 +24,17 @@ class UpdateFromFlutterTest {
     private val device = UiDevice.getInstance(InstrumentationRegistry.getInstrumentation())
 
     private fun waitFor(selector: BySelector): UiObject2 =
-        device.wait(Until.findObject(selector), 20_000) ?: fail("$selector is not on screen, which shows ${textsOnScreen()}")
+        device.wait(Until.findObject(selector), 20_000) ?: run {
+            screenshot("failure")
+            fail("$selector is not on screen, which shows ${textsOnScreen()}")
+        }
+
+    private fun tap(selector: BySelector) {
+        waitFor(selector)
+        // A screen that is still sliding in is no longer where it was found.
+        device.waitForIdle()
+        waitFor(selector).click()
+    }
 
     private fun textsOnScreen(): List<String> {
         val hierarchy = ByteArrayOutputStream().also(device::dumpWindowHierarchy).toString()
@@ -41,17 +51,17 @@ class UpdateFromFlutterTest {
     fun keepsTheProgressAndRunsASession() {
         context.startActivity(Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK))
         // The old answers already deserve an achievement, which the app announces first.
-        waitFor(By.text("Super")).click()
+        tap(By.text("Super"))
         waitFor(By.desc("420 sur 495"))
         screenshot("home")
-        waitFor(By.text("S’entraîner")).click()
-        waitFor(By.text("Commencer")).click()
-        waitFor(By.clazz("android.widget.RadioButton")).click()
+        tap(By.text("S’entraîner"))
+        tap(By.text("Commencer"))
+        tap(By.clazz("android.widget.RadioButton"))
         waitFor(By.text("Suivant"))
         screenshot("answer")
         device.pressBack()
-        waitFor(By.text("Reprendre plus tard")).click()
-        waitFor(By.text("Accueil")).click()
+        tap(By.text("Reprendre plus tard"))
+        tap(By.text("Accueil"))
         waitFor(By.textStartsWith("Reprendre, 1 sur"))
     }
 
