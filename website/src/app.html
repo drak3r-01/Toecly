@@ -4,7 +4,16 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<link rel="icon" href="%sveltekit.assets%/favicon.svg" type="image/svg+xml" />
-		<meta name="theme-color" content="#fff8ee" />
+		<link rel="apple-touch-icon" href="%sveltekit.assets%/apple-touch-icon.png" />
+		<meta name="theme-color" content="#08332d" />
+		<script>
+			// Hides what will be animated in, before the first paint. Shown anyway if the page fails to start.
+			if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+				const page = document.documentElement;
+				page.classList.add('is-lively');
+				setTimeout(() => page.classList.contains('has-started') || page.classList.remove('is-lively'), 5000);
+			}
+		</script>
 		%sveltekit.head%
 	</head>
 	<body data-sveltekit-preload-data="hover">

@@ -4,7 +4,8 @@ name: Website
 # and publishes it to GitHub Pages when the change reaches main.
 on:
   pull_request:
-    paths: ["website/**", ".github/workflows/website.yml"]
+    # The site shows a few Part 5 questions: its test compares them with those of the app.
+    paths: ["website/**", "assets/questions/part5/**", ".github/workflows/website.yml"]
   push:
     branches: [main]
     paths: ["website/**", ".github/workflows/website.yml"]
@@ -28,6 +29,7 @@ jobs:
           cache-dependency-path: website/package-lock.json
       - run: npm ci
       - run: npm run check
+      - run: npm test
       # The site is served from https://<user>.github.io/<repository>/.
       - run: npm run build
         env:

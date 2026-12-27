@@ -1,76 +1,103 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/logo-dark.svg">
-  <img src="docs/images/logo-light.svg" alt="Toecly" width="360">
-</picture>
+<a href="https://drak3r-01.github.io/Toecly/"><img src="docs/images/banner.webp" alt="Toecly : attrape le TOEIC. Plus de 2 200 questions Reading, sans compte et sans connexion, sur Android et Windows." width="100%"></a>
 
-**Prépare la partie Reading du TOEIC, où tu veux, sans connexion.**
+<br><br>
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
-![Compose Multiplatform](https://img.shields.io/badge/Compose_Multiplatform-4285F4?logo=jetpackcompose&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6)
+[![Site](https://img.shields.io/badge/Voir_le_site-C9F24B?style=for-the-badge&labelColor=08332D&color=C9F24B)](https://drak3r-01.github.io/Toecly/)
+[![Android](https://img.shields.io/badge/Android-APK-F0337A?style=for-the-badge&logo=android&logoColor=white&labelColor=08332D)](https://github.com/drak3r-01/Toecly/releases/latest)
+[![Windows](https://img.shields.io/badge/Windows-ZIP-1FC98B?style=for-the-badge&labelColor=08332D)](https://github.com/drak3r-01/Toecly/releases/latest)
+
 [![CI](https://github.com/drak3r-01/Toecly/actions/workflows/ci.yml/badge.svg)](https://github.com/drak3r-01/Toecly/actions/workflows/ci.yml)
+[![Site web](https://github.com/drak3r-01/Toecly/actions/workflows/website.yml/badge.svg)](https://github.com/drak3r-01/Toecly/actions/workflows/website.yml)
+
+[Essayer en ligne](https://drak3r-01.github.io/Toecly/#try) · [Télécharger](#télécharger) · [Fonctionnalités](#fonctionnalités) · [Développer](#développer)
 
 </div>
 
----
+<br>
 
-## ✨ En bref
+<img src="docs/images/demo.webp" alt="Une question corrigée : le caméléon attrape la bonne réponse avec sa langue" width="250" align="right">
 
-Toecly est une application d'entraînement au **TOEIC Reading (Parties 5, 6 et 7)**, pensée pour Android et Windows.
-Elle fonctionne **entièrement hors ligne** : aucun compte, aucun appel réseau, aucune donnée qui quitte ton appareil.
+## Un caméléon qui attrape la bonne réponse
 
-<div align="center">
+Toecly t'entraîne à la partie **Reading du TOEIC** (Parties 5, 6 et 7) sur ton téléphone et sur ton PC.
+Tu touches une réponse, il tire la langue, et l'explication arrive aussitôt.
 
-<img src="docs/images/home-light.png" alt="Accueil, thème clair" width="150">
-<img src="docs/images/question.png" alt="Question corrigée" width="150">
-<img src="docs/images/reading.png" alt="Lecture d'un document" width="150">
-<img src="docs/images/words.png" alt="Carte de mots" width="150">
-<img src="docs/images/exam.png" alt="Feuille de réponses de l'examen" width="150">
-<img src="docs/images/home-dark.png" alt="Accueil, thème sombre" width="150">
+- **2 228 questions** originales, du A2 au C1, toutes expliquées
+- **Examen blanc** au vrai format : 100 questions, 75 minutes
+- **469 cartes de mots** du vocabulaire professionnel
+- **Hors ligne** : aucun compte, aucune publicité, aucune donnée qui quitte ton appareil
+- **Gratuit**, en français et en anglais
 
-<img src="docs/images/computer-home.png" alt="Accueil sur ordinateur" width="460">
-<img src="docs/images/computer-reading.png" alt="Lecture sur ordinateur" width="460">
+| Partie | Contenu | Questions |
+|:---:|---|---:|
+| **5** | Phrases à compléter | 510 |
+| **6** | Textes à compléter | 980 |
+| **7** | Compréhension de documents, simples et multiples | 738 |
 
-</div>
+<br clear="right">
 
-## 🎯 Fonctionnalités
+## Fonctionnalités
+
+<table>
+<tr>
+<td width="33%"><img src="docs/images/question.webp" alt="La bonne réponse ? Attrapée. Une question de Partie 5 corrigée"></td>
+<td width="33%"><img src="docs/images/reading.webp" alt="Chaque réponse est expliquée. Un e-mail de Partie 7 et sa question corrigée"></td>
+<td width="33%"><img src="docs/images/exam.webp" alt="Le vrai format, sans le stress. La feuille de réponses de l'examen blanc"></td>
+</tr>
+<tr>
+<td><img src="docs/images/words.webp" alt="469 mots à apprivoiser. Les cartes de vocabulaire"></td>
+<td><img src="docs/images/session-end.webp" alt="Fête chaque séance. La fin d'une session réussie"></td>
+<td><img src="docs/images/colors.webp" alt="Choisis sa couleur. L'accueil avec les six caméléons"></td>
+</tr>
+</table>
 
 | | |
 |---|---|
-| 🏋️ **Entraînement** | Parties 5, 6 et 7 au choix, nombre de questions libre, **correction immédiate** après chaque réponse. |
-| ⏱️ **Examen blanc** | Format officiel : **100 questions en 75 minutes**, correction **à la fin**. |
-| 🔁 **Révision** | Les questions ratées sont conservées (jusqu'à 500) pour les retravailler. |
-| 🎯 **Objectif quotidien** | Nombre de questions par jour au choix et **série de jours** sur l'accueil, avec un rappel facultatif sur Android. |
-| ⏸️ **Reprise de session** | Une session interrompue (retour Android, application fermée) se reprend là où tu t'es arrêté. |
-| 🧭 **Points faibles** | Les catégories où ton taux de réussite est le plus bas, avec un entraînement ciblé en un clic. |
-| 🃏 **Cartes de mots** | Vocabulaire professionnel du TOEIC en cartes à faire défiler (469 mots). |
-| 📊 **Score estimé** | Approximation par paliers à partir de ton taux de réussite : score Reading /495, aussi présenté ×2 sur /990. |
-| 🔀 **Réponses mélangées** | L'ordre des choix change à chaque tirage : impossible de retenir « la réponse B ». |
-| 🌍 **Interface FR / EN** | Langue du système par défaut, réglable à la main. Explications des questions en anglais. |
-| 🦎 **Un caméléon** | Il attrape la bonne réponse, change de couleur selon la partie, et tu choisis la sienne. |
-| 🎨 **Thèmes clair et sombre** | Thème du système par défaut, taille du texte réglable. |
-| 🔔 **Sons optionnels** | Retour sonore facultatif, désactivé par défaut. |
-| 🏆 **Succès** | Huit succès à débloquer avec tes séries, tes réponses et tes mots. |
-| 🖥️ **Pensé pour l'ordinateur** | Barre latérale, document et question côte à côte, réponses au clavier (A à D, Entrée, F pour marquer). |
-| 📴 **100 % hors ligne** | Questions embarquées dans l'application, progression stockée localement. |
+| **S'entraîner** | Parties et nombre de questions au choix, correction immédiate. Une session interrompue reprend là où tu t'es arrêté. |
+| **Passer un examen blanc** | 100 questions en 75 minutes, correction à la fin. |
+| **Réviser** | Les questions ratées sont gardées (jusqu'à 500) et les catégories les plus faibles s'entraînent en un clic. |
+| **Se situer** | Score Reading estimé sur 495, présenté aussi sur 990. C'est une approximation à partir de ton taux de réussite. |
+| **Tenir le rythme** | Objectif du jour, série de jours, huit succès, rappel facultatif sur Android. |
+| **Ne pas tricher** | L'ordre des réponses change à chaque tirage : impossible de retenir « la B ». |
+| **Régler** | Thème clair ou sombre, six couleurs de caméléon, taille du texte, sons, animations. |
 
-## 📚 Banque de questions
+### Sur ordinateur
 
-Niveau réaliste du TOEIC (de A2 à C1, surtout B1/B2), avec une explication pour chaque question.
+Le document à gauche, la question à droite, et tout au clavier : `A` à `D` pour répondre, `Entrée` pour continuer, `F` pour marquer.
 
-| Partie | Contenu | Questions |
+<img src="docs/images/computer-reading.webp" alt="Un texte de Partie 7 et sa question côte à côte dans une fenêtre Windows" width="49%"> <img src="docs/images/dark-theme.webp" alt="Le thème sombre sur Windows et sur Android" width="49%">
+
+## Télécharger
+
+Les fichiers sont dans la [dernière version](https://github.com/drak3r-01/Toecly/releases/latest).
+
+| | Fichier | Installation |
 |---|---|---|
-| **5** | Phrases à compléter | 510 |
-| **6** | Textes à compléter | 980 |
-| **7** | Compréhension (documents simples et multiples) | 738 |
+| **Android** 8 ou plus récent | `toecly-<version>.apk` | Ouvre le fichier et autorise ton navigateur à installer des applications si Android le demande. |
+| **Windows** 10 ou 11 | `toecly-<version>-windows.zip` | Décompresse tout le dossier, puis lance `toecly.exe`. Rien d'autre à installer. |
 
-Les questions sont des fichiers JSON validés automatiquement en CI.
-Les règles de rédaction sont dans le README de chaque dossier `assets/questions/partN/`.
+Une mise à jour garde ta progression.
 
-## 🏗️ Architecture
+---
+
+## Développer
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
+![Compose Multiplatform](https://img.shields.io/badge/Compose_Multiplatform-4285F4?logo=jetpackcompose&logoColor=white)
+![Svelte](https://img.shields.io/badge/Site_en_SvelteKit-FF3E00?logo=svelte&logoColor=white)
+
+Prérequis : un JDK 21, et le SDK Android pour l'application Android.
+
+```bash
+./gradlew :desktopApp:run                # fenêtre sur l'ordinateur
+./gradlew :androidApp:installDebug       # téléphone ou émulateur Android connecté
+```
+
+Pour le site : [website/README.md](website/README.md).
+
+### Architecture
 
 Une seule base de code Kotlin pour Android et Windows. Le code métier ne connaît pas l'interface.
 
@@ -85,7 +112,7 @@ ui/          Tous les écrans, partagés par les deux applications (Compose Mult
 androidApp/  Point d'entrée Android : activité, stockage, sons, rappel quotidien
 desktopApp/  Point d'entrée Windows : fenêtre, stockage, sons, création du .exe
 assets/      Questions et cartes de mots (JSON), sons
-website/     Site vitrine
+website/     Site vitrine (SvelteKit), publié sur GitHub Pages
 ```
 
 Chaque application fournit au code partagé ce qui dépend du système : un `LocalStore` (progression), un `ContentSource`
@@ -94,37 +121,17 @@ version 1 en Flutter : une mise à jour garde tout.
 
 Le code et les noms de fichiers sont en anglais, comme les explications des questions.
 
-## 🚀 Lancer en développement
-
-Prérequis : un JDK 21, et le SDK Android pour l'application Android.
+### Tests
 
 ```bash
-./gradlew :desktopApp:run                # fenêtre sur l'ordinateur
-./gradlew :androidApp:installDebug       # téléphone ou émulateur Android connecté
+./gradlew :core:checkContent      # seulement les questions et les cartes de mots
+./gradlew :core:jvmTest :ui:desktopTest :desktopApp:test :androidApp:testDebugUnitTest
 ```
 
-## 📦 Compiler
+Les tests de `ui` utilisent les vrais écrans, à la taille d'un téléphone et d'un ordinateur, et en gardent une image dans
+`ui/build/screenshots/`. La CI lance aussi l'application sur deux versions d'Android et sur Windows.
 
-| Quoi | Commande | Résultat |
-|---|---|---|
-| APK | `./gradlew :androidApp:assembleRelease` | `androidApp/build/outputs/apk/release/` |
-| APK sans rien installer, avec Docker | `docker compose run --rm build-apk` | le même dossier |
-| `.exe`, sur Windows | `./gradlew :desktopApp:createReleaseDistributable` | `desktopApp/build/compose/binaries/main-release/app/toecly/` |
-
-Le `.exe` contient son propre Java : rien à installer pour l'utilisateur. Il a besoin des dossiers `app` et `runtime` placés
-à côté de lui : distribuer **tout le dossier**.
-
-## 🏷️ Release automatique (GitHub Actions)
-
-Pousser un tag de version déclenche `.github/workflows/build.yml` : tests et validation des lots, puis build APK signé (Ubuntu) et Windows (zip) en parallèle,
-puis création d'une release GitHub avec les deux fichiers.
-
-```bash
-git tag v0.1.0   # le tag doit commencer par « v »
-git push origin v0.1.0
-```
-
-## ✍️ Ajouter des questions
+### Ajouter des questions
 
 Un lot est un fichier `.json` contenant une **liste d'exercices** d'une seule partie.
 
@@ -138,11 +145,41 @@ partie 6, 10 exercices simples et 5 multiples de partie 7 (100 questions, 75 min
 
 Pour une nouvelle partie (ex. listening), créer le dossier `assets/questions/partN/` et l'ajouter à `ToeicPart` dans `core`.
 
-### Cartes de mots
+**Cartes de mots**
 
 Même principe dans `assets/words/` : un fichier `.json` par lot, format décrit dans [assets/words/README.md](assets/words/README.md), vérifié par la même commande.
 
-## 🔐 Signer l'APK (une seule fois)
+### Compiler et publier
+
+<details>
+<summary><b>Compiler l'APK et le .exe</b></summary>
+
+| Quoi | Commande | Résultat |
+|---|---|---|
+| APK | `./gradlew :androidApp:assembleRelease` | `androidApp/build/outputs/apk/release/` |
+| APK sans rien installer, avec Docker | `docker compose run --rm build-apk` | le même dossier |
+| `.exe`, sur Windows | `./gradlew :desktopApp:createReleaseDistributable` | `desktopApp/build/compose/binaries/main-release/app/toecly/` |
+
+Le `.exe` contient son propre Java : rien à installer pour l'utilisateur. Il a besoin des dossiers `app` et `runtime` placés
+à côté de lui : distribuer **tout le dossier**.
+
+</details>
+
+<details>
+<summary><b>Publier une version</b></summary>
+
+Pousser un tag de version déclenche `.github/workflows/build.yml` : tests et validation des lots, puis build APK signé (Ubuntu) et Windows (zip) en parallèle,
+puis création d'une release GitHub avec les deux fichiers.
+
+```bash
+git tag v0.1.0   # le tag doit commencer par « v »
+git push origin v0.1.0
+```
+
+</details>
+
+<details>
+<summary><b>Signer l'APK (une seule fois)</b></summary>
 
 Android refuse d'installer une mise à jour signée avec une autre clé que l'ancienne version : il faut donc **toujours la même clé**.
 Sans clé configurée, le build retombe sur la clé « debug » (utile en local, mais les mises à jour ne s'installeront pas par-dessus).
@@ -158,17 +195,9 @@ Sans clé configurée, le build retombe sur la clé « debug » (utile en local,
 
 Pour signer en local, créer `key.properties` à la racine (`storeFile`, `storePassword`, `keyAlias`, `keyPassword`) ; `storeFile` est relatif à la racine.
 
-## ✅ Tests
+</details>
 
-```bash
-./gradlew :core:checkContent      # seulement les questions et les cartes de mots
-./gradlew :core:jvmTest :ui:desktopTest :desktopApp:test :androidApp:testDebugUnitTest
-```
-
-Les tests de `ui` utilisent les vrais écrans, à la taille d'un téléphone et d'un ordinateur, et en gardent une image dans
-`ui/build/screenshots/`. Celles de ce README en viennent. La CI lance aussi l'application sur deux versions d'Android et sur Windows.
-
-## 📄 Licence et crédits
+## Licence et crédits
 
 - Logo et identité visuelle : Gabriel.
 - Polices Bagel Fat One, Nunito et Literata sous licence SIL OFL, icônes Material Symbols sous licence Apache 2.0 : textes dans [ui/licenses/](ui/licenses/).
