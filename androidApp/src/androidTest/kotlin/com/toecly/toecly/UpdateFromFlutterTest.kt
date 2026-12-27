@@ -15,6 +15,7 @@ import androidx.test.uiautomator.Until
 import org.junit.BeforeClass
 import org.junit.runner.RunWith
 import java.io.File
+import java.util.regex.Pattern
 import kotlin.test.Test
 import kotlin.test.assertNotNull
 import kotlin.test.assertTrue
@@ -25,7 +26,10 @@ class UpdateFromFlutterTest {
     private val device = UiDevice.getInstance(InstrumentationRegistry.getInstrumentation())
 
     private fun waitFor(selector: BySelector): UiObject2 =
-        assertNotNull(device.wait(Until.findObject(selector), 20_000), "$selector is not on screen")
+        assertNotNull(device.wait(Until.findObject(selector), 20_000), "$selector is not on screen, which shows ${textsOnScreen()}")
+
+    private fun textsOnScreen(): List<String> =
+        device.findObjects(By.pkg(Pattern.compile(".*"))).mapNotNull { it.text ?: it.contentDescription }.filter { it.isNotEmpty() }
 
     private fun screenshot(name: String) {
         val folder = InstrumentationRegistry.getArguments().getString("additionalTestOutputDir") ?: return

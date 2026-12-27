@@ -3,7 +3,12 @@
 # from which unused code was removed, has to start without crashing.
 set -euo pipefail
 
-./gradlew :androidApp:connectedDebugAndroidTest
+if ! ./gradlew :androidApp:connectedDebugAndroidTest; then
+  # What Gradle only writes in its report.
+  grep -h -A 15 "<failure" androidApp/build/outputs/androidTest-results/connected/debug/*.xml || true
+  adb logcat -d | grep -A 30 "FATAL EXCEPTION" || true
+  exit 1
+fi
 
 adb uninstall com.toecly.toecly > /dev/null 2>&1 || true
 adb install androidApp/build/outputs/apk/release/androidApp-release.apk
