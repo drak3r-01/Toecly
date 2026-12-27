@@ -15,7 +15,6 @@ fi
 
 adb uninstall com.toecly.toecly > /dev/null 2>&1 || true
 adb install androidApp/build/outputs/apk/release/androidApp-release.apk
-adb logcat -c
 adb shell am start -W -n com.toecly.toecly/.MainActivity
 sleep 10
 adb exec-out screencap -p > android-release.png
