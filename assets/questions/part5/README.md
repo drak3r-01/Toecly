@@ -29,7 +29,7 @@ business vocabulary. Common test types: word form, preposition, conjunction, pro
 verb tense, meaning of a word.
 
 Shared rules: [docs/QUESTION_FORMAT.md](../../../docs/QUESTION_FORMAT.md). Writing and correction rules for all parts: [docs/question-writing-guide.md](../../../docs/question-writing-guide.md).
-Validate with `dart run tool/validate_questions.dart`.
+Validate with `./gradlew :core:checkContent`.
 
 ## Generation guidelines (realistic TOEIC level)
 
@@ -53,6 +53,6 @@ Target: the **real TOEIC level**, a mix of A2 to C1 with mostly **B1 and B2**. R
 
 **Category**: `grammar` or `vocabulary`, exact label.
 
-**Before submitting a lot**: `dart run tool/validate_questions.dart` must pass. Check the bias points above.
+**Before submitting a lot**: `./gradlew :core:checkContent` must pass. Check the bias points above.
 
 Reference recap: [docs/question-recaps/part5.md](../../../docs/question-recaps/part5.md).

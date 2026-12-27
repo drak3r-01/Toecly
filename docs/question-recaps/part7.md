@@ -24,7 +24,7 @@
 - Detail questions whose correct answer is clearly the longest.
 - Single-document texts under 150 words and multiple-document sets under 300 words.
 - Questions whose answer is a word-for-word copy of a sentence in the text.
-- The validation (`dart run tool/validate_questions.dart`) must stay green.
+- The validation (`./gradlew :core:checkContent`) must stay green.
 
 ## Multi-document pass (lots 37 to 43)
 - Audit: only 4 of 124 sets had several documents, although the mock exam draws 5 multi-document sets (2 with two documents, 3 with three). Not-true (17), vocabulary-in-context (6) and sentence-insertion (2) questions were also rare.

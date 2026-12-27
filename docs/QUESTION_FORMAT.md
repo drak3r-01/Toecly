@@ -3,7 +3,7 @@
 A **lot** is one `.json` file in `assets/questions/partN/`. It holds a **list of
 exercises** of that part only (the part comes from the folder). Dropping a new file
 in a folder is enough: it is bundled at the next build and joins the random draw.
-No code or `pubspec.yaml` change is needed.
+No code change is needed.
 
 An **exercise** is what is shown together on screen: a sentence, a text with
 blanks, or one to three documents, with their questions. The per-part schemas
@@ -52,7 +52,7 @@ Each type has its own look in the app.
 ## Validation
 
 ```bash
-dart run tool/validate_questions.dart
+./gradlew :core:checkContent
 ```
 
 Checks every lot (missing fields, `answerIndex` out of range, duplicate ids,

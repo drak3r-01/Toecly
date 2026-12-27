@@ -1,18 +1,13 @@
 # Local build without Android Studio: docker compose run --rm build-apk
-x-flutter: &flutter
-  image: ghcr.io/cirruslabs/flutter:stable
-  working_dir: /app
-  volumes:
-    - .:/app
-    - pub-cache:/root/.pub-cache
-    - gradle-cache:/root/.gradle
-
 services:
-  # Compile l'APK release -> build/app/outputs/flutter-apk/app-release.apk
+  # Builds the release APK -> androidApp/build/outputs/apk/release/androidApp-release.apk
   build-apk:
-    <<: *flutter
-    command: sh -c "flutter pub get && flutter build apk --release"
+    image: ghcr.io/cirruslabs/android-sdk:36 # Gradle downloads the newer platform by itself
+    working_dir: /app
+    volumes:
+      - .:/app
+      - gradle-cache:/root/.gradle
+    command: ./gradlew :androidApp:assembleRelease
 
 volumes:
-  pub-cache:
   gradle-cache:

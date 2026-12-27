@@ -44,7 +44,7 @@ in the document text, write the sentence in `prompt`
 use `"choices": ["[A]", "[B]", "[C]", "[D]"]` and `"category": "sentence_insertion"`.
 
 Shared rules: [docs/QUESTION_FORMAT.md](../../../docs/QUESTION_FORMAT.md).
-Validate with `dart run tool/validate_questions.dart`.
+Validate with `./gradlew :core:checkContent`.
 
 ## Generation guidelines (realistic TOEIC level mix, no bias)
 
@@ -70,7 +70,7 @@ Target: a realistic TOEIC mix, **A2 to C1, mostly B1 and B2**; at most about 15%
 
 **Category**: `main_idea`, `detail`, `inference`, `purpose`, `not_true`, `vocabulary_in_context` or `sentence_insertion`.
 
-**Before submitting a lot**: `dart run tool/validate_questions.dart` must pass.
+**Before submitting a lot**: `./gradlew :core:checkContent` must pass.
 
 Reference recap: [docs/question-recaps/part7.md](../../../docs/question-recaps/part7.md).
 

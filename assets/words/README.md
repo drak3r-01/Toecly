@@ -2,7 +2,7 @@
 
 TOEIC business vocabulary shown as flashcards in the app (Practice tab, "Word cards").
 A lot is a JSON list of cards, one file per lot (`lot01.json`, `lot02.json`, ...). Adding a
-file to this folder is enough, no need to touch `pubspec.yaml`.
+file to this folder is enough, nothing else has to change.
 
 ```json
 [
@@ -38,4 +38,4 @@ file to this folder is enough, no need to touch `pubspec.yaml`.
 - Spelling is British (`fulfil`, `authorise`, `licence`, `endeavour`), in words and examples.
 - Include connectors, phrases and word forms that appear in Parts 5 to 7, not only nouns.
 
-Validate with `dart run tool/validate_words.dart` (also run by the CI).
+Validate with `./gradlew :core:checkContent` (also run by the CI).
