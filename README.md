@@ -96,7 +96,7 @@ Le code et les noms de fichiers sont en anglais, comme les explications des ques
 
 ## 🚀 Lancer en développement
 
-Prérequis : un JDK 21 ou plus récent, et le SDK Android pour l'application Android (Android Studio installe les deux).
+Prérequis : un JDK 21, et le SDK Android pour l'application Android.
 
 ```bash
 ./gradlew :desktopApp:run                # fenêtre sur l'ordinateur

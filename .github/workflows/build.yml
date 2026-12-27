@@ -76,6 +76,7 @@ jobs:
         with:
           distribution: temurin
           java-version: "25"
+          java-package: jdk+jmods # needed to remove the unused code
       - name: Build Windows app
         shell: pwsh
         env:

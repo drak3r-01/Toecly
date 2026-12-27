@@ -77,6 +77,7 @@ jobs:
         with:
           distribution: temurin
           java-version: "25"
+          java-package: jdk+jmods # needed to remove the unused code
           cache: gradle
       - run: ./gradlew :desktopApp:createReleaseDistributable
       - run: .github/scripts/test-on-windows.ps1
