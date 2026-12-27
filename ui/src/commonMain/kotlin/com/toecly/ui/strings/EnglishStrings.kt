@@ -96,6 +96,7 @@ object EnglishStrings : Strings {
 
     override fun questionPosition(position: Int, total: Int) = "Question $position of $total"
     override val right = "Nice catch!"
+    override fun rightInARow(count: Int) = "$count in a row"
     override fun wrong(answer: String) = "Missed, it was “$answer”"
     override fun wrongLetter(letter: Char) = "Missed, it was answer $letter"
     override fun unanswered(answer: String) = "No answer, it was “$answer”"
@@ -238,6 +239,8 @@ object EnglishStrings : Strings {
     override val vibrationsHint = "When you answer a question"
     override val sounds = "Sounds"
     override val soundsHint = "A short sound after each answer"
+    override val animations = "Animations"
+    override val animationsHint = "The chameleon and the screens move"
     override val reminder = "Streak reminder"
     override val reminderHint = "A notification on days when your goal is not reached"
     override val reminderTime = "Reminder time"

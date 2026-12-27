@@ -44,11 +44,11 @@ private const val MAX_COUNT = 200
 
 /** Usual numbers of questions, and a last chip to type another one. */
 @Composable
-fun QuestionCountPicker(count: Int, onChange: (Int) -> Unit) {
+fun QuestionCountPicker(count: Int, modifier: Modifier = Modifier, onChange: (Int) -> Unit) {
     val strings = LocalStrings.current
     var isTyping by remember { mutableStateOf(false) }
     val custom = count.takeIf { it !in PRESETS }
-    Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+    Column(modifier, Arrangement.spacedBy(12.dp)) {
         Text(strings.questionCount, Modifier.padding(start = 6.dp, end = 6.dp, top = 6.dp).semantics { heading() }, style = ToeclyTheme.typography.cardTitle)
         // The last option stands for "another number": null, or the number typed.
         ChoiceChips(

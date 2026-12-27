@@ -28,6 +28,7 @@ class SettingsStore(private val store: LocalStore) {
         store.write("mascot_color", new.mascot.storedName)
         store.write("haptics", onOff(new.haptics))
         store.write("sounds", onOff(new.sounds))
+        store.write("animations", onOff(new.animations))
         store.write("practice_timer", onOff(new.practiceTimer))
         store.write("word_direction", new.wordDirection.storedName)
         store.writeJson(
@@ -50,6 +51,7 @@ class SettingsStore(private val store: LocalStore) {
                 ?: default.mascot,
             haptics = store.read("haptics") != "off",
             sounds = store.read("sounds") == "on",
+            animations = store.read("animations") != "off",
             practiceTimer = store.read("practice_timer") != "off",
             wordDirection = WordDirection.entries.find { it.storedName == store.read("word_direction") } ?: default.wordDirection,
             reminder = loadReminder(default.reminder),

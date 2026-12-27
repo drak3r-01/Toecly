@@ -7,9 +7,9 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.sizeIn
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.selection.selectableGroup
@@ -40,8 +40,10 @@ import com.toecly.ui.components.LeafDialog
 import com.toecly.ui.components.SettingSwitch
 import com.toecly.ui.components.SettingValue
 import com.toecly.ui.components.TabPage
+import com.toecly.ui.components.bounceOn
 import com.toecly.ui.components.pressable
 import com.toecly.ui.components.skin
+import com.toecly.ui.components.sprout
 import com.toecly.ui.designsystem.Chameleon
 import com.toecly.ui.designsystem.ToeclyTheme
 import com.toecly.ui.designsystem.leafShape
@@ -66,9 +68,9 @@ fun SettingsTab(
     val close = { dialog = null }
 
     TabPage(strings.settings) {
-        MascotPicker(settings.mascot) { color -> onChange { it.copy(mascot = color) } }
+        MascotPicker(settings.mascot, Modifier.sprout(1)) { color -> onChange { it.copy(mascot = color) } }
 
-        LeafCard(Modifier.fillMaxWidth(), padding = PaddingValues(vertical = 7.dp)) {
+        LeafCard(Modifier.sprout(2).fillMaxWidth(), padding = PaddingValues(vertical = 7.dp)) {
             SettingValue(strings.theme, strings.theme(settings.theme)) { dialog = SettingsDialog.Theme }
             SettingValue(strings.language, strings.language(settings.language)) { dialog = SettingsDialog.Language }
             SettingValue(strings.textSize, strings.textSize(settings.textSize)) { dialog = SettingsDialog.TextSize }
@@ -80,13 +82,16 @@ fun SettingsTab(
                 onChange { it.copy(sounds = on) }
                 if (on) platform.playAnswerSound(true)
             }
+            if (platform.hasAnimations) {
+                SettingSwitch(strings.animations, strings.animationsHint, settings.animations) { on -> onChange { it.copy(animations = on) } }
+            }
         }
 
         platform.reminders?.let { scheduler ->
             ReminderCard(settings, scheduler, onChange, onDenied = { dialog = SettingsDialog.ReminderDenied }) { dialog = SettingsDialog.ReminderTime }
         }
 
-        LeafCard(Modifier.fillMaxWidth()) {
+        LeafCard(Modifier.sprout(4).fillMaxWidth()) {
             Text(strings.resetProgressHint, color = ToeclyTheme.colors.soft, style = ToeclyTheme.typography.caption)
             LeafButton(strings.resetProgress, { dialog = SettingsDialog.Reset }, Modifier.fillMaxWidth(), ButtonKind.Destructive)
         }
@@ -127,18 +132,18 @@ fun SettingsTab(
 }
 
 @Composable
-private fun MascotPicker(selected: MascotColor, onSelect: (MascotColor) -> Unit) {
+private fun MascotPicker(selected: MascotColor, modifier: Modifier, onSelect: (MascotColor) -> Unit) {
     val strings = LocalStrings.current
     val colors = ToeclyTheme.colors
-    LeafCard(Modifier.fillMaxWidth()) {
+    LeafCard(modifier.fillMaxWidth()) {
         Text(strings.yourChameleon, Modifier.semantics { heading() }, style = ToeclyTheme.typography.cardTitle)
-        Chameleon(Modifier.align(Alignment.CenterHorizontally).padding(top = 2.dp, bottom = 12.dp).width(232.dp), selected.skin)
+        Chameleon(Modifier.align(Alignment.CenterHorizontally).padding(top = 2.dp, bottom = 12.dp).width(232.dp), selected.skin, isPettable = true)
         Row(Modifier.fillMaxWidth().selectableGroup(), Arrangement.SpaceBetween) {
             for (color in MascotColor.entries) {
                 val isSelected = color == selected
                 val ring = if (isSelected) Modifier.border(3.dp, colors.ink, leafShape(28.dp, 13.dp)) else Modifier
                 Box(
-                    Modifier.weight(1f, fill = false).sizeIn(maxWidth = 54.dp).aspectRatio(1f)
+                    Modifier.weight(1f, fill = false).bounceOn(isSelected, strength = 4f).sizeIn(maxWidth = 54.dp).aspectRatio(1f)
                         .pressable(leafShape(28.dp, 13.dp), { onSelect(color) }, role = Role.RadioButton, selected = isSelected).then(ring)
                         .padding(6.dp).background(color.skin.body, leafShape(22.dp, 7.dp))
                         .semantics { contentDescription = strings.mascot(color) },
@@ -158,7 +163,7 @@ private fun ReminderCard(
 ) {
     val strings = LocalStrings.current
     val scope = rememberCoroutineScope()
-    LeafCard(Modifier.fillMaxWidth(), padding = PaddingValues(vertical = 7.dp)) {
+    LeafCard(Modifier.sprout(3).fillMaxWidth(), padding = PaddingValues(vertical = 7.dp)) {
         SettingSwitch(strings.reminder, strings.reminderHint, settings.reminder.enabled) { on ->
             scope.launch {
                 if (on && !scheduler.requestPermission()) {

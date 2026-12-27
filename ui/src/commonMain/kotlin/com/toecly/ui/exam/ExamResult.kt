@@ -44,9 +44,11 @@ import com.toecly.ui.components.IconAction
 import com.toecly.ui.components.JungleHeader
 import com.toecly.ui.components.LeafButton
 import com.toecly.ui.components.LeafCard
+import com.toecly.ui.components.LeafRain
 import com.toecly.ui.components.PartResult
 import com.toecly.ui.components.ResultBranch
 import com.toecly.ui.components.pressable
+import com.toecly.ui.components.sprout
 import com.toecly.ui.designsystem.ChameleonMood
 import com.toecly.ui.designsystem.ChameleonSkin
 import com.toecly.ui.designsystem.LeafShapes
@@ -58,6 +60,7 @@ import com.toecly.ui.exercise.FeedbackPanel
 import com.toecly.ui.exercise.SessionTopBar
 import com.toecly.ui.exercise.shortcuts
 import com.toecly.ui.quiz.GOOD_RATE
+import com.toecly.ui.quiz.RESULT_ORDER
 import com.toecly.ui.strings.LocalStrings
 
 /** Questions stepped through in the correction, and the one shown. */
@@ -89,7 +92,7 @@ private fun Result(result: ExamState.Submitted, mascot: ChameleonSkin, onLeave: 
         ) {
             item { ResultHeader(result, mascot) }
             item {
-                LeafCard(content, gap = 12.dp) {
+                LeafCard(Modifier.sprout(RESULT_ORDER).then(content), gap = 12.dp) {
                     for (part in ToeicPart.entries) {
                         val entries = session.entriesOf(part)
                         if (entries.isNotEmpty()) PartResult(part, entries.count(session::isCorrect), entries.size)
@@ -97,7 +100,7 @@ private fun Result(result: ExamState.Submitted, mascot: ChameleonSkin, onLeave: 
                 }
             }
             item {
-                LeafCard(content) {
+                LeafCard(Modifier.sprout(RESULT_ORDER + 3).then(content)) {
                     Row(Modifier.fillMaxWidth(), Arrangement.SpaceBetween) {
                         Figure(strings.timeUsed, strings.minutes(result.timeUsed.inWholeMinutes))
                         result.previousScore?.let { Figure(strings.lastExam, strings.points(result.score - it), Alignment.End) }
@@ -122,6 +125,7 @@ private fun Result(result: ExamState.Submitted, mascot: ChameleonSkin, onLeave: 
             if (mistakes.isNotEmpty()) LeafButton(strings.reviewMistakes(mistakes.size), { onOpen(mistakes, 0) }, Modifier.weight(1f))
         }
     }
+    if (session.successRate >= GOOD_RATE) LeafRain(Modifier.fillMaxSize())
 }
 
 @Composable
@@ -132,7 +136,7 @@ private fun ResultHeader(result: ExamState.Submitted, mascot: ChameleonSkin) {
     JungleHeader {
         Column(Modifier.padding(start = 24.dp, end = 24.dp, top = 14.dp)) {
             Text(if (result.isTimeUp) strings.timeUp else strings.examDone, color = colors.onJungleSoft, style = body)
-            BigScore("${result.score}", strings.outOf495, size = 124)
+            BigScore(result.score, strings.outOf495, size = 124)
             Text(strings.resultMessage(result.session.successRate), color = colors.onJungleSoft, style = body.copy(fontSize = 18.sp))
         }
         ResultBranch(result.session.successRate >= GOOD_RATE, mascot, Modifier.padding(bottom = 42.dp))

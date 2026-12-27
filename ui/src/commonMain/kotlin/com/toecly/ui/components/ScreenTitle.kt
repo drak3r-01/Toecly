@@ -33,7 +33,7 @@ fun TabPage(title: String, actions: (@Composable () -> Unit)? = null, content: @
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
             Column(width.padding(start = 16.dp, end = 16.dp, top = 6.dp, bottom = 16.dp), Arrangement.spacedBy(12.dp)) {
-                ScreenTitle(title)
+                ScreenTitle(title, Modifier.sprout(x = (-24).dp, y = 0.dp))
                 content()
             }
         }

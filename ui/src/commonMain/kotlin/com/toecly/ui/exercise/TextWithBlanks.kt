@@ -27,6 +27,7 @@ import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.toecly.ui.components.bounceOn
 import com.toecly.ui.designsystem.ToeclyTheme
 import com.toecly.ui.designsystem.leafShape
 
@@ -91,7 +92,7 @@ private fun BlankLeaf(blank: Blank, style: TextStyle) {
     val requester = remember { BringIntoViewRequester() }
     LaunchedEffect(blank.isCurrent) { if (blank.isCurrent) requester.bringIntoView() }
     Box(
-        Modifier.fillMaxSize().bringIntoViewRequester(requester).clip(shape).then(
+        Modifier.fillMaxSize().bringIntoViewRequester(requester).bounceOn(blank.label, strength = 4f).clip(shape).then(
             if (blank.isOutlined) Modifier.border(2.dp, blank.contentColor, shape) else Modifier.background(blank.color),
         ),
         contentAlignment = Alignment.Center,

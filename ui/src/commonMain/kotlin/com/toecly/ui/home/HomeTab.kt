@@ -37,6 +37,7 @@ import com.toecly.ui.components.JunglePanel
 import com.toecly.ui.components.LeafButton
 import com.toecly.ui.components.LeafDialog
 import com.toecly.ui.components.ScoreBranch
+import com.toecly.ui.components.sprout
 import com.toecly.ui.designsystem.ChameleonSkin
 import com.toecly.ui.designsystem.ToeclyIcons
 import com.toecly.ui.designsystem.ToeclyTheme
@@ -120,12 +121,12 @@ private fun PhoneHome(
         Alignment.CenterHorizontally,
     ) {
         val width = Modifier.widthIn(max = 640.dp).fillMaxWidth()
-        cards.DailyGoal(width)
-        cards.Parts(width)
-        cards.WeakSpots(width)
-        cards.Trend(width, maxDays = 6)
-        cards.Words(width)
-        cards.Achievements(width)
+        cards.DailyGoal(Modifier.sprout(1).then(width))
+        cards.Parts(Modifier.sprout(2).then(width))
+        cards.WeakSpots(Modifier.sprout(3).then(width))
+        cards.Trend(Modifier.sprout(4).then(width), maxDays = 6)
+        cards.Words(Modifier.sprout(5).then(width))
+        cards.Achievements(Modifier.sprout(6).then(width))
     }
 }
 
@@ -163,17 +164,17 @@ private fun WideHome(
             }
         }
         Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
-            cards.Parts(Modifier.weight(1.3f))
+            cards.Parts(Modifier.weight(1.3f).sprout(1))
             Column(Modifier.weight(1.04f), Arrangement.spacedBy(14.dp)) {
-                cards.DailyGoal(Modifier.fillMaxWidth())
-                cards.Words(Modifier.fillMaxWidth())
+                cards.DailyGoal(Modifier.sprout(2).fillMaxWidth())
+                cards.Words(Modifier.sprout(4).fillMaxWidth())
             }
             Column(Modifier.weight(1f), Arrangement.spacedBy(14.dp)) {
-                cards.WeakSpots(Modifier.fillMaxWidth())
-                cards.Achievements(Modifier.fillMaxWidth())
+                cards.WeakSpots(Modifier.sprout(3).fillMaxWidth())
+                cards.Achievements(Modifier.sprout(5).fillMaxWidth())
             }
         }
-        cards.Trend(Modifier.fillMaxWidth(), maxDays = 10, isWide = true)
+        cards.Trend(Modifier.sprout(6).fillMaxWidth(), maxDays = 10, isWide = true)
     }
 }
 
@@ -197,7 +198,7 @@ private fun ScoreText(score: ScoreRange?, onExplain: () -> Unit, modifier: Modif
             Text(strings.estimatedScore, color = colors.onJungleSoft, style = body)
             IconAction(ToeclyIcons.Info, strings.aboutScore, onExplain, color = colors.onJungleSoft)
         }
-        BigScore("${score.middle}", strings.outOf495)
+        BigScore(score.middle, strings.outOf495)
     }
 }
 

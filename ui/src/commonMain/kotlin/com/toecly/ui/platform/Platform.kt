@@ -9,6 +9,9 @@ interface Platform {
     /** A computer: keyboard shortcuts are shown, vibrations are not offered. */
     val hasKeyboard: Boolean
 
+    /** False when the user turned animations off in the system. */
+    val hasAnimations: Boolean get() = true
+
     /** Null when the system cannot show a daily reminder. */
     val reminders: ReminderScheduler?
 

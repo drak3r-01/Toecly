@@ -16,6 +16,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -27,6 +28,9 @@ import com.toecly.ui.designsystem.LeafShapes
 import com.toecly.ui.designsystem.ToeclyTheme
 import com.toecly.ui.platform.LocalPlatform
 import com.toecly.ui.strings.LocalStrings
+
+/** The side of a thick key whose top is of this color. */
+internal fun Color.edge(): Color = lerp(this, Color(0xFF06251F), 0.24f)
 
 enum class ButtonKind {
     /** The one main action of a screen. */
@@ -63,8 +67,15 @@ fun LeafButton(
     }
     Row(
         modifier
-            .pressable(LeafShapes.medium, onClick, enabled, color = background, focusColor = focusColor)
-            .heightIn(min = if (kind == ButtonKind.Destructive) 48.dp else 60.dp)
+            .pressable(
+                LeafShapes.medium,
+                onClick,
+                enabled,
+                color = background,
+                focusColor = focusColor,
+                edge = if (kind == ButtonKind.Destructive || !enabled) Color.Transparent else background.edge(),
+            )
+            .heightIn(min = if (kind == ButtonKind.Destructive) 48.dp else 56.dp)
             .padding(horizontal = 18.dp, vertical = 8.dp),
         horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally),
         verticalAlignment = Alignment.CenterVertically,
@@ -115,11 +126,12 @@ fun IconAction(
                 color = background,
                 hoverColor = if (background == Color.Transparent) color.copy(alpha = 0.12f) else background,
                 focusColor = color,
+                edge = if (size > 50 && background != Color.Transparent) background.edge() else Color.Transparent,
             )
-            .size(size.dp)
+            .size(size.dp, if (size > 50) (size - 4).dp else size.dp)
             .semantics { contentDescription = label },
         contentAlignment = Alignment.Center,
     ) {
-        Icon(icon, null, Modifier.size(27.dp), if (enabled) color else color.copy(alpha = 0.35f))
+        Icon(icon, null, Modifier.bounceOn(icon).size(27.dp), if (enabled) color else color.copy(alpha = 0.35f))
     }
 }

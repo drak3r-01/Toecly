@@ -25,6 +25,7 @@ import com.toecly.ui.components.DarkStatusBar
 import com.toecly.ui.components.JungleLeaf
 import com.toecly.ui.components.jungle
 import com.toecly.ui.designsystem.Chameleon
+import com.toecly.ui.designsystem.ChameleonPose
 import com.toecly.ui.designsystem.ChameleonSkin
 import com.toecly.ui.designsystem.ToeclyTheme
 import com.toecly.ui.designsystem.Wordmark
@@ -40,23 +41,29 @@ private val leaves = listOf(
     JungleLeaf(-60f, 790f, -15f, 1.1f, isFront = true),
 )
 
-/** About 900 ms: the chameleon walks in, its tongue shoots out, the name lands and its "o" blinks. */
+/** A little more than one second: the chameleon walks in, its tongue shoots out, the name lands and its "o" blinks. */
 @Composable
-fun OpeningAnimation(skin: ChameleonSkin, onEnd: () -> Unit) {
+fun OpeningAnimation(skin: ChameleonSkin, onReveal: () -> Unit, onEnd: () -> Unit) {
     val walk = remember { Animatable(0f) }
     val name = remember { Animatable(0f) }
     val eye = remember { Animatable(1f) }
     val exit = remember { Animatable(0f) }
+    val pose = remember { ChameleonPose() }
     var tongue by remember { mutableFloatStateOf(0f) }
     LaunchedEffect(Unit) {
         coroutineScope {
-            launch { walk.animateTo(1f, tween(380, easing = FastOutSlowInEasing)) }
-            launch { name.animateTo(1f, tween(260, delayMillis = 260, easing = FastOutSlowInEasing)) }
-            delay(380)
+            launch { pose.walk(4, 480) }
+            launch { walk.animateTo(1f, tween(480, easing = FastOutSlowInEasing)) }
+            launch { name.animateTo(1f, tween(260, delayMillis = 360, easing = FastOutSlowInEasing)) }
+            delay(480)
             tongue = 1f
+            launch { pose.hop() }
+            delay(260)
         }
+        launch { pose.blink() }
         eye.animateTo(0f, tween(80))
         eye.animateTo(1f, tween(110))
+        onReveal()
         exit.animateTo(1f, tween(180))
         onEnd()
     }
@@ -72,6 +79,8 @@ fun OpeningAnimation(skin: ChameleonSkin, onEnd: () -> Unit) {
             Modifier.padding(horizontal = 20.dp).widthIn(max = 372.dp).fillMaxWidth().graphicsLayer { translationX = (walk.value - 1f) * size.width * 1.3f },
             skin,
             tongue = tongue,
+            pose = pose,
+            isLively = false,
         )
         Wordmark(
             Modifier.padding(horizontal = 50.dp).padding(top = 26.dp).widthIn(max = 313.dp).fillMaxWidth().graphicsLayer {

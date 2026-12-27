@@ -1,6 +1,12 @@
 package com.toecly.ui.app
 
-import androidx.compose.foundation.layout.Box
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideOutHorizontally
+import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -23,6 +29,8 @@ import com.toecly.core.settings.Settings
 import com.toecly.ui.achievements.NewAchievementsDialog
 import com.toecly.ui.components.BackHandler
 import com.toecly.ui.components.skin
+import com.toecly.ui.designsystem.LocalAttention
+import com.toecly.ui.designsystem.ToeclyMotion
 import com.toecly.ui.exam.ExamTab
 import com.toecly.ui.home.HomeActions
 import com.toecly.ui.home.HomeTab
@@ -40,7 +48,16 @@ fun MainScreen(core: ToeclyCore, settings: Settings, navigator: Navigator) {
 
     BoxWithConstraints(Modifier.fillMaxSize()) {
         val content: @Composable (Modifier) -> Unit = { modifier ->
-            Box(modifier) { tabStates.SaveableStateProvider(tab) { TabContent(tab, core, settings, navigator) { tab = it } } }
+            AnimatedContent(
+                tab,
+                modifier,
+                // The new tab comes from the side where it is in the bar.
+                transitionSpec = {
+                    val side = if (targetState > initialState) 1 else -1
+                    (slideInHorizontally(ToeclyMotion.enter()) { side * it / 5 } + fadeIn(tween(180))) togetherWith
+                        (slideOutHorizontally(ToeclyMotion.enter()) { -side * it / 5 } + fadeOut(tween(120)))
+                },
+            ) { shown -> tabStates.SaveableStateProvider(shown) { TabContent(shown, core, settings, navigator) { tab = it } } }
         }
         if (maxWidth >= 720.dp) {
             Row(Modifier.fillMaxSize()) {
@@ -61,7 +78,7 @@ fun MainScreen(core: ToeclyCore, settings: Settings, navigator: Navigator) {
 @Composable
 private fun NewAchievements(core: ToeclyCore) {
     var fresh by remember { mutableStateOf(core.progress.takeNewAchievements()) }
-    if (fresh.isNotEmpty()) NewAchievementsDialog(fresh) { fresh = emptyList() }
+    if (fresh.isNotEmpty() && LocalAttention.current.isCurtainUp) NewAchievementsDialog(fresh) { fresh = emptyList() }
 }
 
 @Composable

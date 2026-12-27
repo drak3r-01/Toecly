@@ -46,21 +46,21 @@ fun EmptyState(
         ChameleonOnBranch(skin, mood, 300.dp)
         Text(
             title,
-            Modifier.padding(top = 26.dp),
+            Modifier.sprout(1).padding(top = 26.dp),
             style = ToeclyTheme.typography.panelTitle.copy(fontSize = 28.sp, lineHeight = 34.sp),
             textAlign = TextAlign.Center,
         )
         if (text != null) {
-            Text(text, Modifier.widthIn(max = 420.dp), ToeclyTheme.colors.soft, textAlign = TextAlign.Center, style = ToeclyTheme.typography.body.copy(fontSize = 17.sp))
+            Text(text, Modifier.sprout(2).widthIn(max = 420.dp), ToeclyTheme.colors.soft, textAlign = TextAlign.Center, style = ToeclyTheme.typography.body.copy(fontSize = 17.sp))
         }
-        if (action != null) LeafButton(action, onAction, Modifier.padding(top = 14.dp).widthIn(min = 180.dp))
+        if (action != null) LeafButton(action, onAction, Modifier.sprout(3).padding(top = 14.dp).widthIn(min = 180.dp))
     }
 }
 
 @Composable
 fun ChameleonOnBranch(skin: ChameleonSkin, mood: ChameleonMood, size: Dp, modifier: Modifier = Modifier) {
     Column(modifier.widthIn(max = size * 1.1f), horizontalAlignment = Alignment.CenterHorizontally) {
-        Chameleon(Modifier.width(size), skin, mood)
+        Chameleon(Modifier.width(size), skin, mood, isPettable = true)
         Box(Modifier.offset(y = (-13).dp).fillMaxWidth().height(18.dp).background(BranchColor, RoundedCornerShape(12.dp)))
     }
 }

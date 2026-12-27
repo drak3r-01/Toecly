@@ -43,6 +43,8 @@ data class Settings(
     val mascot: MascotColor = MascotColor.Green,
     val haptics: Boolean = true,
     val sounds: Boolean = false,
+    /** Lets the chameleon and the screens move. The animations of the system, when turned off, win. */
+    val animations: Boolean = true,
     /** Show the time spent during a practice session. */
     val practiceTimer: Boolean = true,
     val wordDirection: WordDirection = WordDirection.EnglishFirst,

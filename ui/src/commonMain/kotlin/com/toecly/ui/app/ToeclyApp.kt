@@ -3,6 +3,8 @@ package com.toecly.ui.app
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
+import androidx.compose.animation.scaleOut
 import androidx.compose.animation.slideInHorizontally
 import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.togetherWith
@@ -38,8 +40,13 @@ import com.toecly.ui.achievements.AchievementsScreen
 import com.toecly.ui.components.LocalDarkHeaders
 import com.toecly.ui.components.rememberAnswerFeedback
 import com.toecly.ui.components.skin
+import com.toecly.ui.designsystem.Attention
+import com.toecly.ui.designsystem.LocalAttention
+import com.toecly.ui.designsystem.LocalIsLively
+import com.toecly.ui.designsystem.ToeclyMotion
 import com.toecly.ui.designsystem.ToeclyTheme
 import com.toecly.ui.designsystem.rememberToeclyFonts
+import com.toecly.ui.designsystem.watchedBy
 import com.toecly.ui.exam.ExamScreen
 import com.toecly.ui.platform.LocalPlatform
 import com.toecly.ui.platform.Platform
@@ -52,7 +59,7 @@ import com.toecly.ui.words.WordsScreen
 /**
  * The whole app, the same on Android and Windows.
  *
- * @param playOpening false for a test or when animations are turned off in the system.
+ * @param playOpening false to start on the first screen at once, for a test.
  */
 @Composable
 fun ToeclyApp(core: ToeclyCore, platform: Platform, playOpening: Boolean = true, navigator: Navigator = remember { Navigator() }) {
@@ -64,7 +71,9 @@ fun ToeclyApp(core: ToeclyCore, platform: Platform, playOpening: Boolean = true,
     }
     val darkHeaders = remember { mutableIntStateOf(0) }
     val density = LocalDensity.current
-    var isOpening by rememberSaveable { mutableStateOf(playOpening) }
+    val isLively = settings.animations && platform.hasAnimations
+    var isOpening by rememberSaveable { mutableStateOf(playOpening && isLively) }
+    val attention = remember { Attention().apply { isCurtainUp = !isOpening } }
 
     // Read ahead, so the first session starts at once. An error shows up there.
     LaunchedEffect(Unit) { val _ = runCatching { core.bank.all() } }
@@ -76,28 +85,33 @@ fun ToeclyApp(core: ToeclyCore, platform: Platform, playOpening: Boolean = true,
         LocalPlatform provides platform,
         LocalStrings provides stringsFor(settings.language, LocalLocale.current.language),
         LocalDarkHeaders provides darkHeaders,
+        LocalIsLively provides isLively,
+        LocalAttention provides attention,
         LocalDensity provides Density(density.density, density.fontScale * settings.textSize.factor),
     ) {
         ToeclyTheme(rememberToeclyFonts(), isDark) {
             CompositionLocalProvider(LocalContentColor provides ToeclyTheme.colors.ink, LocalTextStyle provides ToeclyTheme.typography.body) {
-                Box(Modifier.fillMaxSize().background(ToeclyTheme.colors.page)) {
+                Box(Modifier.fillMaxSize().background(ToeclyTheme.colors.page).watchedBy(attention)) {
                     Screens(core, settings, navigator)
-                    if (isOpening) OpeningAnimation(settings.mascot.skin) { isOpening = false }
+                    if (isOpening) OpeningAnimation(settings.mascot.skin, onReveal = { attention.isCurtainUp = true }) { isOpening = false }
                 }
             }
         }
     }
 }
 
-private const val SLIDE_MILLIS = 260
+private const val FADE_MILLIS = 200
 
 @Composable
 private fun Screens(core: ToeclyCore, latestSettings: Settings, navigator: Navigator) {
     // The navigation keeps the first content given for a route: what changes has to be read inside it.
     val settings by rememberUpdatedState(latestSettings)
     val feedback by rememberUpdatedState(rememberAnswerFeedback(latestSettings))
-    val enter = (slideInHorizontally(tween(SLIDE_MILLIS)) { it / 6 } + fadeIn(tween(SLIDE_MILLIS))) togetherWith fadeOut(tween(SLIDE_MILLIS))
-    val leave = fadeIn(tween(SLIDE_MILLIS)) togetherWith (slideOutHorizontally(tween(SLIDE_MILLIS)) { it / 6 } + fadeOut(tween(SLIDE_MILLIS)))
+    // A screen comes over the one before, which steps back.
+    val enter = (slideInHorizontally(ToeclyMotion.enter()) { it / 3 } + scaleIn(ToeclyMotion.enter(), 0.94f) + fadeIn(tween(FADE_MILLIS))) togetherWith
+        (scaleOut(ToeclyMotion.enter(), 0.92f) + fadeOut(tween(FADE_MILLIS)))
+    val leave = (scaleIn(ToeclyMotion.enter(), 0.92f) + fadeIn(tween(FADE_MILLIS))) togetherWith
+        (slideOutHorizontally(ToeclyMotion.enter()) { it / 3 } + scaleOut(ToeclyMotion.enter(), 0.94f) + fadeOut(tween(FADE_MILLIS)))
     NavDisplay(
         backStack = navigator.backStack,
         onBack = navigator::back,

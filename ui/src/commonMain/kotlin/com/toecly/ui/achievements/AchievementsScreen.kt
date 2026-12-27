@@ -14,7 +14,7 @@ import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.GridItemSpan
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
-import androidx.compose.foundation.lazy.grid.items
+import androidx.compose.foundation.lazy.grid.itemsIndexed
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
@@ -23,6 +23,7 @@ import androidx.compose.ui.unit.dp
 import com.toecly.core.progress.Achievement
 import com.toecly.ui.components.IconAction
 import com.toecly.ui.components.ScreenTitle
+import com.toecly.ui.components.sprout
 import com.toecly.ui.designsystem.ToeclyIcons
 import com.toecly.ui.designsystem.ToeclyTheme
 import com.toecly.ui.strings.LocalStrings
@@ -51,7 +52,7 @@ fun AchievementsScreen(unlocked: Set<Achievement>, onBack: () -> Unit) {
                     )
                 }
             }
-            items(Achievement.entries.sortedBy { it !in unlocked }) { AchievementLeaf(it, it in unlocked) }
+            itemsIndexed(Achievement.entries.sortedBy { it !in unlocked }) { index, it -> AchievementLeaf(it, it in unlocked, Modifier.sprout(index, scale = 0.8f), index) }
         }
     }
 }

@@ -72,6 +72,7 @@ interface Strings {
     // Session
     fun questionPosition(position: Int, total: Int): String
     val right: String
+    fun rightInARow(count: Int): String
     fun wrong(answer: String): String
     fun wrongLetter(letter: Char): String
     fun unanswered(answer: String): String
@@ -163,6 +164,8 @@ interface Strings {
     val vibrationsHint: String
     val sounds: String
     val soundsHint: String
+    val animations: String
+    val animationsHint: String
     val reminder: String
     val reminderHint: String
     val reminderTime: String

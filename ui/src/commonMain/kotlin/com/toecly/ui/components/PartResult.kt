@@ -20,7 +20,7 @@ fun PartResult(part: ToeicPart, correct: Int, total: Int) {
         ChameleonTile(part.skin, 50.dp)
         Column(Modifier.weight(1f)) {
             Text(LocalStrings.current.partResult(part, correct, total), style = ToeclyTheme.typography.rowTitle)
-            ProgressPill(correct.toFloat() / total, Modifier.padding(top = 6.dp), part.skin.body, 12.dp, startEmpty = true)
+            ProgressPill(correct.toFloat() / total, Modifier.padding(top = 6.dp), part.skin.body, 12.dp)
         }
     }
 }
