@@ -30,6 +30,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -241,5 +242,5 @@ private fun RowScope.TrendBar(score: Int, label: String, height: Dp, color: Colo
     Column(Modifier.weight(1f).semantics(mergeDescendants = true) {}, horizontalAlignment = Alignment.CenterHorizontally) {
         Text("$score", style = ToeclyTheme.typography.rowTitle.copy(fontSize = 15.sp), maxLines = 1, softWrap = false)
         Box(Modifier.padding(top = 2.dp).fillMaxWidth().height(height).background(color, RoundedCornerShape(topStart = 18.dp, topEnd = 6.dp)))
-        Text(label, Modifier.padding(top = 2.dp), ToeclyTheme.colors.soft, style = ToeclyTheme.typography.caption.copy(fontSize = 13.sp), maxLines = 1, softWrap = false)
+        Text(label, Modifier.padding(top = 2.dp), ToeclyTheme.colors.soft, style = ToeclyTheme.typography.caption.copy(fontSize = 13.sp), maxLines = 1, softWrap = false, overflow = TextOverflow.Visible)
     }

@@ -23,6 +23,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.layout
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -96,12 +97,13 @@ private fun PhoneHome(
     JungleHeader {
         ScoreText(overview.score, onExplain, Modifier.padding(start = 24.dp, end = 12.dp, top = 12.dp))
         // The head of the chameleon comes up beside the last line of text.
-        ScoreBranch(overview.score?.middle, mascot, Modifier.overlapAbove(if (overview.score == null) 0.dp else 22.dp).fillMaxWidth().height(191.dp))
+        ScoreBranch(overview.score?.middle, mascot, Modifier.overlapAbove(if (overview.score == null) 0.dp else 8.dp).fillMaxWidth().height(191.dp))
         overview.score?.let {
             Text(
                 strings.estimatedTotal(it.doubled.min, it.doubled.max),
-                Modifier.align(Alignment.CenterHorizontally).padding(top = 14.dp),
+                Modifier.align(Alignment.CenterHorizontally).padding(start = 24.dp, end = 24.dp, top = 14.dp),
                 ToeclyTheme.colors.onJungleSoft,
+                textAlign = TextAlign.Center,
             )
         }
         LeafButton(
@@ -191,7 +193,7 @@ private fun ScoreText(score: ScoreRange?, onExplain: () -> Unit, modifier: Modif
             Text(strings.noScoreText, Modifier.padding(top = 6.dp, bottom = 24.dp), colors.onJungleSoft, style = body)
             return@Column
         }
-        Row(Modifier.height(28.dp).wrapContentHeight(unbounded = true), verticalAlignment = Alignment.CenterVertically) {
+        Row(Modifier.height(32.dp).wrapContentHeight(unbounded = true), verticalAlignment = Alignment.CenterVertically) {
             Text(strings.estimatedScore, color = colors.onJungleSoft, style = body)
             IconAction(ToeclyIcons.Info, strings.aboutScore, onExplain, color = colors.onJungleSoft)
         }

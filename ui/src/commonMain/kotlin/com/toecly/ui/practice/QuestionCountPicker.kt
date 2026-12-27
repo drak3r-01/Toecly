@@ -8,8 +8,9 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.text.BasicTextField
-import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.text.input.TextFieldLineLimits
+import androidx.compose.foundation.text.input.rememberTextFieldState
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -28,7 +29,6 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.TextRange
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardType
-import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.toecly.ui.components.ButtonKind
@@ -72,22 +72,23 @@ private fun CountDialog(count: Int, onDismiss: () -> Unit, onConfirm: (Int) -> U
     val strings = LocalStrings.current
     val colors = ToeclyTheme.colors
     val focus = remember { FocusRequester() }
-    var field by remember { mutableStateOf(TextFieldValue("$count", TextRange(0, 9))) }
-    val typed = field.text.toIntOrNull()?.takeIf { it in 1..MAX_COUNT }
+    val field = rememberTextFieldState("$count", TextRange(0, "$count".length))
+    val typed = field.text.toString().toIntOrNull()?.takeIf { it in 1..MAX_COUNT }
     LaunchedEffect(Unit) { focus.requestFocus() }
     LeafDialog(strings.questionCount, onDismiss, strings.customCount(MAX_COUNT)) {
         BasicTextField(
             field,
-            { new -> if (new.text.length <= 3 && new.text.all(Char::isDigit)) field = new },
             Modifier.fillMaxWidth().focusRequester(focus).semantics { contentDescription = strings.questionCount },
+            inputTransformation = { if (length > 3 || !asCharSequence().all(Char::isDigit)) revertAllChanges() },
             textStyle = ToeclyTheme.typography.panelTitle.copy(color = colors.ink, textAlign = TextAlign.Center),
             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number, imeAction = ImeAction.Done),
-            keyboardActions = KeyboardActions { typed?.let(onConfirm) },
-            singleLine = true,
+            onKeyboardAction = { typed?.let(onConfirm) },
+            lineLimits = TextFieldLineLimits.SingleLine,
             cursorBrush = SolidColor(colors.ink),
-        ) { input ->
-            Box(Modifier.background(colors.muted, LeafShapes.medium).heightIn(min = 60.dp).padding(horizontal = 18.dp), Alignment.Center) { input() }
-        }
+            decorator = { input ->
+                Box(Modifier.background(colors.muted, LeafShapes.medium).heightIn(min = 60.dp).padding(horizontal = 18.dp), Alignment.Center) { input() }
+            },
+        )
         LeafButton(strings.save, { typed?.let(onConfirm) }, Modifier.fillMaxWidth(), enabled = typed != null)
         LeafButton(strings.cancel, onDismiss, Modifier.fillMaxWidth(), ButtonKind.Secondary)
     }

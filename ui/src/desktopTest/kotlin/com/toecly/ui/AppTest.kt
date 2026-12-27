@@ -57,8 +57,20 @@ private class TestClock(private val scheduler: TestCoroutineScheduler) : Clock {
 }
 
 @OptIn(ExperimentalTestApi::class)
-class AppUnderTest(private val test: SkikoComposeUiTest, val core: ToeclyCore, val platform: FakePlatform, val navigator: Navigator) :
+class AppUnderTest(
+    private val test: SkikoComposeUiTest,
+    val device: Device,
+    val core: ToeclyCore,
+    val platform: FakePlatform,
+    val navigator: Navigator,
+) :
     ComposeUiTest by test {
+    /** Something is still moving. With a stopped clock, pending frames are not reported. */
+    fun wantsFrame(): Boolean {
+        mainClock.autoAdvance = true
+        return hasPendingWork().also { mainClock.autoAdvance = false }
+    }
+
     /** Saves what is on screen in `ui/build/screenshots`. */
     fun screenshot(name: String) {
         waitForIdle()
@@ -84,8 +96,9 @@ fun runApp(
     Dispatchers.setMain(dispatcher)
     try {
         runSkikoComposeUiTest(Size(device.width * 2f, device.height * 2f), Density(2f)) {
+            mainClock.autoAdvance = !playOpening // the test moves the clock itself to see the opening
             setContent { ToeclyApp(core, platform, playOpening, navigator) }
-            AppUnderTest(this, core, platform, navigator).test()
+            AppUnderTest(this, device, core, platform, navigator).test()
         }
     } finally {
         Dispatchers.resetMain()

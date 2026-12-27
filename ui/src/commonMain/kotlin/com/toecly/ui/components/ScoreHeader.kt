@@ -14,7 +14,10 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.wrapContentHeight
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.BasicText
+import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -73,9 +76,16 @@ fun BigScore(number: String, outOf: String, modifier: Modifier = Modifier, size:
     val density = LocalDensity.current
     val style = with(density) { ToeclyTheme.typography.score.copy(fontSize = size.dp.toSp(), lineHeight = (size * 0.94f).dp.toSp(), letterSpacing = (-1).sp) }
     val small = with(density) { ToeclyTheme.typography.panelTitle.copy(fontSize = 28.dp.toSp()) }
-    Row(modifier.clearAndSetSemantics { contentDescription = "$number $outOf" }) {
+    // The font keeps a lot of space above and below its digits: let it spill out.
+    Row(modifier.padding(bottom = 6.dp).height((size * 0.94f).dp).wrapContentHeight(unbounded = true).clearAndSetSemantics { contentDescription = "$number $outOf" }) {
         Text(number, Modifier.alignByBaseline(), ToeclyTheme.colors.onJungle, style = style, maxLines = 1)
-        Text(outOf, Modifier.alignByBaseline().padding(start = 12.dp), ToeclyTheme.colors.fill, style = small, maxLines = 1)
+        BasicText(
+            outOf,
+            Modifier.alignByBaseline().padding(start = 12.dp),
+            small.copy(color = ToeclyTheme.colors.fill),
+            maxLines = 1,
+            autoSize = with(density) { TextAutoSize.StepBased(16.dp.toSp(), small.fontSize, 1.dp.toSp()) },
+        )
     }
 }
 

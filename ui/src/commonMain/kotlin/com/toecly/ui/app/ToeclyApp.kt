@@ -20,11 +20,12 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalDensity
-import androidx.compose.ui.text.intl.Locale
+import androidx.compose.ui.platform.LocalLocale
 import androidx.compose.ui.unit.Density
 import androidx.lifecycle.viewmodel.navigation3.rememberViewModelStoreNavEntryDecorator
 import androidx.navigation3.runtime.NavEntry
@@ -65,14 +66,15 @@ fun ToeclyApp(core: ToeclyCore, platform: Platform, playOpening: Boolean = true,
     val density = LocalDensity.current
     var isOpening by rememberSaveable { mutableStateOf(playOpening) }
 
-    LaunchedEffect(Unit) { runCatching { core.bank.all() } } // read ahead, so the first session starts at once
+    // Read ahead, so the first session starts at once. An error shows up there.
+    LaunchedEffect(Unit) { val _ = runCatching { core.bank.all() } }
     LaunchedEffect(isDark, darkHeaders.intValue > 0, isOpening) {
         platform.setSystemBars(darkBehindStatusBar = isDark || darkHeaders.intValue > 0, darkBehindNavigationBar = isDark || isOpening)
     }
 
     CompositionLocalProvider(
         LocalPlatform provides platform,
-        LocalStrings provides stringsFor(settings.language, Locale.current.language),
+        LocalStrings provides stringsFor(settings.language, LocalLocale.current.language),
         LocalDarkHeaders provides darkHeaders,
         LocalDensity provides Density(density.density, density.fontScale * settings.textSize.factor),
     ) {
@@ -90,8 +92,10 @@ fun ToeclyApp(core: ToeclyCore, platform: Platform, playOpening: Boolean = true,
 private const val SLIDE_MILLIS = 260
 
 @Composable
-private fun Screens(core: ToeclyCore, settings: Settings, navigator: Navigator) {
-    val feedback = rememberAnswerFeedback(settings)
+private fun Screens(core: ToeclyCore, latestSettings: Settings, navigator: Navigator) {
+    // The navigation keeps the first content given for a route: what changes has to be read inside it.
+    val settings by rememberUpdatedState(latestSettings)
+    val feedback by rememberUpdatedState(rememberAnswerFeedback(latestSettings))
     val enter = (slideInHorizontally(tween(SLIDE_MILLIS)) { it / 6 } + fadeIn(tween(SLIDE_MILLIS))) togetherWith fadeOut(tween(SLIDE_MILLIS))
     val leave = fadeIn(tween(SLIDE_MILLIS)) togetherWith (slideOutHorizontally(tween(SLIDE_MILLIS)) { it / 6 } + fadeOut(tween(SLIDE_MILLIS)))
     NavDisplay(

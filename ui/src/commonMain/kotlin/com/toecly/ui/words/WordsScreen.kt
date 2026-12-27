@@ -36,6 +36,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.key.Key
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.SpanStyle
@@ -185,7 +186,7 @@ private fun SwipeCard(modifier: Modifier, onSwiped: (toRight: Boolean) -> Unit, 
 private fun SwipeStamp(swipe: () -> Float) {
     val strings = LocalStrings.current
     val colors = ToeclyTheme.colors
-    Box(Modifier.fillMaxSize().padding(24.dp)) {
+    Box(Modifier.fillMaxSize().padding(24.dp).clearAndSetSemantics {}) { // the buttons say the same
         for (isKnown in listOf(true, false)) {
             Box(
                 Modifier.align(if (isKnown) Alignment.TopStart else Alignment.TopEnd).graphicsLayer {

@@ -171,7 +171,7 @@ object FrenchStrings : Strings {
     override val mistakes = "Erreurs"
 
     override val wordCards = "Cartes de mots"
-    override fun wordsKnown(known: Int, total: Int) = "$known ${if (known < 2) "mot connu" else "mots connus"} sur $total"
+    override fun wordsKnown(known: Int, total: Int) = "$known ${if (known < 2) "connu" else "connus"} sur $total"
     override fun partOfSpeech(partOfSpeech: PartOfSpeech) = when (partOfSpeech) {
         PartOfSpeech.Noun -> "nom"
         PartOfSpeech.Verb -> "verbe"

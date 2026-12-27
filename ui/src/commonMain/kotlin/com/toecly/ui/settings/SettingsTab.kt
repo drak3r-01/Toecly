@@ -9,7 +9,8 @@ import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.layout.sizeIn
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.material3.Text
@@ -137,8 +138,9 @@ private fun MascotPicker(selected: MascotColor, onSelect: (MascotColor) -> Unit)
                 val isSelected = color == selected
                 val ring = if (isSelected) Modifier.border(3.dp, colors.ink, leafShape(28.dp, 13.dp)) else Modifier
                 Box(
-                    Modifier.pressable(leafShape(28.dp, 13.dp), { onSelect(color) }, role = Role.RadioButton, selected = isSelected).then(ring)
-                        .padding(6.dp).size(42.dp).background(color.skin.body, leafShape(22.dp, 7.dp))
+                    Modifier.weight(1f, fill = false).sizeIn(maxWidth = 54.dp).aspectRatio(1f)
+                        .pressable(leafShape(28.dp, 13.dp), { onSelect(color) }, role = Role.RadioButton, selected = isSelected).then(ring)
+                        .padding(6.dp).background(color.skin.body, leafShape(22.dp, 7.dp))
                         .semantics { contentDescription = strings.mascot(color) },
                 )
             }

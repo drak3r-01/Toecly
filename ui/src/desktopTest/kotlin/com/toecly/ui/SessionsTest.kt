@@ -29,7 +29,7 @@ import kotlin.test.assertNull
 import kotlin.test.assertTrue
 import kotlin.time.Duration.Companion.seconds
 
-private val isAnswer = SemanticsMatcher.expectValue(SemanticsProperties.Role, Role.RadioButton)
+internal val isAnswer = SemanticsMatcher.expectValue(SemanticsProperties.Role, Role.RadioButton)
 
 /** Whole sessions, from the first question to the result. */
 @OptIn(ExperimentalTestApi::class)
@@ -106,7 +106,7 @@ class SessionsTest {
         runOnIdle { navigator.back() }
         onNodeWithText("Réviser").performClick()
         waitForIdle()
-        onNodeWithText("$missed").assertIsDisplayed()
+        onAllNodesWithText("$missed")[0].assertIsDisplayed()
         screenshot("Phone/review-some")
     }
 
