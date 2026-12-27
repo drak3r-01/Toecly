@@ -26,7 +26,7 @@ android {
         targetSdk = libs.versions.androidTargetSdk.get().toInt()
         versionName = providers.gradleProperty("toecly.version").get()
         versionCode = providers.gradleProperty("toecly.build").get().toInt()
-        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        testInstrumentationRunner = "com.toecly.toecly.FlutterDataRunner"
     }
 
     compileOptions {
