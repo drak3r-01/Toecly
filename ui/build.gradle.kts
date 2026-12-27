@@ -1,3 +1,4 @@
+import org.gradle.api.tasks.testing.logging.TestExceptionFormat
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
@@ -49,6 +50,7 @@ val screenshots = layout.buildDirectory.dir("screenshots")
 
 tasks.withType<Test>().configureEach {
     useJUnitPlatform()
+    testLogging.exceptionFormat = TestExceptionFormat.FULL
     maxParallelForks = Runtime.getRuntime().availableProcessors()
     inputs.dir(assets)
     outputs.dir(screenshots)

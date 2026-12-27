@@ -50,7 +50,7 @@ A Haiku evaluation (`eval-part6/verdict-2026-12-01.md`) found the mechanics clea
 5. Text of 135 to 190 words, with at least one piece of information to cross-check between paragraphs.
 6. Four blanks per text, spread across grammar, vocabulary, connector and insertion.
 7. Explanation in English, with no mention of the position of a choice.
-8. `dart run tool/validate_questions.dart` must stay green.
+8. `./gradlew :core:checkContent` must stay green.
 
 ## Next free ids
 New exercises continue at `p6-747` and `lot27.json` (ids `p6-2xx` to `p6-5xx`, `p6-601` to `p6-728`, `p6-731` to `p6-746` are used).

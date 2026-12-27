@@ -20,7 +20,7 @@
 
 ## What to remove or rewrite
 - B1-level questions in the current corpus, and any question whose correct answer is clearly the longest.
-- The validation (`dart run tool/validate_questions.dart`) must stay green.
+- The validation (`./gradlew :core:checkContent`) must stay green.
 
 ## Second C1 pass (2026-11-28)
 - A level audit found the bank mostly B2 with few real C1 items. 185 of the 574 questions were removed: B1/B2 grammar (basic gerund/infinitive patterns, simple tenses, `no sooner` repeats, comparatives), items with malformed distractors (`curbed to`, `lodged in`, `siezed`), homophone gimmicks (`gauge/gauze/gaze`) and items with a second defensible answer (`held to the view`, `not until` vs `only after`).

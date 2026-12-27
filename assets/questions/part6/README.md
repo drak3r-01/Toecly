@@ -37,7 +37,7 @@ with 4 blanks = 4 questions** about the same text.
 Official style: usually one of the four blanks asks to insert a full sentence.
 
 Shared rules: [docs/QUESTION_FORMAT.md](../../../docs/QUESTION_FORMAT.md).
-Validate with `dart run tool/validate_questions.dart`.
+Validate with `./gradlew :core:checkContent`.
 
 ## Generation guidelines (realistic TOEIC level mix, no bias)
 
@@ -62,7 +62,7 @@ Target: a realistic TOEIC mix, **A2 to C1, mostly B1 and B2**; at most about 15%
 
 **Category**: `grammar`, `vocabulary`, `connector` or `sentence_insertion`.
 
-**Before submitting a lot**: `dart run tool/validate_questions.dart` must pass.
+**Before submitting a lot**: `./gradlew :core:checkContent` must pass.
 
 Reference recap: [docs/question-recaps/part6.md](../../../docs/question-recaps/part6.md).
 

@@ -1,3 +1,4 @@
+import org.gradle.api.tasks.testing.logging.TestExceptionFormat
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
@@ -27,6 +28,7 @@ val assets = rootDir.resolve("assets")
 
 tasks.withType<Test>().configureEach {
     useJUnitPlatform()
+    testLogging.exceptionFormat = TestExceptionFormat.FULL // names the wrong question
     // The tests read the bundled lots: a changed JSON file must run them again.
     inputs.dir(assets)
     systemProperty("toecly.assets", assets.path)

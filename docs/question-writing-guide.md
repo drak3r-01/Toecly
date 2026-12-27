@@ -60,7 +60,7 @@ Check the mix by reading the bank, then write the estimate in the recap (`docs/q
 2. Run the automatic checks: 4 choices, distinct choices, one `___`, id unique, answer index 0 to 3, length rule, no position words in explanations.
 3. Run a **blind solve**: a separate reader sees the sentence and the four choices without the key and picks one. Drop or fix any item where the reader hesitates or finds a second defensible answer.
 4. Shuffle answer positions to about 25% each.
-5. Run `dart run tool/validate_questions.dart` (CI runs it on every PR). If Dart is not available, the same checks in a script are enough for review, and CI is the final check.
+5. Run `./gradlew :core:checkContent` (CI runs it on every PR). Without Java, the same checks in a script are enough for review, and CI is the final check.
 
 ## 8. Correction checklist (for existing items)
 
