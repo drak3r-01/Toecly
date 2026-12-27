@@ -56,6 +56,8 @@ class UpdateFromFlutterTest {
         screenshot("home")
         tap(By.text("S’entraîner"))
         tap(By.text("Commencer"))
+        // Its choices are radio buttons too, like the answers of the question that replaces it.
+        assertTrue(device.wait(Until.gone(By.text("Commencer")), 20_000), "the session does not start")
         tap(By.clazz("android.widget.RadioButton"))
         waitFor(By.text("Suivant"))
         screenshot("answer")
