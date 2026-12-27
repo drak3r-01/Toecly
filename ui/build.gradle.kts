@@ -29,15 +29,27 @@ kotlin {
             implementation(libs.lifecycle.viewmodel.navigation3)
             implementation(libs.navigation3.ui)
         }
-        val desktopTest by getting
+        val desktopTest = getByName("desktopTest")
         desktopTest.dependencies {
             implementation(kotlin("test"))
             implementation(libs.compose.ui.test)
-            implementation(compose.desktop.currentOs)
+            implementation(libs.coroutines.test)
         }
     }
 }
 
 compose.resources {
     packageOfResClass = "com.toecly.ui.resources"
+}
+
+val assets = rootDir.resolve("assets")
+val screenshots = layout.buildDirectory.dir("screenshots")
+
+tasks.withType<Test>().configureEach {
+    useJUnitPlatform()
+    maxParallelForks = Runtime.getRuntime().availableProcessors()
+    inputs.dir(assets)
+    outputs.dir(screenshots)
+    systemProperty("toecly.assets", assets.path)
+    systemProperty("toecly.screenshots", screenshots.get().asFile.path)
 }

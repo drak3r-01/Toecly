@@ -145,7 +145,7 @@ private fun DrawScope.tongue(reach: Float, color: Color) {
     drawCircle(color, 13f * reach.coerceAtMost(1f), end)
 }
 
-private fun path(data: String): Path = PathParser().parsePathString(data).toPath()
+internal fun path(data: String): Path = PathParser().parsePathString(data).toPath()
 
 private val tailPath = path("M200 130C168 106 130 122 84 122A56 56 0 0 0 84 234A42.5 42.5 0 0 0 84 149A29 29 0 0 0 84 207A15.5 15.5 0 0 0 84 176")
 private val farLegsPath = path("M190 205L176 240L192 246M262 196L276 236L292 240")
