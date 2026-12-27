@@ -12,6 +12,7 @@ navigation3 = "1.2.0"
 serialization = "1.13.0"
 
 androidCompileSdk = "37"
+androidCompileSdkMinor = "2"
 androidMinSdk = "26"
 androidTargetSdk = "37"
 jvmTarget = "17"
