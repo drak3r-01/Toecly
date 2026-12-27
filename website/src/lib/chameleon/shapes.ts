@@ -1,0 +1,27 @@
+/** The drawing of the chameleon on its 400 x 270 canvas, the same as Chameleon.kt in the app. */
+export const shapes = {
+	tail: 'M200 130C168 106 130 122 84 122A56 56 0 0 0 84 234A42.5 42.5 0 0 0 84 149A29 29 0 0 0 84 207A15.5 15.5 0 0 0 84 176',
+	farBackLeg: 'M190 205L176 240L192 246',
+	farFrontLeg: 'M262 196L276 236L292 240',
+	body: 'M140 176C140 122 178 84 226 84C250 84 268 92 280 104L300 170C288 206 252 224 212 224C168 224 140 208 140 176Z',
+	stripes:
+		'M170 126C160 150 160 168 170 188M197 110C187 136 187 156 197 178M223 108C215 130 215 150 223 170',
+	nearBackLeg: 'M206 206L204 248L222 250',
+	nearFrontLeg: 'M244 204L250 248L268 250',
+	head: 'M232 122C224 84 230 50 254 30C262 24 270 26 276 32C306 56 352 92 362 116C368 132 358 146 342 152C310 166 286 176 262 172C244 168 236 146 232 122Z',
+	neck: 'M100 84H262V330H100Z',
+	smile: 'M294 143C314 152 340 146 354 126',
+	frown: 'M296 149C314 139 332 137 350 143',
+	happyEye: 'M272 110C276 92 296 92 300 110',
+	closedEye: 'M272 102C278 114 294 114 300 102',
+	leaf: 'M0 0C6 -14 22 -18 38 -12C32 2 16 10 0 0Z'
+};
+
+export interface Point {
+	x: number;
+	y: number;
+}
+
+export const EYE: Point = { x: 286, y: 104 };
+export const MOUTH: Point = { x: 346, y: 143 };
+export const TONGUE_AHEAD: Point = { x: 388, y: 118 };

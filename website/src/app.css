@@ -1,28 +1,82 @@
 @import 'tailwindcss';
-@import '@fontsource-variable/bricolage-grotesque';
-@import '@fontsource-variable/figtree';
+@import '@fontsource/bagel-fat-one/latin.css';
+@import '@fontsource/bagel-fat-one/latin-ext.css';
+@import '@fontsource-variable/nunito';
 
-/* Same palette as the app (lib/app/theme/brand_colors.dart). */
+/* Same colours as the app (ui/.../designsystem/ToeclyColors.kt). */
 @theme {
-	--color-cream: #fff8ee;
-	--color-peach: #ffe3c4;
-	--color-cocoa: #241810;
-	--color-cocoa-raised: #33241a;
-	--color-sun: #ffc53d;
-	--color-amber: #ffa62b;
-	--color-orange: #f2780c;
-	--color-coral: #ff6b5e;
-	--color-teal: #2bb5a0;
+	--color-page: #e4f7ec;
+	--color-card: #ffffff;
+	--color-muted: #d2eedf;
+	--color-ink: #08332d;
+	--color-soft: #3f665d;
+	--color-action: #f0337a;
+	--color-lime: #c9f24b;
+	--color-fill: #1fc98b;
+	--color-coral: #ffd3c7;
+	--color-coral-ink: #6e1c0a;
+	--color-coral-strong: #c93e1f;
+	--color-jungle: #08332d;
+	--color-jungle-leaf: #0f5a4b;
+	--color-jungle-soft: #c4eadd;
+	--color-branch: #8a5638;
 
-	--font-display: 'Bricolage Grotesque Variable', ui-sans-serif, system-ui, sans-serif;
-	--font-body: 'Figtree Variable', ui-sans-serif, system-ui, sans-serif;
+	--font-display: 'Bagel Fat One', ui-rounded, system-ui, sans-serif;
+	--font-body: 'Nunito Variable', ui-rounded, system-ui, sans-serif;
+}
+
+/* The only shape of the app: two wide corners, two tight ones. */
+:root {
+	--leaf-small: 20px 6px;
+	--leaf-medium: 30px 10px;
+	--leaf-large: 44px 12px;
+	--leaf-hero: 96px 22px;
+
+	/* The springs of ToeclyMotion.kt, sampled. */
+	--sprout: 0.62s
+		linear(0, 0.041, 0.141, 0.272, 0.414, 0.552, 0.678, 0.785, 0.872, 0.939, 0.988, 1.021, 1.041, 1.051, 1.054, 1.052, 1.047, 1.039, 1.032, 1.024, 1.017, 1.012, 1.007, 1.003, 1);
+	--bounce: 0.7s
+		linear(0, 0.045, 0.161, 0.324, 0.509, 0.695, 0.866, 1.01, 1.122, 1.199, 1.241, 1.254, 1.242, 1.212, 1.17, 1.123, 1.076, 1.033, 0.996, 0.968, 0.949, 0.939, 0.936, 0.939, 0.947, 0.957, 0.969, 0.981, 0.992, 1.001, 1.008, 1.013, 1.016, 1.016, 1.015, 1.013, 1.011, 1.008, 1.005, 1.002, 1);
+	--press: 0.24s
+		linear(0, 0.052, 0.179, 0.343, 0.515, 0.676, 0.814, 0.922, 1.002, 1.054, 1.083, 1.094, 1.092, 1.082, 1.067, 1.051, 1.035, 1.021, 1.01, 1.002, 0.996, 0.993, 0.991, 0.991, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		--color-page: #06251f;
+		--color-card: #0d3d34;
+		--color-muted: #175549;
+		--color-ink: #ebfbf4;
+		--color-soft: #a5d0c2;
+		--color-coral: #6b2415;
+		--color-coral-ink: #ffd9cf;
+		--color-coral-strong: #ff9a82;
+	}
 }
 
 html {
-	background-color: var(--color-cream);
-	color: var(--color-cocoa);
+	background-color: var(--color-page);
+	color: var(--color-ink);
 	font-family: var(--font-body);
-	scroll-behavior: auto;
+	font-weight: 600;
+	/* The display font has a single weight: never fake a bold one. */
+	font-synthesis: none;
+	color-scheme: light dark;
+	-webkit-tap-highlight-color: transparent;
+}
+
+body {
+	position: relative;
+	overflow-x: clip;
+}
+
+/* Where burstLeaves throws its leaves: over the page, without ever widening it. */
+.flying-leaves {
+	position: absolute;
+	z-index: 50;
+	inset: 0;
+	overflow: clip;
+	pointer-events: none;
 }
 
 /* Lenis needs these rules to take over the scroll. */
@@ -38,11 +92,82 @@ h1,
 h2,
 h3 {
 	font-family: var(--font-display);
-	letter-spacing: -0.02em;
+	font-weight: 400;
+	letter-spacing: -0.01em;
+	text-wrap: balance;
 }
 
 :focus-visible {
-	outline: 3px solid var(--color-orange);
+	outline: 3px solid currentColor;
 	outline-offset: 3px;
-	border-radius: 0.5rem;
+}
+
+/* Everything that moves when touched: a thick key standing on its edge, whose leaf turns over under the mouse. */
+.key {
+	--edge: color-mix(in srgb, var(--key-color) 76%, #06251f);
+	position: relative;
+	background-color: var(--key-color);
+	border-radius: var(--leaf-medium);
+	box-shadow: 0 5px 0 var(--edge);
+	transition:
+		transform var(--press),
+		box-shadow var(--press),
+		border-radius var(--sprout),
+		background-color 0.2s;
+	user-select: none;
+}
+/* Keeps the pointer on the key while it rises. */
+.key::after {
+	content: '';
+	position: absolute;
+	inset: 0 0 -9px;
+}
+@media (hover: hover) {
+	.key:hover {
+		transform: translateY(-3px);
+		box-shadow: 0 8px 0 var(--edge);
+		border-radius: 10px 30px;
+	}
+	.key:hover .key-icon {
+		animation: hop 0.55s;
+	}
+}
+.key:active {
+	transform: translateY(4px);
+	box-shadow: 0 1px 0 var(--edge);
+}
+
+@keyframes hop {
+	30% {
+		transform: translateY(-6px) rotate(-10deg) scale(1.12);
+	}
+	60% {
+		transform: translateY(2px) scale(1.1, 0.88);
+	}
+}
+
+/*
+ * Entrances, started by the sprout attachment. The is-lively class is set before the first paint
+ * (app.html), so nothing blinks and the page stays readable without JavaScript.
+ */
+.is-lively [data-sprout] {
+	opacity: 0;
+	transform: translate(var(--from-x, 0px), var(--from-y, 60px)) rotate(var(--from-turn, 0deg)) scale(0.9);
+}
+.is-lively [data-sprout='grown'] {
+	opacity: 1;
+	transform: none;
+	transition:
+		opacity 0.25s calc(var(--order, 0) * 70ms),
+		transform var(--sprout) calc(var(--order, 0) * 70ms);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		transition-duration: 0.01ms !important;
+		transition-delay: 0s !important;
+	}
 }

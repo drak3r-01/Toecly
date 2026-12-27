@@ -7,24 +7,26 @@
     "dev": "vite dev",
     "build": "vite build",
     "preview": "vite preview",
-    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json"
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "test": "node --test \"src/**/*.test.ts\""
   },
   "devDependencies": {
-    "@fontsource-variable/bricolage-grotesque": "^5.3.0",
-    "@fontsource-variable/figtree": "^5.3.0",
-    "@lucide/svelte": "^1.86.0",
-    "@sveltejs/adapter-static": "^4.0.1",
-    "@sveltejs/kit": "^3.4.1",
-    "@sveltejs/vite-plugin-svelte": "^7.3.2",
+    "@fontsource-variable/nunito": "^6.0.1",
+    "@fontsource/bagel-fat-one": "^6.0.0",
+    "@lucide/svelte": "^1.96.0",
+    "@sveltejs/adapter-static": "^4.0.2",
+    "@sveltejs/kit": "^3.7.0",
+    "@sveltejs/ts-content-mapper": "^0.2.2",
+    "@sveltejs/vite-plugin-svelte": "^7.4.0",
     "@tailwindcss/vite": "^4.3.5",
-    "@types/node": "^22.20.7",
+    "@types/node": "^24.19.5",
     "gsap": "^3.15.1",
-    "lenis": "^1.3.30",
-    "svelte": "^5.59.2",
-    "svelte-check": "^4.7.9",
+    "lenis": "^1.3.32",
+    "svelte": "^5.63.0",
+    "svelte-check": "^4.8.2",
     "tailwindcss": "^4.3.5",
-    "typescript": "^6.0.3",
-    "vite": "^8.4.1"
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
   },
   "imports": {
     "#lib/*": "./src/lib/*"
